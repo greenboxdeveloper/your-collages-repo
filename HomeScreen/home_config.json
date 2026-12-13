@@ -1,5 +1,5 @@
 {
-  "version": "20.4",
+  "version": "20.5",
   "sections": [
     {
       "id": "slideshow",
@@ -59,14 +59,14 @@
       "count": 14
     },
     {
-      "id": "templates_summer_1_6_json_celebrate_summer",
-      "title": "Celebrate Summer",
-      "subtitle": "",
+      "id": "templates_silent_night_json_silent_night",
+      "title": "Silent Night ✨",
+      "subtitle": "Elegant navy and gold holiday card",
       "display_size": "hero",
       "category": "templates",
-      "sub_category": "Summer",
+      "sub_category": "Christmas",
       "count": 1,
-      "item": "Summer 1.6.json"
+      "item": "Silent Night.json"
     },
     {
       "id": "templates_polaroids_polaroid_specials",
