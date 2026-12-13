@@ -138,10 +138,19 @@ jobs:
           wranglerVersion: '4'
           command: deploy
 
+      # Only new TEMPLATE packs notify by default. Commit-message tags change that:
+      #   [notify:stickers]          also notify new sticker packs (comma list ok: [notify:stickers,filters])
+      #   [notify:all]               notify every kind
+      #   [no-notify]                send nothing for this push
+      # The server sends at most ONE combined notification per call (24h global cap).
       - name: Build pack-level notification payloads
+        env:
+          COMMIT_MESSAGES: ${{ join(github.event.commits.*.message, ' ') }}
         run: |
           python - <<'PY'
           import json
+          import os
+          import re
           import subprocess
           from pathlib import Path
 
@@ -210,6 +219,24 @@ jobs:
           add_manifest_packs("Shapes/shape_store_manifest.json", "shapes")
           add_manifest_packs("Fonts/font_catalog.json", "fonts")
           add_template_packs("Templates/templates_index.json")
+
+          all_kinds = {"templates", "stickers", "filters", "frames", "backgrounds", "shapes", "fonts"}
+          messages = os.environ.get("COMMIT_MESSAGES", "")
+          allowed = {"templates"}
+          for match in re.findall(r"\[notify:([a-z,\s]+)\]", messages, flags=re.IGNORECASE):
+              for kind in (k.strip().lower() for k in match.split(",")):
+                  if kind == "all":
+                      allowed |= all_kinds
+                  elif kind in all_kinds:
+                      allowed.add(kind)
+          if re.search(r"\[no-notify\]", messages, flags=re.IGNORECASE):
+              allowed = set()
+
+          detected = len(out)
+          dropped = sorted({p["packKind"] for p in out if p["packKind"] not in allowed})
+          out = [p for p in out if p["packKind"] in allowed]
+          print(f"notify_kinds={sorted(allowed) or 'none'}")
+          print(f"detected={detected} kept={len(out)} silent_kinds={dropped}")
 
           Path("ota_pack_payloads.json").write_text(json.dumps(out, indent=2), encoding="utf-8")
           print(f"payload_count={len(out)}")

@@ -1,0 +1,96 @@
+name: Send pack notification
+
+# Manual, one-off push for a single pack (e.g. a sticker or filter pack), without pushing content.
+# GitHub -> Actions -> "Send pack notification" -> Run workflow.
+# The server still sends at most one notification per 24h and never repeats a pack, unless "force" is ticked.
+
+on:
+  workflow_dispatch:
+    inputs:
+      kind:
+        description: "Pack kind"
+        required: true
+        type: choice
+        options: [templates, stickers, filters, frames, backgrounds, fonts, shapes]
+      pack_id:
+        description: "Pack ID (category id / template folder, e.g. Christmas Cute)"
+        required: true
+        type: string
+      pack_name:
+        description: "Display name (optional, defaults to the pack ID)"
+        required: false
+        type: string
+      title:
+        description: "Notification title (optional, default: 'New <kind> pack available')"
+        required: false
+        type: string
+      body:
+        description: "Notification body (optional, default: '<name> is now available in the store.')"
+        required: false
+        type: string
+      force:
+        description: "Force: skip the 24h cap and the once-per-pack rule"
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send notification
+        env:
+          PACK_NOTIFY_WEBHOOK_URL: "https://us-central1-photo-collage-maker-ec99e.cloudfunctions.net/notifyPackPublished"
+          CI_SECRET_TOKEN: ${{ secrets.CI_SECRET_TOKEN }}
+          IN_KIND: ${{ inputs.kind }}
+          IN_PACK_ID: ${{ inputs.pack_id }}
+          IN_PACK_NAME: ${{ inputs.pack_name }}
+          IN_TITLE: ${{ inputs.title }}
+          IN_BODY: ${{ inputs.body }}
+          IN_FORCE: ${{ inputs.force }}
+          RUN_ID: ${{ github.run_id }}
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          import urllib.error
+          import urllib.request
+
+          secret = os.environ.get("CI_SECRET_TOKEN")
+          if not secret:
+              raise SystemExit("CI_SECRET_TOKEN secret is missing.")
+
+          pack = {
+              "packKind": os.environ["IN_KIND"],
+              "targetPackId": os.environ["IN_PACK_ID"].strip(),
+              "categoryName": os.environ.get("IN_PACK_NAME", "").strip() or os.environ["IN_PACK_ID"].strip(),
+              "contentVersion": f"manual-{os.environ['RUN_ID']}",
+          }
+          payload = {
+              "packs": [pack],
+              "force": os.environ.get("IN_FORCE", "false") == "true",
+              "title": os.environ.get("IN_TITLE", "").strip(),
+              "body": os.environ.get("IN_BODY", "").strip(),
+          }
+          print("request:", json.dumps(payload, indent=2))
+
+          req = urllib.request.Request(
+              url=os.environ["PACK_NOTIFY_WEBHOOK_URL"],
+              method="POST",
+              data=json.dumps(payload).encode("utf-8"),
+              headers={"Content-Type": "application/json", "X-CI-Secret": secret},
+          )
+          try:
+              with urllib.request.urlopen(req, timeout=30) as response:
+                  result = json.loads(response.read().decode("utf-8"))
+          except urllib.error.HTTPError as err:
+              raise SystemExit(f"Webhook failed: {err.code} {err.read().decode('utf-8', 'replace')}")
+
+          print("response:", json.dumps(result, indent=2))
+          if result.get("sent", 0) == 0:
+              reasons = sorted({d.get("reason", "") for d in result.get("details", [])})
+              print(f"::warning::Nothing sent ({', '.join(reasons)}). Tick 'force' to override.")
+          PY
