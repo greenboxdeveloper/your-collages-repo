@@ -1,5 +1,5 @@
 {
-  "version": "20.9",
+  "version": "21.0",
   "sections": [
     {
       "id": "slideshow",
@@ -56,17 +56,17 @@
       "display_size": "small",
       "category": "templates",
       "sub_category": "Christmas",
-      "count": 14
+      "count": "all"
     },
     {
-      "id": "templates_silent_night_json_silent_night",
-      "title": "Silent Night ✨",
-      "subtitle": "Elegant navy and gold holiday card",
+      "id": "templates_gingham_garden_json_season_s_greetings",
+      "title": "Season's Greetings 🎄",
+      "subtitle": "Your family in a festive holiday card",
       "display_size": "hero",
       "category": "templates",
       "sub_category": "Christmas",
       "count": 1,
-      "item": "Silent Night.json"
+      "item": "Gingham Garden.json"
     },
     {
       "id": "templates_polaroids_polaroid_specials",
