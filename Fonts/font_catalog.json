@@ -1,5 +1,5 @@
 {
-  "version": "3.6",
+  "version": "3.7",
   "categories": [
     {
       "id": "en",
@@ -17,6 +17,26 @@
           "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/1001fonts-agamtoh-eula.txt"
         },
         {
+          "id": "en__berkshire_swash",
+          "displayName": "Berkshire Swash",
+          "postScriptName": "BerkshireSwash-Regular",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Berkshire Swash_PR.ttf",
+          "remoteDirectory": "English",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/berkshire-swash-ofl.txt"
+        },
+        {
+          "id": "en__caveat",
+          "displayName": "Caveat",
+          "postScriptName": "CaveatRoman-Bold",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Caveat_PR.ttf",
+          "remoteDirectory": "English",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/caveat-ofl.txt"
+        },
+        {
           "id": "en__chrisye",
           "displayName": "Chrisye",
           "postScriptName": "Chrisye",
@@ -25,6 +45,16 @@
           "fileName": "Chrisye_PR.otf",
           "remoteDirectory": "English",
           "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/1001fonts-chrisye-eula.txt"
+        },
+        {
+          "id": "en__cormorant_garamond",
+          "displayName": "Cormorant Garamond",
+          "postScriptName": "CormorantGaramond-SemiBold",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Cormorant Garamond_PR.ttf",
+          "remoteDirectory": "English",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/cormorant-garamond-ofl.txt"
         },
         {
           "id": "en__embolism_spark",
@@ -43,7 +73,8 @@
           "isPremium": false,
           "source": "ota",
           "fileName": "FIFA 26 Inspired Font_F.ttf",
-          "remoteDirectory": "English"
+          "remoteDirectory": "English",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/josefin-sans-ofl.txt"
         },
         {
           "id": "en__flaemische_kanzleischrift_a",
@@ -56,6 +87,16 @@
           "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/1001fonts-flaemische-kanzleischrift-eula.txt"
         },
         {
+          "id": "en__great_vibes",
+          "displayName": "Great Vibes",
+          "postScriptName": "GreatVibes-Regular",
+          "isPremium": false,
+          "source": "ota",
+          "fileName": "Great Vibes.ttf",
+          "remoteDirectory": "English",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/great-vibes-ofl.txt"
+        },
+        {
           "id": "en__jastyka",
           "displayName": "Jastyka",
           "postScriptName": "Jastyka",
@@ -64,6 +105,16 @@
           "fileName": "Jastyka_PR.ttf",
           "remoteDirectory": "English",
           "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/1001fonts-jastyka-eula.txt"
+        },
+        {
+          "id": "en__josefin_sans",
+          "displayName": "Josefin Sans",
+          "postScriptName": "JosefinSansRoman-SemiBold",
+          "isPremium": false,
+          "source": "ota",
+          "fileName": "Josefin Sans.ttf",
+          "remoteDirectory": "English",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/josefin-sans-ofl.txt"
         },
         {
           "id": "en__klandestin",
@@ -111,7 +162,8 @@
           "isPremium": false,
           "source": "ota",
           "fileName": "Manbow Stripe.otf",
-          "remoteDirectory": "English"
+          "remoteDirectory": "English",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/pinyon-script-ofl.txt"
         },
         {
           "id": "en__mbantul",
@@ -132,6 +184,26 @@
           "fileName": "Perfograma.otf",
           "remoteDirectory": "English",
           "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/Perfograma.pdf"
+        },
+        {
+          "id": "en__pinyon_script",
+          "displayName": "Pinyon Script",
+          "postScriptName": "PinyonScript-Regular",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Pinyon Script_PR.ttf",
+          "remoteDirectory": "English",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/pinyon-script-ofl.txt"
+        },
+        {
+          "id": "en__playfair_display_italic",
+          "displayName": "Playfair Display Italic",
+          "postScriptName": "PlayfairDisplayItalic-MediumItalic",
+          "isPremium": false,
+          "source": "ota",
+          "fileName": "Playfair Display Italic.ttf",
+          "remoteDirectory": "English",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/playfair-display-ofl.txt"
         },
         {
           "id": "en__rhigen",

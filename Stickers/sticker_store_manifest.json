@@ -1,5 +1,5 @@
 {
-  "version": "5.0",
+  "version": "5.1",
   "categories": [
     {
       "id": "animals",
@@ -1428,6 +1428,650 @@
           "source": "ota",
           "fileName": "Emoji_Text_28",
           "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Chat%20Words_PR/Emoji_Text_28_preview.webp"
+        }
+      ],
+      "bannerImageUrl": null,
+      "promoHeaderUrl": null
+    },
+    {
+      "id": "christmas_botanicals_pr",
+      "name": "Christmas Botanicals",
+      "count": 15,
+      "remoteFolderName": "Christmas Botanicals_PR",
+      "stickers": [
+        {
+          "id": "christmas_botanicals_pr__christmas_botanicals_01",
+          "name": "Christmas Botanicals 01",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Christmas_Botanicals_01",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Botanicals_PR/Christmas_Botanicals_01_preview.webp"
+        },
+        {
+          "id": "christmas_botanicals_pr__christmas_botanicals_02",
+          "name": "Christmas Botanicals 02",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Christmas_Botanicals_02",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Botanicals_PR/Christmas_Botanicals_02_preview.webp"
+        },
+        {
+          "id": "christmas_botanicals_pr__christmas_botanicals_03",
+          "name": "Christmas Botanicals 03",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Christmas_Botanicals_03",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Botanicals_PR/Christmas_Botanicals_03_preview.webp"
+        },
+        {
+          "id": "christmas_botanicals_pr__christmas_botanicals_04",
+          "name": "Christmas Botanicals 04",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Christmas_Botanicals_04",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Botanicals_PR/Christmas_Botanicals_04_preview.webp"
+        },
+        {
+          "id": "christmas_botanicals_pr__christmas_botanicals_05",
+          "name": "Christmas Botanicals 05",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Christmas_Botanicals_05",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Botanicals_PR/Christmas_Botanicals_05_preview.webp"
+        },
+        {
+          "id": "christmas_botanicals_pr__christmas_botanicals_06",
+          "name": "Christmas Botanicals 06",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Christmas_Botanicals_06",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Botanicals_PR/Christmas_Botanicals_06_preview.webp"
+        },
+        {
+          "id": "christmas_botanicals_pr__christmas_botanicals_07",
+          "name": "Christmas Botanicals 07",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Christmas_Botanicals_07",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Botanicals_PR/Christmas_Botanicals_07_preview.webp"
+        },
+        {
+          "id": "christmas_botanicals_pr__christmas_botanicals_08",
+          "name": "Christmas Botanicals 08",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Christmas_Botanicals_08",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Botanicals_PR/Christmas_Botanicals_08_preview.webp"
+        },
+        {
+          "id": "christmas_botanicals_pr__christmas_botanicals_09",
+          "name": "Christmas Botanicals 09",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Christmas_Botanicals_09",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Botanicals_PR/Christmas_Botanicals_09_preview.webp"
+        },
+        {
+          "id": "christmas_botanicals_pr__christmas_botanicals_10",
+          "name": "Christmas Botanicals 10",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Christmas_Botanicals_10",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Botanicals_PR/Christmas_Botanicals_10_preview.webp"
+        },
+        {
+          "id": "christmas_botanicals_pr__christmas_botanicals_11",
+          "name": "Christmas Botanicals 11",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Christmas_Botanicals_11",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Botanicals_PR/Christmas_Botanicals_11_preview.webp"
+        },
+        {
+          "id": "christmas_botanicals_pr__christmas_botanicals_12",
+          "name": "Christmas Botanicals 12",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Christmas_Botanicals_12",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Botanicals_PR/Christmas_Botanicals_12_preview.webp"
+        },
+        {
+          "id": "christmas_botanicals_pr__christmas_botanicals_13",
+          "name": "Christmas Botanicals 13",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Christmas_Botanicals_13",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Botanicals_PR/Christmas_Botanicals_13_preview.webp"
+        },
+        {
+          "id": "christmas_botanicals_pr__christmas_botanicals_14",
+          "name": "Christmas Botanicals 14",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Christmas_Botanicals_14",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Botanicals_PR/Christmas_Botanicals_14_preview.webp"
+        },
+        {
+          "id": "christmas_botanicals_pr__christmas_botanicals_15",
+          "name": "Christmas Botanicals 15",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Christmas_Botanicals_15",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Botanicals_PR/Christmas_Botanicals_15_preview.webp"
+        }
+      ],
+      "bannerImageUrl": null,
+      "promoHeaderUrl": null
+    },
+    {
+      "id": "christmas_cute",
+      "name": "Christmas Cute",
+      "count": 12,
+      "remoteFolderName": "Christmas Cute",
+      "stickers": [
+        {
+          "id": "christmas_cute__christmas_cute_01",
+          "name": "Christmas Cute 01",
+          "isPremium": false,
+          "source": "ota",
+          "fileName": "Christmas_Cute_01",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Cute/Christmas_Cute_01_preview.webp"
+        },
+        {
+          "id": "christmas_cute__christmas_cute_02",
+          "name": "Christmas Cute 02",
+          "isPremium": false,
+          "source": "ota",
+          "fileName": "Christmas_Cute_02",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Cute/Christmas_Cute_02_preview.webp"
+        },
+        {
+          "id": "christmas_cute__christmas_cute_03",
+          "name": "Christmas Cute 03",
+          "isPremium": false,
+          "source": "ota",
+          "fileName": "Christmas_Cute_03",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Cute/Christmas_Cute_03_preview.webp"
+        },
+        {
+          "id": "christmas_cute__christmas_cute_04",
+          "name": "Christmas Cute 04",
+          "isPremium": false,
+          "source": "ota",
+          "fileName": "Christmas_Cute_04",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Cute/Christmas_Cute_04_preview.webp"
+        },
+        {
+          "id": "christmas_cute__christmas_cute_05",
+          "name": "Christmas Cute 05",
+          "isPremium": false,
+          "source": "ota",
+          "fileName": "Christmas_Cute_05",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Cute/Christmas_Cute_05_preview.webp"
+        },
+        {
+          "id": "christmas_cute__christmas_cute_06",
+          "name": "Christmas Cute 06",
+          "isPremium": false,
+          "source": "ota",
+          "fileName": "Christmas_Cute_06",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Cute/Christmas_Cute_06_preview.webp"
+        },
+        {
+          "id": "christmas_cute__christmas_cute_07",
+          "name": "Christmas Cute 07",
+          "isPremium": false,
+          "source": "ota",
+          "fileName": "Christmas_Cute_07",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Cute/Christmas_Cute_07_preview.webp"
+        },
+        {
+          "id": "christmas_cute__christmas_cute_08",
+          "name": "Christmas Cute 08",
+          "isPremium": false,
+          "source": "ota",
+          "fileName": "Christmas_Cute_08",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Cute/Christmas_Cute_08_preview.webp"
+        },
+        {
+          "id": "christmas_cute__christmas_cute_09",
+          "name": "Christmas Cute 09",
+          "isPremium": false,
+          "source": "ota",
+          "fileName": "Christmas_Cute_09",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Cute/Christmas_Cute_09_preview.webp"
+        },
+        {
+          "id": "christmas_cute__christmas_cute_10",
+          "name": "Christmas Cute 10",
+          "isPremium": false,
+          "source": "ota",
+          "fileName": "Christmas_Cute_10",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Cute/Christmas_Cute_10_preview.webp"
+        },
+        {
+          "id": "christmas_cute__christmas_cute_11",
+          "name": "Christmas Cute 11",
+          "isPremium": false,
+          "source": "ota",
+          "fileName": "Christmas_Cute_11",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Cute/Christmas_Cute_11_preview.webp"
+        },
+        {
+          "id": "christmas_cute__christmas_cute_12",
+          "name": "Christmas Cute 12",
+          "isPremium": false,
+          "source": "ota",
+          "fileName": "Christmas_Cute_12",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Cute/Christmas_Cute_12_preview.webp"
+        }
+      ],
+      "bannerImageUrl": null,
+      "promoHeaderUrl": null
+    },
+    {
+      "id": "christmas_decor_pr",
+      "name": "Christmas Decor",
+      "count": 16,
+      "remoteFolderName": "Christmas Decor_PR",
+      "stickers": [
+        {
+          "id": "christmas_decor_pr__christmas_decor_01",
+          "name": "Christmas Decor 01",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Christmas_Decor_01",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Decor_PR/Christmas_Decor_01_preview.webp"
+        },
+        {
+          "id": "christmas_decor_pr__christmas_decor_02",
+          "name": "Christmas Decor 02",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Christmas_Decor_02",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Decor_PR/Christmas_Decor_02_preview.webp"
+        },
+        {
+          "id": "christmas_decor_pr__christmas_decor_03",
+          "name": "Christmas Decor 03",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Christmas_Decor_03",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Decor_PR/Christmas_Decor_03_preview.webp"
+        },
+        {
+          "id": "christmas_decor_pr__christmas_decor_04",
+          "name": "Christmas Decor 04",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Christmas_Decor_04",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Decor_PR/Christmas_Decor_04_preview.webp"
+        },
+        {
+          "id": "christmas_decor_pr__christmas_decor_05",
+          "name": "Christmas Decor 05",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Christmas_Decor_05",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Decor_PR/Christmas_Decor_05_preview.webp"
+        },
+        {
+          "id": "christmas_decor_pr__christmas_decor_06",
+          "name": "Christmas Decor 06",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Christmas_Decor_06",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Decor_PR/Christmas_Decor_06_preview.webp"
+        },
+        {
+          "id": "christmas_decor_pr__christmas_decor_07",
+          "name": "Christmas Decor 07",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Christmas_Decor_07",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Decor_PR/Christmas_Decor_07_preview.webp"
+        },
+        {
+          "id": "christmas_decor_pr__christmas_decor_08",
+          "name": "Christmas Decor 08",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Christmas_Decor_08",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Decor_PR/Christmas_Decor_08_preview.webp"
+        },
+        {
+          "id": "christmas_decor_pr__christmas_decor_09",
+          "name": "Christmas Decor 09",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Christmas_Decor_09",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Decor_PR/Christmas_Decor_09_preview.webp"
+        },
+        {
+          "id": "christmas_decor_pr__christmas_decor_10",
+          "name": "Christmas Decor 10",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Christmas_Decor_10",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Decor_PR/Christmas_Decor_10_preview.webp"
+        },
+        {
+          "id": "christmas_decor_pr__christmas_decor_11",
+          "name": "Christmas Decor 11",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Christmas_Decor_11",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Decor_PR/Christmas_Decor_11_preview.webp"
+        },
+        {
+          "id": "christmas_decor_pr__christmas_decor_12",
+          "name": "Christmas Decor 12",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Christmas_Decor_12",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Decor_PR/Christmas_Decor_12_preview.webp"
+        },
+        {
+          "id": "christmas_decor_pr__christmas_decor_13",
+          "name": "Christmas Decor 13",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Christmas_Decor_13",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Decor_PR/Christmas_Decor_13_preview.webp"
+        },
+        {
+          "id": "christmas_decor_pr__christmas_decor_14",
+          "name": "Christmas Decor 14",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Christmas_Decor_14",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Decor_PR/Christmas_Decor_14_preview.webp"
+        },
+        {
+          "id": "christmas_decor_pr__christmas_decor_15",
+          "name": "Christmas Decor 15",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Christmas_Decor_15",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Decor_PR/Christmas_Decor_15_preview.webp"
+        },
+        {
+          "id": "christmas_decor_pr__christmas_decor_16",
+          "name": "Christmas Decor 16",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Christmas_Decor_16",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Decor_PR/Christmas_Decor_16_preview.webp"
+        }
+      ],
+      "bannerImageUrl": null,
+      "promoHeaderUrl": null
+    },
+    {
+      "id": "christmas_greenery",
+      "name": "Christmas Greenery",
+      "count": 6,
+      "remoteFolderName": "Christmas Greenery",
+      "stickers": [
+        {
+          "id": "christmas_greenery__christmas_greenery_01",
+          "name": "Christmas Greenery 01",
+          "isPremium": false,
+          "source": "ota",
+          "fileName": "Christmas_Greenery_01",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Greenery/Christmas_Greenery_01_preview.webp"
+        },
+        {
+          "id": "christmas_greenery__christmas_greenery_02",
+          "name": "Christmas Greenery 02",
+          "isPremium": false,
+          "source": "ota",
+          "fileName": "Christmas_Greenery_02",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Greenery/Christmas_Greenery_02_preview.webp"
+        },
+        {
+          "id": "christmas_greenery__christmas_greenery_03",
+          "name": "Christmas Greenery 03",
+          "isPremium": false,
+          "source": "ota",
+          "fileName": "Christmas_Greenery_03",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Greenery/Christmas_Greenery_03_preview.webp"
+        },
+        {
+          "id": "christmas_greenery__christmas_greenery_04",
+          "name": "Christmas Greenery 04",
+          "isPremium": false,
+          "source": "ota",
+          "fileName": "Christmas_Greenery_04",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Greenery/Christmas_Greenery_04_preview.webp"
+        },
+        {
+          "id": "christmas_greenery__christmas_greenery_05",
+          "name": "Christmas Greenery 05",
+          "isPremium": false,
+          "source": "ota",
+          "fileName": "Christmas_Greenery_05",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Greenery/Christmas_Greenery_05_preview.webp"
+        },
+        {
+          "id": "christmas_greenery__christmas_greenery_06",
+          "name": "Christmas Greenery 06",
+          "isPremium": false,
+          "source": "ota",
+          "fileName": "Christmas_Greenery_06",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Greenery/Christmas_Greenery_06_preview.webp"
+        }
+      ],
+      "bannerImageUrl": null,
+      "promoHeaderUrl": null
+    },
+    {
+      "id": "christmas_props_pr",
+      "name": "Christmas Props",
+      "count": 12,
+      "remoteFolderName": "Christmas Props_PR",
+      "stickers": [
+        {
+          "id": "christmas_props_pr__christmas_props_01",
+          "name": "Christmas Props 01",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Christmas_Props_01",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Props_PR/Christmas_Props_01_preview.webp"
+        },
+        {
+          "id": "christmas_props_pr__christmas_props_02",
+          "name": "Christmas Props 02",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Christmas_Props_02",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Props_PR/Christmas_Props_02_preview.webp"
+        },
+        {
+          "id": "christmas_props_pr__christmas_props_03",
+          "name": "Christmas Props 03",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Christmas_Props_03",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Props_PR/Christmas_Props_03_preview.webp"
+        },
+        {
+          "id": "christmas_props_pr__christmas_props_04",
+          "name": "Christmas Props 04",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Christmas_Props_04",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Props_PR/Christmas_Props_04_preview.webp"
+        },
+        {
+          "id": "christmas_props_pr__christmas_props_05",
+          "name": "Christmas Props 05",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Christmas_Props_05",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Props_PR/Christmas_Props_05_preview.webp"
+        },
+        {
+          "id": "christmas_props_pr__christmas_props_06",
+          "name": "Christmas Props 06",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Christmas_Props_06",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Props_PR/Christmas_Props_06_preview.webp"
+        },
+        {
+          "id": "christmas_props_pr__christmas_props_07",
+          "name": "Christmas Props 07",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Christmas_Props_07",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Props_PR/Christmas_Props_07_preview.webp"
+        },
+        {
+          "id": "christmas_props_pr__christmas_props_08",
+          "name": "Christmas Props 08",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Christmas_Props_08",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Props_PR/Christmas_Props_08_preview.webp"
+        },
+        {
+          "id": "christmas_props_pr__christmas_props_09",
+          "name": "Christmas Props 09",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Christmas_Props_09",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Props_PR/Christmas_Props_09_preview.webp"
+        },
+        {
+          "id": "christmas_props_pr__christmas_props_10",
+          "name": "Christmas Props 10",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Christmas_Props_10",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Props_PR/Christmas_Props_10_preview.webp"
+        },
+        {
+          "id": "christmas_props_pr__christmas_props_11",
+          "name": "Christmas Props 11",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Christmas_Props_11",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Props_PR/Christmas_Props_11_preview.webp"
+        },
+        {
+          "id": "christmas_props_pr__christmas_props_12",
+          "name": "Christmas Props 12",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Christmas_Props_12",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Props_PR/Christmas_Props_12_preview.webp"
+        }
+      ],
+      "bannerImageUrl": null,
+      "promoHeaderUrl": null
+    },
+    {
+      "id": "christmas_words_pr",
+      "name": "Christmas Words",
+      "count": 12,
+      "remoteFolderName": "Christmas Words_PR",
+      "stickers": [
+        {
+          "id": "christmas_words_pr__christmas_words_01",
+          "name": "Christmas Words 01",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Christmas_Words_01",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Words_PR/Christmas_Words_01_preview.webp"
+        },
+        {
+          "id": "christmas_words_pr__christmas_words_02",
+          "name": "Christmas Words 02",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Christmas_Words_02",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Words_PR/Christmas_Words_02_preview.webp"
+        },
+        {
+          "id": "christmas_words_pr__christmas_words_03",
+          "name": "Christmas Words 03",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Christmas_Words_03",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Words_PR/Christmas_Words_03_preview.webp"
+        },
+        {
+          "id": "christmas_words_pr__christmas_words_04",
+          "name": "Christmas Words 04",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Christmas_Words_04",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Words_PR/Christmas_Words_04_preview.webp"
+        },
+        {
+          "id": "christmas_words_pr__christmas_words_05",
+          "name": "Christmas Words 05",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Christmas_Words_05",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Words_PR/Christmas_Words_05_preview.webp"
+        },
+        {
+          "id": "christmas_words_pr__christmas_words_06",
+          "name": "Christmas Words 06",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Christmas_Words_06",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Words_PR/Christmas_Words_06_preview.webp"
+        },
+        {
+          "id": "christmas_words_pr__christmas_words_07",
+          "name": "Christmas Words 07",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Christmas_Words_07",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Words_PR/Christmas_Words_07_preview.webp"
+        },
+        {
+          "id": "christmas_words_pr__christmas_words_08",
+          "name": "Christmas Words 08",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Christmas_Words_08",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Words_PR/Christmas_Words_08_preview.webp"
+        },
+        {
+          "id": "christmas_words_pr__christmas_words_09",
+          "name": "Christmas Words 09",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Christmas_Words_09",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Words_PR/Christmas_Words_09_preview.webp"
+        },
+        {
+          "id": "christmas_words_pr__christmas_words_10",
+          "name": "Christmas Words 10",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Christmas_Words_10",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Words_PR/Christmas_Words_10_preview.webp"
+        },
+        {
+          "id": "christmas_words_pr__christmas_words_11",
+          "name": "Christmas Words 11",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Christmas_Words_11",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Words_PR/Christmas_Words_11_preview.webp"
+        },
+        {
+          "id": "christmas_words_pr__christmas_words_12",
+          "name": "Christmas Words 12",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Christmas_Words_12",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Words_PR/Christmas_Words_12_preview.webp"
         }
       ],
       "bannerImageUrl": null,

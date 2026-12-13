@@ -1,5 +1,5 @@
 {
-  "version": "3.1",
+  "version": "3.2",
   "categories": [
     {
       "id": "bold_hearts",
@@ -244,6 +244,130 @@
           "source": "ota",
           "colorHex": null,
           "fileName": "Candy1.9_PR.jpg"
+        }
+      ]
+    },
+    {
+      "id": "christmas_patterns_pr",
+      "name": "Christmas Patterns",
+      "remoteFolderName": "Christmas Patterns_PR",
+      "backgrounds": [
+        {
+          "id": "christmas_patterns_pr__candy_stripe_jpg",
+          "name": "Candy Stripe",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Candy Stripe.jpg"
+        },
+        {
+          "id": "christmas_patterns_pr__cranberry_gingham_jpg",
+          "name": "Cranberry Gingham",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Cranberry Gingham.jpg"
+        },
+        {
+          "id": "christmas_patterns_pr__cranberry_velvet_jpg",
+          "name": "Cranberry Velvet",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Cranberry Velvet.jpg"
+        },
+        {
+          "id": "christmas_patterns_pr__cream_linen_jpg",
+          "name": "Cream Linen",
+          "isPremium": false,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Cream Linen_F.jpg"
+        },
+        {
+          "id": "christmas_patterns_pr__folk_blush_jpg",
+          "name": "Folk Blush",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Folk Blush.jpg"
+        },
+        {
+          "id": "christmas_patterns_pr__gold_fleck_cream_jpg",
+          "name": "Gold Fleck Cream",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Gold Fleck Cream.jpg"
+        },
+        {
+          "id": "christmas_patterns_pr__holly_toss_jpg",
+          "name": "Holly Toss",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Holly Toss.jpg"
+        },
+        {
+          "id": "christmas_patterns_pr__kraft_paper_jpg",
+          "name": "Kraft Paper",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Kraft Paper.jpg"
+        },
+        {
+          "id": "christmas_patterns_pr__pine_plaid_jpg",
+          "name": "Pine Plaid",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Pine Plaid.jpg"
+        },
+        {
+          "id": "christmas_patterns_pr__postcard_jpg",
+          "name": "Postcard",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Postcard.jpg"
+        },
+        {
+          "id": "christmas_patterns_pr__sage_gingham_jpg",
+          "name": "Sage Gingham",
+          "isPremium": false,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Sage Gingham_F.jpg"
+        },
+        {
+          "id": "christmas_patterns_pr__snow_dot_navy_jpg",
+          "name": "Snow Dot Navy",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Snow Dot Navy.jpg"
+        },
+        {
+          "id": "christmas_patterns_pr__tartan_red_jpg",
+          "name": "Tartan Red",
+          "isPremium": false,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Tartan Red_F.jpg"
         }
       ]
     },
@@ -1318,6 +1442,76 @@
           "source": "ota",
           "colorHex": null,
           "fileName": "4thJuly 1.8.jpg"
+        }
+      ]
+    },
+    {
+      "id": "winter_nights_pr",
+      "name": "Winter Nights",
+      "remoteFolderName": "Winter Nights_PR",
+      "backgrounds": [
+        {
+          "id": "winter_nights_pr__blush_lights_jpg",
+          "name": "Blush Lights",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Blush Lights.jpg"
+        },
+        {
+          "id": "winter_nights_pr__botanical_frame_jpg",
+          "name": "Botanical Frame",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Botanical Frame.jpg"
+        },
+        {
+          "id": "winter_nights_pr__cranberry_glow_jpg",
+          "name": "Cranberry Glow",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Cranberry Glow.jpg"
+        },
+        {
+          "id": "winter_nights_pr__gold_confetti_jpg",
+          "name": "Gold Confetti",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Gold Confetti.jpg"
+        },
+        {
+          "id": "winter_nights_pr__navy_gold_night_jpg",
+          "name": "Navy Gold Night",
+          "isPremium": false,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Navy Gold Night_F.jpg"
+        },
+        {
+          "id": "winter_nights_pr__sage_garland_jpg",
+          "name": "Sage Garland",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Sage Garland.jpg"
+        },
+        {
+          "id": "winter_nights_pr__snowfall_pines_jpg",
+          "name": "Snowfall Pines",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Snowfall Pines.jpg"
         }
       ]
     }

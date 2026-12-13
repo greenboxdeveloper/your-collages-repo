@@ -1,5 +1,5 @@
 {
-  "version": "1.9",
+  "version": "2.0",
   "categories": [
     {
       "id": "polaroidframe",
@@ -465,6 +465,150 @@
               "width": 0.862963,
               "height": 0.479492,
               "areaFraction": 0.403461,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid6_1_w",
+          "name": "Polaroid6.1 W",
+          "fileName": "Polaroid6.1_W",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.041514,
+              "y": 0.033203,
+              "width": 0.916972,
+              "height": 0.933594,
+              "areaFraction": 0.84391,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid6_2_w",
+          "name": "Polaroid6.2 W",
+          "fileName": "Polaroid6.2_W",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.033203,
+              "y": 0.041514,
+              "width": 0.933594,
+              "height": 0.916972,
+              "areaFraction": 0.84391,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid6_3_c",
+          "name": "Polaroid6.3 C",
+          "fileName": "Polaroid6.3_C",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.055838,
+              "y": 0.042969,
+              "width": 0.888325,
+              "height": 0.720703,
+              "areaFraction": 0.629566,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid6_4_g",
+          "name": "Polaroid6.4 G",
+          "fileName": "Polaroid6.4_G",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.018315,
+              "y": 0.014648,
+              "width": 0.96337,
+              "height": 0.970703,
+              "areaFraction": 0.922433,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid6_5_g",
+          "name": "Polaroid6.5 G",
+          "fileName": "Polaroid6.5_G",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.019531,
+              "y": 0.026042,
+              "width": 0.961914,
+              "height": 0.949219,
+              "areaFraction": 0.900036,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid6_6_o",
+          "name": "Polaroid6.6 O",
+          "fileName": "Polaroid6.6_O",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.070707,
+              "y": 0.054688,
+              "width": 0.858586,
+              "height": 0.890625,
+              "areaFraction": 0.590681,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid6_7_r",
+          "name": "Polaroid6.7 R",
+          "fileName": "Polaroid6.7_R",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.018605,
+              "y": 0.015625,
+              "width": 0.963953,
+              "height": 0.969727,
+              "areaFraction": 0.922397,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid6_8_s",
+          "name": "Polaroid6.8 S",
+          "fileName": "Polaroid6.8_S",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.081807,
+              "y": 0.06543,
+              "width": 0.837607,
+              "height": 0.870117,
+              "areaFraction": 0.717576,
               "source": "transparency"
             }
           ]

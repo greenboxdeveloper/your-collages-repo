@@ -1,5 +1,5 @@
 {
-  "version": "5.7",
+  "version": "5.8",
   "templates": [
     {
       "id": "4th_july__4th_1",
@@ -248,6 +248,146 @@
       "category_folder": "Birthday",
       "recipe": "Birthday 01.json",
       "preview": "Birthday 01.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "christmas__christmas_eve_strip",
+      "title": "Christmas Eve Strip",
+      "category": "Christmas",
+      "category_folder": "Christmas",
+      "recipe": "Christmas Eve Strip.json",
+      "preview": "Christmas Eve Strip.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "christmas__cozy_cocoa",
+      "title": "Cozy Cocoa",
+      "category": "Christmas",
+      "category_folder": "Christmas",
+      "recipe": "Cozy Cocoa.json",
+      "preview": "Cozy Cocoa.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "christmas__dear_santa",
+      "title": "Dear Santa",
+      "category": "Christmas",
+      "category_folder": "Christmas",
+      "recipe": "Dear Santa.json",
+      "preview": "Dear Santa.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "christmas__gingham_garden",
+      "title": "Gingham Garden",
+      "category": "Christmas",
+      "category_folder": "Christmas",
+      "recipe": "Gingham Garden.json",
+      "preview": "Gingham Garden.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "christmas__hello_2027",
+      "title": "Hello 2027",
+      "category": "Christmas",
+      "category_folder": "Christmas",
+      "recipe": "Hello 2027.json",
+      "preview": "Hello 2027.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "christmas__joy_panel",
+      "title": "Joy Panel",
+      "category": "Christmas",
+      "category_folder": "Christmas",
+      "recipe": "Joy Panel.json",
+      "preview": "Joy Panel.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "christmas__kraft_scrapbook",
+      "title": "Kraft Scrapbook",
+      "category": "Christmas",
+      "category_folder": "Christmas",
+      "recipe": "Kraft Scrapbook.json",
+      "preview": "Kraft Scrapbook.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "christmas__merry_and_bright",
+      "title": "Merry And Bright",
+      "category": "Christmas",
+      "category_folder": "Christmas",
+      "recipe": "Merry and Bright.json",
+      "preview": "Merry and Bright.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "christmas__north_pole_post",
+      "title": "North Pole Post",
+      "category": "Christmas",
+      "category_folder": "Christmas",
+      "recipe": "North Pole Post.json",
+      "preview": "North Pole Post.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "christmas__our_christmas_in_6",
+      "title": "Our Christmas In 6",
+      "category": "Christmas",
+      "category_folder": "Christmas",
+      "recipe": "Our Christmas in 6_F.json",
+      "preview": "Our Christmas in 6_F.jpg",
+      "is_premium": false,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "christmas__sage_trio",
+      "title": "Sage Trio",
+      "category": "Christmas",
+      "category_folder": "Christmas",
+      "recipe": "Sage Trio.json",
+      "preview": "Sage Trio.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "christmas__silent_night",
+      "title": "Silent Night",
+      "category": "Christmas",
+      "category_folder": "Christmas",
+      "recipe": "Silent Night.json",
+      "preview": "Silent Night.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "christmas__tartan_classic",
+      "title": "Tartan Classic",
+      "category": "Christmas",
+      "category_folder": "Christmas",
+      "recipe": "Tartan Classic_F.json",
+      "preview": "Tartan Classic_F.jpg",
+      "is_premium": false,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "christmas__wrapped_with_love",
+      "title": "Wrapped With Love",
+      "category": "Christmas",
+      "category_folder": "Christmas",
+      "recipe": "Wrapped with Love.json",
+      "preview": "Wrapped with Love.jpg",
       "is_premium": true,
       "neutral_empty_slots": true
     },
