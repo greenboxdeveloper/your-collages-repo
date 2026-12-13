@@ -28,6 +28,10 @@ on:
         description: "Notification body (optional, default: '<name> is now available in the store.')"
         required: false
         type: string
+      test_token:
+        description: "TEST: FCM token of one device. If set, ONLY that device gets it (no caps, nothing recorded)"
+        required: false
+        type: string
       force:
         description: "Force: skip the 24h cap and the once-per-pack rule"
         required: false
@@ -51,6 +55,7 @@ jobs:
           IN_TITLE: ${{ inputs.title }}
           IN_BODY: ${{ inputs.body }}
           IN_FORCE: ${{ inputs.force }}
+          IN_TEST_TOKEN: ${{ inputs.test_token }}
           RUN_ID: ${{ github.run_id }}
         run: |
           python - <<'PY'
@@ -75,7 +80,11 @@ jobs:
               "title": os.environ.get("IN_TITLE", "").strip(),
               "body": os.environ.get("IN_BODY", "").strip(),
           }
-          print("request:", json.dumps(payload, indent=2))
+          test_token = os.environ.get("IN_TEST_TOKEN", "").strip()
+          if test_token:
+              payload["testToken"] = test_token
+          print("mode:", "TEST (single device)" if test_token else "LIVE (all users)")
+          print("request:", json.dumps({**payload, "testToken": "***" if test_token else None}, indent=2))
 
           req = urllib.request.Request(
               url=os.environ["PACK_NOTIFY_WEBHOOK_URL"],
@@ -90,6 +99,8 @@ jobs:
               raise SystemExit(f"Webhook failed: {err.code} {err.read().decode('utf-8', 'replace')}")
 
           print("response:", json.dumps(result, indent=2))
+          if result.get("mode") == "test" and result.get("sent", 0) == 0:
+              raise SystemExit(f"Test send failed: {result.get('error')}")
           if result.get("sent", 0) == 0:
               reasons = sorted({d.get("reason", "") for d in result.get("details", [])})
               print(f"::warning::Nothing sent ({', '.join(reasons)}). Tick 'force' to override.")
