@@ -1,5 +1,5 @@
 {
-  "version": "6.0",
+  "version": "6.1",
   "templates": [
     {
       "id": "4th_july__4th_1",
@@ -252,12 +252,32 @@
       "neutral_empty_slots": true
     },
     {
+      "id": "christmas__candy_post",
+      "title": "Candy Post",
+      "category": "Christmas",
+      "category_folder": "Christmas",
+      "recipe": "Candy Post.json",
+      "preview": "Candy Post.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
       "id": "christmas__christmas_eve_strip",
       "title": "Christmas Eve Strip",
       "category": "Christmas",
       "category_folder": "Christmas",
       "recipe": "Christmas Eve Strip.json",
       "preview": "Christmas Eve Strip.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "christmas__christmas_wish_list",
+      "title": "Christmas Wish List",
+      "category": "Christmas",
+      "category_folder": "Christmas",
+      "recipe": "Christmas Wish List.json",
+      "preview": "Christmas Wish List.jpg",
       "is_premium": true,
       "neutral_empty_slots": true
     },
@@ -282,6 +302,36 @@
       "neutral_empty_slots": true
     },
     {
+      "id": "christmas__december_diary",
+      "title": "December Diary",
+      "category": "Christmas",
+      "category_folder": "Christmas",
+      "recipe": "December Diary.json",
+      "preview": "December Diary.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "christmas__evergreen_wishes",
+      "title": "Evergreen Wishes",
+      "category": "Christmas",
+      "category_folder": "Christmas",
+      "recipe": "Evergreen Wishes.json",
+      "preview": "Evergreen Wishes.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "christmas__family_christmas_card",
+      "title": "Family Christmas Card",
+      "category": "Christmas",
+      "category_folder": "Christmas",
+      "recipe": "Family Christmas Card.json",
+      "preview": "Family Christmas Card.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
       "id": "christmas__gingham_garden",
       "title": "Gingham Garden",
       "category": "Christmas",
@@ -292,12 +342,62 @@
       "neutral_empty_slots": true
     },
     {
+      "id": "christmas__golden_baubles",
+      "title": "Golden Baubles",
+      "category": "Christmas",
+      "category_folder": "Christmas",
+      "recipe": "Golden Baubles.json",
+      "preview": "Golden Baubles.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "christmas__golden_gift",
+      "title": "Golden Gift",
+      "category": "Christmas",
+      "category_folder": "Christmas",
+      "recipe": "Golden Gift.json",
+      "preview": "Golden Gift.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "christmas__hanging_memories",
+      "title": "Hanging Memories",
+      "category": "Christmas",
+      "category_folder": "Christmas",
+      "recipe": "Hanging Memories.json",
+      "preview": "Hanging Memories.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
       "id": "christmas__hello_2027",
       "title": "Hello 2027",
       "category": "Christmas",
       "category_folder": "Christmas",
       "recipe": "Hello 2027.json",
       "preview": "Hello 2027.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "christmas__hello_2027_grid",
+      "title": "Hello 2027 Grid",
+      "category": "Christmas",
+      "category_folder": "Christmas",
+      "recipe": "Hello 2027 Grid.json",
+      "preview": "Hello 2027 Grid.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "christmas__home_for_the_holidays",
+      "title": "Home For The Holidays",
+      "category": "Christmas",
+      "category_folder": "Christmas",
+      "recipe": "Home for the Holidays.json",
+      "preview": "Home for the Holidays.jpg",
       "is_premium": true,
       "neutral_empty_slots": true
     },
@@ -332,12 +432,52 @@
       "neutral_empty_slots": true
     },
     {
+      "id": "christmas__merry_little_scrapbook",
+      "title": "Merry Little Scrapbook",
+      "category": "Christmas",
+      "category_folder": "Christmas",
+      "recipe": "Merry Little Scrapbook.json",
+      "preview": "Merry Little Scrapbook.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "christmas__nice_list_strip",
+      "title": "Nice List Strip",
+      "category": "Christmas",
+      "category_folder": "Christmas",
+      "recipe": "Nice List Strip.json",
+      "preview": "Nice List Strip.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
       "id": "christmas__north_pole_post",
       "title": "North Pole Post",
       "category": "Christmas",
       "category_folder": "Christmas",
       "recipe": "North Pole Post.json",
       "preview": "North Pole Post.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "christmas__ornament_tree",
+      "title": "Ornament Tree",
+      "category": "Christmas",
+      "category_folder": "Christmas",
+      "recipe": "Ornament Tree.json",
+      "preview": "Ornament Tree.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "christmas__ornament_wall",
+      "title": "Ornament Wall",
+      "category": "Christmas",
+      "category_folder": "Christmas",
+      "recipe": "Ornament Wall.json",
+      "preview": "Ornament Wall.jpg",
       "is_premium": true,
       "neutral_empty_slots": true
     },
@@ -349,6 +489,66 @@
       "recipe": "Our Christmas in 6_F.json",
       "preview": "Our Christmas in 6_F.jpg",
       "is_premium": false,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "christmas__peppermint_grid",
+      "title": "Peppermint Grid",
+      "category": "Christmas",
+      "category_folder": "Christmas",
+      "recipe": "Peppermint Grid_F.json",
+      "preview": "Peppermint Grid_F.jpg",
+      "is_premium": false,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "christmas__photo_tree",
+      "title": "Photo Tree",
+      "category": "Christmas",
+      "category_folder": "Christmas",
+      "recipe": "Photo Tree.json",
+      "preview": "Photo Tree.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "christmas__playful_merry",
+      "title": "Playful Merry",
+      "category": "Christmas",
+      "category_folder": "Christmas",
+      "recipe": "Playful Merry.json",
+      "preview": "Playful Merry.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "christmas__poinsettia_wishes",
+      "title": "Poinsettia Wishes",
+      "category": "Christmas",
+      "category_folder": "Christmas",
+      "recipe": "Poinsettia Wishes.json",
+      "preview": "Poinsettia Wishes.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "christmas__retro_christmas_party",
+      "title": "Retro Christmas Party",
+      "category": "Christmas",
+      "category_folder": "Christmas",
+      "recipe": "Retro Christmas Party.json",
+      "preview": "Retro Christmas Party.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "christmas__ribbon_wrapped",
+      "title": "Ribbon Wrapped",
+      "category": "Christmas",
+      "category_folder": "Christmas",
+      "recipe": "Ribbon Wrapped.json",
+      "preview": "Ribbon Wrapped.jpg",
+      "is_premium": true,
       "neutral_empty_slots": true
     },
     {
@@ -372,12 +572,72 @@
       "neutral_empty_slots": true
     },
     {
+      "id": "christmas__six_merry_moments",
+      "title": "Six Merry Moments",
+      "category": "Christmas",
+      "category_folder": "Christmas",
+      "recipe": "Six Merry Moments_F.json",
+      "preview": "Six Merry Moments_F.jpg",
+      "is_premium": false,
+      "neutral_empty_slots": true
+    },
+    {
       "id": "christmas__tartan_classic",
       "title": "Tartan Classic",
       "category": "Christmas",
       "category_folder": "Christmas",
       "recipe": "Tartan Classic_F.json",
       "preview": "Tartan Classic_F.jpg",
+      "is_premium": false,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "christmas__teal_greetings",
+      "title": "Teal Greetings",
+      "category": "Christmas",
+      "category_folder": "Christmas",
+      "recipe": "Teal Greetings.json",
+      "preview": "Teal Greetings.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "christmas__tree_of_squares",
+      "title": "Tree Of Squares",
+      "category": "Christmas",
+      "category_folder": "Christmas",
+      "recipe": "Tree of Squares.json",
+      "preview": "Tree of Squares.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "christmas__under_the_mistletoe",
+      "title": "Under The Mistletoe",
+      "category": "Christmas",
+      "category_folder": "Christmas",
+      "recipe": "Under the Mistletoe.json",
+      "preview": "Under the Mistletoe.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "christmas__vintage_cameo",
+      "title": "Vintage Cameo",
+      "category": "Christmas",
+      "category_folder": "Christmas",
+      "recipe": "Vintage Cameo.json",
+      "preview": "Vintage Cameo.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "christmas__visit_from_santa",
+      "title": "Visit From Santa",
+      "category": "Christmas",
+      "category_folder": "Christmas",
+      "recipe": "Visit from Santa_F.json",
+      "preview": "Visit from Santa_F.jpg",
       "is_premium": false,
       "neutral_empty_slots": true
     },
