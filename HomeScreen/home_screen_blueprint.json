@@ -32,6 +32,28 @@
       "file": "Gingham Garden.json"
     },
     {
+      "title": "Happy New Year ✨",
+      "subtitle": "Ring in 2027 with your best moments",
+      "display_size": "hero",
+      "store": "Templates",
+      "file": "Midnight Sparkle_F.json"
+    },
+    {
+      "title": "Hello 2027 🥂",
+      "subtitle": "Gold and fireworks for your New Year photos",
+      "display_size": "hero",
+      "store": "Templates",
+      "file": "Golden 2027.json"
+    },
+    {
+      "title": "New Year Templates",
+      "subtitle": "Celebrate 2027",
+      "display_size": "small",
+      "store": "Templates",
+      "pack": "New Year",
+      "count": "all"
+    },
+    {
       "title": "Polaroid Specials",
       "subtitle": "",
       "display_size": "small",
