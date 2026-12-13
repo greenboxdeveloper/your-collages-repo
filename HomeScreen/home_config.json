@@ -1,5 +1,5 @@
 {
-  "version": "20.6",
+  "version": "20.7",
   "sections": [
     {
       "id": "slideshow",
@@ -76,24 +76,6 @@
       "category": "templates",
       "sub_category": "Polaroids",
       "count": 15
-    },
-    {
-      "id": "templates_football_fever_football_fever",
-      "title": "Football Fever",
-      "subtitle": "",
-      "display_size": "small",
-      "category": "templates",
-      "sub_category": "Football Fever",
-      "count": 15
-    },
-    {
-      "id": "templates_4th_july_4th_july_celebrations",
-      "title": "4th July Celebrations",
-      "subtitle": "Happy 250th, America",
-      "display_size": "small",
-      "category": "templates",
-      "sub_category": "4Th July",
-      "count": 20
     },
     {
       "id": "templates_ba5_json_looks_changed",
