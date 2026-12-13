@@ -1,5 +1,5 @@
 {
-  "version": "6.1",
+  "version": "6.2",
   "templates": [
     {
       "id": "4th_july__4th_1",
@@ -898,6 +898,406 @@
       "category_folder": "Mood",
       "recipe": "Mood 1.1.json",
       "preview": "Mood 1.1.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "new_year__admit_one",
+      "title": "Admit One",
+      "category": "New Year",
+      "category_folder": "New Year",
+      "recipe": "Admit One.json",
+      "preview": "Admit One.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "new_year__best_nine_2026",
+      "title": "Best Nine 2026",
+      "category": "New Year",
+      "category_folder": "New Year",
+      "recipe": "Best Nine 2026.json",
+      "preview": "Best Nine 2026.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "new_year__bold_new_year",
+      "title": "Bold New Year",
+      "category": "New Year",
+      "category_folder": "New Year",
+      "recipe": "Bold New Year.json",
+      "preview": "Bold New Year.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "new_year__celebrate_2027",
+      "title": "Celebrate 2027",
+      "category": "New Year",
+      "category_folder": "New Year",
+      "recipe": "Celebrate 2027.json",
+      "preview": "Celebrate 2027.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "new_year__cheers_to_2027",
+      "title": "Cheers To 2027",
+      "category": "New Year",
+      "category_folder": "New Year",
+      "recipe": "Cheers to 2027_F.json",
+      "preview": "Cheers to 2027_F.jpg",
+      "is_premium": false,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "new_year__corkboard_2027",
+      "title": "Corkboard 2027",
+      "category": "New Year",
+      "category_folder": "New Year",
+      "recipe": "Corkboard 2027.json",
+      "preview": "Corkboard 2027.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "new_year__countdown",
+      "title": "Countdown",
+      "category": "New Year",
+      "category_folder": "New Year",
+      "recipe": "Countdown.json",
+      "preview": "Countdown.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "new_year__cut_out_2027",
+      "title": "Cut Out 2027",
+      "category": "New Year",
+      "category_folder": "New Year",
+      "recipe": "Cut-Out 2027.json",
+      "preview": "Cut-Out 2027.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "new_year__dear_2027",
+      "title": "Dear 2027",
+      "category": "New Year",
+      "category_folder": "New Year",
+      "recipe": "Dear 2027.json",
+      "preview": "Dear 2027.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "new_year__disco_new_year",
+      "title": "Disco New Year",
+      "category": "New Year",
+      "category_folder": "New Year",
+      "recipe": "Disco New Year.json",
+      "preview": "Disco New Year.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "new_year__end_year_recap",
+      "title": "End Year Recap",
+      "category": "New Year",
+      "category_folder": "New Year",
+      "recipe": "End-Year Recap.json",
+      "preview": "End-Year Recap.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "new_year__evergreen_new_year",
+      "title": "Evergreen New Year",
+      "category": "New Year",
+      "category_folder": "New Year",
+      "recipe": "Evergreen New Year.json",
+      "preview": "Evergreen New Year.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "new_year__fireworks_2027",
+      "title": "Fireworks 2027",
+      "category": "New Year",
+      "category_folder": "New Year",
+      "recipe": "Fireworks 2027.json",
+      "preview": "Fireworks 2027.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "new_year__fresh_start",
+      "title": "Fresh Start",
+      "category": "New Year",
+      "category_folder": "New Year",
+      "recipe": "Fresh Start_F.json",
+      "preview": "Fresh Start_F.jpg",
+      "is_premium": false,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "new_year__gold_cheers",
+      "title": "Gold Cheers",
+      "category": "New Year",
+      "category_folder": "New Year",
+      "recipe": "Gold Cheers.json",
+      "preview": "Gold Cheers.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "new_year__golden_2027",
+      "title": "Golden 2027",
+      "category": "New Year",
+      "category_folder": "New Year",
+      "recipe": "Golden 2027.json",
+      "preview": "Golden 2027.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "new_year__golden_hour_2027",
+      "title": "Golden Hour 2027",
+      "category": "New Year",
+      "category_folder": "New Year",
+      "recipe": "Golden Hour 2027.json",
+      "preview": "Golden Hour 2027.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "new_year__hello_january",
+      "title": "Hello January",
+      "category": "New Year",
+      "category_folder": "New Year",
+      "recipe": "Hello January.json",
+      "preview": "Hello January.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "new_year__let_s_party_2027",
+      "title": "Let'S Party 2027",
+      "category": "New Year",
+      "category_folder": "New Year",
+      "recipe": "Let's Party 2027.json",
+      "preview": "Let's Party 2027.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "new_year__midnight_kiss",
+      "title": "Midnight Kiss",
+      "category": "New Year",
+      "category_folder": "New Year",
+      "recipe": "Midnight Kiss.json",
+      "preview": "Midnight Kiss.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "new_year__midnight_sparkle",
+      "title": "Midnight Sparkle",
+      "category": "New Year",
+      "category_folder": "New Year",
+      "recipe": "Midnight Sparkle_F.json",
+      "preview": "Midnight Sparkle_F.jpg",
+      "is_premium": false,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "new_year__moments_of_2026",
+      "title": "Moments Of 2026",
+      "category": "New Year",
+      "category_folder": "New Year",
+      "recipe": "Moments of 2026.json",
+      "preview": "Moments of 2026.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "new_year__new_year_edit",
+      "title": "New Year Edit",
+      "category": "New Year",
+      "category_folder": "New Year",
+      "recipe": "New Year Edit.json",
+      "preview": "New Year Edit.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "new_year__new_year_ticket",
+      "title": "New Year Ticket",
+      "category": "New Year",
+      "category_folder": "New Year",
+      "recipe": "New Year Ticket_F.json",
+      "preview": "New Year Ticket_F.jpg",
+      "is_premium": false,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "new_year__now_playing_2027",
+      "title": "Now Playing 2027",
+      "category": "New Year",
+      "category_folder": "New Year",
+      "recipe": "Now Playing 2027.json",
+      "preview": "Now Playing 2027.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "new_year__nye_photo_dump",
+      "title": "Nye Photo Dump",
+      "category": "New Year",
+      "category_folder": "New Year",
+      "recipe": "NYE Photo Dump.json",
+      "preview": "NYE Photo Dump.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "new_year__party_all_night",
+      "title": "Party All Night",
+      "category": "New Year",
+      "category_folder": "New Year",
+      "recipe": "Party All Night.json",
+      "preview": "Party All Night.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "new_year__party_hats_on",
+      "title": "Party Hats On",
+      "category": "New Year",
+      "category_folder": "New Year",
+      "recipe": "Party Hats On.json",
+      "preview": "Party Hats On.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "new_year__photo_booth_nye",
+      "title": "Photo Booth Nye",
+      "category": "New Year",
+      "category_folder": "New Year",
+      "recipe": "Photo Booth NYE.json",
+      "preview": "Photo Booth NYE.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "new_year__pop_the_bubbly",
+      "title": "Pop The Bubbly",
+      "category": "New Year",
+      "category_folder": "New Year",
+      "recipe": "Pop the Bubbly.json",
+      "preview": "Pop the Bubbly.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "new_year__postcard_from_2026",
+      "title": "Postcard From 2026",
+      "category": "New Year",
+      "category_folder": "New Year",
+      "recipe": "Postcard from 2026.json",
+      "preview": "Postcard from 2026.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "new_year__ransom_new_year",
+      "title": "Ransom New Year",
+      "category": "New Year",
+      "category_folder": "New Year",
+      "recipe": "Ransom New Year.json",
+      "preview": "Ransom New Year.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "new_year__resolutions",
+      "title": "Resolutions",
+      "category": "New Year",
+      "category_folder": "New Year",
+      "recipe": "Resolutions.json",
+      "preview": "Resolutions.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "new_year__roll_2027",
+      "title": "Roll 2027",
+      "category": "New Year",
+      "category_folder": "New Year",
+      "recipe": "Roll 2027.json",
+      "preview": "Roll 2027.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "new_year__silver_2027",
+      "title": "Silver 2027",
+      "category": "New Year",
+      "category_folder": "New Year",
+      "recipe": "Silver 2027.json",
+      "preview": "Silver 2027.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "new_year__sparkler_night",
+      "title": "Sparkler Night",
+      "category": "New Year",
+      "category_folder": "New Year",
+      "recipe": "Sparkler Night.json",
+      "preview": "Sparkler Night.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "new_year__the_recap",
+      "title": "The Recap",
+      "category": "New Year",
+      "category_folder": "New Year",
+      "recipe": "The Recap.json",
+      "preview": "The Recap.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "new_year__toast_for_two",
+      "title": "Toast For Two",
+      "category": "New Year",
+      "category_folder": "New Year",
+      "recipe": "Toast for Two.json",
+      "preview": "Toast for Two.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "new_year__uncork_2027",
+      "title": "Uncork 2027",
+      "category": "New Year",
+      "category_folder": "New Year",
+      "recipe": "Uncork 2027.json",
+      "preview": "Uncork 2027.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "new_year__year_in_review",
+      "title": "Year In Review",
+      "category": "New Year",
+      "category_folder": "New Year",
+      "recipe": "Year in Review.json",
+      "preview": "Year in Review.jpg",
       "is_premium": true,
       "neutral_empty_slots": true
     },
