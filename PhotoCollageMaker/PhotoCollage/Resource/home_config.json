@@ -1,5 +1,5 @@
 {
-  "version": "20.1",
+  "version": "20.2",
   "sections": [
     {
       "id": "slideshow",
@@ -40,23 +40,23 @@
       "count": 10
     },
     {
-      "id": "templates_trick_or_treat_f_json_happy_halloween",
-      "title": "Happy Halloween 🎃",
-      "subtitle": "Spooky collages for your costumes",
+      "id": "templates_tartan_classic_f_json_merry_christmas",
+      "title": "Merry Christmas 🎄",
+      "subtitle": "Holiday cards with your family photos",
       "display_size": "hero",
       "category": "templates",
-      "sub_category": "Halloween",
+      "sub_category": "Christmas",
       "count": 1,
-      "item": "Trick or Treat_F.json"
+      "item": "Tartan Classic_F.json"
     },
     {
-      "id": "templates_halloween_halloween_templates",
-      "title": "Halloween Templates",
-      "subtitle": "Boo! New for spooky season",
+      "id": "templates_christmas_christmas_templates",
+      "title": "Christmas Templates",
+      "subtitle": "New for the holidays",
       "display_size": "small",
       "category": "templates",
-      "sub_category": "Halloween",
-      "count": 12
+      "sub_category": "Christmas",
+      "count": 14
     },
     {
       "id": "templates_summer_1_6_json_celebrate_summer",
