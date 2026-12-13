@@ -1,5 +1,5 @@
 {
-  "version": "21.3",
+  "version": "21.4",
   "sections": [
     {
       "id": "slideshow",
@@ -21,22 +21,6 @@
       "subtitle": "",
       "display_size": "small",
       "category": "popular_layouts",
-      "count": 10
-    },
-    {
-      "id": "continue_projects",
-      "title": "Continue Projects",
-      "subtitle": "Pick up where you left off",
-      "display_size": "small",
-      "category": "continue_projects",
-      "count": 10
-    },
-    {
-      "id": "curated_for_you",
-      "title": "Curated For You",
-      "subtitle": "",
-      "display_size": "small",
-      "category": "made_for_you",
       "count": 10
     },
     {
@@ -96,6 +80,22 @@
       "category": "templates",
       "sub_category": "New Year",
       "count": "all"
+    },
+    {
+      "id": "continue_projects",
+      "title": "Continue Projects",
+      "subtitle": "Pick up where you left off",
+      "display_size": "small",
+      "category": "continue_projects",
+      "count": 10
+    },
+    {
+      "id": "curated_for_you",
+      "title": "Curated For You",
+      "subtitle": "",
+      "display_size": "small",
+      "category": "made_for_you",
+      "count": 10
     },
     {
       "id": "templates_polaroids_polaroid_specials",
