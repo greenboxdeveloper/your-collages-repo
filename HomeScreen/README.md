@@ -74,3 +74,7 @@ python scripts/generate_enhanced_manifest.py \
 ```
 
 (Adjust paths to match files present locally.)
+
+## Row order
+
+Template rows (and the Template Store) list a pack's templates alphabetically by template id, which is built from the file name. To show some first (e.g. free ones), give them names that sort first. There is no order field.
