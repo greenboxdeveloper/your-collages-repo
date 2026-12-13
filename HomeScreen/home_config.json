@@ -1,5 +1,5 @@
 {
-  "version": "20.5",
+  "version": "20.6",
   "sections": [
     {
       "id": "slideshow",
@@ -40,14 +40,14 @@
       "count": 10
     },
     {
-      "id": "templates_a_tartan_christmas_f_json_merry_christmas",
+      "id": "templates_tartan_classic_f_json_merry_christmas",
       "title": "Merry Christmas 🎄",
       "subtitle": "Holiday cards with your family photos",
       "display_size": "hero",
       "category": "templates",
       "sub_category": "Christmas",
       "count": 1,
-      "item": "A Tartan Christmas_F.json"
+      "item": "Tartan Classic_F.json"
     },
     {
       "id": "templates_christmas_christmas_templates",
