@@ -1,5 +1,5 @@
 {
-  "version": "21.2",
+  "version": "21.3",
   "sections": [
     {
       "id": "slideshow",
@@ -67,6 +67,35 @@
       "sub_category": "Christmas",
       "count": 1,
       "item": "Gingham Garden.json"
+    },
+    {
+      "id": "templates_midnight_sparkle_f_json_happy_new_year",
+      "title": "Happy New Year ✨",
+      "subtitle": "Ring in 2027 with your best moments",
+      "display_size": "hero",
+      "category": "templates",
+      "sub_category": "New Year",
+      "count": 1,
+      "item": "Midnight Sparkle_F.json"
+    },
+    {
+      "id": "templates_golden_2027_json_hello_2027",
+      "title": "Hello 2027 🥂",
+      "subtitle": "Gold and fireworks for your New Year photos",
+      "display_size": "hero",
+      "category": "templates",
+      "sub_category": "New Year",
+      "count": 1,
+      "item": "Golden 2027.json"
+    },
+    {
+      "id": "templates_new_year_new_year_templates",
+      "title": "New Year Templates",
+      "subtitle": "Celebrate 2027",
+      "display_size": "small",
+      "category": "templates",
+      "sub_category": "New Year",
+      "count": "all"
     },
     {
       "id": "templates_polaroids_polaroid_specials",
