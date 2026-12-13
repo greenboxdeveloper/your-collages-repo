@@ -1,5 +1,5 @@
 {
-  "version": "5.1",
+  "version": "5.2",
   "categories": [
     {
       "id": "animals",
@@ -1436,7 +1436,7 @@
     {
       "id": "christmas_botanicals_pr",
       "name": "Christmas Botanicals",
-      "count": 15,
+      "count": 23,
       "remoteFolderName": "Christmas Botanicals_PR",
       "stickers": [
         {
@@ -1558,6 +1558,70 @@
           "source": "ota",
           "fileName": "Christmas_Botanicals_15",
           "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Botanicals_PR/Christmas_Botanicals_15_preview.webp"
+        },
+        {
+          "id": "christmas_botanicals_pr__christmas_botanicals_16",
+          "name": "Christmas Botanicals 16",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Christmas_Botanicals_16",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Botanicals_PR/Christmas_Botanicals_16_preview.webp"
+        },
+        {
+          "id": "christmas_botanicals_pr__christmas_botanicals_17",
+          "name": "Christmas Botanicals 17",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Christmas_Botanicals_17",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Botanicals_PR/Christmas_Botanicals_17_preview.webp"
+        },
+        {
+          "id": "christmas_botanicals_pr__christmas_botanicals_18",
+          "name": "Christmas Botanicals 18",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Christmas_Botanicals_18",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Botanicals_PR/Christmas_Botanicals_18_preview.webp"
+        },
+        {
+          "id": "christmas_botanicals_pr__christmas_botanicals_19",
+          "name": "Christmas Botanicals 19",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Christmas_Botanicals_19",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Botanicals_PR/Christmas_Botanicals_19_preview.webp"
+        },
+        {
+          "id": "christmas_botanicals_pr__christmas_botanicals_20",
+          "name": "Christmas Botanicals 20",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Christmas_Botanicals_20",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Botanicals_PR/Christmas_Botanicals_20_preview.webp"
+        },
+        {
+          "id": "christmas_botanicals_pr__christmas_botanicals_21",
+          "name": "Christmas Botanicals 21",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Christmas_Botanicals_21",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Botanicals_PR/Christmas_Botanicals_21_preview.webp"
+        },
+        {
+          "id": "christmas_botanicals_pr__christmas_botanicals_22",
+          "name": "Christmas Botanicals 22",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Christmas_Botanicals_22",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Botanicals_PR/Christmas_Botanicals_22_preview.webp"
+        },
+        {
+          "id": "christmas_botanicals_pr__christmas_botanicals_23",
+          "name": "Christmas Botanicals 23",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Christmas_Botanicals_23",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Botanicals_PR/Christmas_Botanicals_23_preview.webp"
         }
       ],
       "bannerImageUrl": null,
@@ -1810,7 +1874,7 @@
     {
       "id": "christmas_greenery",
       "name": "Christmas Greenery",
-      "count": 6,
+      "count": 8,
       "remoteFolderName": "Christmas Greenery",
       "stickers": [
         {
@@ -1860,6 +1924,22 @@
           "source": "ota",
           "fileName": "Christmas_Greenery_06",
           "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Greenery/Christmas_Greenery_06_preview.webp"
+        },
+        {
+          "id": "christmas_greenery__christmas_greenery_07",
+          "name": "Christmas Greenery 07",
+          "isPremium": false,
+          "source": "ota",
+          "fileName": "Christmas_Greenery_07",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Greenery/Christmas_Greenery_07_preview.webp"
+        },
+        {
+          "id": "christmas_greenery__christmas_greenery_08",
+          "name": "Christmas Greenery 08",
+          "isPremium": false,
+          "source": "ota",
+          "fileName": "Christmas_Greenery_08",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Greenery/Christmas_Greenery_08_preview.webp"
         }
       ],
       "bannerImageUrl": null,

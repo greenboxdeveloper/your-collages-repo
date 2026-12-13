@@ -1,5 +1,5 @@
 {
-  "version": "3.7",
+  "version": "3.8",
   "categories": [
     {
       "id": "en",
@@ -15,6 +15,16 @@
           "fileName": "Agamtoh_PR.ttf",
           "remoteDirectory": "English",
           "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/1001fonts-agamtoh-eula.txt"
+        },
+        {
+          "id": "en__allura",
+          "displayName": "Allura",
+          "postScriptName": "Allura-Regular",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Allura_PR.ttf",
+          "remoteDirectory": "English",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/allura-ofl.txt"
         },
         {
           "id": "en__berkshire_swash",
@@ -47,6 +57,16 @@
           "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/1001fonts-chrisye-eula.txt"
         },
         {
+          "id": "en__cinzel",
+          "displayName": "Cinzel",
+          "postScriptName": "CinzelRoman-Bold",
+          "isPremium": false,
+          "source": "ota",
+          "fileName": "Cinzel.ttf",
+          "remoteDirectory": "English",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/cinzel-ofl.txt"
+        },
+        {
           "id": "en__cormorant_garamond",
           "displayName": "Cormorant Garamond",
           "postScriptName": "CormorantGaramond-SemiBold",
@@ -55,6 +75,26 @@
           "fileName": "Cormorant Garamond_PR.ttf",
           "remoteDirectory": "English",
           "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/cormorant-garamond-ofl.txt"
+        },
+        {
+          "id": "en__dancing_script",
+          "displayName": "Dancing Script",
+          "postScriptName": "DancingScript-Bold",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Dancing Script_PR.ttf",
+          "remoteDirectory": "English",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/dancing-script-ofl.txt"
+        },
+        {
+          "id": "en__dm_serif_display",
+          "displayName": "Dm Serif Display",
+          "postScriptName": "DMSerifDisplay-Regular",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "DM Serif Display_PR.ttf",
+          "remoteDirectory": "English",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/dm-serif-display-ofl.txt"
         },
         {
           "id": "en__embolism_spark",
@@ -174,6 +214,26 @@
           "fileName": "MBANTUL.otf",
           "remoteDirectory": "English",
           "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/License%20MBANTUL%20Font.txt"
+        },
+        {
+          "id": "en__mountains_of_christmas",
+          "displayName": "Mountains Of Christmas",
+          "postScriptName": "MountainsofChristmas-Bold",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Mountains of Christmas_PR.ttf",
+          "remoteDirectory": "English",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/mountains-of-christmas-apache.txt"
+        },
+        {
+          "id": "en__pacifico",
+          "displayName": "Pacifico",
+          "postScriptName": "Pacifico-Regular",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Pacifico_PR.ttf",
+          "remoteDirectory": "English",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/pacifico-ofl.txt"
         },
         {
           "id": "en__perfograma",
