@@ -1,5 +1,5 @@
 {
-  "version": "5.2",
+  "version": "5.3",
   "categories": [
     {
       "id": "animals",
@@ -4500,6 +4500,258 @@
           "source": "ota",
           "fileName": "Doodle_Movie_20",
           "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Movie%20Night_PR/Doodle_Movie_20_preview.webp"
+        }
+      ],
+      "bannerImageUrl": null,
+      "promoHeaderUrl": null
+    },
+    {
+      "id": "new_year_basics",
+      "name": "New Year Basics",
+      "count": 6,
+      "remoteFolderName": "New Year Basics",
+      "stickers": [
+        {
+          "id": "new_year_basics__new_year_basics_01",
+          "name": "New Year Basics 01",
+          "isPremium": false,
+          "source": "ota",
+          "fileName": "New_Year_Basics_01",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Basics/New_Year_Basics_01_preview.webp"
+        },
+        {
+          "id": "new_year_basics__new_year_basics_02",
+          "name": "New Year Basics 02",
+          "isPremium": false,
+          "source": "ota",
+          "fileName": "New_Year_Basics_02",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Basics/New_Year_Basics_02_preview.webp"
+        },
+        {
+          "id": "new_year_basics__new_year_basics_03",
+          "name": "New Year Basics 03",
+          "isPremium": false,
+          "source": "ota",
+          "fileName": "New_Year_Basics_03",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Basics/New_Year_Basics_03_preview.webp"
+        },
+        {
+          "id": "new_year_basics__new_year_basics_04",
+          "name": "New Year Basics 04",
+          "isPremium": false,
+          "source": "ota",
+          "fileName": "New_Year_Basics_04",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Basics/New_Year_Basics_04_preview.webp"
+        },
+        {
+          "id": "new_year_basics__new_year_basics_05",
+          "name": "New Year Basics 05",
+          "isPremium": false,
+          "source": "ota",
+          "fileName": "New_Year_Basics_05",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Basics/New_Year_Basics_05_preview.webp"
+        },
+        {
+          "id": "new_year_basics__new_year_basics_06",
+          "name": "New Year Basics 06",
+          "isPremium": false,
+          "source": "ota",
+          "fileName": "New_Year_Basics_06",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Basics/New_Year_Basics_06_preview.webp"
+        }
+      ],
+      "bannerImageUrl": null,
+      "promoHeaderUrl": null
+    },
+    {
+      "id": "new_year_party_pr",
+      "name": "New Year Party",
+      "count": 23,
+      "remoteFolderName": "New Year Party_PR",
+      "stickers": [
+        {
+          "id": "new_year_party_pr__new_year_party_01",
+          "name": "New Year Party 01",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "New_Year_Party_01",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Party_PR/New_Year_Party_01_preview.webp"
+        },
+        {
+          "id": "new_year_party_pr__new_year_party_02",
+          "name": "New Year Party 02",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "New_Year_Party_02",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Party_PR/New_Year_Party_02_preview.webp"
+        },
+        {
+          "id": "new_year_party_pr__new_year_party_03",
+          "name": "New Year Party 03",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "New_Year_Party_03",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Party_PR/New_Year_Party_03_preview.webp"
+        },
+        {
+          "id": "new_year_party_pr__new_year_party_04",
+          "name": "New Year Party 04",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "New_Year_Party_04",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Party_PR/New_Year_Party_04_preview.webp"
+        },
+        {
+          "id": "new_year_party_pr__new_year_party_05",
+          "name": "New Year Party 05",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "New_Year_Party_05",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Party_PR/New_Year_Party_05_preview.webp"
+        },
+        {
+          "id": "new_year_party_pr__new_year_party_06",
+          "name": "New Year Party 06",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "New_Year_Party_06",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Party_PR/New_Year_Party_06_preview.webp"
+        },
+        {
+          "id": "new_year_party_pr__new_year_party_07",
+          "name": "New Year Party 07",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "New_Year_Party_07",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Party_PR/New_Year_Party_07_preview.webp"
+        },
+        {
+          "id": "new_year_party_pr__new_year_party_08",
+          "name": "New Year Party 08",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "New_Year_Party_08",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Party_PR/New_Year_Party_08_preview.webp"
+        },
+        {
+          "id": "new_year_party_pr__new_year_party_09",
+          "name": "New Year Party 09",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "New_Year_Party_09",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Party_PR/New_Year_Party_09_preview.webp"
+        },
+        {
+          "id": "new_year_party_pr__new_year_party_10",
+          "name": "New Year Party 10",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "New_Year_Party_10",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Party_PR/New_Year_Party_10_preview.webp"
+        },
+        {
+          "id": "new_year_party_pr__new_year_party_11",
+          "name": "New Year Party 11",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "New_Year_Party_11",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Party_PR/New_Year_Party_11_preview.webp"
+        },
+        {
+          "id": "new_year_party_pr__new_year_party_12",
+          "name": "New Year Party 12",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "New_Year_Party_12",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Party_PR/New_Year_Party_12_preview.webp"
+        },
+        {
+          "id": "new_year_party_pr__new_year_party_13",
+          "name": "New Year Party 13",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "New_Year_Party_13",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Party_PR/New_Year_Party_13_preview.webp"
+        },
+        {
+          "id": "new_year_party_pr__new_year_party_14",
+          "name": "New Year Party 14",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "New_Year_Party_14",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Party_PR/New_Year_Party_14_preview.webp"
+        },
+        {
+          "id": "new_year_party_pr__new_year_party_15",
+          "name": "New Year Party 15",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "New_Year_Party_15",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Party_PR/New_Year_Party_15_preview.webp"
+        },
+        {
+          "id": "new_year_party_pr__new_year_party_16",
+          "name": "New Year Party 16",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "New_Year_Party_16",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Party_PR/New_Year_Party_16_preview.webp"
+        },
+        {
+          "id": "new_year_party_pr__new_year_party_17",
+          "name": "New Year Party 17",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "New_Year_Party_17",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Party_PR/New_Year_Party_17_preview.webp"
+        },
+        {
+          "id": "new_year_party_pr__new_year_party_18",
+          "name": "New Year Party 18",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "New_Year_Party_18",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Party_PR/New_Year_Party_18_preview.webp"
+        },
+        {
+          "id": "new_year_party_pr__new_year_party_19",
+          "name": "New Year Party 19",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "New_Year_Party_19",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Party_PR/New_Year_Party_19_preview.webp"
+        },
+        {
+          "id": "new_year_party_pr__new_year_party_20",
+          "name": "New Year Party 20",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "New_Year_Party_20",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Party_PR/New_Year_Party_20_preview.webp"
+        },
+        {
+          "id": "new_year_party_pr__new_year_party_21",
+          "name": "New Year Party 21",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "New_Year_Party_21",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Party_PR/New_Year_Party_21_preview.webp"
+        },
+        {
+          "id": "new_year_party_pr__new_year_party_22",
+          "name": "New Year Party 22",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "New_Year_Party_22",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Party_PR/New_Year_Party_22_preview.webp"
+        },
+        {
+          "id": "new_year_party_pr__new_year_party_23",
+          "name": "New Year Party 23",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "New_Year_Party_23",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Party_PR/New_Year_Party_23_preview.webp"
         }
       ],
       "bannerImageUrl": null,

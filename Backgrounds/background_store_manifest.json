@@ -1,5 +1,5 @@
 {
-  "version": "3.3",
+  "version": "3.4",
   "categories": [
     {
       "id": "bold_hearts",
@@ -862,6 +862,139 @@
           "source": "ota",
           "colorHex": null,
           "fileName": "Dot4.9_PR.jpg"
+        }
+      ]
+    },
+    {
+      "id": "new_year_nights_pr",
+      "name": "New Year Nights",
+      "remoteFolderName": "New Year Nights_PR",
+      "backgrounds": [
+        {
+          "id": "new_year_nights_pr__blush_confetti_jpg",
+          "name": "Blush Confetti",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Blush Confetti.jpg"
+        },
+        {
+          "id": "new_year_nights_pr__burgundy_velvet_jpg",
+          "name": "Burgundy Velvet",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Burgundy Velvet.jpg"
+        },
+        {
+          "id": "new_year_nights_pr__champagne_cream_jpg",
+          "name": "Champagne Cream",
+          "isPremium": false,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Champagne Cream_F.jpg"
+        },
+        {
+          "id": "new_year_nights_pr__corkboard_jpg",
+          "name": "Corkboard",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Corkboard.jpg"
+        },
+        {
+          "id": "new_year_nights_pr__dot_journal_jpg",
+          "name": "Dot Journal",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Dot Journal.jpg"
+        },
+        {
+          "id": "new_year_nights_pr__espresso_paper_jpg",
+          "name": "Espresso Paper",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Espresso Paper.jpg"
+        },
+        {
+          "id": "new_year_nights_pr__fireworks_night_jpg",
+          "name": "Fireworks Night",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Fireworks Night.jpg"
+        },
+        {
+          "id": "new_year_nights_pr__forest_paper_jpg",
+          "name": "Forest Paper",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Forest Paper.jpg"
+        },
+        {
+          "id": "new_year_nights_pr__kraft_layers_jpg",
+          "name": "Kraft Layers",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Kraft Layers.jpg"
+        },
+        {
+          "id": "new_year_nights_pr__lilac_paper_jpg",
+          "name": "Lilac Paper",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Lilac Paper.jpg"
+        },
+        {
+          "id": "new_year_nights_pr__lined_notebook_jpg",
+          "name": "Lined Notebook",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Lined Notebook.jpg"
+        },
+        {
+          "id": "new_year_nights_pr__midnight_glitter_jpg",
+          "name": "Midnight Glitter",
+          "isPremium": false,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Midnight Glitter_F.jpg"
+        },
+        {
+          "id": "new_year_nights_pr__retro_red_jpg",
+          "name": "Retro Red",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Retro Red.jpg"
+        },
+        {
+          "id": "new_year_nights_pr__silver_bokeh_jpg",
+          "name": "Silver Bokeh",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Silver Bokeh.jpg"
         }
       ]
     },

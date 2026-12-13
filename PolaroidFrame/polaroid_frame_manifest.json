@@ -1,5 +1,5 @@
 {
-  "version": "2.1",
+  "version": "2.2",
   "categories": [
     {
       "id": "polaroidframe",
@@ -759,6 +759,156 @@
               "width": 0.640997,
               "height": 0.552734,
               "areaFraction": 0.272557,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid7_1_w",
+          "name": "Polaroid7.1 W",
+          "fileName": "Polaroid7.1_W",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.056671,
+              "y": 0.046875,
+              "width": 0.886659,
+              "height": 0.733398,
+              "areaFraction": 0.639925,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid7_2_b",
+          "name": "Polaroid7.2 B",
+          "fileName": "Polaroid7.2_B",
+          "isPremium": false,
+          "holeCount": 4,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.069686,
+              "y": 0.021484,
+              "width": 0.860627,
+              "height": 0.185547,
+              "areaFraction": 0.150887,
+              "source": "transparency"
+            },
+            {
+              "x": 0.069686,
+              "y": 0.220703,
+              "width": 0.860627,
+              "height": 0.186523,
+              "areaFraction": 0.151704,
+              "source": "transparency"
+            },
+            {
+              "x": 0.069686,
+              "y": 0.420898,
+              "width": 0.860627,
+              "height": 0.186523,
+              "areaFraction": 0.151707,
+              "source": "transparency"
+            },
+            {
+              "x": 0.069686,
+              "y": 0.621094,
+              "width": 0.860627,
+              "height": 0.186523,
+              "areaFraction": 0.151704,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid7_3_t",
+          "name": "Polaroid7.3 T",
+          "fileName": "Polaroid7.3_T",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.040039,
+              "y": 0.090508,
+              "width": 0.634766,
+              "height": 0.821192,
+              "areaFraction": 0.508121,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid7_4_m",
+          "name": "Polaroid7.4 M",
+          "fileName": "Polaroid7.4_M",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.073066,
+              "y": 0.049805,
+              "width": 0.853868,
+              "height": 0.582031,
+              "areaFraction": 0.487021,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid7_5_t",
+          "name": "Polaroid7.5 T",
+          "fileName": "Polaroid7.5_T",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.068044,
+              "y": 0.054688,
+              "width": 0.865128,
+              "height": 0.891602,
+              "areaFraction": 0.759823,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid7_6_w",
+          "name": "Polaroid7.6 W",
+          "fileName": "Polaroid7.6_W",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.031667,
+              "y": 0.031667,
+              "width": 0.938333,
+              "height": 0.938333,
+              "areaFraction": 0.861786,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid7_7_w",
+          "name": "Polaroid7.7 W",
+          "fileName": "Polaroid7.7_W",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.031667,
+              "y": 0.025333,
+              "width": 0.938333,
+              "height": 0.950667,
+              "areaFraction": 0.875096,
               "source": "transparency"
             }
           ]

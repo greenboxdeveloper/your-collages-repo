@@ -1,11 +1,21 @@
 {
-  "version": "3.8",
+  "version": "3.9",
   "categories": [
     {
       "id": "en",
       "name": "English",
       "remoteFolder": null,
       "fonts": [
+        {
+          "id": "en__abril_fatface",
+          "displayName": "Abril Fatface",
+          "postScriptName": "AbrilFatface-Regular",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Abril Fatface_PR.ttf",
+          "remoteDirectory": "English",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/abrilfatface-ofl.txt"
+        },
         {
           "id": "en__agamtoh",
           "displayName": "Agamtoh",
@@ -25,6 +35,26 @@
           "fileName": "Allura_PR.ttf",
           "remoteDirectory": "English",
           "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/allura-ofl.txt"
+        },
+        {
+          "id": "en__anton",
+          "displayName": "Anton",
+          "postScriptName": "Anton-Regular",
+          "isPremium": false,
+          "source": "ota",
+          "fileName": "Anton.ttf",
+          "remoteDirectory": "English",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/anton-ofl.txt"
+        },
+        {
+          "id": "en__bebas_neue",
+          "displayName": "Bebas Neue",
+          "postScriptName": "BebasNeue-Regular",
+          "isPremium": false,
+          "source": "ota",
+          "fileName": "Bebas Neue.ttf",
+          "remoteDirectory": "English",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/bebasneue-ofl.txt"
         },
         {
           "id": "en__berkshire_swash",
@@ -137,6 +167,16 @@
           "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/great-vibes-ofl.txt"
         },
         {
+          "id": "en__homemade_apple",
+          "displayName": "Homemade Apple",
+          "postScriptName": "HomemadeApple-Regular",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Homemade Apple_PR.ttf",
+          "remoteDirectory": "English",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/homemadeapple-apache.txt"
+        },
+        {
           "id": "en__jastyka",
           "displayName": "Jastyka",
           "postScriptName": "Jastyka",
@@ -175,6 +215,16 @@
           "fileName": "kleptocracy titling bd_PR.otf",
           "remoteDirectory": "English",
           "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/kleptocracy%20Desktop%20EULA%202023.pdf"
+        },
+        {
+          "id": "en__libre_barcode_128_text",
+          "displayName": "Libre Barcode 128 Text",
+          "postScriptName": "LibreBarcode128Text-Regular",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Libre Barcode 128 Text_PR.ttf",
+          "remoteDirectory": "English",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/librebarcode128text-ofl.txt"
         },
         {
           "id": "en__manbow_clear",
@@ -274,6 +324,26 @@
           "fileName": "Rhigen_PR.otf",
           "remoteDirectory": "English",
           "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/1001fonts-rhigen-eula.txt"
+        },
+        {
+          "id": "en__shrikhand",
+          "displayName": "Shrikhand",
+          "postScriptName": "Shrikhand-Regular",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Shrikhand_PR.ttf",
+          "remoteDirectory": "English",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/shrikhand-ofl.txt"
+        },
+        {
+          "id": "en__special_elite",
+          "displayName": "Special Elite",
+          "postScriptName": "SpecialElite-Regular",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Special Elite_PR.ttf",
+          "remoteDirectory": "English",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/specialelite-apache.txt"
         }
       ]
     }
