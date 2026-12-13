@@ -1,0 +1,261 @@
+{
+  "chrome": {
+    "background_color_rgba": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "background_hazy_blur_radius": 48,
+    "background_image_name": "winter_nights_pr__cranberry_glow_jpg",
+    "border_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "border_corner_radius": 0,
+    "border_width": 0,
+    "canvas_aspect": 0.5625,
+    "canvas_ratio_preset": "9:16",
+    "editor_canvas_min_side": 400,
+    "has_background_image": true
+  },
+  "dependencies": [
+    {
+      "asset_ref": "Cranberry Glow.jpg",
+      "id": "winter_nights_pr__cranberry_glow_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Winter%20Nights_PR/Cranberry%20Glow.jpg"
+    },
+    {
+      "asset_ref": "Polaroid6.15_F.png",
+      "id": "polaroidframe__polaroid6_15_f",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/PolaroidFrame/Polaroid6.15_F.png"
+    },
+    {
+      "id": "Allura-Regular",
+      "type": "font"
+    },
+    {
+      "asset_ref": "Christmas_Botanicals_18.png",
+      "id": "christmas_botanicals_pr__christmas_botanicals_18",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Stickers/Christmas%20Botanicals_PR/Christmas_Botanicals_18.png"
+    },
+    {
+      "asset_ref": "Christmas_Botanicals_21.png",
+      "id": "christmas_botanicals_pr__christmas_botanicals_21",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Stickers/Christmas%20Botanicals_PR/Christmas_Botanicals_21.png"
+    },
+    {
+      "id": "DancingScript-Bold",
+      "type": "font"
+    }
+  ],
+  "editor": {
+    "divider_positions": {},
+    "shared_vertex_positions": {}
+  },
+  "layout": {
+    "category": "TemplateBuilder",
+    "dividers": [],
+    "id": "template-builder-25613C9D",
+    "isPremium": false,
+    "name": "Template builder",
+    "shared_vertices": [],
+    "slots": [],
+    "type": "grid"
+  },
+  "stickers": [
+    {
+      "hole_n_rect": [
+        0.134375,
+        0.031818,
+        0.732812,
+        0.219545
+      ],
+      "id": "CF862E27-D4BC-4360-A441-BA8B5F85E6CD",
+      "image_name": "polaroidframe__polaroid6_15_f",
+      "is_transform_locked": true,
+      "linked_canvas_photo_id": "29D38E7D-1B44-4AB7-B122-D8C079EB6842",
+      "n_position_x": 0.27,
+      "n_position_y": 0.5,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": -0.06981317007977318,
+      "scale": 3.657142857142857,
+      "z_index": 110
+    },
+    {
+      "hole_n_rect": [
+        0.134375,
+        0.031818,
+        0.732812,
+        0.219545
+      ],
+      "id": "29D38E7D-1B44-4AB7-B122-D8C079EB6842",
+      "inner_offset_height": 0,
+      "inner_offset_width": 0,
+      "inner_scale": 1,
+      "n_position_x": 0.27,
+      "n_position_y": 0.5,
+      "offset_height": 0,
+      "offset_width": 0,
+      "parent_frame_sticker_id": "CF862E27-D4BC-4360-A441-BA8B5F85E6CD",
+      "placement_kind": "canvas_photo",
+      "rotation_radians": -0.06981317007977318,
+      "scale": 3.657142857142857,
+      "z_index": 110
+    },
+    {
+      "hole_n_rect": [
+        0.134375,
+        0.270909,
+        0.732812,
+        0.219545
+      ],
+      "id": "9F12F219-3CC8-4DD9-B31A-7988D64782F3",
+      "inner_offset_height": 0,
+      "inner_offset_width": 0,
+      "inner_scale": 1,
+      "n_position_x": 0.27,
+      "n_position_y": 0.5,
+      "offset_height": 0,
+      "offset_width": 0,
+      "parent_frame_sticker_id": "CF862E27-D4BC-4360-A441-BA8B5F85E6CD",
+      "placement_kind": "canvas_photo",
+      "rotation_radians": -0.06981317007977318,
+      "scale": 3.657142857142857,
+      "z_index": 110
+    },
+    {
+      "hole_n_rect": [
+        0.134375,
+        0.51,
+        0.732812,
+        0.219545
+      ],
+      "id": "C391B63E-8CA8-4DB0-8ED0-679376EBF44A",
+      "inner_offset_height": 0,
+      "inner_offset_width": 0,
+      "inner_scale": 1,
+      "n_position_x": 0.27,
+      "n_position_y": 0.5,
+      "offset_height": 0,
+      "offset_width": 0,
+      "parent_frame_sticker_id": "CF862E27-D4BC-4360-A441-BA8B5F85E6CD",
+      "placement_kind": "canvas_photo",
+      "rotation_radians": -0.06981317007977318,
+      "scale": 3.657142857142857,
+      "z_index": 110
+    },
+    {
+      "hole_n_rect": [
+        0.134375,
+        0.749091,
+        0.732812,
+        0.219545
+      ],
+      "id": "B0DC9EAE-E66F-45C7-9CE2-7B4453BDDE2D",
+      "inner_offset_height": 0,
+      "inner_offset_width": 0,
+      "inner_scale": 1,
+      "n_position_x": 0.27,
+      "n_position_y": 0.5,
+      "offset_height": 0,
+      "offset_width": 0,
+      "parent_frame_sticker_id": "CF862E27-D4BC-4360-A441-BA8B5F85E6CD",
+      "placement_kind": "canvas_photo",
+      "rotation_radians": -0.06981317007977318,
+      "scale": 3.657142857142857,
+      "z_index": 110
+    },
+    {
+      "id": "6FE977EF-D43C-43E1-8FAC-99E7483F6278",
+      "image_name": "christmas_botanicals_pr__christmas_botanicals_18",
+      "n_position_x": 0.71,
+      "n_position_y": 0.33,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.06981317007977318,
+      "scale": 1.68,
+      "z_index": 130
+    },
+    {
+      "id": "0AAB3428-2A22-4689-B8C1-55EDBC165888",
+      "image_name": "christmas_botanicals_pr__christmas_botanicals_21",
+      "n_position_x": 0.7,
+      "n_position_y": 0.62,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.13962634015954636,
+      "scale": 1.04,
+      "z_index": 140
+    }
+  ],
+  "text_items": [
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "Allura-Regular",
+      "fontSize": 30,
+      "id": "D851B0E6-A96C-4FFD-8307-AC7A3560C373",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0,
+      "lineSpacing": 0,
+      "nPosition": [
+        0.69,
+        0.13
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0.0,
+      "rotation": -0.10471975511965977,
+      "scale": 1.2666666666666666,
+      "shadowColorHex": "#00000055",
+      "shadowRadius": 4,
+      "text": "Our December",
+      "textCase": "none",
+      "textColorHex": "#FFFFFF",
+      "textOpacity": 1,
+      "zIndex": 120
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "DancingScript-Bold",
+      "fontSize": 30,
+      "id": "A044A8BA-8FBB-4E59-B09F-5AA1B652B99F",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0,
+      "lineSpacing": 0,
+      "nPosition": [
+        0.7,
+        0.83
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0.0,
+      "rotation": -0.06981317007977318,
+      "scale": 0.8666666666666667,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "Christmas 2026",
+      "textCase": "none",
+      "textColorHex": "#FFFFFF",
+      "textOpacity": 1,
+      "zIndex": 150
+    }
+  ],
+  "version": "1"
+}

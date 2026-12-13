@@ -1,0 +1,291 @@
+{
+  "chrome": {
+    "background_color_rgba": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "background_hazy_blur_radius": 48,
+    "background_image_name": "christmas_patterns_pr__cream_linen_jpg",
+    "border_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "border_corner_radius": 0,
+    "border_width": 0,
+    "canvas_aspect": 0.8,
+    "canvas_ratio_preset": "4:5",
+    "editor_canvas_min_side": 400,
+    "has_background_image": true
+  },
+  "dependencies": [
+    {
+      "asset_ref": "Cream Linen_F.jpg",
+      "id": "christmas_patterns_pr__cream_linen_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Christmas%20Patterns_PR/Cream%20Linen_F.jpg"
+    },
+    {
+      "id": "GreatVibes-Regular",
+      "type": "font"
+    },
+    {
+      "asset_ref": "Christmas_Greenery_02.png",
+      "id": "christmas_greenery__christmas_greenery_02",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Stickers/Christmas%20Greenery/Christmas_Greenery_02.png"
+    },
+    {
+      "asset_ref": "Polaroid6.13_S.png",
+      "id": "polaroidframe__polaroid6_13_s",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/PolaroidFrame/Polaroid6.13_S.png"
+    },
+    {
+      "id": "CinzelRoman-Bold",
+      "type": "font"
+    }
+  ],
+  "editor": {
+    "divider_positions": {},
+    "shared_vertex_positions": {}
+  },
+  "layout": {
+    "category": "TemplateBuilder",
+    "dividers": [],
+    "id": "template-builder-7E40A7ED",
+    "isPremium": false,
+    "name": "Template builder",
+    "shared_vertices": [],
+    "slots": [],
+    "type": "grid"
+  },
+  "stickers": [
+    {
+      "id": "3AC75E97-B020-41E8-9052-D30A1412B390",
+      "image_name": "christmas_greenery__christmas_greenery_02",
+      "n_position_x": 0.12,
+      "n_position_y": 0.07,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": -0.3490658503988659,
+      "scale": 0.48,
+      "z_index": 120
+    },
+    {
+      "id": "04CDB9FF-DD97-4919-8863-3670DBE0060F",
+      "image_name": "christmas_greenery__christmas_greenery_02",
+      "n_position_x": 0.88,
+      "n_position_y": 0.07,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.3490658503988659,
+      "scale": 0.48,
+      "z_index": 130
+    },
+    {
+      "hole_n_rect": [
+        0.07,
+        0.056,
+        0.860833,
+        0.888667
+      ],
+      "id": "14D7E1B4-0379-4814-AE88-DD5DF8D2D7D4",
+      "image_name": "polaroidframe__polaroid6_13_s",
+      "is_transform_locked": true,
+      "linked_canvas_photo_id": "D2721AD8-921A-4EF0-BF58-4713E268E4B8",
+      "n_position_x": 0.28,
+      "n_position_y": 0.32,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.0,
+      "scale": 1.2142857142857144,
+      "z_index": 140
+    },
+    {
+      "id": "D2721AD8-921A-4EF0-BF58-4713E268E4B8",
+      "inner_offset_height": 0,
+      "inner_offset_width": 0,
+      "inner_scale": 1,
+      "n_position_x": 0.28,
+      "n_position_y": 0.32,
+      "offset_height": 0,
+      "offset_width": 0,
+      "parent_frame_sticker_id": "14D7E1B4-0379-4814-AE88-DD5DF8D2D7D4",
+      "placement_kind": "canvas_photo",
+      "rotation_radians": 0.0,
+      "scale": 1.2142857142857144,
+      "z_index": 140
+    },
+    {
+      "hole_n_rect": [
+        0.07,
+        0.056,
+        0.860833,
+        0.888667
+      ],
+      "id": "36D15A80-C7FE-4D56-A806-D7DD34EA408D",
+      "image_name": "polaroidframe__polaroid6_13_s",
+      "is_transform_locked": true,
+      "linked_canvas_photo_id": "57EF845F-F3AF-4503-82B6-1249663B701B",
+      "n_position_x": 0.72,
+      "n_position_y": 0.32,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.0,
+      "scale": 1.2142857142857144,
+      "z_index": 150
+    },
+    {
+      "id": "57EF845F-F3AF-4503-82B6-1249663B701B",
+      "inner_offset_height": 0,
+      "inner_offset_width": 0,
+      "inner_scale": 1,
+      "n_position_x": 0.72,
+      "n_position_y": 0.32,
+      "offset_height": 0,
+      "offset_width": 0,
+      "parent_frame_sticker_id": "36D15A80-C7FE-4D56-A806-D7DD34EA408D",
+      "placement_kind": "canvas_photo",
+      "rotation_radians": 0.0,
+      "scale": 1.2142857142857144,
+      "z_index": 150
+    },
+    {
+      "hole_n_rect": [
+        0.07,
+        0.056,
+        0.860833,
+        0.888667
+      ],
+      "id": "595BB9BD-1B7D-423A-BCA6-93E05EE8EB7C",
+      "image_name": "polaroidframe__polaroid6_13_s",
+      "is_transform_locked": true,
+      "linked_canvas_photo_id": "04BDF094-7865-4669-8129-53EC474000AC",
+      "n_position_x": 0.28,
+      "n_position_y": 0.68,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.0,
+      "scale": 1.2142857142857144,
+      "z_index": 160
+    },
+    {
+      "id": "04BDF094-7865-4669-8129-53EC474000AC",
+      "inner_offset_height": 0,
+      "inner_offset_width": 0,
+      "inner_scale": 1,
+      "n_position_x": 0.28,
+      "n_position_y": 0.68,
+      "offset_height": 0,
+      "offset_width": 0,
+      "parent_frame_sticker_id": "595BB9BD-1B7D-423A-BCA6-93E05EE8EB7C",
+      "placement_kind": "canvas_photo",
+      "rotation_radians": 0.0,
+      "scale": 1.2142857142857144,
+      "z_index": 160
+    },
+    {
+      "hole_n_rect": [
+        0.07,
+        0.056,
+        0.860833,
+        0.888667
+      ],
+      "id": "68CFC06C-6D57-47D7-A384-5F33C912E739",
+      "image_name": "polaroidframe__polaroid6_13_s",
+      "is_transform_locked": true,
+      "linked_canvas_photo_id": "5067F5B6-22C4-4B77-905C-3CB99248554D",
+      "n_position_x": 0.72,
+      "n_position_y": 0.68,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.0,
+      "scale": 1.2142857142857144,
+      "z_index": 170
+    },
+    {
+      "id": "5067F5B6-22C4-4B77-905C-3CB99248554D",
+      "inner_offset_height": 0,
+      "inner_offset_width": 0,
+      "inner_scale": 1,
+      "n_position_x": 0.72,
+      "n_position_y": 0.68,
+      "offset_height": 0,
+      "offset_width": 0,
+      "parent_frame_sticker_id": "68CFC06C-6D57-47D7-A384-5F33C912E739",
+      "placement_kind": "canvas_photo",
+      "rotation_radians": 0.0,
+      "scale": 1.2142857142857144,
+      "z_index": 170
+    }
+  ],
+  "text_items": [
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "GreatVibes-Regular",
+      "fontSize": 30,
+      "id": "B5BD55C1-B65F-4BC6-B90F-31555A76F052",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0,
+      "lineSpacing": 0,
+      "nPosition": [
+        0.5,
+        0.075
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0.0,
+      "rotation": 0.0,
+      "scale": 1.1333333333333333,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "Merry Christmas",
+      "textCase": "none",
+      "textColorHex": "#A8323A",
+      "textOpacity": 1,
+      "zIndex": 110
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "CinzelRoman-Bold",
+      "fontSize": 30,
+      "id": "04AE6DA4-C888-4663-B139-8E9DC6FF917D",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 3,
+      "lineSpacing": 0,
+      "nPosition": [
+        0.5,
+        0.93
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0.0,
+      "rotation": 0.0,
+      "scale": 0.26666666666666666,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "THE PARKER FAMILY",
+      "textCase": "none",
+      "textColorHex": "#2F5D50",
+      "textOpacity": 1,
+      "zIndex": 180
+    }
+  ],
+  "version": "1"
+}

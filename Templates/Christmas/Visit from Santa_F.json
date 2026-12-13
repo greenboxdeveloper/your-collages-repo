@@ -1,0 +1,260 @@
+{
+  "chrome": {
+    "background_color_rgba": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "background_hazy_blur_radius": 48,
+    "background_image_name": "winter_nights_pr__snowy_white_jpg",
+    "border_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "border_corner_radius": 0,
+    "border_width": 0,
+    "canvas_aspect": 0.5625,
+    "canvas_ratio_preset": "9:16",
+    "editor_canvas_min_side": 400,
+    "has_background_image": true
+  },
+  "dependencies": [
+    {
+      "asset_ref": "Snowy White_F.jpg",
+      "id": "winter_nights_pr__snowy_white_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Winter%20Nights_PR/Snowy%20White_F.jpg"
+    },
+    {
+      "asset_ref": "Christmas_Greenery_03.png",
+      "id": "christmas_greenery__christmas_greenery_03",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Stickers/Christmas%20Greenery/Christmas_Greenery_03.png"
+    },
+    {
+      "id": "GreatVibes-Regular",
+      "type": "font"
+    },
+    {
+      "asset_ref": "Polaroid6.3_C.png",
+      "id": "polaroidframe__polaroid6_3_c",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/PolaroidFrame/Polaroid6.3_C.png"
+    },
+    {
+      "id": "CinzelRoman-Bold",
+      "type": "font"
+    },
+    {
+      "asset_ref": "Christmas_Cute_03.png",
+      "id": "christmas_cute__christmas_cute_03",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Stickers/Christmas%20Cute/Christmas_Cute_03.png"
+    },
+    {
+      "asset_ref": "Christmas_Cute_02.png",
+      "id": "christmas_cute__christmas_cute_02",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Stickers/Christmas%20Cute/Christmas_Cute_02.png"
+    },
+    {
+      "asset_ref": "Christmas_Cute_04.png",
+      "id": "christmas_cute__christmas_cute_04",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Stickers/Christmas%20Cute/Christmas_Cute_04.png"
+    },
+    {
+      "id": "PlayfairDisplayItalic-MediumItalic",
+      "type": "font"
+    }
+  ],
+  "editor": {
+    "divider_positions": {},
+    "shared_vertex_positions": {}
+  },
+  "layout": {
+    "category": "TemplateBuilder",
+    "dividers": [],
+    "id": "template-builder-3CAC045B",
+    "isPremium": false,
+    "name": "Template builder",
+    "shared_vertices": [],
+    "slots": [],
+    "type": "grid"
+  },
+  "stickers": [
+    {
+      "id": "143240A2-81BD-46F5-85C5-313A986D0805",
+      "image_name": "christmas_greenery__christmas_greenery_03",
+      "n_position_x": 0.5,
+      "n_position_y": 0.045,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.0,
+      "scale": 4.0,
+      "z_index": 110
+    },
+    {
+      "hole_n_rect": [
+        0.06,
+        0.046154,
+        0.880833,
+        0.714103
+      ],
+      "id": "25044072-F52E-4831-A320-4AA5BF488EB3",
+      "image_name": "polaroidframe__polaroid6_3_c",
+      "is_transform_locked": true,
+      "linked_canvas_photo_id": "B9F9907A-DDEF-4A6E-880E-8B48D7B6F290",
+      "n_position_x": 0.5,
+      "n_position_y": 0.42,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.0,
+      "scale": 2.3365079365079366,
+      "z_index": 130
+    },
+    {
+      "id": "B9F9907A-DDEF-4A6E-880E-8B48D7B6F290",
+      "inner_offset_height": 0,
+      "inner_offset_width": 0,
+      "inner_scale": 1,
+      "n_position_x": 0.5,
+      "n_position_y": 0.42,
+      "offset_height": 0,
+      "offset_width": 0,
+      "parent_frame_sticker_id": "25044072-F52E-4831-A320-4AA5BF488EB3",
+      "placement_kind": "canvas_photo",
+      "rotation_radians": 0.0,
+      "scale": 2.3365079365079366,
+      "z_index": 130
+    },
+    {
+      "id": "345AB32C-DE63-47C2-BF08-9C9C2D3757A8",
+      "image_name": "christmas_cute__christmas_cute_03",
+      "n_position_x": 0.22,
+      "n_position_y": 0.79,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": -0.10471975511965977,
+      "scale": 1.2,
+      "z_index": 150
+    },
+    {
+      "id": "1F7749B2-F28F-4FC3-8AF1-1B2E19C7119E",
+      "image_name": "christmas_cute__christmas_cute_02",
+      "n_position_x": 0.5,
+      "n_position_y": 0.81,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.0,
+      "scale": 1.04,
+      "z_index": 160
+    },
+    {
+      "id": "DD0B2863-7896-4C6C-9333-CC0E9238B12E",
+      "image_name": "christmas_cute__christmas_cute_04",
+      "n_position_x": 0.78,
+      "n_position_y": 0.785,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.08726646259971647,
+      "scale": 1.2,
+      "z_index": 170
+    }
+  ],
+  "text_items": [
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "GreatVibes-Regular",
+      "fontSize": 30,
+      "id": "B7031EFF-2AD4-43FC-801D-5FEF900AD941",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0,
+      "lineSpacing": 0,
+      "nPosition": [
+        0.5,
+        0.125
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0.0,
+      "rotation": 0.0,
+      "scale": 1.4666666666666666,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "Merry Christmas",
+      "textCase": "none",
+      "textColorHex": "#A8323A",
+      "textOpacity": 1,
+      "zIndex": 120
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "CinzelRoman-Bold",
+      "fontSize": 30,
+      "id": "6E18C367-D064-4205-8488-F1E4B16E07FC",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 3,
+      "lineSpacing": 0,
+      "nPosition": [
+        0.5,
+        0.605
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0.0,
+      "rotation": 0.0,
+      "scale": 0.3,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "THE PARKER FAMILY",
+      "textCase": "none",
+      "textColorHex": "#2F5D50",
+      "textOpacity": 1,
+      "zIndex": 140
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "PlayfairDisplayItalic-MediumItalic",
+      "fontSize": 30,
+      "id": "E3928046-1BB7-455D-B5BF-6A61DBDBDC7C",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0,
+      "lineSpacing": 0,
+      "nPosition": [
+        0.5,
+        0.93
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0.0,
+      "rotation": 0.0,
+      "scale": 0.4666666666666667,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "Christmas 2026",
+      "textCase": "none",
+      "textColorHex": "#A8323A",
+      "textOpacity": 1,
+      "zIndex": 180
+    }
+  ],
+  "version": "1"
+}

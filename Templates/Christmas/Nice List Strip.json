@@ -1,0 +1,271 @@
+{
+  "chrome": {
+    "background_color_rgba": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "background_hazy_blur_radius": 48,
+    "background_image_name": "winter_nights_pr__twinkle_tree_jpg",
+    "border_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "border_corner_radius": 0,
+    "border_width": 0,
+    "canvas_aspect": 0.5625,
+    "canvas_ratio_preset": "9:16",
+    "editor_canvas_min_side": 400,
+    "has_background_image": true
+  },
+  "dependencies": [
+    {
+      "asset_ref": "Twinkle Tree.jpg",
+      "id": "winter_nights_pr__twinkle_tree_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Winter%20Nights_PR/Twinkle%20Tree.jpg"
+    },
+    {
+      "asset_ref": "Polaroid6.15_F.png",
+      "id": "polaroidframe__polaroid6_15_f",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/PolaroidFrame/Polaroid6.15_F.png"
+    },
+    {
+      "asset_ref": "Christmas_Botanicals_07.png",
+      "id": "christmas_botanicals_pr__christmas_botanicals_07",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Stickers/Christmas%20Botanicals_PR/Christmas_Botanicals_07.png"
+    },
+    {
+      "id": "DancingScript-Bold",
+      "type": "font"
+    },
+    {
+      "id": "JosefinSansRoman-SemiBold",
+      "type": "font"
+    }
+  ],
+  "editor": {
+    "divider_positions": {},
+    "shared_vertex_positions": {}
+  },
+  "layout": {
+    "category": "TemplateBuilder",
+    "dividers": [],
+    "id": "template-builder-AF0A266E",
+    "isPremium": false,
+    "name": "Template builder",
+    "shared_vertices": [],
+    "slots": [],
+    "type": "grid"
+  },
+  "stickers": [
+    {
+      "hole_n_rect": [
+        0.134375,
+        0.031818,
+        0.732812,
+        0.219545
+      ],
+      "id": "3381C664-B278-4D14-81A4-E72B068E44FC",
+      "image_name": "polaroidframe__polaroid6_15_f",
+      "is_transform_locked": true,
+      "linked_canvas_photo_id": "DA536B79-BB95-4AE1-BF15-33E7884922D5",
+      "n_position_x": 0.29,
+      "n_position_y": 0.5,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": -0.05235987755982988,
+      "scale": 4.368253968253968,
+      "z_index": 110
+    },
+    {
+      "hole_n_rect": [
+        0.134375,
+        0.031818,
+        0.732812,
+        0.219545
+      ],
+      "id": "DA536B79-BB95-4AE1-BF15-33E7884922D5",
+      "inner_offset_height": 0,
+      "inner_offset_width": 0,
+      "inner_scale": 1,
+      "n_position_x": 0.29,
+      "n_position_y": 0.5,
+      "offset_height": 0,
+      "offset_width": 0,
+      "parent_frame_sticker_id": "3381C664-B278-4D14-81A4-E72B068E44FC",
+      "placement_kind": "canvas_photo",
+      "rotation_radians": -0.05235987755982988,
+      "scale": 4.368253968253968,
+      "z_index": 110
+    },
+    {
+      "hole_n_rect": [
+        0.134375,
+        0.270909,
+        0.732812,
+        0.219545
+      ],
+      "id": "DDD00D1F-7FE0-4F72-B26B-2183957EA183",
+      "inner_offset_height": 0,
+      "inner_offset_width": 0,
+      "inner_scale": 1,
+      "n_position_x": 0.29,
+      "n_position_y": 0.5,
+      "offset_height": 0,
+      "offset_width": 0,
+      "parent_frame_sticker_id": "3381C664-B278-4D14-81A4-E72B068E44FC",
+      "placement_kind": "canvas_photo",
+      "rotation_radians": -0.05235987755982988,
+      "scale": 4.368253968253968,
+      "z_index": 110
+    },
+    {
+      "hole_n_rect": [
+        0.134375,
+        0.51,
+        0.732812,
+        0.219545
+      ],
+      "id": "2B118ADB-5D06-44C5-8456-A50C1AE36CBD",
+      "inner_offset_height": 0,
+      "inner_offset_width": 0,
+      "inner_scale": 1,
+      "n_position_x": 0.29,
+      "n_position_y": 0.5,
+      "offset_height": 0,
+      "offset_width": 0,
+      "parent_frame_sticker_id": "3381C664-B278-4D14-81A4-E72B068E44FC",
+      "placement_kind": "canvas_photo",
+      "rotation_radians": -0.05235987755982988,
+      "scale": 4.368253968253968,
+      "z_index": 110
+    },
+    {
+      "hole_n_rect": [
+        0.134375,
+        0.749091,
+        0.732812,
+        0.219545
+      ],
+      "id": "195F8CA9-CCC2-4227-A2E0-C2BF8233C751",
+      "inner_offset_height": 0,
+      "inner_offset_width": 0,
+      "inner_scale": 1,
+      "n_position_x": 0.29,
+      "n_position_y": 0.5,
+      "offset_height": 0,
+      "offset_width": 0,
+      "parent_frame_sticker_id": "3381C664-B278-4D14-81A4-E72B068E44FC",
+      "placement_kind": "canvas_photo",
+      "rotation_radians": -0.05235987755982988,
+      "scale": 4.368253968253968,
+      "z_index": 110
+    },
+    {
+      "id": "7AB1BE1A-9833-4A64-A495-238AD5145197",
+      "image_name": "christmas_botanicals_pr__christmas_botanicals_07",
+      "n_position_x": 0.75,
+      "n_position_y": 0.28,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.0,
+      "scale": 0.48,
+      "z_index": 120
+    }
+  ],
+  "text_items": [
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "DancingScript-Bold",
+      "fontSize": 30,
+      "id": "4A1BB04C-1224-45F4-89F0-E4E92E6FBC31",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0,
+      "lineSpacing": 0,
+      "nPosition": [
+        0.74,
+        0.38
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0.0,
+      "rotation": -0.10471975511965977,
+      "scale": 1.3333333333333333,
+      "shadowColorHex": "#00000066",
+      "shadowRadius": 4,
+      "text": "Santa's",
+      "textCase": "none",
+      "textColorHex": "#FFFFFF",
+      "textOpacity": 1,
+      "zIndex": 130
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "DancingScript-Bold",
+      "fontSize": 30,
+      "id": "837B4570-9F6C-47F6-94D8-28E06A62476F",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0,
+      "lineSpacing": 0,
+      "nPosition": [
+        0.75,
+        0.445
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0.0,
+      "rotation": -0.10471975511965977,
+      "scale": 1.2,
+      "shadowColorHex": "#00000066",
+      "shadowRadius": 4,
+      "text": "Favorites",
+      "textCase": "none",
+      "textColorHex": "#FFFFFF",
+      "textOpacity": 1,
+      "zIndex": 140
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "JosefinSansRoman-SemiBold",
+      "fontSize": 30,
+      "id": "AA54C1A4-7869-4197-8305-2507CADCA30A",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 2,
+      "lineSpacing": 0,
+      "nPosition": [
+        0.75,
+        0.51
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0.0,
+      "rotation": 0.0,
+      "scale": 0.26666666666666666,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "ON THE NICE LIST",
+      "textCase": "none",
+      "textColorHex": "#E2C47E",
+      "textOpacity": 1,
+      "zIndex": 150
+    }
+  ],
+  "version": "1"
+}

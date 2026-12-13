@@ -1,0 +1,142 @@
+{
+  "chrome": {
+    "background_color_rgba": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "background_hazy_blur_radius": 48,
+    "background_image_name": "christmas_patterns_pr__folk_blush_jpg",
+    "border_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "border_corner_radius": 0,
+    "border_width": 0,
+    "canvas_aspect": 0.8,
+    "canvas_ratio_preset": "4:5",
+    "editor_canvas_min_side": 400,
+    "has_background_image": true
+  },
+  "dependencies": [
+    {
+      "asset_ref": "Folk Blush.jpg",
+      "id": "christmas_patterns_pr__folk_blush_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Christmas%20Patterns_PR/Folk%20Blush.jpg"
+    },
+    {
+      "asset_ref": "Polaroid6.12_O.png",
+      "id": "polaroidframe__polaroid6_12_o",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/PolaroidFrame/Polaroid6.12_O.png"
+    },
+    {
+      "asset_ref": "Christmas_Greenery_04.png",
+      "id": "christmas_greenery__christmas_greenery_04",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Stickers/Christmas%20Greenery/Christmas_Greenery_04.png"
+    },
+    {
+      "id": "PinyonScript-Regular",
+      "type": "font"
+    }
+  ],
+  "editor": {
+    "divider_positions": {},
+    "shared_vertex_positions": {}
+  },
+  "layout": {
+    "category": "TemplateBuilder",
+    "dividers": [],
+    "id": "template-builder-16366A5D",
+    "isPremium": false,
+    "name": "Template builder",
+    "shared_vertices": [],
+    "slots": [],
+    "type": "grid"
+  },
+  "stickers": [
+    {
+      "hole_n_rect": [
+        0.11,
+        0.088,
+        0.780833,
+        0.824667
+      ],
+      "id": "5DB6D8AB-D7A9-497F-8A03-64B236EC7B05",
+      "image_name": "polaroidframe__polaroid6_12_o",
+      "is_transform_locked": true,
+      "linked_canvas_photo_id": "39113E71-73BC-490C-AE15-D1DB3F8E23F7",
+      "n_position_x": 0.5,
+      "n_position_y": 0.46,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.0,
+      "scale": 2.5,
+      "z_index": 110
+    },
+    {
+      "id": "39113E71-73BC-490C-AE15-D1DB3F8E23F7",
+      "inner_offset_height": 0,
+      "inner_offset_width": 0,
+      "inner_scale": 1,
+      "n_position_x": 0.5,
+      "n_position_y": 0.46,
+      "offset_height": 0,
+      "offset_width": 0,
+      "parent_frame_sticker_id": "5DB6D8AB-D7A9-497F-8A03-64B236EC7B05",
+      "placement_kind": "canvas_photo",
+      "rotation_radians": 0.0,
+      "scale": 2.5,
+      "z_index": 110
+    },
+    {
+      "id": "C520F46E-E6C1-4306-918B-4FD0525CC1AD",
+      "image_name": "christmas_greenery__christmas_greenery_04",
+      "n_position_x": 0.5,
+      "n_position_y": 0.085,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.0,
+      "scale": 0.8,
+      "z_index": 120
+    }
+  ],
+  "text_items": [
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#F6EFE2",
+      "backgroundOpacity": 0.94,
+      "cornerRadius": 8,
+      "fontName": "PinyonScript-Regular",
+      "fontSize": 30,
+      "id": "88DD9B77-2C5D-416A-A88B-78060144FE65",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0,
+      "lineSpacing": 0,
+      "nPosition": [
+        0.5,
+        0.885
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0.0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "Joy to the World",
+      "textCase": "none",
+      "textColorHex": "#A8323A",
+      "textOpacity": 1,
+      "zIndex": 130
+    }
+  ],
+  "version": "1"
+}

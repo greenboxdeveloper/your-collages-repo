@@ -1,0 +1,306 @@
+{
+  "chrome": {
+    "background_color_rgba": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "background_hazy_blur_radius": 48,
+    "background_image_name": "winter_nights_pr__red_snowflakes_jpg",
+    "border_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "border_corner_radius": 0,
+    "border_width": 0,
+    "canvas_aspect": 0.5625,
+    "canvas_ratio_preset": "9:16",
+    "editor_canvas_min_side": 400,
+    "has_background_image": true
+  },
+  "dependencies": [
+    {
+      "asset_ref": "Red Snowflakes.jpg",
+      "id": "winter_nights_pr__red_snowflakes_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Winter%20Nights_PR/Red%20Snowflakes.jpg"
+    },
+    {
+      "id": "JosefinSansRoman-SemiBold",
+      "type": "font"
+    },
+    {
+      "asset_ref": "Polaroid6.2_W.png",
+      "id": "polaroidframe__polaroid6_2_w",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/PolaroidFrame/Polaroid6.2_W.png"
+    },
+    {
+      "asset_ref": "Polaroid6.1_W.png",
+      "id": "polaroidframe__polaroid6_1_w",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/PolaroidFrame/Polaroid6.1_W.png"
+    },
+    {
+      "asset_ref": "Christmas_Botanicals_22.png",
+      "id": "christmas_botanicals_pr__christmas_botanicals_22",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Stickers/Christmas%20Botanicals_PR/Christmas_Botanicals_22.png"
+    },
+    {
+      "id": "Allura-Regular",
+      "type": "font"
+    }
+  ],
+  "editor": {
+    "divider_positions": {},
+    "shared_vertex_positions": {}
+  },
+  "layout": {
+    "category": "TemplateBuilder",
+    "dividers": [],
+    "id": "template-builder-200D5899",
+    "isPremium": false,
+    "name": "Template builder",
+    "shared_vertices": [],
+    "slots": [],
+    "type": "grid"
+  },
+  "stickers": [
+    {
+      "hole_n_rect": [
+        0.036,
+        0.045,
+        0.928667,
+        0.910833
+      ],
+      "id": "5E9150D2-EE70-4549-813B-4AD8FAE5E01C",
+      "image_name": "polaroidframe__polaroid6_2_w",
+      "is_transform_locked": true,
+      "linked_canvas_photo_id": "5985C866-5618-4492-BCD8-B23B1806837B",
+      "n_position_x": 0.5,
+      "n_position_y": 0.225,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": -0.03490658503988659,
+      "scale": 1.2698412698412698,
+      "z_index": 120
+    },
+    {
+      "id": "5985C866-5618-4492-BCD8-B23B1806837B",
+      "inner_offset_height": 0,
+      "inner_offset_width": 0,
+      "inner_scale": 1,
+      "n_position_x": 0.5,
+      "n_position_y": 0.225,
+      "offset_height": 0,
+      "offset_width": 0,
+      "parent_frame_sticker_id": "5E9150D2-EE70-4549-813B-4AD8FAE5E01C",
+      "placement_kind": "canvas_photo",
+      "rotation_radians": -0.03490658503988659,
+      "scale": 1.2698412698412698,
+      "z_index": 120
+    },
+    {
+      "hole_n_rect": [
+        0.045,
+        0.036,
+        0.910833,
+        0.928667
+      ],
+      "id": "74ADE363-F3B7-48AA-A7F6-897E4447F268",
+      "image_name": "polaroidframe__polaroid6_1_w",
+      "is_transform_locked": true,
+      "linked_canvas_photo_id": "BE6BD25F-B172-435F-B6A5-8CDF1D2A87B9",
+      "n_position_x": 0.29,
+      "n_position_y": 0.505,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": -0.06981317007977318,
+      "scale": 1.1174603174603175,
+      "z_index": 130
+    },
+    {
+      "id": "BE6BD25F-B172-435F-B6A5-8CDF1D2A87B9",
+      "inner_offset_height": 0,
+      "inner_offset_width": 0,
+      "inner_scale": 1,
+      "n_position_x": 0.29,
+      "n_position_y": 0.505,
+      "offset_height": 0,
+      "offset_width": 0,
+      "parent_frame_sticker_id": "74ADE363-F3B7-48AA-A7F6-897E4447F268",
+      "placement_kind": "canvas_photo",
+      "rotation_radians": -0.06981317007977318,
+      "scale": 1.1174603174603175,
+      "z_index": 130
+    },
+    {
+      "hole_n_rect": [
+        0.045,
+        0.036,
+        0.910833,
+        0.928667
+      ],
+      "id": "427C3840-9B4E-45AC-BAC4-9A08E15BAD26",
+      "image_name": "polaroidframe__polaroid6_1_w",
+      "is_transform_locked": true,
+      "linked_canvas_photo_id": "F9231584-78C7-414A-9DEB-CCC2AFD5A0C2",
+      "n_position_x": 0.71,
+      "n_position_y": 0.525,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.06981317007977318,
+      "scale": 1.1174603174603175,
+      "z_index": 140
+    },
+    {
+      "id": "F9231584-78C7-414A-9DEB-CCC2AFD5A0C2",
+      "inner_offset_height": 0,
+      "inner_offset_width": 0,
+      "inner_scale": 1,
+      "n_position_x": 0.71,
+      "n_position_y": 0.525,
+      "offset_height": 0,
+      "offset_width": 0,
+      "parent_frame_sticker_id": "427C3840-9B4E-45AC-BAC4-9A08E15BAD26",
+      "placement_kind": "canvas_photo",
+      "rotation_radians": 0.06981317007977318,
+      "scale": 1.1174603174603175,
+      "z_index": 140
+    },
+    {
+      "id": "64B31544-FD9D-43CA-AAD3-B7D36D578E63",
+      "image_name": "christmas_botanicals_pr__christmas_botanicals_22",
+      "n_position_x": 0.5,
+      "n_position_y": 0.1,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": -0.05235987755982988,
+      "scale": 0.72,
+      "z_index": 150
+    }
+  ],
+  "text_items": [
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "JosefinSansRoman-SemiBold",
+      "fontSize": 30,
+      "id": "F94DC564-12BA-4FCE-AA9D-4DAB8DEF5076",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 3,
+      "lineSpacing": 0,
+      "nPosition": [
+        0.5,
+        0.06
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0.0,
+      "rotation": 0.0,
+      "scale": 0.3,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "THE PARKER FAMILY",
+      "textCase": "none",
+      "textColorHex": "#FFFFFF",
+      "textOpacity": 1,
+      "zIndex": 110
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "Allura-Regular",
+      "fontSize": 30,
+      "id": "F0AB3F43-E0B9-45A2-AC21-BFDB4A18671B",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0,
+      "lineSpacing": 0,
+      "nPosition": [
+        0.4,
+        0.71
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0.0,
+      "rotation": -0.10471975511965977,
+      "scale": 2.1333333333333333,
+      "shadowColorHex": "#00000055",
+      "shadowRadius": 4,
+      "text": "Merry",
+      "textCase": "none",
+      "textColorHex": "#FFFFFF",
+      "textOpacity": 1,
+      "zIndex": 160
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "Allura-Regular",
+      "fontSize": 30,
+      "id": "D5AE3BA7-655F-4CA2-B2CC-5B7B96DA582B",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0,
+      "lineSpacing": 0,
+      "nPosition": [
+        0.58,
+        0.78
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0.0,
+      "rotation": -0.10471975511965977,
+      "scale": 2.1333333333333333,
+      "shadowColorHex": "#00000055",
+      "shadowRadius": 4,
+      "text": "Christmas",
+      "textCase": "none",
+      "textColorHex": "#FFFFFF",
+      "textOpacity": 1,
+      "zIndex": 170
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "JosefinSansRoman-SemiBold",
+      "fontSize": 30,
+      "id": "C0B4BA33-706D-430A-A169-485CB893B56F",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 3,
+      "lineSpacing": 0,
+      "nPosition": [
+        0.5,
+        0.875
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0.0,
+      "rotation": 0.0,
+      "scale": 0.26666666666666666,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "PEACE, LOVE & JOY",
+      "textCase": "none",
+      "textColorHex": "#FFFFFF",
+      "textOpacity": 1,
+      "zIndex": 180
+    }
+  ],
+  "version": "1"
+}
