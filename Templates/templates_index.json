@@ -1,5 +1,5 @@
 {
-  "version": "5.8",
+  "version": "5.9",
   "templates": [
     {
       "id": "4th_july__4th_1",
@@ -252,6 +252,26 @@
       "neutral_empty_slots": true
     },
     {
+      "id": "christmas__a_tartan_christmas",
+      "title": "A Tartan Christmas",
+      "category": "Christmas",
+      "category_folder": "Christmas",
+      "recipe": "A Tartan Christmas_F.json",
+      "preview": "A Tartan Christmas_F.jpg",
+      "is_premium": false,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "christmas__best_christmas_moments",
+      "title": "Best Christmas Moments",
+      "category": "Christmas",
+      "category_folder": "Christmas",
+      "recipe": "Best Christmas Moments_F.json",
+      "preview": "Best Christmas Moments_F.jpg",
+      "is_premium": false,
+      "neutral_empty_slots": true
+    },
+    {
       "id": "christmas__christmas_eve_strip",
       "title": "Christmas Eve Strip",
       "category": "Christmas",
@@ -342,16 +362,6 @@
       "neutral_empty_slots": true
     },
     {
-      "id": "christmas__our_christmas_in_6",
-      "title": "Our Christmas In 6",
-      "category": "Christmas",
-      "category_folder": "Christmas",
-      "recipe": "Our Christmas in 6_F.json",
-      "preview": "Our Christmas in 6_F.jpg",
-      "is_premium": false,
-      "neutral_empty_slots": true
-    },
-    {
       "id": "christmas__sage_trio",
       "title": "Sage Trio",
       "category": "Christmas",
@@ -369,16 +379,6 @@
       "recipe": "Silent Night.json",
       "preview": "Silent Night.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
-    },
-    {
-      "id": "christmas__tartan_classic",
-      "title": "Tartan Classic",
-      "category": "Christmas",
-      "category_folder": "Christmas",
-      "recipe": "Tartan Classic_F.json",
-      "preview": "Tartan Classic_F.jpg",
-      "is_premium": false,
       "neutral_empty_slots": true
     },
     {
