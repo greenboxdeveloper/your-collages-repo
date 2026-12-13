@@ -10,19 +10,19 @@
   },
   "sections": [
     {
-      "title": "Happy Halloween 🎃",
-      "subtitle": "Spooky collages for your costumes",
+      "title": "Merry Christmas 🎄",
+      "subtitle": "Holiday cards with your family photos",
       "display_size": "hero",
       "store": "Templates",
-      "file": "Trick or Treat_F.json"
+      "file": "Tartan Classic_F.json"
     },
     {
-      "title": "Halloween Templates",
-      "subtitle": "Boo! New for spooky season",
+      "title": "Christmas Templates",
+      "subtitle": "New for the holidays",
       "display_size": "small",
       "store": "Templates",
-      "pack": "Halloween",
-      "count": 12
+      "pack": "Christmas",
+      "count": 14
     },
     {
       "title": "Celebrate Summer",
