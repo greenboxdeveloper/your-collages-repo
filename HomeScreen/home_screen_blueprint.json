@@ -22,14 +22,14 @@
       "display_size": "small",
       "store": "Templates",
       "pack": "Christmas",
-      "count": 14
+      "count": "all"
     },
     {
-      "title": "Silent Night ✨",
-      "subtitle": "Elegant navy and gold holiday card",
+      "title": "Season's Greetings 🎄",
+      "subtitle": "Your family in a festive holiday card",
       "display_size": "hero",
       "store": "Templates",
-      "file": "Silent Night.json"
+      "file": "Gingham Garden.json"
     },
     {
       "title": "Polaroid Specials",
