@@ -1,0 +1,221 @@
+{
+  "chrome": {
+    "background_color_rgba": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "background_hazy_blur_radius": 48,
+    "background_image_name": "new_year_nights_pr__fireworks_night_jpg",
+    "border_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "border_corner_radius": 0,
+    "border_width": 0,
+    "canvas_aspect": 0.8,
+    "canvas_ratio_preset": "4:5",
+    "editor_canvas_min_side": 400,
+    "has_background_image": true
+  },
+  "dependencies": [
+    {
+      "asset_ref": "Fireworks Night.jpg",
+      "id": "new_year_nights_pr__fireworks_night_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/New%20Year%20Nights_PR/Fireworks%20Night.jpg"
+    },
+    {
+      "asset_ref": "New_Year_Party_07.png",
+      "id": "new_year_party_pr__new_year_party_07",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Stickers/New%20Year%20Party_PR/New_Year_Party_07.png"
+    },
+    {
+      "id": "Shrikhand-Regular",
+      "type": "font"
+    },
+    {
+      "id": "BebasNeue-Regular",
+      "type": "font"
+    },
+    {
+      "asset_ref": "Polaroid7.7_W.png",
+      "id": "polaroidframe__polaroid7_7_w",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/PolaroidFrame/Polaroid7.7_W.png"
+    }
+  ],
+  "editor": {
+    "divider_positions": {},
+    "shared_vertex_positions": {}
+  },
+  "layout": {
+    "category": "TemplateBuilder",
+    "dividers": [],
+    "id": "template-builder-595DFC87",
+    "isPremium": false,
+    "name": "Template builder",
+    "shared_vertices": [],
+    "slots": [],
+    "type": "grid"
+  },
+  "stickers": [
+    {
+      "id": "E27A3C72-F199-4F5B-84B0-939B8FC83F36",
+      "image_name": "new_year_party_pr__new_year_party_07",
+      "n_position_x": 0.84,
+      "n_position_y": 0.15,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.0,
+      "scale": 1.28,
+      "z_index": 110
+    },
+    {
+      "id": "75E4DF38-8109-4552-8DED-EA05A4451969",
+      "image_name": "new_year_party_pr__new_year_party_07",
+      "n_position_x": 0.12,
+      "n_position_y": 0.88,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.0,
+      "scale": 0.88,
+      "z_index": 120
+    },
+    {
+      "hole_n_rect": [
+        0.036667,
+        0.029333,
+        0.928333,
+        0.942667
+      ],
+      "id": "5CCDF8DA-5901-4BC5-9C1B-2543F3668880",
+      "image_name": "polaroidframe__polaroid7_7_w",
+      "is_transform_locked": true,
+      "linked_canvas_photo_id": "8E5F9956-C622-4AA4-B53F-E15E0E48634C",
+      "n_position_x": 0.29,
+      "n_position_y": 0.58,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": -0.06981317007977318,
+      "scale": 1.6428571428571432,
+      "z_index": 150
+    },
+    {
+      "id": "8E5F9956-C622-4AA4-B53F-E15E0E48634C",
+      "inner_offset_height": 0,
+      "inner_offset_width": 0,
+      "inner_scale": 1,
+      "n_position_x": 0.29,
+      "n_position_y": 0.58,
+      "offset_height": 0,
+      "offset_width": 0,
+      "parent_frame_sticker_id": "5CCDF8DA-5901-4BC5-9C1B-2543F3668880",
+      "placement_kind": "canvas_photo",
+      "rotation_radians": -0.06981317007977318,
+      "scale": 1.6428571428571432,
+      "z_index": 150
+    },
+    {
+      "hole_n_rect": [
+        0.036667,
+        0.029333,
+        0.928333,
+        0.942667
+      ],
+      "id": "1CCDBE3E-1526-4B8A-8C66-EEF226CB4A16",
+      "image_name": "polaroidframe__polaroid7_7_w",
+      "is_transform_locked": true,
+      "linked_canvas_photo_id": "79CCCC8B-8275-4724-883D-EE0B240D25E6",
+      "n_position_x": 0.73,
+      "n_position_y": 0.62,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.08726646259971647,
+      "scale": 1.5000000000000002,
+      "z_index": 160
+    },
+    {
+      "id": "79CCCC8B-8275-4724-883D-EE0B240D25E6",
+      "inner_offset_height": 0,
+      "inner_offset_width": 0,
+      "inner_scale": 1,
+      "n_position_x": 0.73,
+      "n_position_y": 0.62,
+      "offset_height": 0,
+      "offset_width": 0,
+      "parent_frame_sticker_id": "1CCDBE3E-1526-4B8A-8C66-EEF226CB4A16",
+      "placement_kind": "canvas_photo",
+      "rotation_radians": 0.08726646259971647,
+      "scale": 1.5000000000000002,
+      "z_index": 160
+    }
+  ],
+  "text_items": [
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "Shrikhand-Regular",
+      "fontSize": 30,
+      "id": "08A58A64-69F2-4834-8BE6-BF0431A06383",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0,
+      "lineSpacing": 0,
+      "nPosition": [
+        0.36,
+        0.1
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0.0,
+      "rotation": 0.0,
+      "scale": 1.5333333333333334,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "party",
+      "textCase": "none",
+      "textColorHex": "#F48FB1",
+      "textOpacity": 1,
+      "zIndex": 130
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "BebasNeue-Regular",
+      "fontSize": 30,
+      "id": "8F90F77F-95BA-4770-A8F9-EDA9D77AAD53",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 10,
+      "lineSpacing": 0,
+      "nPosition": [
+        0.36,
+        0.18
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0.0,
+      "rotation": 0.0,
+      "scale": 0.8666666666666667,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "ALL NIGHT",
+      "textCase": "none",
+      "textColorHex": "#FFFFFF",
+      "textOpacity": 1,
+      "zIndex": 140
+    }
+  ],
+  "version": "1"
+}

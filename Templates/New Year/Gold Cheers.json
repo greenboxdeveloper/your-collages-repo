@@ -1,0 +1,271 @@
+{
+  "chrome": {
+    "background_color_rgba": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "background_hazy_blur_radius": 48,
+    "background_image_name": "new_year_nights_pr__midnight_glitter_jpg",
+    "border_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "border_corner_radius": 0,
+    "border_width": 0,
+    "canvas_aspect": 0.5625,
+    "canvas_ratio_preset": "9:16",
+    "editor_canvas_min_side": 400,
+    "has_background_image": true
+  },
+  "dependencies": [
+    {
+      "asset_ref": "Midnight Glitter_F.jpg",
+      "id": "new_year_nights_pr__midnight_glitter_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/New%20Year%20Nights_PR/Midnight%20Glitter_F.jpg"
+    },
+    {
+      "asset_ref": "New_Year_Party_14.png",
+      "id": "new_year_party_pr__new_year_party_14",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Stickers/New%20Year%20Party_PR/New_Year_Party_14.png"
+    },
+    {
+      "id": "Allura-Regular",
+      "type": "font"
+    },
+    {
+      "id": "BebasNeue-Regular",
+      "type": "font"
+    },
+    {
+      "asset_ref": "Polaroid 1.png",
+      "id": "polaroidframe__polaroid_1",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/PolaroidFrame/Polaroid%201.png"
+    },
+    {
+      "asset_ref": "New_Year_Party_16.png",
+      "id": "new_year_party_pr__new_year_party_16",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Stickers/New%20Year%20Party_PR/New_Year_Party_16.png"
+    },
+    {
+      "id": "CinzelRoman-Bold",
+      "type": "font"
+    }
+  ],
+  "editor": {
+    "divider_positions": {},
+    "shared_vertex_positions": {}
+  },
+  "layout": {
+    "category": "TemplateBuilder",
+    "dividers": [],
+    "id": "template-builder-5224183C",
+    "isPremium": false,
+    "name": "Template builder",
+    "shared_vertices": [],
+    "slots": [],
+    "type": "grid"
+  },
+  "stickers": [
+    {
+      "id": "1AD0EBB7-B554-4594-81E7-87A0DB0C88F6",
+      "image_name": "new_year_party_pr__new_year_party_14",
+      "n_position_x": 0.5,
+      "n_position_y": 0.17,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": -0.03490658503988659,
+      "scale": 3.68,
+      "z_index": 110
+    },
+    {
+      "hole_n_rect": [
+        0.072,
+        0.05418,
+        0.848,
+        0.729102
+      ],
+      "id": "3B440B95-0EB3-4C0F-B2E2-1E66CD0105A2",
+      "image_name": "polaroidframe__polaroid_1",
+      "is_transform_locked": true,
+      "linked_canvas_photo_id": "C50450B0-C369-4555-ACEE-7CEDE870365F",
+      "n_position_x": 0.34,
+      "n_position_y": 0.5,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": -0.10471975511965977,
+      "scale": 1.523809523809524,
+      "z_index": 140
+    },
+    {
+      "id": "C50450B0-C369-4555-ACEE-7CEDE870365F",
+      "inner_offset_height": 0,
+      "inner_offset_width": 0,
+      "inner_scale": 1,
+      "n_position_x": 0.34,
+      "n_position_y": 0.5,
+      "offset_height": 0,
+      "offset_width": 0,
+      "parent_frame_sticker_id": "3B440B95-0EB3-4C0F-B2E2-1E66CD0105A2",
+      "placement_kind": "canvas_photo",
+      "rotation_radians": -0.10471975511965977,
+      "scale": 1.523809523809524,
+      "z_index": 140
+    },
+    {
+      "hole_n_rect": [
+        0.072,
+        0.05418,
+        0.848,
+        0.729102
+      ],
+      "id": "7ECEA86C-0030-4A16-9056-EDD749DA8F5A",
+      "image_name": "polaroidframe__polaroid_1",
+      "is_transform_locked": true,
+      "linked_canvas_photo_id": "C25F2D25-2016-429D-931E-DCBA6ED9F9F5",
+      "n_position_x": 0.67,
+      "n_position_y": 0.62,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.08726646259971647,
+      "scale": 1.523809523809524,
+      "z_index": 150
+    },
+    {
+      "id": "C25F2D25-2016-429D-931E-DCBA6ED9F9F5",
+      "inner_offset_height": 0,
+      "inner_offset_width": 0,
+      "inner_scale": 1,
+      "n_position_x": 0.67,
+      "n_position_y": 0.62,
+      "offset_height": 0,
+      "offset_width": 0,
+      "parent_frame_sticker_id": "7ECEA86C-0030-4A16-9056-EDD749DA8F5A",
+      "placement_kind": "canvas_photo",
+      "rotation_radians": 0.08726646259971647,
+      "scale": 1.523809523809524,
+      "z_index": 150
+    },
+    {
+      "id": "5B8CE85D-8F31-49EB-A1A9-AA0B0104B2CA",
+      "image_name": "new_year_party_pr__new_year_party_16",
+      "n_position_x": 0.8,
+      "n_position_y": 0.36,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.0,
+      "scale": 0.88,
+      "z_index": 160
+    },
+    {
+      "id": "4F6D5F02-08A9-4559-BCE6-A63DE81E3425",
+      "image_name": "new_year_party_pr__new_year_party_16",
+      "n_position_x": 0.18,
+      "n_position_y": 0.8,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.20943951023931953,
+      "scale": 0.64,
+      "z_index": 170
+    }
+  ],
+  "text_items": [
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "Allura-Regular",
+      "fontSize": 30,
+      "id": "4BEE3C1B-88D4-4F8D-9808-7CC2C3546815",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0,
+      "lineSpacing": 0,
+      "nPosition": [
+        0.44,
+        0.105
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0.0,
+      "rotation": -0.08726646259971647,
+      "scale": 2.2,
+      "shadowColorHex": "#00000055",
+      "shadowRadius": 4,
+      "text": "Cheers",
+      "textCase": "none",
+      "textColorHex": "#FFFFFF",
+      "textOpacity": 1,
+      "zIndex": 120
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "BebasNeue-Regular",
+      "fontSize": 30,
+      "id": "04A6F4C0-6B58-4CDC-9576-B961E6CBC092",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 10,
+      "lineSpacing": 0,
+      "nPosition": [
+        0.5,
+        0.29
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0.0,
+      "rotation": 0.0,
+      "scale": 0.7333333333333333,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "TO THE NEW YEAR",
+      "textCase": "none",
+      "textColorHex": "#ECD391",
+      "textOpacity": 1,
+      "zIndex": 130
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "CinzelRoman-Bold",
+      "fontSize": 30,
+      "id": "65319E64-A0A4-4383-8827-7097153751BF",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 14,
+      "lineSpacing": 0,
+      "nPosition": [
+        0.5,
+        0.9
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0.0,
+      "rotation": 0.0,
+      "scale": 0.9333333333333333,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "2027",
+      "textCase": "none",
+      "textColorHex": "#ECD391",
+      "textOpacity": 1,
+      "zIndex": 180
+    }
+  ],
+  "version": "1"
+}
