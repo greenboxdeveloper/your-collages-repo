@@ -4355,25 +4355,39 @@ def _build_home_config_payload(blueprint: dict, catalog: dict, *, filter_manifes
     emitted: set[tuple[str, str]] = set()
     sections: list[dict] = []
 
-    for sec in _fixed_prefix_sections(blueprint):
+    fixed = _fixed_prefix_sections(blueprint)
+    for sec in fixed:
         key = _section_dedup_key(sec)
         emitted.add(key)
-        sections.append(sec)
 
-    used_ids: set[str] = {str(sec["id"]) for sec in sections if sec.get("id")}
+    used_ids: set[str] = {str(sec["id"]) for sec in fixed if sec.get("id")}
 
+    # Blueprint sections with "pin_top": true are placed inside the fixed header,
+    # right after the fixed section named by "pin_top_after" (default: trending_layouts).
+    pinned: list[dict] = []
+    tail: list[dict] = []
     for entry in blueprint.get("sections") or []:
         if not isinstance(entry, dict):
             continue
-        sections.extend(
-            _compile_blueprint_section(
-                entry,
-                catalog,
-                emitted,
-                filter_manifest_path=filter_manifest_path,
-                used_ids=used_ids,
-            )
+        compiled = _compile_blueprint_section(
+            entry,
+            catalog,
+            emitted,
+            filter_manifest_path=filter_manifest_path,
+            used_ids=used_ids,
         )
+        (pinned if entry.get("pin_top") else tail).extend(compiled)
+
+    pin_after = str(blueprint.get("pin_top_after") or "trending_layouts")
+    insert_at = len(fixed)
+    for idx, sec in enumerate(fixed):
+        if str(sec.get("id")) == pin_after:
+            insert_at = idx + 1
+            break
+    sections.extend(fixed[:insert_at])
+    sections.extend(pinned)
+    sections.extend(fixed[insert_at:])
+    sections.extend(tail)
 
     randomize = blueprint.get("randomize")
     if randomize is False:

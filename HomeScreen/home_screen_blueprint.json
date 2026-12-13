@@ -14,7 +14,8 @@
       "subtitle": "Holiday cards with your family photos",
       "display_size": "hero",
       "store": "Templates",
-      "file": "Tartan Classic_F.json"
+      "file": "Tartan Classic_F.json",
+      "pin_top": true
     },
     {
       "title": "Christmas Templates",
@@ -22,28 +23,32 @@
       "display_size": "small",
       "store": "Templates",
       "pack": "Christmas",
-      "count": "all"
+      "count": "all",
+      "pin_top": true
     },
     {
       "title": "Season's Greetings 🎄",
       "subtitle": "Your family in a festive holiday card",
       "display_size": "hero",
       "store": "Templates",
-      "file": "Gingham Garden.json"
+      "file": "Gingham Garden.json",
+      "pin_top": true
     },
     {
       "title": "Happy New Year ✨",
       "subtitle": "Ring in 2027 with your best moments",
       "display_size": "hero",
       "store": "Templates",
-      "file": "Midnight Sparkle_F.json"
+      "file": "Midnight Sparkle_F.json",
+      "pin_top": true
     },
     {
       "title": "Hello 2027 🥂",
       "subtitle": "Gold and fireworks for your New Year photos",
       "display_size": "hero",
       "store": "Templates",
-      "file": "Golden 2027.json"
+      "file": "Golden 2027.json",
+      "pin_top": true
     },
     {
       "title": "New Year Templates",
@@ -51,7 +56,8 @@
       "display_size": "small",
       "store": "Templates",
       "pack": "New Year",
-      "count": "all"
+      "count": "all",
+      "pin_top": true
     },
     {
       "title": "Polaroid Specials",
@@ -133,5 +139,6 @@
       "pack": "Basic",
       "count": 10
     }
-  ]
+  ],
+  "pin_top_after": "trending_layouts"
 }
