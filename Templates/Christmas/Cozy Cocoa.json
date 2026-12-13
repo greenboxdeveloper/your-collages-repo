@@ -1,0 +1,180 @@
+{
+  "chrome": {
+    "background_color_rgba": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "background_hazy_blur_radius": 48,
+    "background_image_name": "christmas_patterns_pr__snow_dot_navy_jpg",
+    "border_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "border_corner_radius": 0,
+    "border_width": 0,
+    "canvas_aspect": 0.8,
+    "canvas_ratio_preset": "4:5",
+    "editor_canvas_min_side": 400,
+    "has_background_image": true
+  },
+  "dependencies": [
+    {
+      "asset_ref": "Snow Dot Navy.jpg",
+      "id": "christmas_patterns_pr__snow_dot_navy_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Christmas%20Patterns_PR/Snow%20Dot%20Navy.jpg"
+    },
+    {
+      "asset_ref": "Polaroid6.1_W.png",
+      "id": "polaroidframe__polaroid6_1_w",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/PolaroidFrame/Polaroid6.1_W.png"
+    },
+    {
+      "asset_ref": "Christmas_Cute_08.png",
+      "id": "christmas_cute__christmas_cute_08",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Stickers/Christmas%20Cute/Christmas_Cute_08.png"
+    },
+    {
+      "asset_ref": "Christmas_Cute_01.png",
+      "id": "christmas_cute__christmas_cute_01",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Stickers/Christmas%20Cute/Christmas_Cute_01.png"
+    },
+    {
+      "asset_ref": "Christmas_Words_11.png",
+      "id": "christmas_words_pr__christmas_words_11",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Stickers/Christmas%20Words_PR/Christmas_Words_11.png"
+    }
+  ],
+  "editor": {
+    "divider_positions": {},
+    "shared_vertex_positions": {}
+  },
+  "layout": {
+    "category": "TemplateBuilder",
+    "dividers": [],
+    "id": "template-builder-BD58129F",
+    "isPremium": false,
+    "name": "Template builder",
+    "shared_vertices": [],
+    "slots": [],
+    "type": "grid"
+  },
+  "stickers": [
+    {
+      "hole_n_rect": [
+        0.045,
+        0.036,
+        0.910833,
+        0.928667
+      ],
+      "id": "CE4C2777-190A-4C63-9805-4547CB5B1FEF",
+      "image_name": "polaroidframe__polaroid6_1_w",
+      "is_transform_locked": true,
+      "linked_canvas_photo_id": "59532591-3E28-46DB-94A8-243F496D179F",
+      "n_position_x": 0.3,
+      "n_position_y": 0.4,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": -0.08726646259971647,
+      "scale": 1.4285714285714286,
+      "z_index": 110
+    },
+    {
+      "id": "59532591-3E28-46DB-94A8-243F496D179F",
+      "inner_offset_height": 0,
+      "inner_offset_width": 0,
+      "inner_scale": 1,
+      "n_position_x": 0.3,
+      "n_position_y": 0.4,
+      "offset_height": 0,
+      "offset_width": 0,
+      "parent_frame_sticker_id": "CE4C2777-190A-4C63-9805-4547CB5B1FEF",
+      "placement_kind": "canvas_photo",
+      "rotation_radians": -0.08726646259971647,
+      "scale": 1.4285714285714286,
+      "z_index": 110
+    },
+    {
+      "hole_n_rect": [
+        0.045,
+        0.036,
+        0.910833,
+        0.928667
+      ],
+      "id": "4E63F429-019C-4239-906B-671654B38A56",
+      "image_name": "polaroidframe__polaroid6_1_w",
+      "is_transform_locked": true,
+      "linked_canvas_photo_id": "DCAB6D33-BEAE-40D2-928A-DBC93EED7B3E",
+      "n_position_x": 0.7,
+      "n_position_y": 0.56,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.06981317007977318,
+      "scale": 1.4285714285714286,
+      "z_index": 120
+    },
+    {
+      "id": "DCAB6D33-BEAE-40D2-928A-DBC93EED7B3E",
+      "inner_offset_height": 0,
+      "inner_offset_width": 0,
+      "inner_scale": 1,
+      "n_position_x": 0.7,
+      "n_position_y": 0.56,
+      "offset_height": 0,
+      "offset_width": 0,
+      "parent_frame_sticker_id": "4E63F429-019C-4239-906B-671654B38A56",
+      "placement_kind": "canvas_photo",
+      "rotation_radians": 0.06981317007977318,
+      "scale": 1.4285714285714286,
+      "z_index": 120
+    },
+    {
+      "id": "5E56CE73-AFE9-435F-9653-F745D78D5BB8",
+      "image_name": "christmas_cute__christmas_cute_08",
+      "n_position_x": 0.8,
+      "n_position_y": 0.17,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.17453292519943295,
+      "scale": 1.04,
+      "z_index": 130
+    },
+    {
+      "id": "90632E1E-E236-440C-B83D-B0FF51BEE77A",
+      "image_name": "christmas_cute__christmas_cute_01",
+      "n_position_x": 0.17,
+      "n_position_y": 0.8,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": -0.13962634015954636,
+      "scale": 1.12,
+      "z_index": 140
+    },
+    {
+      "id": "FB6777C7-92FD-4A19-8D59-695BF899734B",
+      "image_name": "christmas_words_pr__christmas_words_11",
+      "n_position_x": 0.64,
+      "n_position_y": 0.885,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": -0.05235987755982988,
+      "scale": 2.0,
+      "z_index": 150
+    }
+  ],
+  "text_items": [],
+  "version": "1"
+}

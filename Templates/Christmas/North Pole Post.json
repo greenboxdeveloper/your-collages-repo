@@ -1,0 +1,276 @@
+{
+  "chrome": {
+    "background_color_rgba": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "background_hazy_blur_radius": 48,
+    "background_image_name": "christmas_patterns_pr__postcard_jpg",
+    "border_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "border_corner_radius": 0,
+    "border_width": 0,
+    "canvas_aspect": 0.8,
+    "canvas_ratio_preset": "4:5",
+    "editor_canvas_min_side": 400,
+    "has_background_image": true
+  },
+  "dependencies": [
+    {
+      "asset_ref": "Postcard.jpg",
+      "id": "christmas_patterns_pr__postcard_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Christmas%20Patterns_PR/Postcard.jpg"
+    },
+    {
+      "id": "CaveatRoman-Bold",
+      "type": "font"
+    },
+    {
+      "id": "BerkshireSwash-Regular",
+      "type": "font"
+    },
+    {
+      "asset_ref": "Polaroid6.1_W.png",
+      "id": "polaroidframe__polaroid6_1_w",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/PolaroidFrame/Polaroid6.1_W.png"
+    },
+    {
+      "asset_ref": "Christmas_Botanicals_12.png",
+      "id": "christmas_botanicals_pr__christmas_botanicals_12",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Stickers/Christmas%20Botanicals_PR/Christmas_Botanicals_12.png"
+    },
+    {
+      "asset_ref": "Christmas_Greenery_02.png",
+      "id": "christmas_greenery__christmas_greenery_02",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Stickers/Christmas%20Greenery/Christmas_Greenery_02.png"
+    }
+  ],
+  "editor": {
+    "divider_positions": {},
+    "shared_vertex_positions": {}
+  },
+  "layout": {
+    "category": "TemplateBuilder",
+    "dividers": [],
+    "id": "template-builder-A4A865D3",
+    "isPremium": false,
+    "name": "Template builder",
+    "shared_vertices": [],
+    "slots": [],
+    "type": "grid"
+  },
+  "stickers": [
+    {
+      "hole_n_rect": [
+        0.045,
+        0.036,
+        0.910833,
+        0.928667
+      ],
+      "id": "B86263FA-2D2F-48E6-8DFD-34DBC5E3FF4B",
+      "image_name": "polaroidframe__polaroid6_1_w",
+      "is_transform_locked": true,
+      "linked_canvas_photo_id": "68D4AF07-DEAD-4635-A9A0-D9807EAFE439",
+      "n_position_x": 0.31,
+      "n_position_y": 0.44,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": -0.06981317007977318,
+      "scale": 1.6428571428571432,
+      "z_index": 130
+    },
+    {
+      "id": "68D4AF07-DEAD-4635-A9A0-D9807EAFE439",
+      "inner_offset_height": 0,
+      "inner_offset_width": 0,
+      "inner_scale": 1,
+      "n_position_x": 0.31,
+      "n_position_y": 0.44,
+      "offset_height": 0,
+      "offset_width": 0,
+      "parent_frame_sticker_id": "B86263FA-2D2F-48E6-8DFD-34DBC5E3FF4B",
+      "placement_kind": "canvas_photo",
+      "rotation_radians": -0.06981317007977318,
+      "scale": 1.6428571428571432,
+      "z_index": 130
+    },
+    {
+      "id": "B6FA38C4-8A82-4FF9-88B0-C0BBD3080FA1",
+      "image_name": "christmas_botanicals_pr__christmas_botanicals_12",
+      "n_position_x": 0.8,
+      "n_position_y": 0.19,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.10471975511965977,
+      "scale": 0.88,
+      "z_index": 140
+    },
+    {
+      "id": "B8D3A716-9BB6-4F53-BEF3-9B7B4BF7639E",
+      "image_name": "christmas_greenery__christmas_greenery_02",
+      "n_position_x": 0.1,
+      "n_position_y": 0.62,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": -0.3490658503988659,
+      "scale": 0.56,
+      "z_index": 180
+    }
+  ],
+  "text_items": [
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "CaveatRoman-Bold",
+      "fontSize": 30,
+      "id": "4BC9FDD7-7A62-4C23-BD43-1A10E076AAD8",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0,
+      "lineSpacing": 0,
+      "nPosition": [
+        0.3,
+        0.085
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0.0,
+      "rotation": 0.0,
+      "scale": 0.7333333333333333,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "Greetings from",
+      "textCase": "none",
+      "textColorHex": "#1F2E54",
+      "textOpacity": 1,
+      "zIndex": 110
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "BerkshireSwash-Regular",
+      "fontSize": 30,
+      "id": "41BACCE1-E63B-427A-A5EF-E52056332A80",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0,
+      "lineSpacing": 0,
+      "nPosition": [
+        0.32,
+        0.14
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0.0,
+      "rotation": 0.0,
+      "scale": 0.8,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "the North Pole",
+      "textCase": "none",
+      "textColorHex": "#A8323A",
+      "textOpacity": 1,
+      "zIndex": 120
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "CaveatRoman-Bold",
+      "fontSize": 30,
+      "id": "E2DACE96-11AB-4217-84A5-1944CEE75C55",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0,
+      "lineSpacing": 0,
+      "nPosition": [
+        0.74,
+        0.685
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0.0,
+      "rotation": 0.0,
+      "scale": 0.5666666666666667,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "To: Grandma & Grandpa",
+      "textCase": "none",
+      "textColorHex": "#1F2E54",
+      "textOpacity": 1,
+      "zIndex": 150
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "CaveatRoman-Bold",
+      "fontSize": 30,
+      "id": "4D4235F2-ADE2-4ADB-9617-2DDDE909CD9B",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0,
+      "lineSpacing": 0,
+      "nPosition": [
+        0.74,
+        0.745
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0.0,
+      "rotation": 0.0,
+      "scale": 0.5666666666666667,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "Wish you were here!",
+      "textCase": "none",
+      "textColorHex": "#1F2E54",
+      "textOpacity": 1,
+      "zIndex": 160
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "CaveatRoman-Bold",
+      "fontSize": 30,
+      "id": "BF28D14D-A5A4-446A-AAA2-81B2AB6E9F06",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0,
+      "lineSpacing": 0,
+      "nPosition": [
+        0.27,
+        0.8
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0.0,
+      "rotation": -0.05235987755982988,
+      "scale": 0.7333333333333333,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "Love, the Parkers",
+      "textCase": "none",
+      "textColorHex": "#A8323A",
+      "textOpacity": 1,
+      "zIndex": 170
+    }
+  ],
+  "version": "1"
+}

@@ -1,0 +1,174 @@
+{
+  "chrome": {
+    "background_color_rgba": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "background_hazy_blur_radius": 48,
+    "background_image_name": "winter_nights_pr__navy_gold_night_jpg",
+    "border_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "border_corner_radius": 0,
+    "border_width": 0,
+    "canvas_aspect": 0.8,
+    "canvas_ratio_preset": "4:5",
+    "editor_canvas_min_side": 400,
+    "has_background_image": true
+  },
+  "dependencies": [
+    {
+      "asset_ref": "Navy Gold Night_F.jpg",
+      "id": "winter_nights_pr__navy_gold_night_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Winter%20Nights_PR/Navy%20Gold%20Night_F.jpg"
+    },
+    {
+      "asset_ref": "Christmas_Botanicals_07.png",
+      "id": "christmas_botanicals_pr__christmas_botanicals_07",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Stickers/Christmas%20Botanicals_PR/Christmas_Botanicals_07.png"
+    },
+    {
+      "id": "PinyonScript-Regular",
+      "type": "font"
+    },
+    {
+      "asset_ref": "Polaroid6.5_G.png",
+      "id": "polaroidframe__polaroid6_5_g",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/PolaroidFrame/Polaroid6.5_G.png"
+    },
+    {
+      "id": "CormorantGaramond-SemiBold",
+      "type": "font"
+    }
+  ],
+  "editor": {
+    "divider_positions": {},
+    "shared_vertex_positions": {}
+  },
+  "layout": {
+    "category": "TemplateBuilder",
+    "dividers": [],
+    "id": "template-builder-0D2B5A2A",
+    "isPremium": false,
+    "name": "Template builder",
+    "shared_vertices": [],
+    "slots": [],
+    "type": "grid"
+  },
+  "stickers": [
+    {
+      "id": "D5349E46-1065-4ED6-9628-941FAE34299C",
+      "image_name": "christmas_botanicals_pr__christmas_botanicals_07",
+      "n_position_x": 0.5,
+      "n_position_y": 0.075,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.0,
+      "scale": 0.48,
+      "z_index": 110
+    },
+    {
+      "hole_n_rect": [
+        0.022,
+        0.029333,
+        0.956667,
+        0.942222
+      ],
+      "id": "22A9745E-51F4-4B8A-8710-6D0D5CD50CF6",
+      "image_name": "polaroidframe__polaroid6_5_g",
+      "is_transform_locked": true,
+      "linked_canvas_photo_id": "654AAFC1-9B29-4203-8654-F8F9EC4E096A",
+      "n_position_x": 0.5,
+      "n_position_y": 0.56,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.0,
+      "scale": 1.5000000000000002,
+      "z_index": 130
+    },
+    {
+      "id": "654AAFC1-9B29-4203-8654-F8F9EC4E096A",
+      "inner_offset_height": 0,
+      "inner_offset_width": 0,
+      "inner_scale": 1,
+      "n_position_x": 0.5,
+      "n_position_y": 0.56,
+      "offset_height": 0,
+      "offset_width": 0,
+      "parent_frame_sticker_id": "22A9745E-51F4-4B8A-8710-6D0D5CD50CF6",
+      "placement_kind": "canvas_photo",
+      "rotation_radians": 0.0,
+      "scale": 1.5000000000000002,
+      "z_index": 130
+    }
+  ],
+  "text_items": [
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "PinyonScript-Regular",
+      "fontSize": 30,
+      "id": "554F945A-7EB7-40BA-813F-556E2442B358",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0,
+      "lineSpacing": 0,
+      "nPosition": [
+        0.5,
+        0.19
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0.0,
+      "rotation": 0.0,
+      "scale": 1.5333333333333334,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "Silent Night",
+      "textCase": "none",
+      "textColorHex": "#E2C47E",
+      "textOpacity": 1,
+      "zIndex": 120
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "CormorantGaramond-SemiBold",
+      "fontSize": 30,
+      "id": "8C6C0F4B-1B80-44F9-B627-2B0A9D1DCC07",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 3,
+      "lineSpacing": 0,
+      "nPosition": [
+        0.5,
+        0.86
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0.0,
+      "rotation": 0.0,
+      "scale": 0.5333333333333333,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "LOVE, THE PARKERS",
+      "textCase": "none",
+      "textColorHex": "#F3E2B0",
+      "textOpacity": 1,
+      "zIndex": 140
+    }
+  ],
+  "version": "1"
+}

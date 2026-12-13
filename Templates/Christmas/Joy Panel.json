@@ -1,0 +1,330 @@
+{
+  "chrome": {
+    "background_color_rgba": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "background_hazy_blur_radius": 48,
+    "background_image_name": "christmas_patterns_pr__cream_linen_jpg",
+    "border_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "border_corner_radius": 0,
+    "border_width": 0,
+    "canvas_aspect": 0.8,
+    "canvas_ratio_preset": "4:5",
+    "editor_canvas_min_side": 400,
+    "has_background_image": true
+  },
+  "dependencies": [
+    {
+      "asset_ref": "Cream Linen_F.jpg",
+      "id": "christmas_patterns_pr__cream_linen_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Christmas%20Patterns_PR/Cream%20Linen_F.jpg"
+    },
+    {
+      "asset_ref": "Polaroid6.2_W.png",
+      "id": "polaroidframe__polaroid6_2_w",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/PolaroidFrame/Polaroid6.2_W.png"
+    },
+    {
+      "id": "BerkshireSwash-Regular",
+      "type": "font"
+    },
+    {
+      "asset_ref": "Christmas_Greenery_02.png",
+      "id": "christmas_greenery__christmas_greenery_02",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Stickers/Christmas%20Greenery/Christmas_Greenery_02.png"
+    },
+    {
+      "asset_ref": "Christmas_Greenery_01.png",
+      "id": "christmas_greenery__christmas_greenery_01",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Stickers/Christmas%20Greenery/Christmas_Greenery_01.png"
+    },
+    {
+      "id": "JosefinSansRoman-SemiBold",
+      "type": "font"
+    }
+  ],
+  "editor": {
+    "divider_positions": {},
+    "shared_vertex_positions": {}
+  },
+  "layout": {
+    "category": "TemplateBuilder",
+    "dividers": [],
+    "id": "template-builder-A9893403",
+    "isPremium": false,
+    "name": "Template builder",
+    "shared_vertices": [],
+    "slots": [],
+    "type": "grid"
+  },
+  "stickers": [
+    {
+      "hole_n_rect": [
+        0.036,
+        0.045,
+        0.928667,
+        0.910833
+      ],
+      "id": "2B4155BA-B9C2-47A2-B572-08A350186F17",
+      "image_name": "polaroidframe__polaroid6_2_w",
+      "is_transform_locked": true,
+      "linked_canvas_photo_id": "93989A70-8CD9-4982-A98B-F2A797296D49",
+      "n_position_x": 0.3,
+      "n_position_y": 0.19,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.0,
+      "scale": 0.9642857142857144,
+      "z_index": 110
+    },
+    {
+      "id": "93989A70-8CD9-4982-A98B-F2A797296D49",
+      "inner_offset_height": 0,
+      "inner_offset_width": 0,
+      "inner_scale": 1,
+      "n_position_x": 0.3,
+      "n_position_y": 0.19,
+      "offset_height": 0,
+      "offset_width": 0,
+      "parent_frame_sticker_id": "2B4155BA-B9C2-47A2-B572-08A350186F17",
+      "placement_kind": "canvas_photo",
+      "rotation_radians": 0.0,
+      "scale": 0.9642857142857144,
+      "z_index": 110
+    },
+    {
+      "hole_n_rect": [
+        0.036,
+        0.045,
+        0.928667,
+        0.910833
+      ],
+      "id": "484B3A29-9E30-4B9E-8442-AA31B4898B94",
+      "image_name": "polaroidframe__polaroid6_2_w",
+      "is_transform_locked": true,
+      "linked_canvas_photo_id": "76686F2C-884D-40F3-83DA-6362A51E6DE5",
+      "n_position_x": 0.3,
+      "n_position_y": 0.5,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.0,
+      "scale": 0.9642857142857144,
+      "z_index": 120
+    },
+    {
+      "id": "76686F2C-884D-40F3-83DA-6362A51E6DE5",
+      "inner_offset_height": 0,
+      "inner_offset_width": 0,
+      "inner_scale": 1,
+      "n_position_x": 0.3,
+      "n_position_y": 0.5,
+      "offset_height": 0,
+      "offset_width": 0,
+      "parent_frame_sticker_id": "484B3A29-9E30-4B9E-8442-AA31B4898B94",
+      "placement_kind": "canvas_photo",
+      "rotation_radians": 0.0,
+      "scale": 0.9642857142857144,
+      "z_index": 120
+    },
+    {
+      "hole_n_rect": [
+        0.036,
+        0.045,
+        0.928667,
+        0.910833
+      ],
+      "id": "DB89624F-EE5F-4C10-B130-765328767F71",
+      "image_name": "polaroidframe__polaroid6_2_w",
+      "is_transform_locked": true,
+      "linked_canvas_photo_id": "8E9F34D5-DD3C-4B53-8AA7-EF15181FAD2D",
+      "n_position_x": 0.3,
+      "n_position_y": 0.81,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.0,
+      "scale": 0.9642857142857144,
+      "z_index": 130
+    },
+    {
+      "id": "8E9F34D5-DD3C-4B53-8AA7-EF15181FAD2D",
+      "inner_offset_height": 0,
+      "inner_offset_width": 0,
+      "inner_scale": 1,
+      "n_position_x": 0.3,
+      "n_position_y": 0.81,
+      "offset_height": 0,
+      "offset_width": 0,
+      "parent_frame_sticker_id": "DB89624F-EE5F-4C10-B130-765328767F71",
+      "placement_kind": "canvas_photo",
+      "rotation_radians": 0.0,
+      "scale": 0.9642857142857144,
+      "z_index": 130
+    },
+    {
+      "id": "452D1C13-72DF-4B53-A629-1AF6FBC30D5A",
+      "image_name": "christmas_greenery__christmas_greenery_02",
+      "n_position_x": 0.76,
+      "n_position_y": 0.315,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.0,
+      "scale": 0.48,
+      "z_index": 170
+    },
+    {
+      "id": "5E53FA93-DB87-4E1E-A306-B674A44B27BA",
+      "image_name": "christmas_greenery__christmas_greenery_02",
+      "n_position_x": 0.76,
+      "n_position_y": 0.545,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.0,
+      "scale": 0.48,
+      "z_index": 180
+    },
+    {
+      "id": "A2F36B16-D008-4185-9315-F52E7417EDB5",
+      "image_name": "christmas_greenery__christmas_greenery_01",
+      "n_position_x": 0.86,
+      "n_position_y": 0.8,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 1.0471975511965976,
+      "scale": 0.88,
+      "z_index": 190
+    }
+  ],
+  "text_items": [
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "BerkshireSwash-Regular",
+      "fontSize": 30,
+      "id": "C9D9CF74-174C-450C-A81B-CB95D17EF882",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0,
+      "lineSpacing": 0,
+      "nPosition": [
+        0.76,
+        0.2
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0.0,
+      "rotation": 0.0,
+      "scale": 2.3333333333333335,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "J",
+      "textCase": "none",
+      "textColorHex": "#A8323A",
+      "textOpacity": 1,
+      "zIndex": 140
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "BerkshireSwash-Regular",
+      "fontSize": 30,
+      "id": "A1A963AF-25F6-458E-97EB-623E0D6456C6",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0,
+      "lineSpacing": 0,
+      "nPosition": [
+        0.76,
+        0.43
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0.0,
+      "rotation": 0.0,
+      "scale": 2.3333333333333335,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "O",
+      "textCase": "none",
+      "textColorHex": "#A8323A",
+      "textOpacity": 1,
+      "zIndex": 150
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "BerkshireSwash-Regular",
+      "fontSize": 30,
+      "id": "EAC911E7-834E-43D5-975D-3554619B7BB1",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0,
+      "lineSpacing": 0,
+      "nPosition": [
+        0.76,
+        0.66
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0.0,
+      "rotation": 0.0,
+      "scale": 2.3333333333333335,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "Y",
+      "textCase": "none",
+      "textColorHex": "#A8323A",
+      "textOpacity": 1,
+      "zIndex": 160
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "JosefinSansRoman-SemiBold",
+      "fontSize": 30,
+      "id": "4B778E41-B595-4AB1-86A6-BCB7F5CC4233",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 3,
+      "lineSpacing": 0,
+      "nPosition": [
+        0.76,
+        0.9
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0.0,
+      "rotation": 0.0,
+      "scale": 0.3,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "THE PARKERS",
+      "textCase": "none",
+      "textColorHex": "#2F5D50",
+      "textOpacity": 1,
+      "zIndex": 200
+    }
+  ],
+  "version": "1"
+}

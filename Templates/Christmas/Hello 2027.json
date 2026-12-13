@@ -1,0 +1,216 @@
+{
+  "chrome": {
+    "background_color_rgba": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "background_hazy_blur_radius": 48,
+    "background_image_name": "winter_nights_pr__gold_confetti_jpg",
+    "border_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "border_corner_radius": 0,
+    "border_width": 0,
+    "canvas_aspect": 0.8,
+    "canvas_ratio_preset": "4:5",
+    "editor_canvas_min_side": 400,
+    "has_background_image": true
+  },
+  "dependencies": [
+    {
+      "asset_ref": "Gold Confetti.jpg",
+      "id": "winter_nights_pr__gold_confetti_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Winter%20Nights_PR/Gold%20Confetti.jpg"
+    },
+    {
+      "id": "PinyonScript-Regular",
+      "type": "font"
+    },
+    {
+      "id": "CormorantGaramond-SemiBold",
+      "type": "font"
+    },
+    {
+      "asset_ref": "Polaroid6.4_G.png",
+      "id": "polaroidframe__polaroid6_4_g",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/PolaroidFrame/Polaroid6.4_G.png"
+    },
+    {
+      "id": "JosefinSansRoman-SemiBold",
+      "type": "font"
+    }
+  ],
+  "editor": {
+    "divider_positions": {},
+    "shared_vertex_positions": {}
+  },
+  "layout": {
+    "category": "TemplateBuilder",
+    "dividers": [],
+    "id": "template-builder-3D697D56",
+    "isPremium": false,
+    "name": "Template builder",
+    "shared_vertices": [],
+    "slots": [],
+    "type": "grid"
+  },
+  "stickers": [
+    {
+      "hole_n_rect": [
+        0.021667,
+        0.017333,
+        0.956667,
+        0.965333
+      ],
+      "id": "C6DD371C-3244-468A-9378-16F6777C232A",
+      "image_name": "polaroidframe__polaroid6_4_g",
+      "is_transform_locked": true,
+      "linked_canvas_photo_id": "E9BB3919-1E82-4074-9298-30D7DA432D39",
+      "n_position_x": 0.5,
+      "n_position_y": 0.52,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.0,
+      "scale": 1.9285714285714288,
+      "z_index": 130
+    },
+    {
+      "id": "E9BB3919-1E82-4074-9298-30D7DA432D39",
+      "inner_offset_height": 0,
+      "inner_offset_width": 0,
+      "inner_scale": 1,
+      "n_position_x": 0.5,
+      "n_position_y": 0.52,
+      "offset_height": 0,
+      "offset_width": 0,
+      "parent_frame_sticker_id": "C6DD371C-3244-468A-9378-16F6777C232A",
+      "placement_kind": "canvas_photo",
+      "rotation_radians": 0.0,
+      "scale": 1.9285714285714288,
+      "z_index": 130
+    }
+  ],
+  "text_items": [
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "PinyonScript-Regular",
+      "fontSize": 30,
+      "id": "4A39448A-2F81-4ED4-896F-3F4BD6AAB4CA",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0,
+      "lineSpacing": 0,
+      "nPosition": [
+        0.5,
+        0.09
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0.0,
+      "rotation": 0.0,
+      "scale": 1.8,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "Hello",
+      "textCase": "none",
+      "textColorHex": "#E2C47E",
+      "textOpacity": 1,
+      "zIndex": 110
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "CormorantGaramond-SemiBold",
+      "fontSize": 30,
+      "id": "B206DBF7-E586-4671-8BC6-503021ADD477",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 8,
+      "lineSpacing": 0,
+      "nPosition": [
+        0.5,
+        0.185
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0.0,
+      "rotation": 0.0,
+      "scale": 1.3333333333333333,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "2027",
+      "textCase": "none",
+      "textColorHex": "#E2C47E",
+      "textOpacity": 1,
+      "zIndex": 120
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "JosefinSansRoman-SemiBold",
+      "fontSize": 30,
+      "id": "E665FC63-E30B-4B2B-ABF6-0A445B8B6D5D",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 4,
+      "lineSpacing": 0,
+      "nPosition": [
+        0.5,
+        0.84
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0.0,
+      "rotation": 0.0,
+      "scale": 0.4,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "HAPPY NEW YEAR",
+      "textCase": "none",
+      "textColorHex": "#E2C47E",
+      "textOpacity": 1,
+      "zIndex": 140
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "JosefinSansRoman-SemiBold",
+      "fontSize": 30,
+      "id": "23046E2D-C62E-443B-8267-61F835C51851",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 3,
+      "lineSpacing": 0,
+      "nPosition": [
+        0.5,
+        0.885
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0.0,
+      "rotation": 0.0,
+      "scale": 0.26666666666666666,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "FROM THE PARKERS",
+      "textCase": "none",
+      "textColorHex": "#FFFFFF",
+      "textOpacity": 1,
+      "zIndex": 150
+    }
+  ],
+  "version": "1"
+}

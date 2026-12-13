@@ -1,0 +1,160 @@
+{
+  "chrome": {
+    "background_color_rgba": [
+      0,
+      0,
+      0,
+      1
+    ],
+    "background_hazy_blur_radius": 48,
+    "background_image_name": "winter_nights_pr__cranberry_glow_jpg",
+    "border_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "border_corner_radius": 0,
+    "border_width": 0,
+    "canvas_aspect": 0.8,
+    "canvas_ratio_preset": "4:5",
+    "editor_canvas_min_side": 400,
+    "has_background_image": true
+  },
+  "dependencies": [
+    {
+      "asset_ref": "Cranberry Glow.jpg",
+      "id": "winter_nights_pr__cranberry_glow_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Winter%20Nights_PR/Cranberry%20Glow.jpg"
+    },
+    {
+      "asset_ref": "Polaroid6.4_G.png",
+      "id": "polaroidframe__polaroid6_4_g",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/PolaroidFrame/Polaroid6.4_G.png"
+    },
+    {
+      "id": "GreatVibes-Regular",
+      "type": "font"
+    },
+    {
+      "asset_ref": "Christmas_Greenery_05.png",
+      "id": "christmas_greenery__christmas_greenery_05",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Stickers/Christmas%20Greenery/Christmas_Greenery_05.png"
+    },
+    {
+      "asset_ref": "Christmas_Botanicals_11.png",
+      "id": "christmas_botanicals_pr__christmas_botanicals_11",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Stickers/Christmas%20Botanicals_PR/Christmas_Botanicals_11.png"
+    }
+  ],
+  "editor": {
+    "divider_positions": {},
+    "shared_vertex_positions": {}
+  },
+  "layout": {
+    "category": "TemplateBuilder",
+    "dividers": [],
+    "id": "template-builder-810D533D",
+    "isPremium": false,
+    "name": "Template builder",
+    "shared_vertices": [],
+    "slots": [],
+    "type": "grid"
+  },
+  "stickers": [
+    {
+      "hole_n_rect": [
+        0.021667,
+        0.017333,
+        0.956667,
+        0.965333
+      ],
+      "id": "CE4AC10D-80FF-4D90-BE3C-475EAF695A1D",
+      "image_name": "polaroidframe__polaroid6_4_g",
+      "is_transform_locked": true,
+      "linked_canvas_photo_id": "3A12E274-0DB2-4CD7-A8C8-16F4A281FCB0",
+      "n_position_x": 0.5,
+      "n_position_y": 0.42,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.0,
+      "scale": 2.5,
+      "z_index": 110
+    },
+    {
+      "id": "3A12E274-0DB2-4CD7-A8C8-16F4A281FCB0",
+      "inner_offset_height": 0,
+      "inner_offset_width": 0,
+      "inner_scale": 1,
+      "n_position_x": 0.5,
+      "n_position_y": 0.42,
+      "offset_height": 0,
+      "offset_width": 0,
+      "parent_frame_sticker_id": "CE4AC10D-80FF-4D90-BE3C-475EAF695A1D",
+      "placement_kind": "canvas_photo",
+      "rotation_radians": 0.0,
+      "scale": 2.5,
+      "z_index": 110
+    },
+    {
+      "id": "5AF2EABA-D899-4617-9B69-E3E0C854F823",
+      "image_name": "christmas_greenery__christmas_greenery_05",
+      "n_position_x": 0.86,
+      "n_position_y": 0.09,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.0,
+      "scale": 0.8,
+      "z_index": 130
+    },
+    {
+      "id": "C36F6115-1362-4B6A-9F62-5628C1C29EFC",
+      "image_name": "christmas_botanicals_pr__christmas_botanicals_11",
+      "n_position_x": 0.12,
+      "n_position_y": 0.76,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.2617993877991494,
+      "scale": 0.48,
+      "z_index": 140
+    }
+  ],
+  "text_items": [
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "GreatVibes-Regular",
+      "fontSize": 30,
+      "id": "6AC6C990-0B90-422A-8C9A-CF1724576A09",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0,
+      "lineSpacing": 0,
+      "nPosition": [
+        0.5,
+        0.875
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0.0,
+      "rotation": 0.0,
+      "scale": 1.5333333333333334,
+      "shadowColorHex": "#00000066",
+      "shadowRadius": 4,
+      "text": "Merry & Bright",
+      "textCase": "none",
+      "textColorHex": "#E2C47E",
+      "textOpacity": 1,
+      "zIndex": 120
+    }
+  ],
+  "version": "1"
+}
