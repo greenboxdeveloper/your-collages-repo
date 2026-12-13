@@ -56,7 +56,7 @@
   "layout": {
     "category": "TemplateBuilder",
     "dividers": [],
-    "id": "template-builder-B7077C02",
+    "id": "template-builder-D5FCF2D2",
     "isPremium": false,
     "name": "Template builder",
     "shared_vertices": [],
@@ -65,7 +65,7 @@
   },
   "stickers": [
     {
-      "id": "C2D2A420-7D14-4C6A-A067-C303839908A5",
+      "id": "8C752DCF-E2A3-46DC-813B-0F46A5FC16FF",
       "image_name": "new_year_party_pr__new_year_party_04",
       "n_position_x": 0.5,
       "n_position_y": 0.13,
@@ -83,10 +83,10 @@
         0.848,
         0.729102
       ],
-      "id": "8281F1C6-8CBC-43D8-8072-4EBC46E7650B",
+      "id": "9661B5AF-3EAE-4419-AEDD-F8457835757B",
       "image_name": "polaroidframe__polaroid_1",
       "is_transform_locked": true,
-      "linked_canvas_photo_id": "51F62858-53A8-419C-9319-57B7C473BC74",
+      "linked_canvas_photo_id": "2FF78912-1FA6-466C-8BA7-3A948D210068",
       "n_position_x": 0.3,
       "n_position_y": 0.5,
       "offset_height": 0,
@@ -97,7 +97,7 @@
       "z_index": 130
     },
     {
-      "id": "51F62858-53A8-419C-9319-57B7C473BC74",
+      "id": "2FF78912-1FA6-466C-8BA7-3A948D210068",
       "inner_offset_height": 0,
       "inner_offset_width": 0,
       "inner_scale": 1,
@@ -105,7 +105,7 @@
       "n_position_y": 0.5,
       "offset_height": 0,
       "offset_width": 0,
-      "parent_frame_sticker_id": "8281F1C6-8CBC-43D8-8072-4EBC46E7650B",
+      "parent_frame_sticker_id": "9661B5AF-3EAE-4419-AEDD-F8457835757B",
       "placement_kind": "canvas_photo",
       "rotation_radians": -0.10471975511965977,
       "scale": 1.4222222222222225,
@@ -118,10 +118,10 @@
         0.848,
         0.729102
       ],
-      "id": "4D08386A-1BEA-4A05-A379-E06B3F1F668E",
+      "id": "00FD8808-2706-4FCF-97A0-FA9DC8985B84",
       "image_name": "polaroidframe__polaroid_1",
       "is_transform_locked": true,
-      "linked_canvas_photo_id": "227E261B-04FD-4C05-BE10-C190C88DF877",
+      "linked_canvas_photo_id": "671277D5-DE96-424F-AD7D-68DFDDD1CCB2",
       "n_position_x": 0.7,
       "n_position_y": 0.55,
       "offset_height": 0,
@@ -132,7 +132,7 @@
       "z_index": 140
     },
     {
-      "id": "227E261B-04FD-4C05-BE10-C190C88DF877",
+      "id": "671277D5-DE96-424F-AD7D-68DFDDD1CCB2",
       "inner_offset_height": 0,
       "inner_offset_width": 0,
       "inner_scale": 1,
@@ -140,7 +140,7 @@
       "n_position_y": 0.55,
       "offset_height": 0,
       "offset_width": 0,
-      "parent_frame_sticker_id": "4D08386A-1BEA-4A05-A379-E06B3F1F668E",
+      "parent_frame_sticker_id": "00FD8808-2706-4FCF-97A0-FA9DC8985B84",
       "placement_kind": "canvas_photo",
       "rotation_radians": 0.10471975511965977,
       "scale": 1.4222222222222225,
@@ -153,10 +153,10 @@
         0.848,
         0.729102
       ],
-      "id": "A631A041-A44C-48AE-933C-431F31678BD9",
+      "id": "F6BE6005-243B-4FC9-B886-E740486B0E7E",
       "image_name": "polaroidframe__polaroid_1",
       "is_transform_locked": true,
-      "linked_canvas_photo_id": "50F532B9-406B-47BB-95EE-560D04EE684F",
+      "linked_canvas_photo_id": "8AFE5564-7D30-402D-B476-D3AAD5D4CE94",
       "n_position_x": 0.5,
       "n_position_y": 0.77,
       "offset_height": 0,
@@ -167,7 +167,7 @@
       "z_index": 150
     },
     {
-      "id": "50F532B9-406B-47BB-95EE-560D04EE684F",
+      "id": "8AFE5564-7D30-402D-B476-D3AAD5D4CE94",
       "inner_offset_height": 0,
       "inner_offset_width": 0,
       "inner_scale": 1,
@@ -175,7 +175,7 @@
       "n_position_y": 0.77,
       "offset_height": 0,
       "offset_width": 0,
-      "parent_frame_sticker_id": "A631A041-A44C-48AE-933C-431F31678BD9",
+      "parent_frame_sticker_id": "F6BE6005-243B-4FC9-B886-E740486B0E7E",
       "placement_kind": "canvas_photo",
       "rotation_radians": -0.03490658503988659,
       "scale": 1.3206349206349206,
@@ -190,7 +190,7 @@
       "cornerRadius": 8,
       "fontName": "DancingScript-Bold",
       "fontSize": 30,
-      "id": "E700DA54-6F5B-4CB4-A629-B4E12E7B5D13",
+      "id": "883E4B0B-E7CB-4677-BAF0-375CF12F99CF",
       "layoutCanvasMinSide": 398,
       "letterSpacing": 0,
       "lineSpacing": 0,
@@ -218,7 +218,7 @@
       "cornerRadius": 8,
       "fontName": "BebasNeue-Regular",
       "fontSize": 30,
-      "id": "52111CE3-6808-45D8-9168-B12C52B2417A",
+      "id": "5D14A424-1FB6-4C96-9F64-881EA3BD1B79",
       "layoutCanvasMinSide": 398,
       "letterSpacing": 10,
       "lineSpacing": 0,

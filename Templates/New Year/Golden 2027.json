@@ -58,7 +58,7 @@
   "layout": {
     "category": "TemplateBuilder",
     "dividers": [],
-    "id": "template-builder-0E085743",
+    "id": "template-builder-14037F4C",
     "isPremium": false,
     "name": "Template builder",
     "shared_vertices": [],
@@ -67,7 +67,7 @@
   },
   "stickers": [
     {
-      "id": "CD1457D6-7D3A-4022-8F83-FF854D2F1919",
+      "id": "F6E75934-CB7A-4809-B198-B0F794D625C2",
       "image_name": "new_year_party_pr__new_year_party_06",
       "n_position_x": 0.8,
       "n_position_y": 0.12,
@@ -79,7 +79,7 @@
       "z_index": 110
     },
     {
-      "id": "08BD47CB-EA45-4CBC-95C2-A244FF87BE1A",
+      "id": "F7B191BA-EC13-4D4D-A42D-33E77416E577",
       "image_name": "new_year_party_pr__new_year_party_06",
       "n_position_x": 0.16,
       "n_position_y": 0.86,
@@ -97,10 +97,10 @@
         0.880233,
         0.727885
       ],
-      "id": "E26AC857-5CCF-4D8D-9320-7BA418CF5246",
+      "id": "2EB6C390-BC0A-4211-BFBF-4BB119181043",
       "image_name": "polaroidframe__polaroid7_1_w",
       "is_transform_locked": true,
-      "linked_canvas_photo_id": "7AF8CA73-DAD5-4C70-AEEE-493C8A7F83C7",
+      "linked_canvas_photo_id": "58853498-943C-4072-88F8-E1CCE6B36E2D",
       "n_position_x": 0.5,
       "n_position_y": 0.43,
       "offset_height": 0,
@@ -111,7 +111,7 @@
       "z_index": 130
     },
     {
-      "id": "7AF8CA73-DAD5-4C70-AEEE-493C8A7F83C7",
+      "id": "58853498-943C-4072-88F8-E1CCE6B36E2D",
       "inner_offset_height": 0,
       "inner_offset_width": 0,
       "inner_scale": 1,
@@ -119,14 +119,14 @@
       "n_position_y": 0.43,
       "offset_height": 0,
       "offset_width": 0,
-      "parent_frame_sticker_id": "E26AC857-5CCF-4D8D-9320-7BA418CF5246",
+      "parent_frame_sticker_id": "2EB6C390-BC0A-4211-BFBF-4BB119181043",
       "placement_kind": "canvas_photo",
       "rotation_radians": 0.0,
       "scale": 2.234920634920635,
       "z_index": 130
     },
     {
-      "id": "44571787-865B-4225-83D0-FE4B13A48B11",
+      "id": "D1183DB1-0291-4D2C-953B-EBCBD4A82339",
       "image_name": "new_year_party_pr__new_year_party_01",
       "n_position_x": 0.5,
       "n_position_y": 0.74,
@@ -146,7 +146,7 @@
       "cornerRadius": 8,
       "fontName": "PlayfairDisplayItalic-MediumItalic",
       "fontSize": 30,
-      "id": "94EB593D-6761-4E5C-A84E-B0C57C09A668",
+      "id": "A1C1E749-AD92-4B93-873A-F58285A19AA2",
       "layoutCanvasMinSide": 398,
       "letterSpacing": 0,
       "lineSpacing": 0,

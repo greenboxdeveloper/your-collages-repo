@@ -62,7 +62,7 @@
   "layout": {
     "category": "TemplateBuilder",
     "dividers": [],
-    "id": "template-builder-578F1DC5",
+    "id": "template-builder-5DD81D9F",
     "isPremium": false,
     "name": "Template builder",
     "shared_vertices": [],
@@ -71,7 +71,7 @@
   },
   "stickers": [
     {
-      "id": "C3F5C331-2A34-49D3-8CC0-636282D78189",
+      "id": "1E040B3F-CC86-4E15-86AC-DCF4283B9D22",
       "image_name": "new_year_basics__new_year_basics_01",
       "n_position_x": 0.5,
       "n_position_y": 0.2,
@@ -89,10 +89,10 @@
         0.880233,
         0.727885
       ],
-      "id": "628FCE6C-B2FE-45F0-AE5A-1957AB753C24",
+      "id": "961C8871-7ADF-4554-8DAD-569A5E48FAF6",
       "image_name": "polaroidframe__polaroid7_1_w",
       "is_transform_locked": true,
-      "linked_canvas_photo_id": "F9704747-14E3-4EC0-993B-43201F4CC222",
+      "linked_canvas_photo_id": "971F7AC4-404F-48E6-B44A-5B73FA1488C8",
       "n_position_x": 0.5,
       "n_position_y": 0.47,
       "offset_height": 0,
@@ -103,7 +103,7 @@
       "z_index": 120
     },
     {
-      "id": "F9704747-14E3-4EC0-993B-43201F4CC222",
+      "id": "971F7AC4-404F-48E6-B44A-5B73FA1488C8",
       "inner_offset_height": 0,
       "inner_offset_width": 0,
       "inner_scale": 1,
@@ -111,14 +111,14 @@
       "n_position_y": 0.47,
       "offset_height": 0,
       "offset_width": 0,
-      "parent_frame_sticker_id": "628FCE6C-B2FE-45F0-AE5A-1957AB753C24",
+      "parent_frame_sticker_id": "961C8871-7ADF-4554-8DAD-569A5E48FAF6",
       "placement_kind": "canvas_photo",
       "rotation_radians": -0.05235987755982988,
       "scale": 2.031746031746032,
       "z_index": 120
     },
     {
-      "id": "A2FF7DA7-7026-4AFD-BDA8-9C7B8B7BA74D",
+      "id": "A0905D1A-D5E1-4EFC-A7F4-D31C50302756",
       "image_name": "new_year_basics__new_year_basics_02",
       "n_position_x": 0.84,
       "n_position_y": 0.25,
@@ -130,7 +130,7 @@
       "z_index": 150
     },
     {
-      "id": "EE31699B-A29C-4561-8DEE-47E32E4E2E2E",
+      "id": "AA9A609E-E4BA-405C-9760-304219C47AAD",
       "image_name": "new_year_basics__new_year_basics_02",
       "n_position_x": 0.15,
       "n_position_y": 0.66,
@@ -150,7 +150,7 @@
       "cornerRadius": 8,
       "fontName": "GreatVibes-Regular",
       "fontSize": 30,
-      "id": "456243A6-6966-426A-8020-B9E45B1CB070",
+      "id": "2BEBEDE6-E2D4-4666-8B78-D898887ABD00",
       "layoutCanvasMinSide": 398,
       "letterSpacing": 0,
       "lineSpacing": 0,
@@ -178,7 +178,7 @@
       "cornerRadius": 8,
       "fontName": "BebasNeue-Regular",
       "fontSize": 30,
-      "id": "75FCC87E-4C23-46D8-9E44-B514A706729C",
+      "id": "FBE6A992-FCA1-4F4A-823F-C94AB0338B69",
       "layoutCanvasMinSide": 398,
       "letterSpacing": 6,
       "lineSpacing": 0,

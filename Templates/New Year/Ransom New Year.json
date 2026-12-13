@@ -102,7 +102,7 @@
   "layout": {
     "category": "TemplateBuilder",
     "dividers": [],
-    "id": "template-builder-7FA36880",
+    "id": "template-builder-ADC870FA",
     "isPremium": false,
     "name": "Template builder",
     "shared_vertices": [],
@@ -111,7 +111,7 @@
   },
   "stickers": [
     {
-      "id": "EDD6E86E49EA47D687B91E8F25C992FA",
+      "id": "57198554-6A44-494A-AFE3-91F2A3DD6CB0",
       "image_name": "cut_out_letters_pr__lp01_h",
       "n_position_x": 0.2334,
       "n_position_y": 0.0818555755251027,
@@ -123,7 +123,7 @@
       "z_index": 110
     },
     {
-      "id": "2956D032F6C84A6B86C9B1AF1D6083C9",
+      "id": "9ED259D0-5861-499D-817D-F37AD9C27112",
       "image_name": "cut_out_letters_pr__lp01_a",
       "n_position_x": 0.3667,
       "n_position_y": 0.08343946199857696,
@@ -135,7 +135,7 @@
       "z_index": 120
     },
     {
-      "id": "5894D81EC61E4AF0A9C3097870CE77E3",
+      "id": "8620D07E-6ECF-4505-9AA4-377751ACF4FA",
       "image_name": "cut_out_letters_pr__lp01_p",
       "n_position_x": 0.5,
       "n_position_y": 0.08650864364929665,
@@ -147,7 +147,7 @@
       "z_index": 130
     },
     {
-      "id": "54781A521D3945E886348BBE6F5FE4CD",
+      "id": "408E9DFD-C9FD-4FA0-BDD9-4A3583049175",
       "image_name": "cut_out_letters_pr__lp01_p",
       "n_position_x": 0.6333,
       "n_position_y": 0.0791580158986585,
@@ -159,7 +159,7 @@
       "z_index": 140
     },
     {
-      "id": "1410D10D3F504F6E8FF3C9A55FA92B11",
+      "id": "94A6B985-F934-44A2-BE3D-05EF78489F7B",
       "image_name": "cut_out_letters_pr__lp01_y",
       "n_position_x": 0.7666,
       "n_position_y": 0.0821122481719361,
@@ -171,7 +171,7 @@
       "z_index": 150
     },
     {
-      "id": "F99A917DA321457D9B0BB2F73EB9883E",
+      "id": "90EB1F92-D088-4133-8575-B1CB9925148C",
       "image_name": "cut_out_letters_pr__lp01_n",
       "n_position_x": 0.15385,
       "n_position_y": 0.16683257707684923,
@@ -183,7 +183,7 @@
       "z_index": 160
     },
     {
-      "id": "3B79EA1B4DD445389E59A6CCC26CACA4",
+      "id": "EAD390D5-80F3-4869-B6D0-A8035B77C80A",
       "image_name": "cut_out_letters_pr__lp01_e",
       "n_position_x": 0.25275,
       "n_position_y": 0.16875269891132819,
@@ -195,7 +195,7 @@
       "z_index": 170
     },
     {
-      "id": "E8C023AF8F4D4EC58D891345833DD866",
+      "id": "12459526-ED08-4FBE-85BD-68B138074E86",
       "image_name": "cut_out_letters_pr__lp01_w",
       "n_position_x": 0.35165,
       "n_position_y": 0.1647981811481551,
@@ -207,7 +207,7 @@
       "z_index": 180
     },
     {
-      "id": "C70F0D65502846A686DC014D23CBF446",
+      "id": "9273C38C-9E06-4C57-979F-83D05172848D",
       "image_name": "cut_out_letters_pr__lp01_y",
       "n_position_x": 0.54945,
       "n_position_y": 0.17501546051705263,
@@ -219,7 +219,7 @@
       "z_index": 190
     },
     {
-      "id": "4910DC540AA646A8A226E489F8620D6B",
+      "id": "4C95DD18-D96F-4146-9CB7-D2AAF98D6712",
       "image_name": "cut_out_letters_pr__lp01_e",
       "n_position_x": 0.64835,
       "n_position_y": 0.17318195123006527,
@@ -231,7 +231,7 @@
       "z_index": 200
     },
     {
-      "id": "D220421875374D73A583F296B37039CB",
+      "id": "DC0F59DC-1572-430A-B07B-B1A20740AADC",
       "image_name": "cut_out_letters_pr__lp01_a",
       "n_position_x": 0.74725,
       "n_position_y": 0.1704401600980978,
@@ -243,7 +243,7 @@
       "z_index": 210
     },
     {
-      "id": "851023F817DC4CF494682E6F06203BE9",
+      "id": "D21858AB-9D4F-41D7-8C15-D4BD56B64E75",
       "image_name": "cut_out_letters_pr__lp01_r",
       "n_position_x": 0.84615,
       "n_position_y": 0.16607197435142443,
@@ -261,10 +261,10 @@
         0.858889,
         0.886607
       ],
-      "id": "3D8D5B49-43E1-4813-9964-2ACEA4B5B594",
+      "id": "A70C4F29-A7A4-46C3-AEA4-12B84AB6A4EA",
       "image_name": "polaroidframe__polaroid7_5_t",
       "is_transform_locked": true,
-      "linked_canvas_photo_id": "A8B4D706-834F-4506-A5F4-EA6275CAB769",
+      "linked_canvas_photo_id": "681B5EBA-C60C-44EF-B81B-6C8AB1EC629D",
       "n_position_x": 0.33,
       "n_position_y": 0.43,
       "offset_height": 0,
@@ -275,7 +275,7 @@
       "z_index": 230
     },
     {
-      "id": "A8B4D706-834F-4506-A5F4-EA6275CAB769",
+      "id": "681B5EBA-C60C-44EF-B81B-6C8AB1EC629D",
       "inner_offset_height": 0,
       "inner_offset_width": 0,
       "inner_scale": 1,
@@ -283,7 +283,7 @@
       "n_position_y": 0.43,
       "offset_height": 0,
       "offset_width": 0,
-      "parent_frame_sticker_id": "3D8D5B49-43E1-4813-9964-2ACEA4B5B594",
+      "parent_frame_sticker_id": "A70C4F29-A7A4-46C3-AEA4-12B84AB6A4EA",
       "placement_kind": "canvas_photo",
       "rotation_radians": -0.08726646259971647,
       "scale": 1.3206349206349206,
@@ -296,10 +296,10 @@
         0.858889,
         0.886607
       ],
-      "id": "F6E06BE1-927A-41F6-A716-0345DE7BE162",
+      "id": "F5458DF3-2330-4391-81CC-77F091BA419E",
       "image_name": "polaroidframe__polaroid7_5_t",
       "is_transform_locked": true,
-      "linked_canvas_photo_id": "09651B52-E98F-46C8-B29B-501A490A2809",
+      "linked_canvas_photo_id": "95D09E34-C476-41B0-968D-F735AFEA4811",
       "n_position_x": 0.69,
       "n_position_y": 0.56,
       "offset_height": 0,
@@ -310,7 +310,7 @@
       "z_index": 240
     },
     {
-      "id": "09651B52-E98F-46C8-B29B-501A490A2809",
+      "id": "95D09E34-C476-41B0-968D-F735AFEA4811",
       "inner_offset_height": 0,
       "inner_offset_width": 0,
       "inner_scale": 1,
@@ -318,7 +318,7 @@
       "n_position_y": 0.56,
       "offset_height": 0,
       "offset_width": 0,
-      "parent_frame_sticker_id": "F6E06BE1-927A-41F6-A716-0345DE7BE162",
+      "parent_frame_sticker_id": "F5458DF3-2330-4391-81CC-77F091BA419E",
       "placement_kind": "canvas_photo",
       "rotation_radians": 0.10471975511965977,
       "scale": 1.219047619047619,
@@ -331,10 +331,10 @@
         0.858889,
         0.886607
       ],
-      "id": "FEA0FB98-1623-445E-820D-D1FD62A95250",
+      "id": "5952D54E-7810-48A8-A9C1-65CCD8B90FA4",
       "image_name": "polaroidframe__polaroid7_5_t",
       "is_transform_locked": true,
-      "linked_canvas_photo_id": "6C93F876-6F0E-4670-84DE-658B566A9C24",
+      "linked_canvas_photo_id": "CE0A4BC3-92FD-4003-AC0B-2CB2181843A9",
       "n_position_x": 0.36,
       "n_position_y": 0.78,
       "offset_height": 0,
@@ -345,7 +345,7 @@
       "z_index": 250
     },
     {
-      "id": "6C93F876-6F0E-4670-84DE-658B566A9C24",
+      "id": "CE0A4BC3-92FD-4003-AC0B-2CB2181843A9",
       "inner_offset_height": 0,
       "inner_offset_width": 0,
       "inner_scale": 1,
@@ -353,7 +353,7 @@
       "n_position_y": 0.78,
       "offset_height": 0,
       "offset_width": 0,
-      "parent_frame_sticker_id": "FEA0FB98-1623-445E-820D-D1FD62A95250",
+      "parent_frame_sticker_id": "5952D54E-7810-48A8-A9C1-65CCD8B90FA4",
       "placement_kind": "canvas_photo",
       "rotation_radians": 0.05235987755982988,
       "scale": 1.1174603174603175,
@@ -368,7 +368,7 @@
       "cornerRadius": 8,
       "fontName": "SpecialElite-Regular",
       "fontSize": 30,
-      "id": "464BE491-A218-42C1-9C20-2111B6EF4D13",
+      "id": "8E3BF1D2-F58E-45CE-B2F5-C8C3A3620635",
       "layoutCanvasMinSide": 398,
       "letterSpacing": 0,
       "lineSpacing": 0,
@@ -396,7 +396,7 @@
       "cornerRadius": 8,
       "fontName": "Anton-Regular",
       "fontSize": 30,
-      "id": "851E65D0-97B4-44AA-A316-4A10E9A2E961",
+      "id": "D803B40E-C6AC-45BA-BC64-D3293A9548DD",
       "layoutCanvasMinSide": 398,
       "letterSpacing": 0,
       "lineSpacing": 0,
@@ -424,7 +424,7 @@
       "cornerRadius": 8,
       "fontName": "AbrilFatface-Regular",
       "fontSize": 30,
-      "id": "950B3671-528E-42C2-91F8-2E679DD0D1D1",
+      "id": "26C0C42C-1CD9-4277-9E39-DDFEF7A4041D",
       "layoutCanvasMinSide": 398,
       "letterSpacing": 0,
       "lineSpacing": 0,

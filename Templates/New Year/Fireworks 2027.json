@@ -62,7 +62,7 @@
   "layout": {
     "category": "TemplateBuilder",
     "dividers": [],
-    "id": "template-builder-20CAA410",
+    "id": "template-builder-804983F9",
     "isPremium": false,
     "name": "Template builder",
     "shared_vertices": [],
@@ -77,10 +77,10 @@
         0.880233,
         0.727885
       ],
-      "id": "57EF5457-DF22-4FDE-BB68-B1EE10B62155",
+      "id": "D932BFF2-C6E0-4677-8D85-D95921F49FCC",
       "image_name": "polaroidframe__polaroid7_1_w",
       "is_transform_locked": true,
-      "linked_canvas_photo_id": "5D789EEC-08C6-4FA3-87D2-081AA9331EDE",
+      "linked_canvas_photo_id": "1500CB26-5038-4B7C-92C5-FC3CF5FD72D9",
       "n_position_x": 0.29,
       "n_position_y": 0.52,
       "offset_height": 0,
@@ -91,7 +91,7 @@
       "z_index": 110
     },
     {
-      "id": "5D789EEC-08C6-4FA3-87D2-081AA9331EDE",
+      "id": "1500CB26-5038-4B7C-92C5-FC3CF5FD72D9",
       "inner_offset_height": 0,
       "inner_offset_width": 0,
       "inner_scale": 1,
@@ -99,14 +99,14 @@
       "n_position_y": 0.52,
       "offset_height": 0,
       "offset_width": 0,
-      "parent_frame_sticker_id": "57EF5457-DF22-4FDE-BB68-B1EE10B62155",
+      "parent_frame_sticker_id": "D932BFF2-C6E0-4677-8D85-D95921F49FCC",
       "placement_kind": "canvas_photo",
       "rotation_radians": -0.06981317007977318,
       "scale": 1.7714285714285716,
       "z_index": 110
     },
     {
-      "id": "B4C68577-E6D7-4DB4-B49F-F3FC9B9037B0",
+      "id": "270574DF-FF6E-4EE9-9450-B54F027789D1",
       "image_name": "new_year_party_pr__new_year_party_01",
       "n_position_x": 0.77,
       "n_position_y": 0.68,
@@ -118,7 +118,7 @@
       "z_index": 140
     },
     {
-      "id": "528A96DC-027F-4B41-A552-F30F99D12FC9",
+      "id": "3EA3D24B-5C29-4612-B658-4BD4EDE3EAC6",
       "image_name": "new_year_party_pr__new_year_party_05",
       "n_position_x": 0.9,
       "n_position_y": 0.85,
@@ -138,7 +138,7 @@
       "cornerRadius": 8,
       "fontName": "GreatVibes-Regular",
       "fontSize": 30,
-      "id": "98F7DD0E-0E40-42D9-A2F4-84EFC7D36DDE",
+      "id": "512EF23E-D64A-4CC5-AC5D-F4AAFE34DA29",
       "layoutCanvasMinSide": 398,
       "letterSpacing": 0,
       "lineSpacing": 0,
@@ -166,7 +166,7 @@
       "cornerRadius": 8,
       "fontName": "BebasNeue-Regular",
       "fontSize": 30,
-      "id": "2104B8AA-22FF-4894-B71F-DD911610DE98",
+      "id": "DB4978D2-4BF3-44BE-B9EE-93378658D3AC",
       "layoutCanvasMinSide": 398,
       "letterSpacing": 6,
       "lineSpacing": 0,

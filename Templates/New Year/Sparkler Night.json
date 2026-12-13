@@ -62,7 +62,7 @@
   "layout": {
     "category": "TemplateBuilder",
     "dividers": [],
-    "id": "template-builder-FCE404B5",
+    "id": "template-builder-5A50D6C0",
     "isPremium": false,
     "name": "Template builder",
     "shared_vertices": [],
@@ -77,10 +77,10 @@
         0.910833,
         0.928667
       ],
-      "id": "727BC02F-9195-4D8B-9CFD-D949A953A13E",
+      "id": "032526CA-C230-449C-8087-CB63C5795416",
       "image_name": "polaroidframe__polaroid6_1_w",
       "is_transform_locked": true,
-      "linked_canvas_photo_id": "E9B72D9D-E15D-4D7D-A192-AA684A621CD9",
+      "linked_canvas_photo_id": "1E672ABA-0112-4405-B21D-B5FD56A8BB94",
       "n_position_x": 0.5,
       "n_position_y": 0.42,
       "offset_height": 0,
@@ -91,7 +91,7 @@
       "z_index": 110
     },
     {
-      "id": "E9B72D9D-E15D-4D7D-A192-AA684A621CD9",
+      "id": "1E672ABA-0112-4405-B21D-B5FD56A8BB94",
       "inner_offset_height": 0,
       "inner_offset_width": 0,
       "inner_scale": 1,
@@ -99,14 +99,14 @@
       "n_position_y": 0.42,
       "offset_height": 0,
       "offset_width": 0,
-      "parent_frame_sticker_id": "727BC02F-9195-4D8B-9CFD-D949A953A13E",
+      "parent_frame_sticker_id": "032526CA-C230-449C-8087-CB63C5795416",
       "placement_kind": "canvas_photo",
       "rotation_radians": 0.0,
       "scale": 2.641269841269841,
       "z_index": 110
     },
     {
-      "id": "E388A1D6-DE31-438B-8FF1-64AECD879130",
+      "id": "C3A93709-57E8-4635-8AEC-F70ED0F0E138",
       "image_name": "new_year_basics__new_year_basics_04",
       "n_position_x": 0.5,
       "n_position_y": 0.775,
@@ -118,7 +118,7 @@
       "z_index": 120
     },
     {
-      "id": "3DBCDE1E-B9E1-4766-BACE-20C2BB06A194",
+      "id": "53A36733-20D8-41F1-A190-6228BDF2EC7D",
       "image_name": "new_year_party_pr__new_year_party_05",
       "n_position_x": 0.88,
       "n_position_y": 0.7,
@@ -138,7 +138,7 @@
       "cornerRadius": 8,
       "fontName": "GreatVibes-Regular",
       "fontSize": 30,
-      "id": "B5C75E2C-4F7C-41A8-A14E-D5DD509DB047",
+      "id": "85407A9C-14CD-4A4A-8485-792A6427B5B6",
       "layoutCanvasMinSide": 398,
       "letterSpacing": 0,
       "lineSpacing": 0,
@@ -149,7 +149,7 @@
       "outlineColorHex": "#00000000",
       "outlineOpacity": 1,
       "outlineWidth": 0.0,
-      "rotation": -0.05235987755982988,
+      "rotation": -3,
       "scale": 1.4666666666666666,
       "shadowColorHex": "#00000000",
       "shadowRadius": 0,
@@ -166,7 +166,7 @@
       "cornerRadius": 8,
       "fontName": "CinzelRoman-Bold",
       "fontSize": 30,
-      "id": "DA0D2716-747F-4598-BE56-225677F9E986",
+      "id": "5BF53285-B680-457F-8733-54AE596384F1",
       "layoutCanvasMinSide": 398,
       "letterSpacing": 10,
       "lineSpacing": 0,
