@@ -1194,6 +1194,588 @@
           ]
         }
       }
+    },
+    "3.2.5": {
+      "locales": {
+        "ar-SA": {
+          "headline": "كولاج الأعياد هنا!",
+          "items": [
+            {
+              "id": "item1",
+              "icon": "sparkles",
+              "title": "عيد الميلاد ورأس السنة",
+              "subtitle": "قوالب وملصقات وخلفيات جديدة للأعياد لتصميم بطاقات وكولاج مع العائلة والأصدقاء."
+            },
+            {
+              "id": "item2",
+              "icon": "wrench.and.screwdriver",
+              "title": "إصلاحات وأداء",
+              "subtitle": "إصلاح الأخطاء وتحسين الأداء."
+            }
+          ]
+        },
+        "cs": {
+          "headline": "Sváteční koláže jsou tady!",
+          "items": [
+            {
+              "id": "item1",
+              "icon": "sparkles",
+              "title": "Vánoce a Nový rok",
+              "subtitle": "Nové sváteční šablony, samolepky a pozadí pro přání a koláže s rodinou a přáteli."
+            },
+            {
+              "id": "item2",
+              "icon": "wrench.and.screwdriver",
+              "title": "Opravy a výkon",
+              "subtitle": "Opravy chyb a vylepšení výkonu."
+            }
+          ]
+        },
+        "da": {
+          "headline": "Julecollagerne er her!",
+          "items": [
+            {
+              "id": "item1",
+              "icon": "sparkles",
+              "title": "Jul og nytår",
+              "subtitle": "Nye skabeloner, klistermærker og baggrunde til julekort og collager med familie og venner."
+            },
+            {
+              "id": "item2",
+              "icon": "wrench.and.screwdriver",
+              "title": "Rettelser og ydeevne",
+              "subtitle": "Fejlrettelser og forbedret ydeevne."
+            }
+          ]
+        },
+        "de-DE": {
+          "headline": "Festtagscollagen sind da!",
+          "items": [
+            {
+              "id": "item1",
+              "icon": "sparkles",
+              "title": "Weihnachten & Neujahr",
+              "subtitle": "Neue Vorlagen, Sticker und Hintergründe für Grußkarten und Collagen mit Familie und Freunden."
+            },
+            {
+              "id": "item2",
+              "icon": "wrench.and.screwdriver",
+              "title": "Fehlerbehebung & Leistung",
+              "subtitle": "Fehler behoben und Leistung verbessert."
+            }
+          ]
+        },
+        "el": {
+          "headline": "Τα γιορτινά κολάζ έφτασαν!",
+          "items": [
+            {
+              "id": "item1",
+              "icon": "sparkles",
+              "title": "Χριστούγεννα & Πρωτοχρονιά",
+              "subtitle": "Νέα γιορτινά πρότυπα, αυτοκόλλητα και φόντα για κάρτες και κολάζ με οικογένεια και φίλους."
+            },
+            {
+              "id": "item2",
+              "icon": "wrench.and.screwdriver",
+              "title": "Διορθώσεις & απόδοση",
+              "subtitle": "Διορθώσεις σφαλμάτων και βελτιώσεις απόδοσης."
+            }
+          ]
+        },
+        "en-AU": {
+          "headline": "Holiday collages are here!",
+          "items": [
+            {
+              "id": "item1",
+              "icon": "sparkles",
+              "title": "Christmas & New Year",
+              "subtitle": "New holiday templates, stickers and backgrounds for cards and collages with family and friends."
+            },
+            {
+              "id": "item2",
+              "icon": "wrench.and.screwdriver",
+              "title": "Fixes & performance",
+              "subtitle": "Bug fixes and performance improvements."
+            }
+          ]
+        },
+        "en-CA": {
+          "headline": "Holiday collages are here!",
+          "items": [
+            {
+              "id": "item1",
+              "icon": "sparkles",
+              "title": "Christmas & New Year",
+              "subtitle": "New holiday templates, stickers and backgrounds for cards and collages with family and friends."
+            },
+            {
+              "id": "item2",
+              "icon": "wrench.and.screwdriver",
+              "title": "Fixes & performance",
+              "subtitle": "Bug fixes and performance improvements."
+            }
+          ]
+        },
+        "en-GB": {
+          "headline": "Holiday collages are here!",
+          "items": [
+            {
+              "id": "item1",
+              "icon": "sparkles",
+              "title": "Christmas & New Year",
+              "subtitle": "New holiday templates, stickers and backgrounds for cards and collages with family and friends."
+            },
+            {
+              "id": "item2",
+              "icon": "wrench.and.screwdriver",
+              "title": "Fixes & performance",
+              "subtitle": "Bug fixes and performance improvements."
+            }
+          ]
+        },
+        "en-US": {
+          "headline": "Holiday collages are here!",
+          "items": [
+            {
+              "id": "item1",
+              "icon": "sparkles",
+              "title": "Christmas & New Year",
+              "subtitle": "New holiday templates, stickers and backgrounds for cards and collages with family and friends."
+            },
+            {
+              "id": "item2",
+              "icon": "wrench.and.screwdriver",
+              "title": "Fixes & performance",
+              "subtitle": "Bug fixes and performance improvements."
+            }
+          ]
+        },
+        "es-ES": {
+          "headline": "¡Llegan los collages navideños!",
+          "items": [
+            {
+              "id": "item1",
+              "icon": "sparkles",
+              "title": "Navidad y Año Nuevo",
+              "subtitle": "Nuevas plantillas, pegatinas y fondos festivos para felicitaciones y collages con familia y amigos."
+            },
+            {
+              "id": "item2",
+              "icon": "wrench.and.screwdriver",
+              "title": "Correcciones y rendimiento",
+              "subtitle": "Corrección de errores y mejoras de rendimiento."
+            }
+          ]
+        },
+        "es-MX": {
+          "headline": "¡Llegaron los collages navideños!",
+          "items": [
+            {
+              "id": "item1",
+              "icon": "sparkles",
+              "title": "Navidad y Año Nuevo",
+              "subtitle": "Nuevas plantillas, stickers y fondos festivos para tarjetas y collages con familia y amigos."
+            },
+            {
+              "id": "item2",
+              "icon": "wrench.and.screwdriver",
+              "title": "Correcciones y rendimiento",
+              "subtitle": "Corrección de errores y mejoras de rendimiento."
+            }
+          ]
+        },
+        "fi": {
+          "headline": "Juhlakollaasit ovat täällä!",
+          "items": [
+            {
+              "id": "item1",
+              "icon": "sparkles",
+              "title": "Joulu ja uusivuosi",
+              "subtitle": "Uusia juhlamalleja, tarroja ja taustoja kortteihin ja kollaaseihin perheen ja ystävien kanssa."
+            },
+            {
+              "id": "item2",
+              "icon": "wrench.and.screwdriver",
+              "title": "Korjaukset ja suorituskyky",
+              "subtitle": "Virhekorjauksia ja suorituskyvyn parannuksia."
+            }
+          ]
+        },
+        "fr-CA": {
+          "headline": "Les collages de fêtes sont là !",
+          "items": [
+            {
+              "id": "item1",
+              "icon": "sparkles",
+              "title": "Noël et Nouvel An",
+              "subtitle": "Nouveaux modèles, autocollants et fonds de fête pour vos cartes et collages en famille et entre amis."
+            },
+            {
+              "id": "item2",
+              "icon": "wrench.and.screwdriver",
+              "title": "Corrections et performances",
+              "subtitle": "Correction de bugs et amélioration des performances."
+            }
+          ]
+        },
+        "fr-FR": {
+          "headline": "Les collages de fêtes sont là !",
+          "items": [
+            {
+              "id": "item1",
+              "icon": "sparkles",
+              "title": "Noël et Nouvel An",
+              "subtitle": "Nouveaux modèles, autocollants et fonds de fête pour vos cartes et collages en famille et entre amis."
+            },
+            {
+              "id": "item2",
+              "icon": "wrench.and.screwdriver",
+              "title": "Corrections et performances",
+              "subtitle": "Correction de bugs et amélioration des performances."
+            }
+          ]
+        },
+        "hr": {
+          "headline": "Blagdanski kolaži su stigli!",
+          "items": [
+            {
+              "id": "item1",
+              "icon": "sparkles",
+              "title": "Božić i Nova godina",
+              "subtitle": "Novi blagdanski predlošci, naljepnice i pozadine za čestitke i kolaže s obitelji i prijateljima."
+            },
+            {
+              "id": "item2",
+              "icon": "wrench.and.screwdriver",
+              "title": "Ispravci i performanse",
+              "subtitle": "Ispravci pogrešaka i poboljšanja performansi."
+            }
+          ]
+        },
+        "hu": {
+          "headline": "Megérkeztek az ünnepi kollázsok!",
+          "items": [
+            {
+              "id": "item1",
+              "icon": "sparkles",
+              "title": "Karácsony és újév",
+              "subtitle": "Új ünnepi sablonok, matricák és hátterek képeslapokhoz és kollázsokhoz családdal, barátokkal."
+            },
+            {
+              "id": "item2",
+              "icon": "wrench.and.screwdriver",
+              "title": "Javítások és teljesítmény",
+              "subtitle": "Hibajavítások és jobb teljesítmény."
+            }
+          ]
+        },
+        "id": {
+          "headline": "Kolase liburan sudah hadir!",
+          "items": [
+            {
+              "id": "item1",
+              "icon": "sparkles",
+              "title": "Natal & Tahun Baru",
+              "subtitle": "Templat, stiker, dan latar liburan baru untuk kartu ucapan dan kolase bersama keluarga dan teman."
+            },
+            {
+              "id": "item2",
+              "icon": "wrench.and.screwdriver",
+              "title": "Perbaikan & performa",
+              "subtitle": "Perbaikan bug dan peningkatan performa."
+            }
+          ]
+        },
+        "it": {
+          "headline": "Sono arrivati i collage delle feste!",
+          "items": [
+            {
+              "id": "item1",
+              "icon": "sparkles",
+              "title": "Natale e Capodanno",
+              "subtitle": "Nuovi modelli, adesivi e sfondi per biglietti di auguri e collage con famiglia e amici."
+            },
+            {
+              "id": "item2",
+              "icon": "wrench.and.screwdriver",
+              "title": "Correzioni e prestazioni",
+              "subtitle": "Correzione di bug e miglioramento delle prestazioni."
+            }
+          ]
+        },
+        "ja": {
+          "headline": "ホリデーコラージュが登場！",
+          "items": [
+            {
+              "id": "item1",
+              "icon": "sparkles",
+              "title": "クリスマス＆お正月",
+              "subtitle": "家族や友達とのカードやコラージュに使える、新しいテンプレート、ステッカー、背景を追加しました。"
+            },
+            {
+              "id": "item2",
+              "icon": "wrench.and.screwdriver",
+              "title": "不具合修正と改善",
+              "subtitle": "不具合の修正とパフォーマンスの向上。"
+            }
+          ]
+        },
+        "ko": {
+          "headline": "연말 콜라주가 찾아왔어요!",
+          "items": [
+            {
+              "id": "item1",
+              "icon": "sparkles",
+              "title": "크리스마스 & 새해",
+              "subtitle": "가족, 친구와 함께하는 카드와 콜라주를 위한 새 템플릿, 스티커, 배경을 추가했어요."
+            },
+            {
+              "id": "item2",
+              "icon": "wrench.and.screwdriver",
+              "title": "오류 수정 및 성능",
+              "subtitle": "버그를 수정하고 성능을 개선했어요."
+            }
+          ]
+        },
+        "ms": {
+          "headline": "Kolaj musim perayaan sudah tiba!",
+          "items": [
+            {
+              "id": "item1",
+              "icon": "sparkles",
+              "title": "Krismas & Tahun Baru",
+              "subtitle": "Templat, pelekat dan latar perayaan baharu untuk kad ucapan dan kolaj bersama keluarga dan rakan."
+            },
+            {
+              "id": "item2",
+              "icon": "wrench.and.screwdriver",
+              "title": "Pembaikan & prestasi",
+              "subtitle": "Pembaikan pepijat dan peningkatan prestasi."
+            }
+          ]
+        },
+        "nl-NL": {
+          "headline": "De feestcollages zijn er!",
+          "items": [
+            {
+              "id": "item1",
+              "icon": "sparkles",
+              "title": "Kerst & Nieuwjaar",
+              "subtitle": "Nieuwe feestsjablonen, stickers en achtergronden voor kaarten en collages met familie en vrienden."
+            },
+            {
+              "id": "item2",
+              "icon": "wrench.and.screwdriver",
+              "title": "Fixes & prestaties",
+              "subtitle": "Bugfixes en prestatieverbeteringen."
+            }
+          ]
+        },
+        "no": {
+          "headline": "Julekollasjene er her!",
+          "items": [
+            {
+              "id": "item1",
+              "icon": "sparkles",
+              "title": "Jul og nyttår",
+              "subtitle": "Nye maler, klistremerker og bakgrunner til julekort og kollasjer med familie og venner."
+            },
+            {
+              "id": "item2",
+              "icon": "wrench.and.screwdriver",
+              "title": "Feilrettinger og ytelse",
+              "subtitle": "Feilrettinger og bedre ytelse."
+            }
+          ]
+        },
+        "pl": {
+          "headline": "Świąteczne kolaże już są!",
+          "items": [
+            {
+              "id": "item1",
+              "icon": "sparkles",
+              "title": "Boże Narodzenie i Nowy Rok",
+              "subtitle": "Nowe świąteczne szablony, naklejki i tła na kartki i kolaże z rodziną i przyjaciółmi."
+            },
+            {
+              "id": "item2",
+              "icon": "wrench.and.screwdriver",
+              "title": "Poprawki i wydajność",
+              "subtitle": "Poprawki błędów i lepsza wydajność."
+            }
+          ]
+        },
+        "pt-BR": {
+          "headline": "As colagens de fim de ano chegaram!",
+          "items": [
+            {
+              "id": "item1",
+              "icon": "sparkles",
+              "title": "Natal e Ano Novo",
+              "subtitle": "Novos modelos, adesivos e fundos festivos para cartões e colagens com a família e os amigos."
+            },
+            {
+              "id": "item2",
+              "icon": "wrench.and.screwdriver",
+              "title": "Correções e desempenho",
+              "subtitle": "Correções de erros e melhorias de desempenho."
+            }
+          ]
+        },
+        "pt-PT": {
+          "headline": "As colagens festivas chegaram!",
+          "items": [
+            {
+              "id": "item1",
+              "icon": "sparkles",
+              "title": "Natal e Ano Novo",
+              "subtitle": "Novos modelos, autocolantes e fundos festivos para postais e colagens com a família e os amigos."
+            },
+            {
+              "id": "item2",
+              "icon": "wrench.and.screwdriver",
+              "title": "Correções e desempenho",
+              "subtitle": "Correções de erros e melhorias de desempenho."
+            }
+          ]
+        },
+        "ro": {
+          "headline": "Au sosit colajele de sărbători!",
+          "items": [
+            {
+              "id": "item1",
+              "icon": "sparkles",
+              "title": "Crăciun și Anul Nou",
+              "subtitle": "Șabloane, stickere și fundaluri noi pentru felicitări și colaje cu familia și prietenii."
+            },
+            {
+              "id": "item2",
+              "icon": "wrench.and.screwdriver",
+              "title": "Remedieri și performanță",
+              "subtitle": "Remedieri de erori și îmbunătățiri de performanță."
+            }
+          ]
+        },
+        "ru": {
+          "headline": "Праздничные коллажи уже здесь!",
+          "items": [
+            {
+              "id": "item1",
+              "icon": "sparkles",
+              "title": "Рождество и Новый год",
+              "subtitle": "Новые праздничные шаблоны, стикеры и фоны для открыток и коллажей с семьёй и друзьями."
+            },
+            {
+              "id": "item2",
+              "icon": "wrench.and.screwdriver",
+              "title": "Исправления и скорость",
+              "subtitle": "Исправлены ошибки, повышена производительность."
+            }
+          ]
+        },
+        "sv": {
+          "headline": "Julkollagen är här!",
+          "items": [
+            {
+              "id": "item1",
+              "icon": "sparkles",
+              "title": "Jul och nyår",
+              "subtitle": "Nya mallar, klistermärken och bakgrunder för julkort och kollage med familj och vänner."
+            },
+            {
+              "id": "item2",
+              "icon": "wrench.and.screwdriver",
+              "title": "Rättningar och prestanda",
+              "subtitle": "Buggfixar och förbättrad prestanda."
+            }
+          ]
+        },
+        "th": {
+          "headline": "คอลลาจเทศกาลมาแล้ว!",
+          "items": [
+            {
+              "id": "item1",
+              "icon": "sparkles",
+              "title": "คริสต์มาสและปีใหม่",
+              "subtitle": "เทมเพลต สติกเกอร์ และพื้นหลังเทศกาลใหม่ สำหรับการ์ดและคอลลาจกับครอบครัวและเพื่อน"
+            },
+            {
+              "id": "item2",
+              "icon": "wrench.and.screwdriver",
+              "title": "แก้ไขและประสิทธิภาพ",
+              "subtitle": "แก้ไขข้อบกพร่องและปรับปรุงประสิทธิภาพ"
+            }
+          ]
+        },
+        "tr": {
+          "headline": "Yeni yıl kolajları geldi!",
+          "items": [
+            {
+              "id": "item1",
+              "icon": "sparkles",
+              "title": "Noel ve Yılbaşı",
+              "subtitle": "Aile ve arkadaşlarla kartlar ve kolajlar için yeni şablonlar, çıkartmalar ve arka planlar."
+            },
+            {
+              "id": "item2",
+              "icon": "wrench.and.screwdriver",
+              "title": "Düzeltmeler ve performans",
+              "subtitle": "Hata düzeltmeleri ve performans iyileştirmeleri."
+            }
+          ]
+        },
+        "vi": {
+          "headline": "Ảnh ghép mùa lễ hội đã đến!",
+          "items": [
+            {
+              "id": "item1",
+              "icon": "sparkles",
+              "title": "Giáng sinh & Năm mới",
+              "subtitle": "Mẫu, nhãn dán và hình nền lễ hội mới để làm thiệp và ghép ảnh cùng gia đình, bạn bè."
+            },
+            {
+              "id": "item2",
+              "icon": "wrench.and.screwdriver",
+              "title": "Sửa lỗi & hiệu năng",
+              "subtitle": "Sửa lỗi và cải thiện hiệu năng."
+            }
+          ]
+        },
+        "zh-Hans": {
+          "headline": "节日拼图来啦！",
+          "items": [
+            {
+              "id": "item1",
+              "icon": "sparkles",
+              "title": "圣诞节与新年",
+              "subtitle": "新增节日模板、贴纸和背景，与家人朋友一起制作贺卡和拼图。"
+            },
+            {
+              "id": "item2",
+              "icon": "wrench.and.screwdriver",
+              "title": "修复与性能",
+              "subtitle": "修复问题并提升性能。"
+            }
+          ]
+        },
+        "zh-Hant": {
+          "headline": "節日拼貼登場！",
+          "items": [
+            {
+              "id": "item1",
+              "icon": "sparkles",
+              "title": "聖誕節與新年",
+              "subtitle": "新增節日模板、貼圖和背景，與家人朋友一起製作賀卡和拼貼。"
+            },
+            {
+              "id": "item2",
+              "icon": "wrench.and.screwdriver",
+              "title": "修正與效能",
+              "subtitle": "修正問題並提升效能。"
+            }
+          ]
+        }
+      }
     }
   }
 }
