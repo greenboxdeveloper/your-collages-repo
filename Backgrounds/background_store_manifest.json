@@ -1,5 +1,5 @@
 {
-  "version": "3.4",
+  "version": "3.5",
   "categories": [
     {
       "id": "bold_hearts",
@@ -13,7 +13,12 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Valentine1.1_PR.jpg"
+          "fileName": "Valentine1.1_PR.jpg",
+          "tags": [
+            "bold",
+            "hearts",
+            "white"
+          ]
         },
         {
           "id": "bold_hearts__valentine1_2_jpg",
@@ -22,7 +27,12 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Valentine1.2_PR.jpg"
+          "fileName": "Valentine1.2_PR.jpg",
+          "tags": [
+            "bold",
+            "hearts",
+            "orange"
+          ]
         },
         {
           "id": "bold_hearts__valentine1_3_jpg",
@@ -31,7 +41,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Valentine1.3_PR.jpg"
+          "fileName": "Valentine1.3_PR.jpg",
+          "tags": [
+            "bold",
+            "hearts",
+            "blue",
+            "pink"
+          ]
         },
         {
           "id": "bold_hearts__valentine1_4_jpg",
@@ -40,7 +56,12 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Valentine1.4_PR.jpg"
+          "fileName": "Valentine1.4_PR.jpg",
+          "tags": [
+            "bold",
+            "hearts",
+            "pink"
+          ]
         },
         {
           "id": "bold_hearts__valentine1_5_jpg",
@@ -49,7 +70,12 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Valentine1.5_PR.jpg"
+          "fileName": "Valentine1.5_PR.jpg",
+          "tags": [
+            "bold",
+            "hearts",
+            "pink"
+          ]
         },
         {
           "id": "bold_hearts__valentine1_6_jpg",
@@ -58,7 +84,12 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Valentine1.6_PR.jpg"
+          "fileName": "Valentine1.6_PR.jpg",
+          "tags": [
+            "bold",
+            "hearts",
+            "green"
+          ]
         },
         {
           "id": "bold_hearts__valentine1_7_jpg",
@@ -67,7 +98,12 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Valentine1.7_PR.jpg"
+          "fileName": "Valentine1.7_PR.jpg",
+          "tags": [
+            "bold",
+            "hearts",
+            "orange"
+          ]
         },
         {
           "id": "bold_hearts__valentine1_8_jpg",
@@ -76,7 +112,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Valentine1.8_PR.jpg"
+          "fileName": "Valentine1.8_PR.jpg",
+          "tags": [
+            "bold",
+            "hearts",
+            "white",
+            "pink"
+          ]
         },
         {
           "id": "bold_hearts__valentine1_9_jpg",
@@ -85,7 +127,12 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Valentine1.9_PR.jpg"
+          "fileName": "Valentine1.9_PR.jpg",
+          "tags": [
+            "bold",
+            "hearts",
+            "teal"
+          ]
         }
       ]
     },
@@ -101,7 +148,11 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "denim.png"
+          "fileName": "denim.png",
+          "tags": [
+            "bulk",
+            "blue"
+          ]
         },
         {
           "id": "bulk__empty_soccer_stadium_with_dreamy_fantasy_view_sky_jpg",
@@ -110,7 +161,14 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "empty-soccer-stadium-with-dreamy-fantasy-view-sky.jpg"
+          "fileName": "empty-soccer-stadium-with-dreamy-fantasy-view-sky.jpg",
+          "tags": [
+            "bulk",
+            "arena",
+            "sunset",
+            "grass",
+            "red"
+          ]
         },
         {
           "id": "bulk__football_grass_jpg",
@@ -119,7 +177,15 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "football-grass.jpg"
+          "fileName": "football-grass.jpg",
+          "tags": [
+            "bulk",
+            "sport",
+            "ball",
+            "sky",
+            "blue",
+            "green"
+          ]
         },
         {
           "id": "bulk__night_football_game_jpg",
@@ -128,7 +194,17 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "night-football-game.jpg"
+          "fileName": "night-football-game.jpg",
+          "tags": [
+            "bulk",
+            "grass",
+            "light",
+            "spotlight",
+            "arena",
+            "stadium",
+            "blue",
+            "green"
+          ]
         },
         {
           "id": "bulk__soccer_players_action_professional_stadium_jpg",
@@ -137,7 +213,15 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "soccer-players-action-professional-stadium.jpg"
+          "fileName": "soccer-players-action-professional-stadium.jpg",
+          "tags": [
+            "bulk",
+            "grass",
+            "sky",
+            "cloudy",
+            "arena",
+            "blue"
+          ]
         },
         {
           "id": "bulk__soccer_stadium_night_jpg",
@@ -146,7 +230,14 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "soccer-stadium-night.jpg"
+          "fileName": "soccer-stadium-night.jpg",
+          "tags": [
+            "bulk",
+            "arena",
+            "grass",
+            "black",
+            "green"
+          ]
         }
       ]
     },
@@ -162,7 +253,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Candy1.10_PR.jpg"
+          "fileName": "Candy1.10_PR.jpg",
+          "tags": [
+            "candy",
+            "doodles",
+            "lollipop",
+            "white"
+          ]
         },
         {
           "id": "candy_doodles__candy1_1_jpg",
@@ -171,7 +268,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Candy1.1.jpg"
+          "fileName": "Candy1.1.jpg",
+          "tags": [
+            "candy",
+            "doodles",
+            "white",
+            "purple"
+          ]
         },
         {
           "id": "candy_doodles__candy1_2_jpg",
@@ -180,7 +283,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Candy1.2_PR.jpg"
+          "fileName": "Candy1.2_PR.jpg",
+          "tags": [
+            "candy",
+            "doodles",
+            "lollipop",
+            "white"
+          ]
         },
         {
           "id": "candy_doodles__candy1_3_jpg",
@@ -189,7 +298,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Candy1.3_PR.jpg"
+          "fileName": "Candy1.3_PR.jpg",
+          "tags": [
+            "candy",
+            "doodles",
+            "white",
+            "pink"
+          ]
         },
         {
           "id": "candy_doodles__candy1_4_jpg",
@@ -198,7 +313,12 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Candy1.4_PR.jpg"
+          "fileName": "Candy1.4_PR.jpg",
+          "tags": [
+            "candy",
+            "doodles",
+            "white"
+          ]
         },
         {
           "id": "candy_doodles__candy1_5_jpg",
@@ -207,7 +327,12 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Candy1.5_PR.jpg"
+          "fileName": "Candy1.5_PR.jpg",
+          "tags": [
+            "candy",
+            "doodles",
+            "blue"
+          ]
         },
         {
           "id": "candy_doodles__candy1_6_jpg",
@@ -216,7 +341,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Candy1.6_PR.jpg"
+          "fileName": "Candy1.6_PR.jpg",
+          "tags": [
+            "candy",
+            "doodles",
+            "lollipop",
+            "white"
+          ]
         },
         {
           "id": "candy_doodles__candy1_7_jpg",
@@ -225,7 +356,12 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Candy1.7_PR.jpg"
+          "fileName": "Candy1.7_PR.jpg",
+          "tags": [
+            "candy",
+            "doodles",
+            "white"
+          ]
         },
         {
           "id": "candy_doodles__candy1_8_jpg",
@@ -234,7 +370,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Candy1.8_PR.jpg"
+          "fileName": "Candy1.8_PR.jpg",
+          "tags": [
+            "candy",
+            "doodles",
+            "lollipop",
+            "white"
+          ]
         },
         {
           "id": "candy_doodles__candy1_9_jpg",
@@ -243,7 +385,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Candy1.9_PR.jpg"
+          "fileName": "Candy1.9_PR.jpg",
+          "tags": [
+            "candy",
+            "doodles",
+            "lollipop",
+            "white"
+          ]
         }
       ]
     },
@@ -259,7 +407,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Candy Stripe.jpg"
+          "fileName": "Candy Stripe.jpg",
+          "tags": [
+            "christmas",
+            "patterns",
+            "red",
+            "green"
+          ]
         },
         {
           "id": "christmas_patterns_pr__cranberry_gingham_jpg",
@@ -268,7 +422,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Cranberry Gingham.jpg"
+          "fileName": "Cranberry Gingham.jpg",
+          "tags": [
+            "christmas",
+            "patterns",
+            "pink",
+            "red"
+          ]
         },
         {
           "id": "christmas_patterns_pr__cranberry_velvet_jpg",
@@ -277,7 +437,12 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Cranberry Velvet.jpg"
+          "fileName": "Cranberry Velvet.jpg",
+          "tags": [
+            "christmas",
+            "patterns",
+            "red"
+          ]
         },
         {
           "id": "christmas_patterns_pr__cream_linen_jpg",
@@ -286,7 +451,12 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Cream Linen_F.jpg"
+          "fileName": "Cream Linen_F.jpg",
+          "tags": [
+            "christmas",
+            "patterns",
+            "orange"
+          ]
         },
         {
           "id": "christmas_patterns_pr__folk_blush_jpg",
@@ -295,7 +465,12 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Folk Blush.jpg"
+          "fileName": "Folk Blush.jpg",
+          "tags": [
+            "christmas",
+            "patterns",
+            "pink"
+          ]
         },
         {
           "id": "christmas_patterns_pr__gold_fleck_cream_jpg",
@@ -304,7 +479,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Gold Fleck Cream.jpg"
+          "fileName": "Gold Fleck Cream.jpg",
+          "tags": [
+            "christmas",
+            "patterns",
+            "white",
+            "orange"
+          ]
         },
         {
           "id": "christmas_patterns_pr__holly_toss_jpg",
@@ -313,7 +494,12 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Holly Toss.jpg"
+          "fileName": "Holly Toss.jpg",
+          "tags": [
+            "christmas",
+            "patterns",
+            "white"
+          ]
         },
         {
           "id": "christmas_patterns_pr__kraft_paper_jpg",
@@ -322,7 +508,12 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Kraft Paper.jpg"
+          "fileName": "Kraft Paper.jpg",
+          "tags": [
+            "christmas",
+            "patterns",
+            "orange"
+          ]
         },
         {
           "id": "christmas_patterns_pr__pine_plaid_jpg",
@@ -331,7 +522,12 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Pine Plaid.jpg"
+          "fileName": "Pine Plaid.jpg",
+          "tags": [
+            "christmas",
+            "patterns",
+            "teal"
+          ]
         },
         {
           "id": "christmas_patterns_pr__postcard_jpg",
@@ -340,7 +536,12 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Postcard.jpg"
+          "fileName": "Postcard.jpg",
+          "tags": [
+            "christmas",
+            "patterns",
+            "white"
+          ]
         },
         {
           "id": "christmas_patterns_pr__sage_gingham_jpg",
@@ -349,7 +550,11 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Sage Gingham_F.jpg"
+          "fileName": "Sage Gingham_F.jpg",
+          "tags": [
+            "christmas",
+            "patterns"
+          ]
         },
         {
           "id": "christmas_patterns_pr__snow_dot_navy_jpg",
@@ -358,7 +563,12 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Snow Dot Navy.jpg"
+          "fileName": "Snow Dot Navy.jpg",
+          "tags": [
+            "christmas",
+            "patterns",
+            "blue"
+          ]
         },
         {
           "id": "christmas_patterns_pr__tartan_red_jpg",
@@ -367,7 +577,12 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Tartan Red_F.jpg"
+          "fileName": "Tartan Red_F.jpg",
+          "tags": [
+            "christmas",
+            "patterns",
+            "kilt"
+          ]
         }
       ]
     },
@@ -383,7 +598,12 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Spring01.jpg"
+          "fileName": "Spring01.jpg",
+          "tags": [
+            "floral",
+            "patterns",
+            "white"
+          ]
         },
         {
           "id": "floral_patterns__spring02_jpg",
@@ -392,7 +612,12 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Spring02.jpg"
+          "fileName": "Spring02.jpg",
+          "tags": [
+            "floral",
+            "patterns",
+            "white"
+          ]
         },
         {
           "id": "floral_patterns__spring03_jpg",
@@ -401,7 +626,12 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Spring03.jpg"
+          "fileName": "Spring03.jpg",
+          "tags": [
+            "floral",
+            "patterns",
+            "white"
+          ]
         },
         {
           "id": "floral_patterns__spring04_jpg",
@@ -410,7 +640,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Spring04_PR.jpg"
+          "fileName": "Spring04_PR.jpg",
+          "tags": [
+            "floral",
+            "patterns",
+            "yellow",
+            "orange"
+          ]
         },
         {
           "id": "floral_patterns__spring05_jpg",
@@ -419,7 +655,12 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Spring05_PR.jpg"
+          "fileName": "Spring05_PR.jpg",
+          "tags": [
+            "floral",
+            "patterns",
+            "pink"
+          ]
         },
         {
           "id": "floral_patterns__spring06_jpg",
@@ -428,7 +669,12 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Spring06_PR.jpg"
+          "fileName": "Spring06_PR.jpg",
+          "tags": [
+            "floral",
+            "patterns",
+            "white"
+          ]
         },
         {
           "id": "floral_patterns__spring07_jpg",
@@ -437,7 +683,12 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Spring07_PR.jpg"
+          "fileName": "Spring07_PR.jpg",
+          "tags": [
+            "floral",
+            "patterns",
+            "pink"
+          ]
         },
         {
           "id": "floral_patterns__spring08_jpg",
@@ -446,7 +697,12 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Spring08_PR.jpg"
+          "fileName": "Spring08_PR.jpg",
+          "tags": [
+            "floral",
+            "patterns",
+            "green"
+          ]
         },
         {
           "id": "floral_patterns__spring09_jpg",
@@ -455,7 +711,12 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Spring09_PR.jpg"
+          "fileName": "Spring09_PR.jpg",
+          "tags": [
+            "floral",
+            "patterns",
+            "orange"
+          ]
         }
       ]
     },
@@ -471,7 +732,12 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Bat Flight.jpg"
+          "fileName": "Bat Flight.jpg",
+          "tags": [
+            "halloween",
+            "patterns",
+            "purple"
+          ]
         },
         {
           "id": "halloween_patterns_pr__buffalo_check_jpg",
@@ -480,7 +746,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Buffalo Check.jpg"
+          "fileName": "Buffalo Check.jpg",
+          "tags": [
+            "halloween",
+            "patterns",
+            "brown",
+            "orange"
+          ]
         },
         {
           "id": "halloween_patterns_pr__candy_corn_night_jpg",
@@ -489,7 +761,12 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Candy Corn Night.jpg"
+          "fileName": "Candy Corn Night.jpg",
+          "tags": [
+            "halloween",
+            "patterns",
+            "black"
+          ]
         },
         {
           "id": "halloween_patterns_pr__candy_stripes_jpg",
@@ -498,7 +775,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Candy Stripes.jpg"
+          "fileName": "Candy Stripes.jpg",
+          "tags": [
+            "halloween",
+            "patterns",
+            "orange",
+            "black"
+          ]
         },
         {
           "id": "halloween_patterns_pr__ghost_parade_jpg",
@@ -507,7 +790,12 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Ghost Parade.jpg"
+          "fileName": "Ghost Parade.jpg",
+          "tags": [
+            "halloween",
+            "patterns",
+            "purple"
+          ]
         },
         {
           "id": "halloween_patterns_pr__orange_dots_jpg",
@@ -516,7 +804,12 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Orange Dots_F.jpg"
+          "fileName": "Orange Dots_F.jpg",
+          "tags": [
+            "halloween",
+            "patterns",
+            "black"
+          ]
         },
         {
           "id": "halloween_patterns_pr__potion_stripes_jpg",
@@ -525,7 +818,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Potion Stripes.jpg"
+          "fileName": "Potion Stripes.jpg",
+          "tags": [
+            "halloween",
+            "patterns",
+            "purple",
+            "black"
+          ]
         },
         {
           "id": "halloween_patterns_pr__pumpkin_party_jpg",
@@ -534,7 +833,12 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Pumpkin Party_F.jpg"
+          "fileName": "Pumpkin Party_F.jpg",
+          "tags": [
+            "halloween",
+            "patterns",
+            "orange"
+          ]
         },
         {
           "id": "halloween_patterns_pr__purple_check_jpg",
@@ -543,7 +847,11 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Purple Check.jpg"
+          "fileName": "Purple Check.jpg",
+          "tags": [
+            "halloween",
+            "patterns"
+          ]
         },
         {
           "id": "halloween_patterns_pr__purple_dots_jpg",
@@ -552,7 +860,12 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Purple Dots.jpg"
+          "fileName": "Purple Dots.jpg",
+          "tags": [
+            "halloween",
+            "patterns",
+            "orange"
+          ]
         },
         {
           "id": "halloween_patterns_pr__slime_dots_jpg",
@@ -561,7 +874,12 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Slime Dots.jpg"
+          "fileName": "Slime Dots.jpg",
+          "tags": [
+            "halloween",
+            "patterns",
+            "purple"
+          ]
         },
         {
           "id": "halloween_patterns_pr__witchy_cats_jpg",
@@ -570,7 +888,12 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Witchy Cats.jpg"
+          "fileName": "Witchy Cats.jpg",
+          "tags": [
+            "halloween",
+            "patterns",
+            "green"
+          ]
         }
       ]
     },
@@ -586,7 +909,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Dot1.10_PR.jpg"
+          "fileName": "Dot1.10_PR.jpg",
+          "tags": [
+            "large",
+            "polka",
+            "dots",
+            "yellow"
+          ]
         },
         {
           "id": "large_polka_dots__dot1_1_jpg",
@@ -595,7 +924,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Dot1.1.jpg"
+          "fileName": "Dot1.1.jpg",
+          "tags": [
+            "large",
+            "polka",
+            "dots",
+            "black"
+          ]
         },
         {
           "id": "large_polka_dots__dot1_2_jpg",
@@ -604,7 +939,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Dot1.2_PR.jpg"
+          "fileName": "Dot1.2_PR.jpg",
+          "tags": [
+            "large",
+            "polka",
+            "dots",
+            "teal"
+          ]
         },
         {
           "id": "large_polka_dots__dot1_3_jpg",
@@ -613,7 +954,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Dot1.3_PR.jpg"
+          "fileName": "Dot1.3_PR.jpg",
+          "tags": [
+            "large",
+            "polka",
+            "dots",
+            "white"
+          ]
         },
         {
           "id": "large_polka_dots__dot1_4_jpg",
@@ -622,7 +969,14 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Dot1.4_PR.jpg"
+          "fileName": "Dot1.4_PR.jpg",
+          "tags": [
+            "large",
+            "polka",
+            "dots",
+            "yellow",
+            "white"
+          ]
         },
         {
           "id": "large_polka_dots__dot1_5_jpg",
@@ -631,7 +985,14 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Dot1.5_PR.jpg"
+          "fileName": "Dot1.5_PR.jpg",
+          "tags": [
+            "large",
+            "polka",
+            "dots",
+            "pink",
+            "white"
+          ]
         },
         {
           "id": "large_polka_dots__dot1_6_jpg",
@@ -640,7 +1001,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Dot1.6_PR.jpg"
+          "fileName": "Dot1.6_PR.jpg",
+          "tags": [
+            "large",
+            "polka",
+            "dots",
+            "yellow"
+          ]
         },
         {
           "id": "large_polka_dots__dot1_7_jpg",
@@ -649,7 +1016,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Dot1.7_PR.jpg"
+          "fileName": "Dot1.7_PR.jpg",
+          "tags": [
+            "large",
+            "polka",
+            "dots",
+            "pink"
+          ]
         },
         {
           "id": "large_polka_dots__dot1_8_jpg",
@@ -658,7 +1031,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Dot1.8_PR.jpg"
+          "fileName": "Dot1.8_PR.jpg",
+          "tags": [
+            "large",
+            "polka",
+            "dots",
+            "green"
+          ]
         },
         {
           "id": "large_polka_dots__dot1_9_jpg",
@@ -667,7 +1046,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Dot1.9_PR.jpg"
+          "fileName": "Dot1.9_PR.jpg",
+          "tags": [
+            "large",
+            "polka",
+            "dots",
+            "orange"
+          ]
         }
       ]
     },
@@ -683,7 +1068,14 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Dot2.10_PR.jpg"
+          "fileName": "Dot2.10_PR.jpg",
+          "tags": [
+            "medium",
+            "polka",
+            "dots",
+            "white",
+            "yellow"
+          ]
         },
         {
           "id": "medium_polka_dots__dot2_1_jpg",
@@ -692,7 +1084,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Dot2.1.jpg"
+          "fileName": "Dot2.1.jpg",
+          "tags": [
+            "medium",
+            "polka",
+            "dots",
+            "white"
+          ]
         },
         {
           "id": "medium_polka_dots__dot2_2_jpg",
@@ -701,7 +1099,14 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Dot2.2_PR.jpg"
+          "fileName": "Dot2.2_PR.jpg",
+          "tags": [
+            "medium",
+            "polka",
+            "dots",
+            "white",
+            "teal"
+          ]
         },
         {
           "id": "medium_polka_dots__dot2_3_jpg",
@@ -710,7 +1115,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Dot2.3_PR.jpg"
+          "fileName": "Dot2.3_PR.jpg",
+          "tags": [
+            "medium",
+            "polka",
+            "dots",
+            "white"
+          ]
         },
         {
           "id": "medium_polka_dots__dot2_4_jpg",
@@ -719,7 +1130,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Dot2.4_PR.jpg"
+          "fileName": "Dot2.4_PR.jpg",
+          "tags": [
+            "medium",
+            "polka",
+            "dots",
+            "white"
+          ]
         },
         {
           "id": "medium_polka_dots__dot2_5_jpg",
@@ -728,7 +1145,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Dot2.5_PR.jpg"
+          "fileName": "Dot2.5_PR.jpg",
+          "tags": [
+            "medium",
+            "polka",
+            "dots",
+            "white"
+          ]
         },
         {
           "id": "medium_polka_dots__dot2_6_jpg",
@@ -737,7 +1160,14 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Dot2.6_PR.jpg"
+          "fileName": "Dot2.6_PR.jpg",
+          "tags": [
+            "medium",
+            "polka",
+            "dots",
+            "white",
+            "yellow"
+          ]
         },
         {
           "id": "medium_polka_dots__dot2_7_jpg",
@@ -746,7 +1176,14 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Dot2.7_PR.jpg"
+          "fileName": "Dot2.7_PR.jpg",
+          "tags": [
+            "medium",
+            "polka",
+            "dots",
+            "white",
+            "pink"
+          ]
         },
         {
           "id": "medium_polka_dots__dot2_8_jpg",
@@ -755,7 +1192,14 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Dot2.8_PR.jpg"
+          "fileName": "Dot2.8_PR.jpg",
+          "tags": [
+            "medium",
+            "polka",
+            "dots",
+            "white",
+            "green"
+          ]
         },
         {
           "id": "medium_polka_dots__dot2_9_jpg",
@@ -764,7 +1208,14 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Dot2.9_PR.jpg"
+          "fileName": "Dot2.9_PR.jpg",
+          "tags": [
+            "medium",
+            "polka",
+            "dots",
+            "white",
+            "orange"
+          ]
         }
       ]
     },
@@ -780,7 +1231,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Dot4.10_PR.jpg"
+          "fileName": "Dot4.10_PR.jpg",
+          "tags": [
+            "mini",
+            "polka",
+            "dots",
+            "white"
+          ]
         },
         {
           "id": "mini_polka_dots__dot4_1_jpg",
@@ -789,7 +1246,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Dot4.1.jpg"
+          "fileName": "Dot4.1.jpg",
+          "tags": [
+            "mini",
+            "polka",
+            "dots",
+            "white"
+          ]
         },
         {
           "id": "mini_polka_dots__dot4_2_jpg",
@@ -798,7 +1261,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Dot4.2_PR.jpg"
+          "fileName": "Dot4.2_PR.jpg",
+          "tags": [
+            "mini",
+            "polka",
+            "dots",
+            "white"
+          ]
         },
         {
           "id": "mini_polka_dots__dot4_3_jpg",
@@ -807,7 +1276,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Dot4.3_PR.jpg"
+          "fileName": "Dot4.3_PR.jpg",
+          "tags": [
+            "mini",
+            "polka",
+            "dots",
+            "white"
+          ]
         },
         {
           "id": "mini_polka_dots__dot4_4_jpg",
@@ -816,7 +1291,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Dot4.4_PR.jpg"
+          "fileName": "Dot4.4_PR.jpg",
+          "tags": [
+            "mini",
+            "polka",
+            "dots",
+            "white"
+          ]
         },
         {
           "id": "mini_polka_dots__dot4_5_jpg",
@@ -825,7 +1306,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Dot4.5_PR.jpg"
+          "fileName": "Dot4.5_PR.jpg",
+          "tags": [
+            "mini",
+            "polka",
+            "dots",
+            "white"
+          ]
         },
         {
           "id": "mini_polka_dots__dot4_6_jpg",
@@ -834,7 +1321,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Dot4.6_PR.jpg"
+          "fileName": "Dot4.6_PR.jpg",
+          "tags": [
+            "mini",
+            "polka",
+            "dots",
+            "white"
+          ]
         },
         {
           "id": "mini_polka_dots__dot4_7_jpg",
@@ -843,7 +1336,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Dot4.7_PR.jpg"
+          "fileName": "Dot4.7_PR.jpg",
+          "tags": [
+            "mini",
+            "polka",
+            "dots",
+            "white"
+          ]
         },
         {
           "id": "mini_polka_dots__dot4_8_jpg",
@@ -852,7 +1351,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Dot4.8_PR.jpg"
+          "fileName": "Dot4.8_PR.jpg",
+          "tags": [
+            "mini",
+            "polka",
+            "dots",
+            "white"
+          ]
         },
         {
           "id": "mini_polka_dots__dot4_9_jpg",
@@ -861,7 +1366,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Dot4.9_PR.jpg"
+          "fileName": "Dot4.9_PR.jpg",
+          "tags": [
+            "mini",
+            "polka",
+            "dots",
+            "white"
+          ]
         }
       ]
     },
@@ -877,7 +1388,14 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Blush Confetti.jpg"
+          "fileName": "Blush Confetti.jpg",
+          "tags": [
+            "new",
+            "year",
+            "nights",
+            "pink",
+            "white"
+          ]
         },
         {
           "id": "new_year_nights_pr__burgundy_velvet_jpg",
@@ -886,7 +1404,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Burgundy Velvet.jpg"
+          "fileName": "Burgundy Velvet.jpg",
+          "tags": [
+            "new",
+            "year",
+            "nights",
+            "red"
+          ]
         },
         {
           "id": "new_year_nights_pr__champagne_cream_jpg",
@@ -895,7 +1419,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Champagne Cream_F.jpg"
+          "fileName": "Champagne Cream_F.jpg",
+          "tags": [
+            "new",
+            "year",
+            "nights",
+            "white"
+          ]
         },
         {
           "id": "new_year_nights_pr__corkboard_jpg",
@@ -904,7 +1434,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Corkboard.jpg"
+          "fileName": "Corkboard.jpg",
+          "tags": [
+            "new",
+            "year",
+            "nights",
+            "orange"
+          ]
         },
         {
           "id": "new_year_nights_pr__dot_journal_jpg",
@@ -913,7 +1449,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Dot Journal.jpg"
+          "fileName": "Dot Journal.jpg",
+          "tags": [
+            "new",
+            "year",
+            "nights",
+            "white"
+          ]
         },
         {
           "id": "new_year_nights_pr__espresso_paper_jpg",
@@ -922,7 +1464,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Espresso Paper.jpg"
+          "fileName": "Espresso Paper.jpg",
+          "tags": [
+            "new",
+            "year",
+            "nights",
+            "brown"
+          ]
         },
         {
           "id": "new_year_nights_pr__fireworks_night_jpg",
@@ -931,7 +1479,14 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Fireworks Night.jpg"
+          "fileName": "Fireworks Night.jpg",
+          "tags": [
+            "new",
+            "year",
+            "nights",
+            "blue",
+            "black"
+          ]
         },
         {
           "id": "new_year_nights_pr__forest_paper_jpg",
@@ -940,7 +1495,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Forest Paper.jpg"
+          "fileName": "Forest Paper.jpg",
+          "tags": [
+            "new",
+            "year",
+            "nights",
+            "green"
+          ]
         },
         {
           "id": "new_year_nights_pr__kraft_layers_jpg",
@@ -949,7 +1510,14 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Kraft Layers.jpg"
+          "fileName": "Kraft Layers.jpg",
+          "tags": [
+            "new",
+            "year",
+            "nights",
+            "orange",
+            "white"
+          ]
         },
         {
           "id": "new_year_nights_pr__lilac_paper_jpg",
@@ -958,7 +1526,14 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Lilac Paper.jpg"
+          "fileName": "Lilac Paper.jpg",
+          "tags": [
+            "new",
+            "year",
+            "nights",
+            "purple",
+            "white"
+          ]
         },
         {
           "id": "new_year_nights_pr__lined_notebook_jpg",
@@ -967,7 +1542,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Lined Notebook.jpg"
+          "fileName": "Lined Notebook.jpg",
+          "tags": [
+            "new",
+            "year",
+            "nights",
+            "white"
+          ]
         },
         {
           "id": "new_year_nights_pr__midnight_glitter_jpg",
@@ -976,7 +1557,16 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Midnight Glitter_F.jpg"
+          "fileName": "Midnight Glitter_F.jpg",
+          "tags": [
+            "new",
+            "year",
+            "nights",
+            "night sky",
+            "sky",
+            "blue",
+            "black"
+          ]
         },
         {
           "id": "new_year_nights_pr__retro_red_jpg",
@@ -985,7 +1575,12 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Retro Red.jpg"
+          "fileName": "Retro Red.jpg",
+          "tags": [
+            "new",
+            "year",
+            "nights"
+          ]
         },
         {
           "id": "new_year_nights_pr__silver_bokeh_jpg",
@@ -994,7 +1589,12 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Silver Bokeh.jpg"
+          "fileName": "Silver Bokeh.jpg",
+          "tags": [
+            "new",
+            "year",
+            "nights"
+          ]
         }
       ]
     },
@@ -1010,7 +1610,19 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Summer 1.10.JPG"
+          "fileName": "Summer 1.10.JPG",
+          "tags": [
+            "ocean",
+            "sand",
+            "photos",
+            "plant",
+            "palm tree",
+            "tree",
+            "leaves",
+            "water",
+            "underwater",
+            "teal"
+          ]
         },
         {
           "id": "ocean_sand_photos__summer_1_11_jpg",
@@ -1019,7 +1631,15 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Summer 1.11.jpg"
+          "fileName": "Summer 1.11.jpg",
+          "tags": [
+            "ocean",
+            "sand",
+            "photos",
+            "sand dune",
+            "desert",
+            "orange"
+          ]
         },
         {
           "id": "ocean_sand_photos__summer_1_12_jpg",
@@ -1028,7 +1648,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Summer 1.12.jpg"
+          "fileName": "Summer 1.12.jpg",
+          "tags": [
+            "ocean",
+            "sand",
+            "photos",
+            "orange"
+          ]
         },
         {
           "id": "ocean_sand_photos__summer_1_1_jpg",
@@ -1037,7 +1663,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Summer 1.1.jpg"
+          "fileName": "Summer 1.1.jpg",
+          "tags": [
+            "ocean",
+            "sand",
+            "photos",
+            "teal"
+          ]
         },
         {
           "id": "ocean_sand_photos__summer_1_2_jpg",
@@ -1046,7 +1678,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Summer 1.2.JPG"
+          "fileName": "Summer 1.2.JPG",
+          "tags": [
+            "ocean",
+            "sand",
+            "photos",
+            "teal"
+          ]
         },
         {
           "id": "ocean_sand_photos__summer_1_3_jpg",
@@ -1055,7 +1693,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Summer 1.3.jpg"
+          "fileName": "Summer 1.3.jpg",
+          "tags": [
+            "ocean",
+            "sand",
+            "photos",
+            "teal"
+          ]
         },
         {
           "id": "ocean_sand_photos__summer_1_4_jpg",
@@ -1064,7 +1708,14 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Summer 1.4.jpg"
+          "fileName": "Summer 1.4.jpg",
+          "tags": [
+            "ocean",
+            "sand",
+            "photos",
+            "teal",
+            "orange"
+          ]
         },
         {
           "id": "ocean_sand_photos__summer_1_5_jpg",
@@ -1073,7 +1724,14 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Summer 1.5.jpg"
+          "fileName": "Summer 1.5.jpg",
+          "tags": [
+            "ocean",
+            "sand",
+            "photos",
+            "teal",
+            "orange"
+          ]
         },
         {
           "id": "ocean_sand_photos__summer_1_9_jpg",
@@ -1082,7 +1740,20 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Summer 1.9.JPG"
+          "fileName": "Summer 1.9.JPG",
+          "tags": [
+            "ocean",
+            "sand",
+            "photos",
+            "sky",
+            "cloudy",
+            "plant",
+            "leaves",
+            "palm tree",
+            "tree",
+            "green",
+            "blue"
+          ]
         }
       ]
     },
@@ -1098,7 +1769,12 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "1.jpg"
+          "fileName": "1.jpg",
+          "tags": [
+            "paper",
+            "textures",
+            "black"
+          ]
         },
         {
           "id": "paper_textures__2_jpg",
@@ -1107,7 +1783,14 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "2.jpg"
+          "fileName": "2.jpg",
+          "tags": [
+            "paper",
+            "textures",
+            "frozen",
+            "water",
+            "snow"
+          ]
         },
         {
           "id": "paper_textures__3_jpg",
@@ -1116,7 +1799,12 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "3.jpg"
+          "fileName": "3.jpg",
+          "tags": [
+            "paper",
+            "textures",
+            "white"
+          ]
         },
         {
           "id": "paper_textures__4_jpg",
@@ -1125,7 +1813,12 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "4.jpg"
+          "fileName": "4.jpg",
+          "tags": [
+            "paper",
+            "textures",
+            "white"
+          ]
         },
         {
           "id": "paper_textures__5_jpg",
@@ -1134,7 +1827,11 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "5.jpg"
+          "fileName": "5.jpg",
+          "tags": [
+            "paper",
+            "textures"
+          ]
         },
         {
           "id": "paper_textures__6_jpg",
@@ -1143,7 +1840,11 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "6.jpg"
+          "fileName": "6.jpg",
+          "tags": [
+            "paper",
+            "textures"
+          ]
         },
         {
           "id": "paper_textures__7_jpg",
@@ -1152,7 +1853,12 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "7.jpg"
+          "fileName": "7.jpg",
+          "tags": [
+            "paper",
+            "textures",
+            "white"
+          ]
         }
       ]
     },
@@ -1168,7 +1874,12 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Valentine2.1_PR.jpg"
+          "fileName": "Valentine2.1_PR.jpg",
+          "tags": [
+            "petite",
+            "hearts",
+            "white"
+          ]
         },
         {
           "id": "petite_hearts__valentine2_2_jpg",
@@ -1177,7 +1888,12 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Valentine2.2_PR.jpg"
+          "fileName": "Valentine2.2_PR.jpg",
+          "tags": [
+            "petite",
+            "hearts",
+            "pink"
+          ]
         },
         {
           "id": "petite_hearts__valentine2_3_jpg",
@@ -1186,7 +1902,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Valentine2.3_PR.jpg"
+          "fileName": "Valentine2.3_PR.jpg",
+          "tags": [
+            "petite",
+            "hearts",
+            "white",
+            "pink"
+          ]
         },
         {
           "id": "petite_hearts__valentine2_4_jpg",
@@ -1195,7 +1917,12 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Valentine2.4_PR.jpg"
+          "fileName": "Valentine2.4_PR.jpg",
+          "tags": [
+            "petite",
+            "hearts",
+            "pink"
+          ]
         },
         {
           "id": "petite_hearts__valentine2_5_jpg",
@@ -1204,7 +1931,12 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Valentine2.5_PR.jpg"
+          "fileName": "Valentine2.5_PR.jpg",
+          "tags": [
+            "petite",
+            "hearts",
+            "pink"
+          ]
         },
         {
           "id": "petite_hearts__valentine2_6_jpg",
@@ -1213,7 +1945,12 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Valentine2.6_PR.jpg"
+          "fileName": "Valentine2.6_PR.jpg",
+          "tags": [
+            "petite",
+            "hearts",
+            "red"
+          ]
         },
         {
           "id": "petite_hearts__valentine2_7_jpg",
@@ -1222,7 +1959,12 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Valentine2.7_PR.jpg"
+          "fileName": "Valentine2.7_PR.jpg",
+          "tags": [
+            "petite",
+            "hearts",
+            "pink"
+          ]
         },
         {
           "id": "petite_hearts__valentine2_8_jpg",
@@ -1231,7 +1973,12 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Valentine2.8_PR.jpg"
+          "fileName": "Valentine2.8_PR.jpg",
+          "tags": [
+            "petite",
+            "hearts",
+            "red"
+          ]
         },
         {
           "id": "petite_hearts__valentine2_9_jpg",
@@ -1240,7 +1987,12 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Valentine2.9_PR.jpg"
+          "fileName": "Valentine2.9_PR.jpg",
+          "tags": [
+            "petite",
+            "hearts",
+            "pink"
+          ]
         }
       ]
     },
@@ -1256,7 +2008,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Vintage1.1.jpg"
+          "fileName": "Vintage1.1.jpg",
+          "tags": [
+            "retro",
+            "geometric",
+            "white",
+            "orange"
+          ]
         },
         {
           "id": "retro_geometric__vintage1_2_jpg",
@@ -1265,7 +2023,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Vintage1.2_PR.jpg"
+          "fileName": "Vintage1.2_PR.jpg",
+          "tags": [
+            "retro",
+            "geometric",
+            "yellow",
+            "orange"
+          ]
         },
         {
           "id": "retro_geometric__vintage1_3_jpg",
@@ -1274,7 +2038,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Vintage1.3_PR.jpg"
+          "fileName": "Vintage1.3_PR.jpg",
+          "tags": [
+            "retro",
+            "geometric",
+            "orange",
+            "white"
+          ]
         },
         {
           "id": "retro_geometric__vintage1_4_jpg",
@@ -1283,7 +2053,12 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Vintage1.4_PR.jpg"
+          "fileName": "Vintage1.4_PR.jpg",
+          "tags": [
+            "retro",
+            "geometric",
+            "orange"
+          ]
         },
         {
           "id": "retro_geometric__vintage1_5_jpg",
@@ -1292,7 +2067,12 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Vintage1.5_PR.jpg"
+          "fileName": "Vintage1.5_PR.jpg",
+          "tags": [
+            "retro",
+            "geometric",
+            "orange"
+          ]
         },
         {
           "id": "retro_geometric__vintage1_6_jpg",
@@ -1301,7 +2081,12 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Vintage1.6_PR.jpg"
+          "fileName": "Vintage1.6_PR.jpg",
+          "tags": [
+            "retro",
+            "geometric",
+            "red"
+          ]
         },
         {
           "id": "retro_geometric__vintage1_7_jpg",
@@ -1310,7 +2095,12 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Vintage1.7_PR.jpg"
+          "fileName": "Vintage1.7_PR.jpg",
+          "tags": [
+            "retro",
+            "geometric",
+            "teal"
+          ]
         },
         {
           "id": "retro_geometric__vintage1_8_jpg",
@@ -1319,7 +2109,12 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Vintage1.8_PR.jpg"
+          "fileName": "Vintage1.8_PR.jpg",
+          "tags": [
+            "retro",
+            "geometric",
+            "orange"
+          ]
         }
       ]
     },
@@ -1335,7 +2130,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Dot3.10_PR.jpg"
+          "fileName": "Dot3.10_PR.jpg",
+          "tags": [
+            "small",
+            "polka",
+            "dots",
+            "yellow"
+          ]
         },
         {
           "id": "small_polka_dots__dot3_1_jpg",
@@ -1344,7 +2145,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Dot3.1.jpg"
+          "fileName": "Dot3.1.jpg",
+          "tags": [
+            "small",
+            "polka",
+            "dots",
+            "black"
+          ]
         },
         {
           "id": "small_polka_dots__dot3_2_jpg",
@@ -1353,7 +2160,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Dot3.2_PR.jpg"
+          "fileName": "Dot3.2_PR.jpg",
+          "tags": [
+            "small",
+            "polka",
+            "dots",
+            "teal"
+          ]
         },
         {
           "id": "small_polka_dots__dot3_3_jpg",
@@ -1362,7 +2175,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Dot3.3_PR.jpg"
+          "fileName": "Dot3.3_PR.jpg",
+          "tags": [
+            "small",
+            "polka",
+            "dots",
+            "white"
+          ]
         },
         {
           "id": "small_polka_dots__dot3_4_jpg",
@@ -1371,7 +2190,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Dot3.4_PR.jpg"
+          "fileName": "Dot3.4_PR.jpg",
+          "tags": [
+            "small",
+            "polka",
+            "dots",
+            "yellow"
+          ]
         },
         {
           "id": "small_polka_dots__dot3_5_jpg",
@@ -1380,7 +2205,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Dot3.5_PR.jpg"
+          "fileName": "Dot3.5_PR.jpg",
+          "tags": [
+            "small",
+            "polka",
+            "dots",
+            "pink"
+          ]
         },
         {
           "id": "small_polka_dots__dot3_6_jpg",
@@ -1389,7 +2220,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Dot3.6_PR.jpg"
+          "fileName": "Dot3.6_PR.jpg",
+          "tags": [
+            "small",
+            "polka",
+            "dots",
+            "yellow"
+          ]
         },
         {
           "id": "small_polka_dots__dot3_7_jpg",
@@ -1398,7 +2235,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Dot3.7_PR.jpg"
+          "fileName": "Dot3.7_PR.jpg",
+          "tags": [
+            "small",
+            "polka",
+            "dots",
+            "pink"
+          ]
         },
         {
           "id": "small_polka_dots__dot3_8_jpg",
@@ -1407,7 +2250,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Dot3.8_PR.jpg"
+          "fileName": "Dot3.8_PR.jpg",
+          "tags": [
+            "small",
+            "polka",
+            "dots",
+            "green"
+          ]
         },
         {
           "id": "small_polka_dots__dot3_9_jpg",
@@ -1416,7 +2265,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Dot3.9_PR.jpg"
+          "fileName": "Dot3.9_PR.jpg",
+          "tags": [
+            "small",
+            "polka",
+            "dots",
+            "orange"
+          ]
         }
       ]
     },
@@ -1432,7 +2287,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Bat Moon.jpg"
+          "fileName": "Bat Moon.jpg",
+          "tags": [
+            "spooky",
+            "nights",
+            "blue",
+            "black"
+          ]
         },
         {
           "id": "spooky_nights_pr__bat_sky_jpg",
@@ -1441,7 +2302,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Bat Sky.jpg"
+          "fileName": "Bat Sky.jpg",
+          "tags": [
+            "spooky",
+            "nights",
+            "orange",
+            "red"
+          ]
         },
         {
           "id": "spooky_nights_pr__haunted_sunset_jpg",
@@ -1450,7 +2317,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Haunted Sunset.jpg"
+          "fileName": "Haunted Sunset.jpg",
+          "tags": [
+            "spooky",
+            "nights",
+            "red",
+            "pink"
+          ]
         },
         {
           "id": "spooky_nights_pr__moonlit_hills_jpg",
@@ -1459,7 +2332,15 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Moonlit Hills_F.jpg"
+          "fileName": "Moonlit Hills_F.jpg",
+          "tags": [
+            "spooky",
+            "nights",
+            "sky",
+            "night sky",
+            "purple",
+            "black"
+          ]
         },
         {
           "id": "spooky_nights_pr__orange_fade_jpg",
@@ -1468,7 +2349,12 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Orange Fade.jpg"
+          "fileName": "Orange Fade.jpg",
+          "tags": [
+            "spooky",
+            "nights",
+            "red"
+          ]
         },
         {
           "id": "spooky_nights_pr__pumpkin_glow_jpg",
@@ -1477,7 +2363,12 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Pumpkin Glow.jpg"
+          "fileName": "Pumpkin Glow.jpg",
+          "tags": [
+            "spooky",
+            "nights",
+            "brown"
+          ]
         },
         {
           "id": "spooky_nights_pr__spiderweb_paper_jpg",
@@ -1486,7 +2377,14 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Spiderweb Paper.jpg"
+          "fileName": "Spiderweb Paper.jpg",
+          "tags": [
+            "spooky",
+            "nights",
+            "origami",
+            "white",
+            "orange"
+          ]
         },
         {
           "id": "spooky_nights_pr__spooky_party_jpg",
@@ -1495,7 +2393,11 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Spooky Party.jpg"
+          "fileName": "Spooky Party.jpg",
+          "tags": [
+            "nights",
+            "purple"
+          ]
         }
       ]
     },
@@ -1511,7 +2413,14 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "4thJuly 1.1.jpg"
+          "fileName": "4thJuly 1.1.jpg",
+          "tags": [
+            "stars",
+            "stripes",
+            "patterns",
+            "red",
+            "blue"
+          ]
         },
         {
           "id": "stars_stripes_patterns__4thjuly_1_2_jpg",
@@ -1520,7 +2429,14 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "4thJuly 1.2.jpg"
+          "fileName": "4thJuly 1.2.jpg",
+          "tags": [
+            "stars",
+            "stripes",
+            "patterns",
+            "blue",
+            "white"
+          ]
         },
         {
           "id": "stars_stripes_patterns__4thjuly_1_3_jpg",
@@ -1529,7 +2445,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "4thJuly 1.3.jpg"
+          "fileName": "4thJuly 1.3.jpg",
+          "tags": [
+            "stars",
+            "stripes",
+            "patterns",
+            "yellow"
+          ]
         },
         {
           "id": "stars_stripes_patterns__4thjuly_1_4_jpg",
@@ -1538,7 +2460,14 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "4thJuly 1.4.jpg"
+          "fileName": "4thJuly 1.4.jpg",
+          "tags": [
+            "stars",
+            "stripes",
+            "patterns",
+            "blue",
+            "red"
+          ]
         },
         {
           "id": "stars_stripes_patterns__4thjuly_1_5_jpg",
@@ -1547,7 +2476,14 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "4thJuly 1.5.jpg"
+          "fileName": "4thJuly 1.5.jpg",
+          "tags": [
+            "stars",
+            "stripes",
+            "patterns",
+            "blue",
+            "red"
+          ]
         },
         {
           "id": "stars_stripes_patterns__4thjuly_1_6_jpg",
@@ -1556,7 +2492,14 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "4thJuly 1.6.jpg"
+          "fileName": "4thJuly 1.6.jpg",
+          "tags": [
+            "stars",
+            "stripes",
+            "patterns",
+            "blue",
+            "red"
+          ]
         },
         {
           "id": "stars_stripes_patterns__4thjuly_1_7_jpg",
@@ -1565,7 +2508,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "4thJuly 1.7.jpg"
+          "fileName": "4thJuly 1.7.jpg",
+          "tags": [
+            "stars",
+            "stripes",
+            "patterns",
+            "blue"
+          ]
         },
         {
           "id": "stars_stripes_patterns__4thjuly_1_8_jpg",
@@ -1574,7 +2523,14 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "4thJuly 1.8.jpg"
+          "fileName": "4thJuly 1.8.jpg",
+          "tags": [
+            "stars",
+            "stripes",
+            "patterns",
+            "blue",
+            "red"
+          ]
         }
       ]
     },
@@ -1590,7 +2546,12 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Blush Lights.jpg"
+          "fileName": "Blush Lights.jpg",
+          "tags": [
+            "winter",
+            "nights",
+            "pink"
+          ]
         },
         {
           "id": "winter_nights_pr__botanical_frame_jpg",
@@ -1599,7 +2560,14 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Botanical Frame.jpg"
+          "fileName": "Botanical Frame.jpg",
+          "tags": [
+            "winter",
+            "nights",
+            "plant",
+            "leaves",
+            "white"
+          ]
         },
         {
           "id": "winter_nights_pr__candy_border_jpg",
@@ -1608,7 +2576,12 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Candy Border.jpg"
+          "fileName": "Candy Border.jpg",
+          "tags": [
+            "winter",
+            "nights",
+            "red"
+          ]
         },
         {
           "id": "winter_nights_pr__cranberry_glow_jpg",
@@ -1617,7 +2590,12 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Cranberry Glow.jpg"
+          "fileName": "Cranberry Glow.jpg",
+          "tags": [
+            "winter",
+            "nights",
+            "red"
+          ]
         },
         {
           "id": "winter_nights_pr__evergreen_garland_jpg",
@@ -1626,7 +2604,12 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Evergreen Garland.jpg"
+          "fileName": "Evergreen Garland.jpg",
+          "tags": [
+            "winter",
+            "nights",
+            "green"
+          ]
         },
         {
           "id": "winter_nights_pr__gold_confetti_jpg",
@@ -1635,7 +2618,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Gold Confetti.jpg"
+          "fileName": "Gold Confetti.jpg",
+          "tags": [
+            "winter",
+            "nights",
+            "blue",
+            "black"
+          ]
         },
         {
           "id": "winter_nights_pr__navy_gold_night_jpg",
@@ -1644,7 +2633,12 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Navy Gold Night_F.jpg"
+          "fileName": "Navy Gold Night_F.jpg",
+          "tags": [
+            "winter",
+            "nights",
+            "blue"
+          ]
         },
         {
           "id": "winter_nights_pr__pine_diagonal_jpg",
@@ -1653,7 +2647,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Pine Diagonal.jpg"
+          "fileName": "Pine Diagonal.jpg",
+          "tags": [
+            "winter",
+            "nights",
+            "teal",
+            "white"
+          ]
         },
         {
           "id": "winter_nights_pr__red_snowflakes_jpg",
@@ -1662,7 +2662,11 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Red Snowflakes.jpg"
+          "fileName": "Red Snowflakes.jpg",
+          "tags": [
+            "winter",
+            "nights"
+          ]
         },
         {
           "id": "winter_nights_pr__sage_garland_jpg",
@@ -1671,7 +2675,12 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Sage Garland.jpg"
+          "fileName": "Sage Garland.jpg",
+          "tags": [
+            "winter",
+            "nights",
+            "green"
+          ]
         },
         {
           "id": "winter_nights_pr__snowfall_pines_jpg",
@@ -1680,7 +2689,12 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Snowfall Pines.jpg"
+          "fileName": "Snowfall Pines.jpg",
+          "tags": [
+            "winter",
+            "nights",
+            "teal"
+          ]
         },
         {
           "id": "winter_nights_pr__snowy_white_jpg",
@@ -1689,7 +2703,11 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Snowy White_F.jpg"
+          "fileName": "Snowy White_F.jpg",
+          "tags": [
+            "winter",
+            "nights"
+          ]
         },
         {
           "id": "winter_nights_pr__teal_card_jpg",
@@ -1698,7 +2716,12 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Teal Card.jpg"
+          "fileName": "Teal Card.jpg",
+          "tags": [
+            "winter",
+            "nights",
+            "white"
+          ]
         },
         {
           "id": "winter_nights_pr__twinkle_tree_jpg",
@@ -1707,7 +2730,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Twinkle Tree.jpg"
+          "fileName": "Twinkle Tree.jpg",
+          "tags": [
+            "winter",
+            "nights",
+            "green",
+            "teal"
+          ]
         },
         {
           "id": "winter_nights_pr__warm_taupe_jpg",
@@ -1716,7 +2745,13 @@
           "kind": "image",
           "source": "ota",
           "colorHex": null,
-          "fileName": "Warm Taupe.jpg"
+          "fileName": "Warm Taupe.jpg",
+          "tags": [
+            "winter",
+            "nights",
+            "sky",
+            "night sky"
+          ]
         }
       ]
     }

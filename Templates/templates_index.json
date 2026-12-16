@@ -1,5 +1,5 @@
 {
-  "version": "6.2",
+  "version": "6.3",
   "templates": [
     {
       "id": "4th_july__4th_1",
@@ -9,7 +9,13 @@
       "recipe": "4th 1.json",
       "preview": "4th 1.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "july",
+        "happy",
+        "white",
+        "blue"
+      ]
     },
     {
       "id": "4th_july__4th_10",
@@ -19,7 +25,15 @@
       "recipe": "4th 10.json",
       "preview": "4th 10.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "declaration",
+        "macons",
+        "state",
+        "usa",
+        "red",
+        "white"
+      ]
     },
     {
       "id": "4th_july__4th_11",
@@ -29,7 +43,14 @@
       "recipe": "4th 11.json",
       "preview": "4th 11.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "usa",
+        "july",
+        "fire",
+        "fireworks",
+        "blue"
+      ]
     },
     {
       "id": "4th_july__4th_12",
@@ -39,7 +60,11 @@
       "recipe": "4th 12.json",
       "preview": "4th 12.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "flag",
+        "blue"
+      ]
     },
     {
       "id": "4th_july__4th_13",
@@ -49,7 +74,15 @@
       "recipe": "4th 13.json",
       "preview": "4th 13.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "dom",
+        "freer",
+        "happy",
+        "free",
+        "independence",
+        "day"
+      ]
     },
     {
       "id": "4th_july__4th_14",
@@ -59,7 +92,14 @@
       "recipe": "4th 14.json",
       "preview": "4th 14.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "independence",
+        "day",
+        "fire",
+        "fireworks",
+        "blue"
+      ]
     },
     {
       "id": "4th_july__4th_2",
@@ -69,7 +109,14 @@
       "recipe": "4th 2.json",
       "preview": "4th 2.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "usa",
+        "fire",
+        "fireworks",
+        "flag",
+        "blue"
+      ]
     },
     {
       "id": "4th_july__4th_3",
@@ -79,7 +126,14 @@
       "recipe": "4th 3.json",
       "preview": "4th 3.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "sky",
+        "flag",
+        "cloudy",
+        "grass",
+        "blue"
+      ]
     },
     {
       "id": "4th_july__4th_4",
@@ -89,7 +143,11 @@
       "recipe": "4th 4.json",
       "preview": "4th 4.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "flag",
+        "white"
+      ]
     },
     {
       "id": "4th_july__4th_5",
@@ -99,7 +157,12 @@
       "recipe": "4th 5.json",
       "preview": "4th 5.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "julys",
+        "flag",
+        "white"
+      ]
     },
     {
       "id": "4th_july__4th_6",
@@ -109,7 +172,12 @@
       "recipe": "4th 6.json",
       "preview": "4th 6.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "flag",
+        "white",
+        "blue"
+      ]
     },
     {
       "id": "4th_july__4th_7",
@@ -119,7 +187,13 @@
       "recipe": "4th 7.json",
       "preview": "4th 7.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "flag",
+        "sky",
+        "blue",
+        "red"
+      ]
     },
     {
       "id": "4th_july__4th_july_8",
@@ -129,7 +203,17 @@
       "recipe": "4th July 8.json",
       "preview": "4th July 8.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "independence",
+        "day",
+        "animal",
+        "mammal",
+        "ungulates",
+        "horse",
+        "blue",
+        "red"
+      ]
     },
     {
       "id": "4th_july__4th_july_9",
@@ -139,7 +223,14 @@
       "recipe": "4th July 9.json",
       "preview": "4th July 9.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "long",
+        "live",
+        "usa",
+        "flag",
+        "blue"
+      ]
     },
     {
       "id": "before_after__ba1",
@@ -149,7 +240,12 @@
       "recipe": "BA1.json",
       "preview": "BA1.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "before",
+        "after",
+        "brown"
+      ]
     },
     {
       "id": "before_after__ba10",
@@ -159,7 +255,15 @@
       "recipe": "BA10.json",
       "preview": "BA10.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "best",
+        "transformation",
+        "before",
+        "after",
+        "follow",
+        "white"
+      ]
     },
     {
       "id": "before_after__ba2",
@@ -169,7 +273,12 @@
       "recipe": "BA2.json",
       "preview": "BA2.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "before",
+        "after",
+        "black"
+      ]
     },
     {
       "id": "before_after__ba3",
@@ -179,7 +288,12 @@
       "recipe": "BA3.json",
       "preview": "BA3.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "before",
+        "after",
+        "orange"
+      ]
     },
     {
       "id": "before_after__ba4",
@@ -189,7 +303,13 @@
       "recipe": "BA4.json",
       "preview": "BA4.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "after",
+        "before",
+        "white",
+        "black"
+      ]
     },
     {
       "id": "before_after__ba5",
@@ -199,7 +319,13 @@
       "recipe": "BA5.json",
       "preview": "BA5.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "before",
+        "after",
+        "handwriting",
+        "orange"
+      ]
     },
     {
       "id": "before_after__ba6",
@@ -209,7 +335,12 @@
       "recipe": "BA6.json",
       "preview": "BA6.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "before",
+        "after",
+        "white"
+      ]
     },
     {
       "id": "before_after__ba7",
@@ -219,7 +350,13 @@
       "recipe": "BA7.json",
       "preview": "BA7.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "after",
+        "before",
+        "white",
+        "orange"
+      ]
     },
     {
       "id": "before_after__ba8",
@@ -229,7 +366,12 @@
       "recipe": "BA8.json",
       "preview": "BA8.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "after",
+        "green",
+        "white"
+      ]
     },
     {
       "id": "before_after__ba9",
@@ -239,7 +381,13 @@
       "recipe": "BA9.json",
       "preview": "BA9.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "before",
+        "after",
+        "purple",
+        "pink"
+      ]
     },
     {
       "id": "birthday__birthday_01",
@@ -249,7 +397,11 @@
       "recipe": "Birthday 01.json",
       "preview": "Birthday 01.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "girl",
+        "white"
+      ]
     },
     {
       "id": "christmas__candy_post",
@@ -259,7 +411,17 @@
       "recipe": "Candy Post.json",
       "preview": "Candy Post.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "merry",
+        "christmas",
+        "happy",
+        "new",
+        "year",
+        "precious",
+        "moments",
+        "red"
+      ]
     },
     {
       "id": "christmas__christmas_eve_strip",
@@ -269,7 +431,11 @@
       "recipe": "Christmas Eve Strip.json",
       "preview": "Christmas Eve Strip.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "party",
+        "green"
+      ]
     },
     {
       "id": "christmas__christmas_wish_list",
@@ -279,7 +445,11 @@
       "recipe": "Christmas Wish List.json",
       "preview": "Christmas Wish List.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "love",
+        "parkers"
+      ]
     },
     {
       "id": "christmas__cozy_cocoa",
@@ -289,7 +459,18 @@
       "recipe": "Cozy Cocoa.json",
       "preview": "Cozy Cocoa.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "season",
+        "frozen",
+        "water",
+        "snowman",
+        "party",
+        "plant",
+        "christmas tree",
+        "tree",
+        "blue"
+      ]
     },
     {
       "id": "christmas__dear_santa",
@@ -299,7 +480,12 @@
       "recipe": "Dear Santa.json",
       "preview": "Dear Santa.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "explain",
+        "red",
+        "orange"
+      ]
     },
     {
       "id": "christmas__december_diary",
@@ -309,7 +495,13 @@
       "recipe": "December Diary.json",
       "preview": "December Diary.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "love",
+        "christmas",
+        "calendar",
+        "red"
+      ]
     },
     {
       "id": "christmas__evergreen_wishes",
@@ -319,7 +511,22 @@
       "recipe": "Evergreen Wishes.json",
       "preview": "Evergreen Wishes.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "merry",
+        "christmas",
+        "sending",
+        "warm",
+        "lots",
+        "love",
+        "parker",
+        "family",
+        "party",
+        "plant",
+        "christmas tree",
+        "tree",
+        "green"
+      ]
     },
     {
       "id": "christmas__family_christmas_card",
@@ -329,7 +536,15 @@
       "recipe": "Family Christmas Card.json",
       "preview": "Family Christmas Card.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "parker",
+        "merry",
+        "peace",
+        "love",
+        "joy",
+        "red"
+      ]
     },
     {
       "id": "christmas__gingham_garden",
@@ -339,7 +554,14 @@
       "recipe": "Gingham Garden.json",
       "preview": "Gingham Garden.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "season",
+        "greetings",
+        "parker",
+        "family",
+        "jeans"
+      ]
     },
     {
       "id": "christmas__golden_baubles",
@@ -349,7 +571,13 @@
       "recipe": "Golden Baubles.json",
       "preview": "Golden Baubles.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "parker",
+        "family",
+        "frame",
+        "blue"
+      ]
     },
     {
       "id": "christmas__golden_gift",
@@ -359,7 +587,14 @@
       "recipe": "Golden Gift.json",
       "preview": "Golden Gift.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "season",
+        "greetings",
+        "parker",
+        "family",
+        "orange"
+      ]
     },
     {
       "id": "christmas__hanging_memories",
@@ -369,7 +604,15 @@
       "recipe": "Hanging Memories.json",
       "preview": "Hanging Memories.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "merry",
+        "christmas",
+        "happy",
+        "new",
+        "year",
+        "orange"
+      ]
     },
     {
       "id": "christmas__hello_2027",
@@ -379,7 +622,15 @@
       "recipe": "Hello 2027.json",
       "preview": "Hello 2027.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "happy",
+        "new",
+        "year",
+        "parkers",
+        "black",
+        "blue"
+      ]
     },
     {
       "id": "christmas__hello_2027_grid",
@@ -389,7 +640,16 @@
       "recipe": "Hello 2027 Grid.json",
       "preview": "Hello 2027 Grid.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "merry",
+        "christmas",
+        "year",
+        "parker",
+        "family",
+        "white",
+        "orange"
+      ]
     },
     {
       "id": "christmas__home_for_the_holidays",
@@ -399,7 +659,14 @@
       "recipe": "Home for the Holidays.json",
       "preview": "Home for the Holidays.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "december",
+        "parkers",
+        "calendar",
+        "red",
+        "orange"
+      ]
     },
     {
       "id": "christmas__joy_panel",
@@ -409,7 +676,12 @@
       "recipe": "Joy Panel.json",
       "preview": "Joy Panel.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "parkers",
+        "grass",
+        "orange"
+      ]
     },
     {
       "id": "christmas__kraft_scrapbook",
@@ -419,7 +691,18 @@
       "recipe": "Kraft Scrapbook.json",
       "preview": "Kraft Scrapbook.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "best",
+        "night",
+        "ever",
+        "christmas",
+        "party",
+        "plant",
+        "christmas tree",
+        "tree",
+        "orange"
+      ]
     },
     {
       "id": "christmas__merry_and_bright",
@@ -429,7 +712,16 @@
       "recipe": "Merry and Bright.json",
       "preview": "Merry and Bright.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "party",
+        "christmas tree",
+        "plant",
+        "tree",
+        "christmas",
+        "gift",
+        "red"
+      ]
     },
     {
       "id": "christmas__merry_little_scrapbook",
@@ -439,7 +731,15 @@
       "recipe": "Merry Little Scrapbook.json",
       "preview": "Merry Little Scrapbook.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "christmas",
+        "happy",
+        "new",
+        "year",
+        "teal",
+        "white"
+      ]
     },
     {
       "id": "christmas__nice_list_strip",
@@ -449,7 +749,17 @@
       "recipe": "Nice List Strip.json",
       "preview": "Nice List Strip.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "santas",
+        "unfavorites",
+        "party",
+        "christmas",
+        "plant",
+        "christmas tree",
+        "tree",
+        "orange"
+      ]
     },
     {
       "id": "christmas__north_pole_post",
@@ -459,7 +769,17 @@
       "recipe": "North Pole Post.json",
       "preview": "North Pole Post.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "greetings",
+        "noel",
+        "grandma",
+        "grandpa",
+        "wish",
+        "love",
+        "parkers",
+        "white"
+      ]
     },
     {
       "id": "christmas__ornament_tree",
@@ -469,7 +789,13 @@
       "recipe": "Ornament Tree.json",
       "preview": "Ornament Tree.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "christmas",
+        "parker",
+        "family",
+        "white"
+      ]
     },
     {
       "id": "christmas__ornament_wall",
@@ -479,7 +805,14 @@
       "recipe": "Ornament Wall.json",
       "preview": "Ornament Wall.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "merry",
+        "christmas",
+        "parker",
+        "family",
+        "red"
+      ]
     },
     {
       "id": "christmas__our_christmas_in_6",
@@ -489,7 +822,16 @@
       "recipe": "Our Christmas in 6_F.json",
       "preview": "Our Christmas in 6_F.jpg",
       "is_premium": false,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "tree",
+        "table",
+        "party",
+        "plant",
+        "christmas tree",
+        "orange",
+        "red"
+      ]
     },
     {
       "id": "christmas__peppermint_grid",
@@ -499,7 +841,14 @@
       "recipe": "Peppermint Grid_F.json",
       "preview": "Peppermint Grid_F.jpg",
       "is_premium": false,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "christmas",
+        "parker",
+        "family",
+        "party",
+        "orange"
+      ]
     },
     {
       "id": "christmas__photo_tree",
@@ -509,7 +858,17 @@
       "recipe": "Photo Tree.json",
       "preview": "Photo Tree.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "merry",
+        "christmas",
+        "joyful",
+        "new",
+        "year",
+        "parker",
+        "family",
+        "red"
+      ]
     },
     {
       "id": "christmas__playful_merry",
@@ -519,7 +878,18 @@
       "recipe": "Playful Merry.json",
       "preview": "Playful Merry.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "christmas",
+        "happy",
+        "new",
+        "year",
+        "party",
+        "plant",
+        "christmas tree",
+        "tree",
+        "orange"
+      ]
     },
     {
       "id": "christmas__poinsettia_wishes",
@@ -529,7 +899,16 @@
       "recipe": "Poinsettia Wishes.json",
       "preview": "Poinsettia Wishes.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "wish",
+        "merry",
+        "christmas",
+        "jew",
+        "year",
+        "parkers",
+        "red"
+      ]
     },
     {
       "id": "christmas__retro_christmas_party",
@@ -539,7 +918,16 @@
       "recipe": "Retro Christmas Party.json",
       "preview": "Retro Christmas Party.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "merry",
+        "cheers",
+        "season",
+        "filled",
+        "joy",
+        "jeans",
+        "red"
+      ]
     },
     {
       "id": "christmas__ribbon_wrapped",
@@ -549,7 +937,20 @@
       "recipe": "Ribbon Wrapped.json",
       "preview": "Ribbon Wrapped.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "merry",
+        "christmas",
+        "happy",
+        "new",
+        "year",
+        "wishing",
+        "full",
+        "love",
+        "parker",
+        "family",
+        "orange"
+      ]
     },
     {
       "id": "christmas__sage_trio",
@@ -559,7 +960,15 @@
       "recipe": "Sage Trio.json",
       "preview": "Sage Trio.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "merry",
+        "christmas",
+        "parker",
+        "family",
+        "party",
+        "green"
+      ]
     },
     {
       "id": "christmas__silent_night",
@@ -569,7 +978,12 @@
       "recipe": "Silent Night.json",
       "preview": "Silent Night.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "love",
+        "parkers",
+        "blue"
+      ]
     },
     {
       "id": "christmas__six_merry_moments",
@@ -579,7 +993,17 @@
       "recipe": "Six Merry Moments_F.json",
       "preview": "Six Merry Moments_F.jpg",
       "is_premium": false,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "christmas",
+        "parker",
+        "family",
+        "party",
+        "plant",
+        "christmas tree",
+        "tree",
+        "white"
+      ]
     },
     {
       "id": "christmas__tartan_classic",
@@ -589,7 +1013,17 @@
       "recipe": "Tartan Classic_F.json",
       "preview": "Tartan Classic_F.jpg",
       "is_premium": false,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "pry",
+        "merry",
+        "christmas",
+        "parker",
+        "family",
+        "frame",
+        "cord",
+        "red"
+      ]
     },
     {
       "id": "christmas__teal_greetings",
@@ -599,7 +1033,21 @@
       "recipe": "Teal Greetings.json",
       "preview": "Teal Greetings.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "wish",
+        "merry",
+        "christmas",
+        "wishing",
+        "warm",
+        "moments",
+        "cozy",
+        "days",
+        "together",
+        "parkers",
+        "handwriting",
+        "white"
+      ]
     },
     {
       "id": "christmas__tree_of_squares",
@@ -609,7 +1057,18 @@
       "recipe": "Tree of Squares.json",
       "preview": "Tree of Squares.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "happy",
+        "holidays",
+        "magic",
+        "season",
+        "light",
+        "corner",
+        "home",
+        "white",
+        "orange"
+      ]
     },
     {
       "id": "christmas__under_the_mistletoe",
@@ -619,7 +1078,12 @@
       "recipe": "Under the Mistletoe.json",
       "preview": "Under the Mistletoe.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "first",
+        "christmas",
+        "pink"
+      ]
     },
     {
       "id": "christmas__vintage_cameo",
@@ -629,7 +1093,13 @@
       "recipe": "Vintage Cameo.json",
       "preview": "Vintage Cameo.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "joy",
+        "world",
+        "pink",
+        "orange"
+      ]
     },
     {
       "id": "christmas__visit_from_santa",
@@ -639,7 +1109,18 @@
       "recipe": "Visit from Santa_F.json",
       "preview": "Visit from Santa_F.jpg",
       "is_premium": false,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "merry",
+        "parker",
+        "family",
+        "christmas",
+        "party",
+        "plant",
+        "christmas tree",
+        "tree",
+        "white"
+      ]
     },
     {
       "id": "christmas__wrapped_with_love",
@@ -649,7 +1130,16 @@
       "recipe": "Wrapped with Love.json",
       "preview": "Wrapped with Love.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "party",
+        "gift",
+        "plant",
+        "christmas tree",
+        "tree",
+        "christmas",
+        "red"
+      ]
     },
     {
       "id": "dreamy__hazy_test",
@@ -659,7 +1149,16 @@
       "recipe": "Hazy Test.json",
       "preview": "Hazy Test.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "follow",
+        "water",
+        "ocean",
+        "sky",
+        "beach",
+        "cloudy",
+        "blue"
+      ]
     },
     {
       "id": "fathers_day__fathersday_1_1",
@@ -669,7 +1168,13 @@
       "recipe": "FathersDay 1.1.json",
       "preview": "FathersDay 1.1.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "father",
+        "day",
+        "orange",
+        "white"
+      ]
     },
     {
       "id": "fathers_day__fathersday_1_2",
@@ -679,7 +1184,14 @@
       "recipe": "FathersDay 1.2.json",
       "preview": "FathersDay 1.2.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "super",
+        "cool",
+        "dad",
+        "pink",
+        "white"
+      ]
     },
     {
       "id": "fathers_day__fathersday_1_3",
@@ -689,7 +1201,14 @@
       "recipe": "FathersDay 1.3.json",
       "preview": "FathersDay 1.3.JPG",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "dad",
+        "dial",
+        "timepiece",
+        "watch",
+        "blue"
+      ]
     },
     {
       "id": "fathers_day__fathersday_1_4",
@@ -699,7 +1218,17 @@
       "recipe": "FathersDay 1.4.json",
       "preview": "FathersDay 1.4.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "father",
+        "day",
+        "nut",
+        "sky",
+        "cloudy",
+        "grass",
+        "sunset",
+        "blue"
+      ]
     },
     {
       "id": "football_fever__fifa1",
@@ -709,7 +1238,15 @@
       "recipe": "Fifa1.json",
       "preview": "Fifa1.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "sport",
+        "ballgames",
+        "soccer",
+        "grass",
+        "green",
+        "blue"
+      ]
     },
     {
       "id": "football_fever__fifa2",
@@ -719,7 +1256,13 @@
       "recipe": "Fifa2.json",
       "preview": "Fifa2.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "football",
+        "world",
+        "cup",
+        "grass"
+      ]
     },
     {
       "id": "football_fever__fifa4",
@@ -729,7 +1272,15 @@
       "recipe": "Fifa4.json",
       "preview": "Fifa4.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "argentina",
+        "crowd",
+        "arena",
+        "stadium",
+        "green",
+        "black"
+      ]
     },
     {
       "id": "football_fever__fifa5",
@@ -739,7 +1290,13 @@
       "recipe": "Fifa5.json",
       "preview": "Fifa5.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "world",
+        "cup",
+        "crowd",
+        "blue"
+      ]
     },
     {
       "id": "halloween__boo_crew",
@@ -749,7 +1306,11 @@
       "recipe": "Boo Crew.json",
       "preview": "Boo Crew.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "purple",
+        "black"
+      ]
     },
     {
       "id": "halloween__candy_haul",
@@ -759,7 +1320,11 @@
       "recipe": "Candy Haul_F.json",
       "preview": "Candy Haul_F.jpg",
       "is_premium": false,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "black",
+        "white"
+      ]
     },
     {
       "id": "halloween__costume_reveal",
@@ -769,7 +1334,12 @@
       "recipe": "Costume Reveal.json",
       "preview": "Costume Reveal.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "before",
+        "after",
+        "purple"
+      ]
     },
     {
       "id": "halloween__ghost_squad",
@@ -779,7 +1349,10 @@
       "recipe": "Ghost Squad.json",
       "preview": "Ghost Squad.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "purple"
+      ]
     },
     {
       "id": "halloween__happy_halloween",
@@ -789,7 +1362,10 @@
       "recipe": "Happy Halloween.json",
       "preview": "Happy Halloween.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "black"
+      ]
     },
     {
       "id": "halloween__haunted_night",
@@ -799,7 +1375,13 @@
       "recipe": "Haunted Night.json",
       "preview": "Haunted Night.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "happy",
+        "halloween",
+        "blue",
+        "black"
+      ]
     },
     {
       "id": "halloween__hocus_pocus",
@@ -809,7 +1391,12 @@
       "recipe": "Hocus Pocus.json",
       "preview": "Hocus Pocus.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "grass",
+        "white",
+        "yellow"
+      ]
     },
     {
       "id": "halloween__pet_costume",
@@ -819,7 +1406,12 @@
       "recipe": "Pet Costume.json",
       "preview": "Pet Costume.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "purr",
+        "grass",
+        "purple"
+      ]
     },
     {
       "id": "halloween__pumpkin_patch",
@@ -829,7 +1421,12 @@
       "recipe": "Pumpkin Patch.json",
       "preview": "Pumpkin Patch.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "grass",
+        "orange",
+        "brown"
+      ]
     },
     {
       "id": "halloween__spooky_glam",
@@ -839,7 +1436,12 @@
       "recipe": "Spooky Glam.json",
       "preview": "Spooky Glam.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "pumpkin",
+        "vegetable",
+        "brown"
+      ]
     },
     {
       "id": "halloween__spooky_season",
@@ -849,7 +1451,11 @@
       "recipe": "Spooky Season.json",
       "preview": "Spooky Season.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "black",
+        "purple"
+      ]
     },
     {
       "id": "halloween__trick_or_treat",
@@ -859,7 +1465,10 @@
       "recipe": "Trick or Treat_F.json",
       "preview": "Trick or Treat_F.jpg",
       "is_premium": false,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "orange"
+      ]
     },
     {
       "id": "holiday__holiday",
@@ -869,7 +1478,10 @@
       "recipe": "Holiday_F.json",
       "preview": "Holiday_F.jpg",
       "is_premium": false,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "season"
+      ]
     },
     {
       "id": "holiday__travel_2",
@@ -879,7 +1491,16 @@
       "recipe": "Travel 2.json",
       "preview": "Travel 2.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "snapshots",
+        "last",
+        "flight",
+        "sky",
+        "cloudy",
+        "pink",
+        "blue"
+      ]
     },
     {
       "id": "love__font_test_6",
@@ -889,7 +1510,11 @@
       "recipe": "Font Test 6.json",
       "preview": "Font Test 6.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "her",
+        "white"
+      ]
     },
     {
       "id": "mood__mood_1_1",
@@ -899,7 +1524,11 @@
       "recipe": "Mood 1.1.json",
       "preview": "Mood 1.1.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "iso",
+        "black"
+      ]
     },
     {
       "id": "new_year__admit_one",
@@ -909,7 +1538,14 @@
       "recipe": "Admit One.json",
       "preview": "Admit One.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "new",
+        "year",
+        "eve",
+        "party",
+        "red"
+      ]
     },
     {
       "id": "new_year__best_nine_2026",
@@ -919,7 +1555,11 @@
       "recipe": "Best Nine 2026.json",
       "preview": "Best Nine 2026.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "thank",
+        "brown"
+      ]
     },
     {
       "id": "new_year__bold_new_year",
@@ -929,7 +1569,11 @@
       "recipe": "Bold New Year.json",
       "preview": "Bold New Year.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "happy",
+        "red"
+      ]
     },
     {
       "id": "new_year__celebrate_2027",
@@ -939,7 +1583,11 @@
       "recipe": "Celebrate 2027.json",
       "preview": "Celebrate 2027.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "white",
+        "purple"
+      ]
     },
     {
       "id": "new_year__cheers_to_2027",
@@ -949,7 +1597,12 @@
       "recipe": "Cheers to 2027_F.json",
       "preview": "Cheers to 2027_F.jpg",
       "is_premium": false,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "new",
+        "year",
+        "white"
+      ]
     },
     {
       "id": "new_year__corkboard_2027",
@@ -959,7 +1612,12 @@
       "recipe": "Corkboard 2027.json",
       "preview": "Corkboard 2027.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "new",
+        "year",
+        "orange"
+      ]
     },
     {
       "id": "new_year__countdown",
@@ -969,7 +1627,13 @@
       "recipe": "Countdown.json",
       "preview": "Countdown.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "clock",
+        "dial",
+        "timepiece",
+        "red"
+      ]
     },
     {
       "id": "new_year__cut_out_2027",
@@ -979,7 +1643,13 @@
       "recipe": "Cut-Out 2027.json",
       "preview": "Cut-Out 2027.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "new",
+        "twenty",
+        "seven",
+        "red"
+      ]
     },
     {
       "id": "new_year__dear_2027",
@@ -989,7 +1659,14 @@
       "recipe": "Dear 2027.json",
       "preview": "Dear 2027.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "kind",
+        "brave",
+        "count",
+        "handwriting",
+        "white"
+      ]
     },
     {
       "id": "new_year__disco_new_year",
@@ -999,7 +1676,10 @@
       "recipe": "Disco New Year.json",
       "preview": "Disco New Year.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "happy"
+      ]
     },
     {
       "id": "new_year__end_year_recap",
@@ -1009,7 +1689,14 @@
       "recipe": "End-Year Recap.json",
       "preview": "End-Year Recap.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "best",
+        "trip",
+        "new",
+        "home",
+        "white"
+      ]
     },
     {
       "id": "new_year__evergreen_new_year",
@@ -1019,7 +1706,11 @@
       "recipe": "Evergreen New Year.json",
       "preview": "Evergreen New Year.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "happy",
+        "green"
+      ]
     },
     {
       "id": "new_year__fireworks_2027",
@@ -1029,7 +1720,15 @@
       "recipe": "Fireworks 2027.json",
       "preview": "Fireworks 2027.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "happy",
+        "new",
+        "year",
+        "fire",
+        "blue",
+        "black"
+      ]
     },
     {
       "id": "new_year__fresh_start",
@@ -1039,7 +1738,13 @@
       "recipe": "Fresh Start_F.json",
       "preview": "Fresh Start_F.jpg",
       "is_premium": false,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "happy",
+        "new",
+        "year",
+        "white"
+      ]
     },
     {
       "id": "new_year__gold_cheers",
@@ -1049,7 +1754,13 @@
       "recipe": "Gold Cheers.json",
       "preview": "Gold Cheers.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "new",
+        "year",
+        "black",
+        "blue"
+      ]
     },
     {
       "id": "new_year__golden_2027",
@@ -1059,7 +1770,13 @@
       "recipe": "Golden 2027.json",
       "preview": "Golden 2027.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "new",
+        "chapter",
+        "begins",
+        "black"
+      ]
     },
     {
       "id": "new_year__golden_hour_2027",
@@ -1069,7 +1786,13 @@
       "recipe": "Golden Hour 2027.json",
       "preview": "Golden Hour 2027.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "happy",
+        "new",
+        "year",
+        "brown"
+      ]
     },
     {
       "id": "new_year__hello_january",
@@ -1079,7 +1802,14 @@
       "recipe": "Hello January.json",
       "preview": "Hello January.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "new",
+        "month",
+        "calendar",
+        "orange",
+        "white"
+      ]
     },
     {
       "id": "new_year__let_s_party_2027",
@@ -1089,7 +1819,17 @@
       "recipe": "Let's Party 2027.json",
       "preview": "Let's Party 2027.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "new",
+        "year",
+        "eve",
+        "crew",
+        "balloon",
+        "suit",
+        "pink",
+        "white"
+      ]
     },
     {
       "id": "new_year__midnight_kiss",
@@ -1099,7 +1839,11 @@
       "recipe": "Midnight Kiss.json",
       "preview": "Midnight Kiss.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "black",
+        "blue"
+      ]
     },
     {
       "id": "new_year__midnight_sparkle",
@@ -1109,7 +1853,14 @@
       "recipe": "Midnight Sparkle_F.json",
       "preview": "Midnight Sparkle_F.jpg",
       "is_premium": false,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "happy",
+        "fire",
+        "fireworks",
+        "black",
+        "blue"
+      ]
     },
     {
       "id": "new_year__moments_of_2026",
@@ -1119,7 +1870,15 @@
       "recipe": "Moments of 2026.json",
       "preview": "Moments of 2026.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "year",
+        "first",
+        "snow",
+        "summer",
+        "nights",
+        "orange"
+      ]
     },
     {
       "id": "new_year__new_year_edit",
@@ -1129,7 +1888,11 @@
       "recipe": "New Year Edit.json",
       "preview": "New Year Edit.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "list",
+        "white"
+      ]
     },
     {
       "id": "new_year__new_year_ticket",
@@ -1139,7 +1902,11 @@
       "recipe": "New Year Ticket_F.json",
       "preview": "New Year Ticket_F.jpg",
       "is_premium": false,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "black",
+        "blue"
+      ]
     },
     {
       "id": "new_year__now_playing_2027",
@@ -1149,7 +1916,15 @@
       "recipe": "Now Playing 2027.json",
       "preview": "Now Playing 2027.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "auld",
+        "syne",
+        "class",
+        "curtain",
+        "sofa",
+        "white"
+      ]
     },
     {
       "id": "new_year__nye_photo_dump",
@@ -1159,7 +1934,10 @@
       "recipe": "NYE Photo Dump.json",
       "preview": "NYE Photo Dump.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "white"
+      ]
     },
     {
       "id": "new_year__party_all_night",
@@ -1169,7 +1947,12 @@
       "recipe": "Party All Night.json",
       "preview": "Party All Night.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "wight",
+        "blue",
+        "black"
+      ]
     },
     {
       "id": "new_year__party_hats_on",
@@ -1179,7 +1962,14 @@
       "recipe": "Party Hats On.json",
       "preview": "Party Hats On.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "nye",
+        "fire",
+        "fireworks",
+        "pink",
+        "white"
+      ]
     },
     {
       "id": "new_year__photo_booth_nye",
@@ -1189,7 +1979,13 @@
       "recipe": "Photo Booth NYE.json",
       "preview": "Photo Booth NYE.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "new",
+        "year",
+        "black",
+        "blue"
+      ]
     },
     {
       "id": "new_year__pop_the_bubbly",
@@ -1199,7 +1995,11 @@
       "recipe": "Pop the Bubbly.json",
       "preview": "Pop the Bubbly.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "pink",
+        "white"
+      ]
     },
     {
       "id": "new_year__postcard_from_2026",
@@ -1209,7 +2009,15 @@
       "recipe": "Postcard from 2026.json",
       "preview": "Postcard from 2026.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "greetings",
+        "happy",
+        "new",
+        "year",
+        "see",
+        "white"
+      ]
     },
     {
       "id": "new_year__ransom_new_year",
@@ -1219,7 +2027,15 @@
       "recipe": "Ransom New Year.json",
       "preview": "Ransom New Year.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "happy",
+        "cheers",
+        "fresh",
+        "start",
+        "orange",
+        "white"
+      ]
     },
     {
       "id": "new_year__resolutions",
@@ -1229,7 +2045,21 @@
       "recipe": "Resolutions.json",
       "preview": "Resolutions.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "travel",
+        "somewhere",
+        "new",
+        "read",
+        "books",
+        "sunsets",
+        "call",
+        "mom",
+        "weekly",
+        "say",
+        "present",
+        "white"
+      ]
     },
     {
       "id": "new_year__roll_2027",
@@ -1239,7 +2069,12 @@
       "recipe": "Roll 2027.json",
       "preview": "Roll 2027.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "last",
+        "frames",
+        "brown"
+      ]
     },
     {
       "id": "new_year__silver_2027",
@@ -1249,7 +2084,13 @@
       "recipe": "Silver 2027.json",
       "preview": "Silver 2027.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "year",
+        "shine",
+        "new",
+        "eve"
+      ]
     },
     {
       "id": "new_year__sparkler_night",
@@ -1259,7 +2100,14 @@
       "recipe": "Sparkler Night.json",
       "preview": "Sparkler Night.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "happy",
+        "new",
+        "year",
+        "blue",
+        "black"
+      ]
     },
     {
       "id": "new_year__the_recap",
@@ -1269,7 +2117,14 @@
       "recipe": "The Recap.json",
       "preview": "The Recap.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "month",
+        "jan",
+        "mar",
+        "jun",
+        "white"
+      ]
     },
     {
       "id": "new_year__toast_for_two",
@@ -1279,7 +2134,13 @@
       "recipe": "Toast for Two.json",
       "preview": "Toast for Two.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "happy",
+        "new",
+        "year",
+        "red"
+      ]
     },
     {
       "id": "new_year__uncork_2027",
@@ -1289,7 +2150,12 @@
       "recipe": "Uncork 2027.json",
       "preview": "Uncork 2027.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "new",
+        "year",
+        "green"
+      ]
     },
     {
       "id": "new_year__year_in_review",
@@ -1299,7 +2165,16 @@
       "recipe": "Year in Review.json",
       "preview": "Year in Review.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "winter",
+        "spring",
+        "new",
+        "yea",
+        "summer",
+        "autumn",
+        "red"
+      ]
     },
     {
       "id": "polaroids__pol1",
@@ -1309,7 +2184,13 @@
       "recipe": "Pol1.json",
       "preview": "Pol1.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "sky",
+        "cloudy",
+        "jeans",
+        "black"
+      ]
     },
     {
       "id": "polaroids__pol10",
@@ -1319,7 +2200,12 @@
       "recipe": "Pol10.json",
       "preview": "Pol10.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "favorite",
+        "place",
+        "jeans"
+      ]
     },
     {
       "id": "polaroids__pol2",
@@ -1329,7 +2215,10 @@
       "recipe": "Pol2.json",
       "preview": "Pol2.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "camera"
+      ]
     },
     {
       "id": "polaroids__pol3",
@@ -1339,7 +2228,10 @@
       "recipe": "Pol3.json",
       "preview": "Pol3.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "orange"
+      ]
     },
     {
       "id": "polaroids__pol4",
@@ -1349,7 +2241,17 @@
       "recipe": "Pol4.json",
       "preview": "Pol4.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "that",
+        "dream",
+        "bicycle",
+        "sky",
+        "cloudy",
+        "rocks",
+        "water",
+        "ocean"
+      ]
     },
     {
       "id": "polaroids__pol6",
@@ -1359,7 +2261,11 @@
       "recipe": "Pol6.json",
       "preview": "Pol6.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "jeans",
+        "black"
+      ]
     },
     {
       "id": "polaroids__pol7",
@@ -1369,7 +2275,21 @@
       "recipe": "Pol7.json",
       "preview": "Pol7.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "lose",
+        "yourself",
+        "sky",
+        "only",
+        "find",
+        "pieces",
+        "forgot",
+        "cisted",
+        "sunset",
+        "cloudy",
+        "handwriting",
+        "grass"
+      ]
     },
     {
       "id": "polaroids__pol8",
@@ -1379,7 +2299,17 @@
       "recipe": "Pol8.json",
       "preview": "Pol8.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "best",
+        "happiest",
+        "moment",
+        "dessert",
+        "baked goods",
+        "cake",
+        "birthday cake",
+        "black"
+      ]
     },
     {
       "id": "polaroids__pol9",
@@ -1389,7 +2319,16 @@
       "recipe": "Pol9.json",
       "preview": "Pol9.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "acceptance",
+        "fertile",
+        "ground",
+        "where",
+        "change",
+        "takes",
+        "root"
+      ]
     },
     {
       "id": "summer__summer_1_2_2",
@@ -1399,7 +2338,20 @@
       "recipe": "Summer 1.2 2.json",
       "preview": "Summer 1.2 2.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "follow",
+        "likes",
+        "sun",
+        "sand",
+        "beach",
+        "swimsuit",
+        "rocks",
+        "water",
+        "ocean",
+        "white",
+        "orange"
+      ]
     },
     {
       "id": "summer__summer_1_3",
@@ -1409,7 +2361,20 @@
       "recipe": "Summer 1.3.json",
       "preview": "Summer 1.3.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "best",
+        "ever",
+        "plant",
+        "palm tree",
+        "tree",
+        "sky",
+        "cloudy",
+        "swimsuit",
+        "water",
+        "ocean",
+        "beach"
+      ]
     },
     {
       "id": "summer__summer_1_4",
@@ -1419,7 +2384,13 @@
       "recipe": "Summer 1.4.json",
       "preview": "Summer 1.4.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "water",
+        "ocean",
+        "orange",
+        "blue"
+      ]
     },
     {
       "id": "summer__summer_1_5",
@@ -1429,7 +2400,13 @@
       "recipe": "Summer 1.5.json",
       "preview": "Summer 1.5.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "ocean",
+        "hood",
+        "white",
+        "teal"
+      ]
     },
     {
       "id": "summer__summer_1_6",
@@ -1439,7 +2416,16 @@
       "recipe": "Summer 1.6.json",
       "preview": "Summer 1.6.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "plant",
+        "palm tree",
+        "tree",
+        "sky",
+        "headgear",
+        "sunhat",
+        "blue"
+      ]
     },
     {
       "id": "summer__summer_1_7",
@@ -1449,7 +2435,10 @@
       "recipe": "Summer 1.7.json",
       "preview": "Summer 1.7.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "orange"
+      ]
     },
     {
       "id": "travel__travel_1_1",
@@ -1459,7 +2448,16 @@
       "recipe": "Travel 1.1.json",
       "preview": "Travel 1.1.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "diary",
+        "hill",
+        "jeans",
+        "sky",
+        "rocks",
+        "teal",
+        "orange"
+      ]
     },
     {
       "id": "travel__travel_1_2",
@@ -1469,7 +2467,19 @@
       "recipe": "Travel 1.2.json",
       "preview": "Travel 1.2.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "around",
+        "world",
+        "boat",
+        "watercraft",
+        "kayak",
+        "sky",
+        "water",
+        "lake",
+        "cloudy",
+        "teal"
+      ]
     },
     {
       "id": "travel__travel_1_3",
@@ -1479,7 +2489,19 @@
       "recipe": "Travel 1.3.json",
       "preview": "Travel 1.3.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "like",
+        "cold",
+        "water",
+        "frozen",
+        "snow",
+        "hill",
+        "sky",
+        "cloudy",
+        "fence",
+        "blue"
+      ]
     },
     {
       "id": "travel__travel_1_4",
@@ -1489,7 +2511,13 @@
       "recipe": "Travel 1.4.json",
       "preview": "Travel 1.4.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "explore",
+        "sky",
+        "cloudy",
+        "hill"
+      ]
     },
     {
       "id": "valentines_day__valentine1",
@@ -1499,7 +2527,13 @@
       "recipe": "Valentine1.json",
       "preview": "Valentine1.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "valentine",
+        "day",
+        "pink",
+        "red"
+      ]
     }
   ]
 }
