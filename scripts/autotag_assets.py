@@ -37,6 +37,8 @@ TAGGER_BIN = REPO / "scripts" / "autotag" / ".build" / "vision_tagger"
 TRANSLATOR_SRC = REPO / "scripts" / "autotag" / "tag_translator.swift"
 TRANSLATOR_BIN = REPO / "scripts" / "autotag" / ".build" / "tag_translator"
 # Editable cache: fix a bad translation here and it is kept on future runs.
+TRANSLATE_TIMEOUT = 3600  # seconds per language
+TRANSLATE_WORKERS = 6
 TRANSLATION_CACHE = REPO / "scripts" / "autotag" / "tag_translations.json"
 # Shipped to the app: one small file per language, downloaded only for the phone's language.
 SEARCH_TAGS_DIR = REPO / "SearchTags"
@@ -350,18 +352,34 @@ def update_translations(store: dict, langs: list[str]) -> None:
         all_terms = sorted({t for l in todo_langs for t in need[l]})
         print(f"[autotag] translating {len(all_terms)} term(s) into {len(todo_langs)} language(s) on-device…", file=sys.stderr)
         binp = _ensure_binary(TRANSLATOR_SRC, TRANSLATOR_BIN, ["-parse-as-library"])
-        proc = subprocess.run([str(binp)], input=json.dumps({"langs": todo_langs, "terms": all_terms}),
-                              capture_output=True, text=True)
-        if proc.returncode != 0:
-            sys.exit(f"[autotag] tag_translator failed: {proc.stderr[-500:]}")
-        result = json.loads(proc.stdout or "{}")
-        for lang, why in result.pop("_skipped", {}).items():
-            print(f"[autotag]   skip {lang}: {why}", file=sys.stderr)
-        for lang, raw in result.items():
-            # Strip the frame using the whole vocabulary's context strings for better statistics.
-            cache.setdefault(lang, {}).update({t: v for t, v in _strip_frame(lang, raw).items() if t in need.get(lang, [])})
-        TRANSLATION_CACHE.parent.mkdir(parents=True, exist_ok=True)
-        TRANSLATION_CACHE.write_text(json.dumps(cache, indent=1, ensure_ascii=False, sort_keys=True) + "\n")
+        # One process per language with a timeout: a stalled language model can't block the rest,
+        # and each finished language is saved straight away (re-runs resume where they stopped).
+        from concurrent.futures import ThreadPoolExecutor, as_completed
+
+        def run(lang):
+            try:
+                proc = subprocess.run([str(binp)], input=json.dumps({"langs": [lang], "terms": need[lang]}),
+                                      capture_output=True, text=True, timeout=TRANSLATE_TIMEOUT)
+            except subprocess.TimeoutExpired:
+                return lang, None, "timed out"
+            if proc.returncode != 0:
+                return lang, None, f"failed {proc.stderr[-200:]}"
+            result = json.loads(proc.stdout or "{}")
+            why = result.pop("_skipped", {}).get(lang)
+            return lang, (None if why else result.get(lang, {})), why
+
+        # Apple's translator is slow per phrase (~0.7 s) but runs languages in parallel well.
+        with ThreadPoolExecutor(max_workers=TRANSLATE_WORKERS) as pool:
+            futures = [pool.submit(run, lang) for lang in todo_langs]
+            for n, fut in enumerate(as_completed(futures), 1):
+                lang, raw, why = fut.result()
+                if raw is None:
+                    print(f"[autotag]   {n}/{len(todo_langs)} {lang}: skipped ({why})", file=sys.stderr, flush=True)
+                    continue
+                cache.setdefault(lang, {}).update({t: v for t, v in _strip_frame(lang, raw).items() if t in need[lang]})
+                TRANSLATION_CACHE.parent.mkdir(parents=True, exist_ok=True)
+                TRANSLATION_CACHE.write_text(json.dumps(cache, indent=1, ensure_ascii=False, sort_keys=True) + "\n")
+                print(f"[autotag]   {n}/{len(todo_langs)} {lang}: {len(raw)} terms", file=sys.stderr, flush=True)
 
     write_search_tag_files(cache, vocab)
 

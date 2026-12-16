@@ -41,7 +41,7 @@ struct TagTranslator {
             }
             var byTerm: [String: [String: String]] = [:]
             // Batches keep memory and per-call latency reasonable.
-            let batchSize = 200
+            let batchSize = 20
             var start = 0
             while start < requests.count {
                 let batch = Array(requests[start..<min(start + batchSize, requests.count)])
