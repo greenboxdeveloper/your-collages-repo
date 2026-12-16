@@ -1731,6 +1731,51 @@ def _canonicalize_templates_index(templates: list) -> list:
     return T
 
 
+# -----------------------------------------------------------------------------
+# Search tags (search_tags.json, written on a Mac by scripts/autotag_assets.py)
+# -----------------------------------------------------------------------------
+
+_SEARCH_TAGS_DOC: dict | None = None
+_SEARCH_TAGS_MAX = 20
+
+
+def _search_tags_for(kind: str) -> dict[str, list[str]]:
+    """Final tags per item id: (auto - remove) + add. Missing file = no tags (CI never runs Vision)."""
+    global _SEARCH_TAGS_DOC
+    if _SEARCH_TAGS_DOC is None:
+        path = Path(__file__).resolve().parents[1] / "search_tags.json"
+        try:
+            _SEARCH_TAGS_DOC = json.loads(path.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            _SEARCH_TAGS_DOC = {}
+    out: dict[str, list[str]] = {}
+    for item_id, rec in (_SEARCH_TAGS_DOC.get(kind) or {}).items():
+        remove = {str(t).strip().lower() for t in rec.get("remove", [])}
+        tags: list[str] = []
+        for t in list(rec.get("add", [])) + list(rec.get("auto", [])):
+            t = str(t).strip().lower()
+            if t and t not in remove and t not in tags:
+                tags.append(t)
+        if tags:
+            out[item_id] = tags[:_SEARCH_TAGS_MAX]
+    return out
+
+
+def _attach_search_tags(kind: str, items: list[dict]) -> None:
+    """Adds an optional ``tags`` list to each manifest item (older app builds ignore unknown keys)."""
+    tags = _search_tags_for(kind)
+    hit = 0
+    for item in items:
+        t = tags.get(item.get("id", ""))
+        if t:
+            item["tags"] = t
+            hit += 1
+        else:
+            item.pop("tags", None)
+    if tags:
+        print(f"[search-tags] {kind}: {hit}/{len(items)} item(s) tagged")
+
+
 def _write_versioned_manifest(output_path: Path, payload_key: str, payload_value) -> str:
     old_manifest = _load_json_if_exists(output_path)
     old_version = str(old_manifest.get("version", "") or "") if old_manifest else None
@@ -2088,6 +2133,7 @@ def generate_sticker_store_manifest(
         assets_root=stickers_dir,
     )
 
+    _attach_search_tags("stickers", [s for c in categories for s in c.get("stickers", [])])
     version = _write_versioned_manifest(output_path, "categories", categories)
     extra = ""
     if generate_preview_webp:
@@ -2175,6 +2221,7 @@ def generate_background_store_manifest(backgrounds_dir: Path, output_path: Path)
                 "backgrounds": backgrounds,
             }
         )
+    _attach_search_tags("backgrounds", [b for c in categories for b in c.get("backgrounds", [])])
     version = _write_versioned_manifest(output_path, "categories", categories)
     print(f"[background-manifest] v{version} — {len(categories)} categories → {output_path}")
     return 0
@@ -3423,6 +3470,7 @@ def generate_json_template_index(templates_dir: Path, output_path: Path) -> int:
                 }
             )
 
+    _attach_search_tags("templates", entries)
     version = _write_versioned_manifest(output_path, "templates", entries)
     print(f"[template-index] v{version} — {len(entries)} template(s) → {output_path}")
     return 0
