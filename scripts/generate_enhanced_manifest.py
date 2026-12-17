@@ -1776,7 +1776,19 @@ def _attach_search_tags(kind: str, items: list[dict]) -> None:
         print(f"[search-tags] {kind}: {hit}/{len(items)} item(s) tagged")
 
 
-def _write_versioned_manifest(output_path: Path, payload_key: str, payload_value) -> str:
+def _write_versioned_manifest(
+    output_path: Path,
+    payload_key: str,
+    payload_value,
+    *,
+    preserve_order: bool = False,
+    extra: dict | None = None,
+) -> str:
+    """Writes ``{"version", payload_key, **extra}`` and bumps the version when the payload changed.
+
+    ``preserve_order`` (templates only): keep the given list order in the file (Template Store
+    "Featured" order, from ``Templates/store_order.json``) and count an order-only change as a change.
+    """
     old_manifest = _load_json_if_exists(output_path)
     old_version = str(old_manifest.get("version", "") or "") if old_manifest else None
 
@@ -1786,15 +1798,18 @@ def _write_versioned_manifest(output_path: Path, payload_key: str, payload_value
     old_payload = old_manifest.get(payload_key) if old_manifest else None
     if payload_key == "categories" and isinstance(old_payload, list):
         old_payload = _canonicalize_categories_payload(old_payload)
-    elif payload_key == "templates" and isinstance(old_payload, list):
+    elif payload_key == "templates" and isinstance(old_payload, list) and not preserve_order:
         old_payload = _canonicalize_templates_index(old_payload)
 
-    if payload_key == "templates" and isinstance(payload_value, list):
+    if payload_key == "templates" and isinstance(payload_value, list) and not preserve_order:
         payload_value = _canonicalize_templates_index(payload_value)
 
-    changed = old_payload is None or old_payload != payload_value
+    old_extra = {k: old_manifest.get(k) for k in (extra or {})} if old_manifest else {}
+    changed = old_payload is None or old_payload != payload_value or old_extra != (extra or {})
     new_version = _bump_filter_version(old_version) if changed else (old_version or "1.1")
     manifest = {"version": new_version, payload_key: payload_value}
+    for k, v in (extra or {}).items():
+        manifest[k] = v
     output_path.parent.mkdir(parents=True, exist_ok=True)
     with open(output_path, "w", encoding="utf-8") as f:
         json.dump(manifest, f, indent=2, ensure_ascii=False)
@@ -3407,6 +3422,113 @@ def _find_template_preview_in_category(cat_dir: Path, stem: str) -> Path | None:
     return min(matches, key=_preview_rank)
 
 
+_TEMPLATE_STORE_ORDER_FILE = "store_order.json"
+
+
+def _apply_template_store_order(entries: list[dict], order_path: Path) -> tuple[list[dict], list[str]]:
+    """Orders template entries by ``Templates/store_order.json`` (Template Store "Featured" order).
+
+    The app shows templates in manifest order, so this changes the live store with no app update.
+    File (every key optional; names match case-insensitively)::
+
+        {
+          "top":   ["Christmas/Tree of Squares", "new_year__admit_one"],
+          "packs": ["Christmas", "New Year", "Halloween"],
+          "templates": {"Christmas": ["Tree of Squares", "Silent Night"]}
+        }
+
+    - ``top``: shown first in "All" (and first in their own pack).
+    - ``packs``: pack order (folder name or display name). Unlisted packs follow, A–Z.
+    - ``templates``: order inside a pack. Unlisted templates follow, A–Z.
+    A template is named by id, title, recipe file stem, or ``Folder/stem``. Unknown names are
+    reported and skipped. Returns (ordered entries, pack folder order) — the pack order is also
+    written as ``pack_order`` so newer app builds order the category pills the same way.
+    """
+    def norm(x) -> str:
+        return re.sub(r"\s+", " ", str(x or "")).strip().lower()
+
+    def stem_of(e: dict) -> str:
+        return norm(_clean_stem_premium_suffix(Path(e["recipe"]).stem))
+
+    folders: list[str] = []
+    for e in entries:
+        if e["category_folder"] not in folders:
+            folders.append(e["category_folder"])
+    folders.sort(key=str.lower)
+
+    doc = _load_json_if_exists(order_path) if order_path.is_file() else None
+    if not isinstance(doc, dict):
+        return entries, folders
+
+    def find_folder(name) -> str | None:
+        n = norm(name)
+        for f in folders:
+            label = next((e["category"] for e in entries if e["category_folder"] == f), f)
+            if n in (norm(f), norm(label), norm(_slugify(f))):
+                return f
+        return None
+
+    def find_entry(name, pool: list[dict]) -> dict | None:
+        n = norm(name)
+        folder_hint = None
+        if "/" in n:
+            folder_hint, n = n.split("/", 1)
+        for e in pool:
+            if folder_hint is not None and folder_hint not in (norm(e["category_folder"]), norm(e["category"])):
+                continue
+            if n in (norm(e["id"]), norm(e["title"]), stem_of(e), norm(Path(e["recipe"]).stem)):
+                return e
+        return None
+
+    warn = lambda msg: print(f"[template-order] {msg}", file=sys.stderr)
+
+    pack_order: list[str] = []
+    for name in doc.get("packs") or []:
+        f = find_folder(name)
+        if f is None:
+            warn(f"unknown pack {name!r} in {order_path.name}")
+        elif f not in pack_order:
+            pack_order.append(f)
+    pack_order += [f for f in folders if f not in pack_order]
+
+    per_pack = {}
+    for name, items in (doc.get("templates") or {}).items():
+        f = find_folder(name)
+        if f is None:
+            warn(f"unknown pack {name!r} in templates")
+            continue
+        per_pack[f] = items or []
+
+    ordered: list[dict] = []
+    used: set[str] = set()
+
+    def take(e: dict) -> None:
+        if e["id"] not in used:
+            used.add(e["id"])
+            ordered.append(e)
+
+    for name in doc.get("top") or []:
+        e = find_entry(name, entries)
+        if e is None:
+            warn(f"unknown template {name!r} in top")
+        else:
+            take(e)
+
+    for f in pack_order:
+        pool = [e for e in entries if e["category_folder"] == f]
+        for name in per_pack.get(f, []):
+            e = find_entry(name, pool)
+            if e is None:
+                warn(f"unknown template {name!r} in pack {f!r}")
+            else:
+                take(e)
+        for e in pool:  # already id-sorted
+            take(e)
+
+    print(f"[template-order] applied {order_path.name}: {len(pack_order)} pack(s), {len(doc.get('top') or [])} pinned")
+    return ordered, pack_order
+
+
 def generate_json_template_index(templates_dir: Path, output_path: Path) -> int:
     """Emit ``Templates/templates_index.json`` for iOS ``TemplateStoreCatalog`` / ``TemplateManifestLoader``.
 
@@ -3471,7 +3593,11 @@ def generate_json_template_index(templates_dir: Path, output_path: Path) -> int:
             )
 
     _attach_search_tags("templates", entries)
-    version = _write_versioned_manifest(output_path, "templates", entries)
+    entries.sort(key=lambda e: e["id"])
+    entries, pack_order = _apply_template_store_order(entries, templates_dir / _TEMPLATE_STORE_ORDER_FILE)
+    version = _write_versioned_manifest(
+        output_path, "templates", entries, preserve_order=True, extra={"pack_order": pack_order}
+    )
     print(f"[template-index] v{version} — {len(entries)} template(s) → {output_path}")
     return 0
 

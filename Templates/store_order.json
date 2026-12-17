@@ -1,0 +1,23 @@
+{
+  "_help": "Template Store 'Featured' order. Push this file and CI rewrites templates_index.json in this order (live apps, no update). top = shown first in All; packs = pack order (unlisted packs follow A-Z); templates = order inside a pack (unlisted follow A-Z). Name a template by title, file name without .json, or 'Pack/name'.",
+  "top": [],
+  "packs": [
+    "Christmas",
+    "New Year",
+    "Valentines Day",
+    "Birthday",
+    "Love",
+    "Polaroids",
+    "Before After",
+    "Travel",
+    "Summer",
+    "Dreamy",
+    "Mood",
+    "Holiday",
+    "Football Fever",
+    "Fathers Day",
+    "4th July",
+    "Halloween"
+  ],
+  "templates": {}
+}
