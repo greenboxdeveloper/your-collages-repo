@@ -1,5 +1,5 @@
 {
-  "version": "22.2",
+  "version": "22.3",
   "sections": [
     {
       "id": "slideshow",
@@ -79,7 +79,7 @@
     {
       "id": "templates_ba5_json_looks_changed",
       "title": "Looks Changed?",
-      "subtitle": "Compare photos",
+      "subtitle": "Compare phtos",
       "display_size": "hero",
       "category": "templates",
       "sub_category": "Before After",
