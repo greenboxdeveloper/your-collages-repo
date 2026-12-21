@@ -45,13 +45,13 @@
     },
     {
       "title": "Looks Changed?",
-      "subtitle": "Compare phtos",
+      "subtitle": "Compare photos",
       "display_size": "hero",
       "store": "Templates",
       "file": "BA5.json"
     },
     {
-      "title": "Film Looks filtes",
+      "title": "Film Filters",
       "subtitle": "",
       "display_size": "small",
       "store": "Filters",
@@ -59,8 +59,8 @@
       "count": 10
     },
     {
-      "title": "Cinematic filters",
-      "subtitle": "Create memorable holiday",
+      "title": "Cinematic Filters",
+      "subtitle": "Make holiday moments memorable",
       "display_size": "small",
       "store": "Filters",
       "pack": "Cinematic",
@@ -75,7 +75,7 @@
       "count": 12
     },
     {
-      "title": "Before After",
+      "title": "Before & After",
       "subtitle": "Compare before and after photos",
       "display_size": "small",
       "store": "Templates",
@@ -100,8 +100,8 @@
       "subtitle": ""
     },
     {
-      "title": "Artistic filters",
-      "subtitle": "Create social photos shine",
+      "title": "Artistic Filters",
+      "subtitle": "Make your social photos shine",
       "display_size": "small",
       "store": "Filters",
       "pack": "Portrait",
@@ -109,7 +109,7 @@
     },
     {
       "title": "Stylish Fonts",
-      "subtitle": "Customize your collage texts",
+      "subtitle": "Customize your collage text",
       "display_size": "small",
       "store": "Fonts",
       "pack": "Basic",
