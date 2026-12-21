@@ -88,7 +88,7 @@
     },
     {
       "id": "filters_moody_film_looks_filtes",
-      "title": "Film Looks filtes",
+      "title": "Film Filters",
       "subtitle": "",
       "display_size": "small",
       "category": "filters",
@@ -97,8 +97,8 @@
     },
     {
       "id": "filters_cinematic_cinematic_filters",
-      "title": "Cinematic filters",
-      "subtitle": "Create memorable holiday",
+      "title": "Cinematic Filters",
+      "subtitle": "Make holiday moments memorable",
       "display_size": "small",
       "category": "filters",
       "sub_category": "Cinematic",
@@ -114,7 +114,7 @@
     },
     {
       "id": "templates_before_after_before_after",
-      "title": "Before After",
+      "title": "Before & After",
       "subtitle": "Compare before and after photos",
       "display_size": "small",
       "category": "templates",
@@ -131,8 +131,8 @@
     },
     {
       "id": "filters_portrait_artistic_filters",
-      "title": "Artistic filters",
-      "subtitle": "Create social photos shine",
+      "title": "Artistic Filters",
+      "subtitle": "Make your social photos shine",
       "display_size": "small",
       "category": "filters",
       "sub_category": "Portrait",
@@ -141,7 +141,7 @@
     {
       "id": "fonts_basic_stylish_fonts",
       "title": "Stylish Fonts",
-      "subtitle": "Customize your collage texts",
+      "subtitle": "Customize your collage text",
       "display_size": "small",
       "category": "fonts",
       "sub_category": "English",
