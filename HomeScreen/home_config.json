@@ -1,5 +1,5 @@
 {
-  "version": "22.3",
+  "version": "22.4",
   "sections": [
     {
       "id": "slideshow",
@@ -79,7 +79,7 @@
     {
       "id": "templates_ba5_json_looks_changed",
       "title": "Looks Changed?",
-      "subtitle": "Compare phtos",
+      "subtitle": "Compare photos",
       "display_size": "hero",
       "category": "templates",
       "sub_category": "Before After",
@@ -87,7 +87,7 @@
       "item": "BA5.json"
     },
     {
-      "id": "filters_moody_film_looks_filtes",
+      "id": "filters_moody_film_filters",
       "title": "Film Filters",
       "subtitle": "",
       "display_size": "small",
