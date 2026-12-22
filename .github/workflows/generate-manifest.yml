@@ -21,6 +21,7 @@ on:
       - "Templates/**"
       - "scripts/**"
       - "HomeScreen/**"
+      - "AIModels/**"
       - "WhatsNew/config.json"
       - "WhatsNew/release_notes/**"
   workflow_dispatch:
