@@ -1,0 +1,6 @@
+# App versions up to 3.2.5 request single backgrounds by display name instead of folder name.
+/Backgrounds/Christmas%20Patterns/* /Backgrounds/Christmas%20Patterns_PR/:splat 302
+/Backgrounds/Halloween%20Patterns/* /Backgrounds/Halloween%20Patterns_PR/:splat 302
+/Backgrounds/New%20Year%20Nights/* /Backgrounds/New%20Year%20Nights_PR/:splat 302
+/Backgrounds/Spooky%20Nights/* /Backgrounds/Spooky%20Nights_PR/:splat 302
+/Backgrounds/Winter%20Nights/* /Backgrounds/Winter%20Nights_PR/:splat 302

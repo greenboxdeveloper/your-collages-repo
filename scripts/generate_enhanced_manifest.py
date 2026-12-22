@@ -1974,6 +1974,23 @@ def _sticker_preview_webp_basename(clean_stem: str) -> str:
     return _ota_preview_webp_basename(clean_stem)
 
 
+# In-app Store cards and grids: sharper than the 128 px toolbar preview, far lighter than the original.
+_STICKER_STORE_THUMB_EDGE = 384
+_BACKGROUND_STORE_THUMB_EDGE = 800
+
+
+def _store_thumb_webp_basename(stem: str) -> str:
+    """Ends in ``_preview`` so scanners that skip toolbar previews skip these too."""
+    return f"{stem}_store_preview.webp"
+
+
+def _queue_store_thumb(src: Path, thumb: Path, max_edge: int, jobs: list[tuple[str, str, int]]) -> None:
+    if Image is None:
+        return
+    if not thumb.is_file() or src.stat().st_mtime > thumb.stat().st_mtime:
+        jobs.append((str(src.resolve()), str(thumb.resolve()), max_edge))
+
+
 def _ota_asset_public_url(base_url: str, *path_parts: str) -> str:
     """Join CDN/GitHub base + path segments with every segment percent-encoded (spaces, ``@``, etc.)."""
     bu = base_url.rstrip("/")
@@ -2116,6 +2133,11 @@ def generate_sticker_store_manifest(
             # Always publish the CDN path when base_url is set (WebPs may be deployed without git commit).
             if bu:
                 row["previewWebpUrl"] = _ota_asset_public_url(bu, "Stickers", cat_dir.name, preview_webp_name)
+            if generate_preview_webp:
+                thumb_name = _store_thumb_webp_basename(clean_stem)
+                _queue_store_thumb(p, p.parent / thumb_name, _STICKER_STORE_THUMB_EDGE, preview_jobs)
+                if bu and Image is not None:
+                    row["storeThumbUrl"] = _ota_asset_public_url(bu, "Stickers", cat_dir.name, thumb_name)
             stickers.append(row)
         # Optional store art: explicit nulls so editors can paste GitHub raw URLs later without reshaping JSON.
         cat_entry: dict = {
@@ -2192,7 +2214,12 @@ def _scan_category_background_images(root_dir: Path) -> list[tuple[str, str, str
         if not cat_dir.is_dir():
             continue
         images = sorted(
-            [p for p in cat_dir.iterdir() if p.is_file() and p.suffix.lower() in _BACKGROUND_IMAGE_EXTS],
+            [
+                p for p in cat_dir.iterdir()
+                if p.is_file()
+                and p.suffix.lower() in _BACKGROUND_IMAGE_EXTS
+                and not p.stem.endswith("_store_preview")
+            ],
             key=lambda p: p.name.lower(),
         )
         if not images:
@@ -2204,9 +2231,15 @@ def _scan_category_background_images(root_dir: Path) -> list[tuple[str, str, str
     return categories
 
 
-def generate_background_store_manifest(backgrounds_dir: Path, output_path: Path) -> int:
-    """Writes ``background_store_manifest.json`` matching ``BackgroundStoreManifest`` / ``BackgroundStoreItem`` in the app."""
+def generate_background_store_manifest(
+    backgrounds_dir: Path, output_path: Path, base_url: str | None = None
+) -> int:
+    """Writes ``background_store_manifest.json`` matching ``BackgroundStoreManifest`` / ``BackgroundStoreItem`` in the app.
+
+    Also writes ``{file name}_store_preview.webp`` beside each image and publishes it as ``storeThumbUrl``.
+    """
     categories = []
+    thumb_jobs: list[tuple[str, str, int]] = []
     for cat_id, cat_name, remote_folder, folder_fd, image_paths in _scan_category_background_images(
         backgrounds_dir
     ):
@@ -2219,7 +2252,10 @@ def generate_background_store_manifest(backgrounds_dir: Path, output_path: Path)
             ext = p.suffix.lower().lstrip(".") or "png"
             item_id = f"{cat_id}__{_slugify(clean_stem)}_{ext}"
             # fileName = full remote filename (with extension); iOS builds URL .../<category>/<fileName>
-            backgrounds.append({
+            # Full file name (with extension) so foo.png and foo.jpg cannot share a thumbnail.
+            thumb_name = _store_thumb_webp_basename(p.name)
+            _queue_store_thumb(p, p.parent / thumb_name, _BACKGROUND_STORE_THUMB_EDGE, thumb_jobs)
+            row = {
                 "id": item_id,
                 "name": display_name,
                 "isPremium": is_premium,
@@ -2227,7 +2263,10 @@ def generate_background_store_manifest(backgrounds_dir: Path, output_path: Path)
                 "source": "ota",
                 "colorHex": None,
                 "fileName": p.name,
-            })
+            }
+            if base_url and Image is not None:
+                row["storeThumbUrl"] = _ota_asset_public_url(base_url, "Backgrounds", remote_folder, thumb_name)
+            backgrounds.append(row)
         categories.append(
             {
                 "id": cat_id,
@@ -2236,6 +2275,7 @@ def generate_background_store_manifest(backgrounds_dir: Path, output_path: Path)
                 "backgrounds": backgrounds,
             }
         )
+    _run_ota_preview_webp_jobs(thumb_jobs, 0, log_prefix="background-manifest", assets_root=backgrounds_dir)
     _attach_search_tags("backgrounds", [b for c in categories for b in c.get("backgrounds", [])])
     version = _write_versioned_manifest(output_path, "categories", categories)
     print(f"[background-manifest] v{version} — {len(categories)} categories → {output_path}")
@@ -5006,7 +5046,9 @@ def main_with_filter_support() -> int:
         )
         if result != 0:
             return result
-        result = generate_background_store_manifest(repo_root / args.backgrounds_dir, repo_root / args.backgrounds_output)
+        result = generate_background_store_manifest(
+            repo_root / args.backgrounds_dir, repo_root / args.backgrounds_output, base_url=args.base_url
+        )
         if result != 0:
             return result
         result = generate_font_catalog_manifest(

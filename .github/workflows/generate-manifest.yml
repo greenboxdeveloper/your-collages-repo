@@ -315,6 +315,7 @@ jobs:
             Stickers/sticker_store_manifest.json \
             Stickers/**/*_preview.webp \
             Backgrounds/background_store_manifest.json \
+            Backgrounds/**/*_store_preview.webp \
             Fonts/font_catalog.json \
             Shapes/shape_store_manifest.json \
             Shapes/**/*_preview.webp \
