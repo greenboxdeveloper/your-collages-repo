@@ -1,0 +1,13 @@
+{
+  "_help": "In-App Store pack order. Push this file and CI writes storeOrder into the manifest (no app update). first = top of the Store; last = bottom (out of season); every other pack goes in between, A-Z. Use the pack name shown in the app.",
+  "first": [
+    "Christmas Patterns",
+    "Winter Nights",
+    "New Year Nights"
+  ],
+  "last": [
+    "Stars & Stripes Patterns",
+    "Halloween Patterns",
+    "Spooky Nights"
+  ]
+}

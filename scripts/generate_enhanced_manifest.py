@@ -2061,6 +2061,35 @@ def _run_ota_preview_webp_jobs(
     return preview_written
 
 
+def _apply_pack_store_order(categories: list[dict], order_path: Path) -> None:
+    """Adds ``storeOrder`` to every pack from ``store_order.json`` (``first`` → unlisted A–Z → ``last``).
+
+    Pack order in the manifest itself stays the same, so released apps are unaffected; newer builds
+    sort the Store by ``storeOrder``. Unknown names are reported and skipped.
+    """
+    doc = _load_json_if_exists(order_path) if order_path.is_file() else None
+    if not isinstance(doc, dict):
+        return
+    norm = lambda x: re.sub(r"\s+", " ", str(x or "")).strip().lower()
+    by_name = {norm(c["name"]): c for c in categories}
+
+    def pick(key: str) -> list[dict]:
+        found: list[dict] = []
+        for name in doc.get(key) or []:
+            c = by_name.get(norm(name))
+            if c is None:
+                print(f"[store-order] unknown pack {name!r} in {order_path}", file=sys.stderr)
+            elif c not in found:
+                found.append(c)
+        return found
+
+    first = pick("first")
+    last = [c for c in pick("last") if c not in first]
+    middle = sorted((c for c in categories if c not in first and c not in last), key=lambda c: norm(c["name"]))
+    for i, c in enumerate(first + middle + last):
+        c["storeOrder"] = i
+
+
 def generate_sticker_store_manifest(
     stickers_dir: Path,
     output_path: Path,
@@ -2170,6 +2199,7 @@ def generate_sticker_store_manifest(
         assets_root=stickers_dir,
     )
 
+    _apply_pack_store_order(categories, stickers_dir / "store_order.json")
     _attach_search_tags("stickers", [s for c in categories for s in c.get("stickers", [])])
     version = _write_versioned_manifest(output_path, "categories", categories)
     extra = ""
@@ -2276,6 +2306,7 @@ def generate_background_store_manifest(
             }
         )
     _run_ota_preview_webp_jobs(thumb_jobs, 0, log_prefix="background-manifest", assets_root=backgrounds_dir)
+    _apply_pack_store_order(categories, backgrounds_dir / "store_order.json")
     _attach_search_tags("backgrounds", [b for c in categories for b in c.get("backgrounds", [])])
     version = _write_versioned_manifest(output_path, "categories", categories)
     print(f"[background-manifest] v{version} — {len(categories)} categories → {output_path}")

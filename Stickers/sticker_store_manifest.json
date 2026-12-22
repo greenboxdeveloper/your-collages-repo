@@ -1,5 +1,5 @@
 {
-  "version": "5.5",
+  "version": "5.6",
   "categories": [
     {
       "id": "animals",
@@ -263,7 +263,8 @@
         }
       ],
       "bannerImageUrl": null,
-      "promoHeaderUrl": null
+      "promoHeaderUrl": null,
+      "storeOrder": 8
     },
     {
       "id": "barista_kit_pr",
@@ -428,7 +429,8 @@
         }
       ],
       "bannerImageUrl": null,
-      "promoHeaderUrl": null
+      "promoHeaderUrl": null,
+      "storeOrder": 9
     },
     {
       "id": "beach_day_pr",
@@ -902,7 +904,8 @@
         }
       ],
       "bannerImageUrl": null,
-      "promoHeaderUrl": null
+      "promoHeaderUrl": null,
+      "storeOrder": 10
     },
     {
       "id": "birthday_doodles",
@@ -1047,7 +1050,8 @@
         }
       ],
       "bannerImageUrl": null,
-      "promoHeaderUrl": null
+      "promoHeaderUrl": null,
+      "storeOrder": 11
     },
     {
       "id": "botanical_leaves",
@@ -1261,7 +1265,8 @@
         }
       ],
       "bannerImageUrl": null,
-      "promoHeaderUrl": null
+      "promoHeaderUrl": null,
+      "storeOrder": 12
     },
     {
       "id": "bulk",
@@ -1285,7 +1290,8 @@
         }
       ],
       "bannerImageUrl": null,
-      "promoHeaderUrl": null
+      "promoHeaderUrl": null,
+      "storeOrder": 13
     },
     {
       "id": "bunny_ears_pr",
@@ -1352,7 +1358,8 @@
         }
       ],
       "bannerImageUrl": null,
-      "promoHeaderUrl": null
+      "promoHeaderUrl": null,
+      "storeOrder": 14
     },
     {
       "id": "cafe_menu_pr",
@@ -1701,7 +1708,8 @@
         }
       ],
       "bannerImageUrl": null,
-      "promoHeaderUrl": null
+      "promoHeaderUrl": null,
+      "storeOrder": 15
     },
     {
       "id": "cafe_minimal_pr",
@@ -1853,7 +1861,8 @@
         }
       ],
       "bannerImageUrl": null,
-      "promoHeaderUrl": null
+      "promoHeaderUrl": null,
+      "storeOrder": 16
     },
     {
       "id": "cartoon_faces",
@@ -2016,7 +2025,8 @@
         }
       ],
       "bannerImageUrl": null,
-      "promoHeaderUrl": null
+      "promoHeaderUrl": null,
+      "storeOrder": 17
     },
     {
       "id": "chat_bubbles_pr",
@@ -2166,7 +2176,8 @@
         }
       ],
       "bannerImageUrl": null,
-      "promoHeaderUrl": null
+      "promoHeaderUrl": null,
+      "storeOrder": 18
     },
     {
       "id": "chat_words_pr",
@@ -2569,7 +2580,8 @@
         }
       ],
       "bannerImageUrl": null,
-      "promoHeaderUrl": null
+      "promoHeaderUrl": null,
+      "storeOrder": 19
     },
     {
       "id": "christmas_botanicals_pr",
@@ -2874,7 +2886,8 @@
         }
       ],
       "bannerImageUrl": null,
-      "promoHeaderUrl": null
+      "promoHeaderUrl": null,
+      "storeOrder": 5
     },
     {
       "id": "christmas_cute",
@@ -3048,7 +3061,8 @@
         }
       ],
       "bannerImageUrl": null,
-      "promoHeaderUrl": null
+      "promoHeaderUrl": null,
+      "storeOrder": 0
     },
     {
       "id": "christmas_decor_pr",
@@ -3263,7 +3277,8 @@
         }
       ],
       "bannerImageUrl": null,
-      "promoHeaderUrl": null
+      "promoHeaderUrl": null,
+      "storeOrder": 1
     },
     {
       "id": "christmas_greenery",
@@ -3372,7 +3387,8 @@
         }
       ],
       "bannerImageUrl": null,
-      "promoHeaderUrl": null
+      "promoHeaderUrl": null,
+      "storeOrder": 4
     },
     {
       "id": "christmas_props_pr",
@@ -3533,7 +3549,8 @@
         }
       ],
       "bannerImageUrl": null,
-      "promoHeaderUrl": null
+      "promoHeaderUrl": null,
+      "storeOrder": 2
     },
     {
       "id": "christmas_words_pr",
@@ -3697,7 +3714,8 @@
         }
       ],
       "bannerImageUrl": null,
-      "promoHeaderUrl": null
+      "promoHeaderUrl": null,
+      "storeOrder": 3
     },
     {
       "id": "classic_emoji",
@@ -3981,7 +3999,8 @@
         }
       ],
       "bannerImageUrl": null,
-      "promoHeaderUrl": null
+      "promoHeaderUrl": null,
+      "storeOrder": 20
     },
     {
       "id": "cocktail_hour_pr",
@@ -4148,7 +4167,8 @@
         }
       ],
       "bannerImageUrl": null,
-      "promoHeaderUrl": null
+      "promoHeaderUrl": null,
+      "storeOrder": 21
     },
     {
       "id": "coffee_donuts_pr",
@@ -4296,7 +4316,8 @@
         }
       ],
       "bannerImageUrl": null,
-      "promoHeaderUrl": null
+      "promoHeaderUrl": null,
+      "storeOrder": 22
     },
     {
       "id": "cut_out_letters_pr",
@@ -4681,7 +4702,8 @@
         }
       ],
       "bannerImageUrl": null,
-      "promoHeaderUrl": null
+      "promoHeaderUrl": null,
+      "storeOrder": 23
     },
     {
       "id": "frame_tape_pr",
@@ -4717,7 +4739,8 @@
         }
       ],
       "bannerImageUrl": null,
-      "promoHeaderUrl": null
+      "promoHeaderUrl": null,
+      "storeOrder": 24
     },
     {
       "id": "fresh_blooms",
@@ -4927,7 +4950,8 @@
         }
       ],
       "bannerImageUrl": null,
-      "promoHeaderUrl": null
+      "promoHeaderUrl": null,
+      "storeOrder": 25
     },
     {
       "id": "halloween_cute",
@@ -5117,7 +5141,8 @@
         }
       ],
       "bannerImageUrl": null,
-      "promoHeaderUrl": null
+      "promoHeaderUrl": null,
+      "storeOrder": 41
     },
     {
       "id": "halloween_decor_pr",
@@ -5326,7 +5351,8 @@
         }
       ],
       "bannerImageUrl": null,
-      "promoHeaderUrl": null
+      "promoHeaderUrl": null,
+      "storeOrder": 42
     },
     {
       "id": "halloween_party_pr",
@@ -5604,7 +5630,8 @@
         }
       ],
       "bannerImageUrl": null,
-      "promoHeaderUrl": null
+      "promoHeaderUrl": null,
+      "storeOrder": 43
     },
     {
       "id": "halloween_props_pr",
@@ -5869,7 +5896,8 @@
         }
       ],
       "bannerImageUrl": null,
-      "promoHeaderUrl": null
+      "promoHeaderUrl": null,
+      "storeOrder": 44
     },
     {
       "id": "hand_drawn_arrows",
@@ -6159,7 +6187,8 @@
         }
       ],
       "bannerImageUrl": null,
-      "promoHeaderUrl": null
+      "promoHeaderUrl": null,
+      "storeOrder": 26
     },
     {
       "id": "independence_day_badges",
@@ -6328,7 +6357,8 @@
         }
       ],
       "bannerImageUrl": null,
-      "promoHeaderUrl": null
+      "promoHeaderUrl": null,
+      "storeOrder": 40
     },
     {
       "id": "kawaii_snacks_pr",
@@ -6622,7 +6652,8 @@
         }
       ],
       "bannerImageUrl": null,
-      "promoHeaderUrl": null
+      "promoHeaderUrl": null,
+      "storeOrder": 27
     },
     {
       "id": "match_day",
@@ -6847,7 +6878,8 @@
         }
       ],
       "bannerImageUrl": null,
-      "promoHeaderUrl": null
+      "promoHeaderUrl": null,
+      "storeOrder": 28
     },
     {
       "id": "month_labels_pr",
@@ -7029,7 +7061,8 @@
         }
       ],
       "bannerImageUrl": null,
-      "promoHeaderUrl": null
+      "promoHeaderUrl": null,
+      "storeOrder": 29
     },
     {
       "id": "mood_badges_pr",
@@ -7281,7 +7314,8 @@
         }
       ],
       "bannerImageUrl": null,
-      "promoHeaderUrl": null
+      "promoHeaderUrl": null,
+      "storeOrder": 30
     },
     {
       "id": "morning_brew_pr",
@@ -7442,7 +7476,8 @@
         }
       ],
       "bannerImageUrl": null,
-      "promoHeaderUrl": null
+      "promoHeaderUrl": null,
+      "storeOrder": 31
     },
     {
       "id": "movie_night_pr",
@@ -7712,7 +7747,8 @@
         }
       ],
       "bannerImageUrl": null,
-      "promoHeaderUrl": null
+      "promoHeaderUrl": null,
+      "storeOrder": 32
     },
     {
       "id": "new_year_basics",
@@ -7797,7 +7833,8 @@
         }
       ],
       "bannerImageUrl": null,
-      "promoHeaderUrl": null
+      "promoHeaderUrl": null,
+      "storeOrder": 7
     },
     {
       "id": "new_year_party_pr",
@@ -8108,7 +8145,8 @@
         }
       ],
       "bannerImageUrl": null,
-      "promoHeaderUrl": null
+      "promoHeaderUrl": null,
+      "storeOrder": 6
     },
     {
       "id": "ocean_treasures",
@@ -8272,7 +8310,8 @@
         }
       ],
       "bannerImageUrl": null,
-      "promoHeaderUrl": null
+      "promoHeaderUrl": null,
+      "storeOrder": 33
     },
     {
       "id": "science_lab_pr",
@@ -8481,7 +8520,8 @@
         }
       ],
       "bannerImageUrl": null,
-      "promoHeaderUrl": null
+      "promoHeaderUrl": null,
+      "storeOrder": 34
     },
     {
       "id": "social_buzz_pr",
@@ -8916,7 +8956,8 @@
         }
       ],
       "bannerImageUrl": null,
-      "promoHeaderUrl": null
+      "promoHeaderUrl": null,
+      "storeOrder": 35
     },
     {
       "id": "sparkle_moods_pr",
@@ -9245,7 +9286,8 @@
         }
       ],
       "bannerImageUrl": null,
-      "promoHeaderUrl": null
+      "promoHeaderUrl": null,
+      "storeOrder": 36
     },
     {
       "id": "spooky_friends_pr",
@@ -9411,7 +9453,8 @@
         }
       ],
       "bannerImageUrl": null,
-      "promoHeaderUrl": null
+      "promoHeaderUrl": null,
+      "storeOrder": 45
     },
     {
       "id": "stars_stripes",
@@ -9714,7 +9757,8 @@
         }
       ],
       "bannerImageUrl": null,
-      "promoHeaderUrl": null
+      "promoHeaderUrl": null,
+      "storeOrder": 39
     },
     {
       "id": "tiger_roar_pr",
@@ -9766,7 +9810,8 @@
         }
       ],
       "bannerImageUrl": null,
-      "promoHeaderUrl": null
+      "promoHeaderUrl": null,
+      "storeOrder": 37
     },
     {
       "id": "unicorn_crowns_pr",
@@ -9913,7 +9958,8 @@
         }
       ],
       "bannerImageUrl": null,
-      "promoHeaderUrl": null
+      "promoHeaderUrl": null,
+      "storeOrder": 38
     }
   ]
 }

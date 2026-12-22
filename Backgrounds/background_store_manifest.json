@@ -1,5 +1,5 @@
 {
-  "version": "3.6",
+  "version": "3.7",
   "categories": [
     {
       "id": "bold_hearts",
@@ -143,7 +143,8 @@
             "teal"
           ]
         }
-      ]
+      ],
+      "storeOrder": 3
     },
     {
       "id": "bulk",
@@ -254,7 +255,8 @@
             "green"
           ]
         }
-      ]
+      ],
+      "storeOrder": 4
     },
     {
       "id": "candy_doodles",
@@ -418,7 +420,8 @@
             "white"
           ]
         }
-      ]
+      ],
+      "storeOrder": 5
     },
     {
       "id": "christmas_patterns_pr",
@@ -622,7 +625,8 @@
             "kilt"
           ]
         }
-      ]
+      ],
+      "storeOrder": 0
     },
     {
       "id": "floral_patterns",
@@ -765,7 +769,8 @@
             "orange"
           ]
         }
-      ]
+      ],
+      "storeOrder": 6
     },
     {
       "id": "halloween_patterns_pr",
@@ -954,7 +959,8 @@
             "green"
           ]
         }
-      ]
+      ],
+      "storeOrder": 16
     },
     {
       "id": "large_polka_dots",
@@ -1123,7 +1129,8 @@
             "orange"
           ]
         }
-      ]
+      ],
+      "storeOrder": 7
     },
     {
       "id": "medium_polka_dots",
@@ -1296,7 +1303,8 @@
             "orange"
           ]
         }
-      ]
+      ],
+      "storeOrder": 8
     },
     {
       "id": "mini_polka_dots",
@@ -1463,7 +1471,8 @@
             "white"
           ]
         }
-      ]
+      ],
+      "storeOrder": 9
     },
     {
       "id": "new_year_nights_pr",
@@ -1699,7 +1708,8 @@
             "nights"
           ]
         }
-      ]
+      ],
+      "storeOrder": 2
     },
     {
       "id": "ocean_sand_photos",
@@ -1867,7 +1877,8 @@
             "blue"
           ]
         }
-      ]
+      ],
+      "storeOrder": 10
     },
     {
       "id": "paper_textures",
@@ -1979,7 +1990,8 @@
             "white"
           ]
         }
-      ]
+      ],
+      "storeOrder": 11
     },
     {
       "id": "petite_hearts",
@@ -2122,7 +2134,8 @@
             "pink"
           ]
         }
-      ]
+      ],
+      "storeOrder": 12
     },
     {
       "id": "retro_geometric",
@@ -2252,7 +2265,8 @@
             "orange"
           ]
         }
-      ]
+      ],
+      "storeOrder": 13
     },
     {
       "id": "small_polka_dots",
@@ -2419,7 +2433,8 @@
             "orange"
           ]
         }
-      ]
+      ],
+      "storeOrder": 14
     },
     {
       "id": "spooky_nights_pr",
@@ -2553,7 +2568,8 @@
             "purple"
           ]
         }
-      ]
+      ],
+      "storeOrder": 17
     },
     {
       "id": "stars_stripes_patterns",
@@ -2694,7 +2710,8 @@
             "red"
           ]
         }
-      ]
+      ],
+      "storeOrder": 15
     },
     {
       "id": "winter_nights_pr",
@@ -2930,7 +2947,8 @@
             "night sky"
           ]
         }
-      ]
+      ],
+      "storeOrder": 1
     }
   ]
 }
