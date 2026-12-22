@@ -2818,6 +2818,11 @@ def _shape_preview_webp_worker(job: tuple[str, str, int]) -> bool:
     return _render_shape_svg_preview_webp(Path(svg_s), Path(webp_s), max_edge)
 
 
+# Store names for folders that are misspelled. The folder (and the ids made from it) must stay as they are:
+# downloaded files and saved templates on people's phones point to them.
+_SHAPE_PACK_NAME_FIXES = {"Starbrust": "Starburst"}
+
+
 def generate_shape_store_manifest(
     shapes_dir: Path,
     output_path: Path,
@@ -2874,7 +2879,7 @@ def generate_shape_store_manifest(
             continue
         cat_id = _slugify(cat_dir.name)
         folder_base, folder_fd = _folder_display_base_and_premium_default(cat_dir.name)
-        cat_name = _title_from_stem(folder_base)
+        cat_name = _SHAPE_PACK_NAME_FIXES.get(cat_dir.name) or _title_from_stem(folder_base)
         shapes = []
         bu = base_url.rstrip("/") if base_url else None
         for p in vector_files:
