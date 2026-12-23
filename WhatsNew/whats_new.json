@@ -1202,24 +1202,54 @@
           "items": [
             {
               "id": "item1",
-              "icon": "sparkles",
+              "icon": "rectangle.split.3x1",
               "title": "صانع الكاروسيل",
-              "subtitle": "صمّم كولاجاً عريضاً واحداً واحفظه كشرائح منفصلة جاهزة للنشر."
+              "subtitle": "صمّم كولاجاً عريضاً واحداً واحفظه كشرائح منفصلة. ويمكن أن تكون لكل شريحة خلفيتها الخاصة."
             },
             {
               "id": "item2",
-              "icon": "sparkles",
+              "icon": "play.rectangle",
               "title": "فيديو الكاروسيل",
-              "subtitle": "حوّل شرائحك إلى فيديو مع Pro."
+              "subtitle": "مع Pro، حوّل شرائحك إلى فيديو وأضف المزيد من الشرائح."
             },
             {
               "id": "item3",
+              "icon": "square.3.layers.3d",
+              "title": "الطبقات",
+              "subtitle": "انقل الملصقات والنصوص والصور أمام بعضها أو خلفها، وضعها فوق الإطار."
+            },
+            {
+              "id": "item4",
+              "icon": "textformat",
+              "title": "النص",
+              "subtitle": "اكتب مباشرةً على الكولاج وغيّر المظهر بالكامل بلمسة واحدة."
+            },
+            {
+              "id": "item5",
+              "icon": "scissors",
+              "title": "القص بالذكاء الاصطناعي",
+              "subtitle": "اختر من تريد إبقاءه، وحسّن الحواف، ثم أضف حدّاً خارجياً أو ظلاً. استخدام غير محدود مع Pro."
+            },
+            {
+              "id": "item6",
+              "icon": "photo",
+              "title": "صور أوضح",
+              "subtitle": "تظهر الخلفيات والإطارات والملصقات بوضوح في المحرر وفي الصور المحفوظة."
+            },
+            {
+              "id": "item7",
               "icon": "sparkles",
+              "title": "جديد أيضاً",
+              "subtitle": "قصّات منحنية، وتخطيطات تناسب عدد صورك، وملاءمة أفضل على iPhone Duo وiPad."
+            },
+            {
+              "id": "item8",
+              "icon": "party.popper",
               "title": "رأس السنة",
               "subtitle": "قوالب وملصقات وخلفيات جديدة."
             },
             {
-              "id": "item4",
+              "id": "item9",
               "icon": "wrench.and.screwdriver",
               "title": "إصلاحات وأداء",
               "subtitle": "إصلاح الأخطاء وتحسين الأداء."
@@ -1231,24 +1261,54 @@
           "items": [
             {
               "id": "item1",
-              "icon": "sparkles",
+              "icon": "rectangle.split.3x1",
               "title": "Tvorba karuselů",
-              "subtitle": "Navrhněte jednu širokou koláž a uložte ji jako samostatné snímky připravené ke zveřejnění."
+              "subtitle": "Navrhněte jednu širokou koláž a uložte ji jako samostatné snímky. Každý snímek může mít vlastní pozadí."
             },
             {
               "id": "item2",
-              "icon": "sparkles",
+              "icon": "play.rectangle",
               "title": "Video z karuselu",
-              "subtitle": "Proměňte své snímky ve video s Pro."
+              "subtitle": "S Pro proměníte snímky ve video a přidáte další snímky."
             },
             {
               "id": "item3",
+              "icon": "square.3.layers.3d",
+              "title": "Vrstvy",
+              "subtitle": "Přesouvejte samolepky, text a fotky před sebe nebo za sebe i nad rámeček."
+            },
+            {
+              "id": "item4",
+              "icon": "textformat",
+              "title": "Text",
+              "subtitle": "Pište přímo na koláž a změňte celý vzhled jedním klepnutím."
+            },
+            {
+              "id": "item5",
+              "icon": "scissors",
+              "title": "AI výřez",
+              "subtitle": "Vyberte, kdo zůstane, dolaďte okraje a přidejte obrys nebo stín. S Pro bez omezení."
+            },
+            {
+              "id": "item6",
+              "icon": "photo",
+              "title": "Ostřejší obrázky",
+              "subtitle": "Pozadí, rámečky a samolepky jsou ostré v editoru i v uložených obrázcích."
+            },
+            {
+              "id": "item7",
               "icon": "sparkles",
+              "title": "Další novinky",
+              "subtitle": "Zakřivené řezy, rozvržení podle počtu fotek a lepší zobrazení na iPhonu Duo a iPadu."
+            },
+            {
+              "id": "item8",
+              "icon": "party.popper",
               "title": "Nový rok",
               "subtitle": "Nové šablony, samolepky a pozadí."
             },
             {
-              "id": "item4",
+              "id": "item9",
               "icon": "wrench.and.screwdriver",
               "title": "Opravy a výkon",
               "subtitle": "Opravy chyb a vylepšení výkonu."
@@ -1260,24 +1320,54 @@
           "items": [
             {
               "id": "item1",
-              "icon": "sparkles",
+              "icon": "rectangle.split.3x1",
               "title": "Karruselværktøj",
-              "subtitle": "Design én bred collage, og gem den som separate slides, klar til at dele."
+              "subtitle": "Design én bred collage, og gem den som separate slides. Hvert slide kan have sin egen baggrund."
             },
             {
               "id": "item2",
-              "icon": "sparkles",
+              "icon": "play.rectangle",
               "title": "Karruselvideo",
-              "subtitle": "Lav dine slides om til en video med Pro."
+              "subtitle": "Med Pro kan du lave dine slides om til en video og tilføje flere slides."
             },
             {
               "id": "item3",
+              "icon": "square.3.layers.3d",
+              "title": "Lag",
+              "subtitle": "Flyt klistermærker, tekst og billeder foran eller bag hinanden og oven på rammen."
+            },
+            {
+              "id": "item4",
+              "icon": "textformat",
+              "title": "Tekst",
+              "subtitle": "Skriv direkte på din collage, og skift hele udseendet med ét tryk."
+            },
+            {
+              "id": "item5",
+              "icon": "scissors",
+              "title": "AI-udklip",
+              "subtitle": "Vælg, hvem der skal blive, finpuds kanterne, og tilføj en kontur eller skygge. Ubegrænset med Pro."
+            },
+            {
+              "id": "item6",
+              "icon": "photo",
+              "title": "Skarpere billeder",
+              "subtitle": "Baggrunde, rammer og klistermærker står skarpt i editoren og på gemte billeder."
+            },
+            {
+              "id": "item7",
               "icon": "sparkles",
+              "title": "Også nyt",
+              "subtitle": "Buede snit, layouts, der passer til dit antal billeder, og bedre tilpasning til iPhone Duo og iPad."
+            },
+            {
+              "id": "item8",
+              "icon": "party.popper",
               "title": "Nytår",
               "subtitle": "Nye skabeloner, klistermærker og baggrunde."
             },
             {
-              "id": "item4",
+              "id": "item9",
               "icon": "wrench.and.screwdriver",
               "title": "Rettelser og ydeevne",
               "subtitle": "Fejlrettelser og forbedret ydeevne."
@@ -1289,24 +1379,54 @@
           "items": [
             {
               "id": "item1",
-              "icon": "sparkles",
+              "icon": "rectangle.split.3x1",
               "title": "Karussell-Editor",
-              "subtitle": "Gestalte eine breite Collage und speichere sie als einzelne Slides, bereit zum Posten."
+              "subtitle": "Gestalte eine breite Collage und speichere sie als einzelne Slides. Jeder Slide kann einen eigenen Hintergrund haben."
             },
             {
               "id": "item2",
-              "icon": "sparkles",
+              "icon": "play.rectangle",
               "title": "Karussell-Video",
-              "subtitle": "Verwandle deine Slides mit Pro in ein Video."
+              "subtitle": "Mit Pro machst du aus deinen Slides ein Video und fügst weitere Slides hinzu."
             },
             {
               "id": "item3",
+              "icon": "square.3.layers.3d",
+              "title": "Ebenen",
+              "subtitle": "Verschiebe Sticker, Text und Fotos vor- oder hintereinander und über deinen Rahmen."
+            },
+            {
+              "id": "item4",
+              "icon": "textformat",
+              "title": "Text",
+              "subtitle": "Schreib direkt auf deine Collage und ändere den ganzen Look mit einem Tipp."
+            },
+            {
+              "id": "item5",
+              "icon": "scissors",
+              "title": "KI-Ausschnitt",
+              "subtitle": "Wähle, wer bleibt, verfeinere die Kanten und füge Kontur oder Schatten hinzu. Unbegrenzt mit Pro."
+            },
+            {
+              "id": "item6",
+              "icon": "photo",
+              "title": "Schärfere Bilder",
+              "subtitle": "Hintergründe, Rahmen und Sticker sind im Editor und in gespeicherten Bildern gestochen scharf."
+            },
+            {
+              "id": "item7",
               "icon": "sparkles",
+              "title": "Außerdem neu",
+              "subtitle": "Kurvige Schnitte, Layouts passend zur Anzahl deiner Fotos und bessere Darstellung auf iPhone Duo und iPad."
+            },
+            {
+              "id": "item8",
+              "icon": "party.popper",
               "title": "Neujahr",
               "subtitle": "Neue Vorlagen, Sticker und Hintergründe."
             },
             {
-              "id": "item4",
+              "id": "item9",
               "icon": "wrench.and.screwdriver",
               "title": "Fehlerbehebung & Leistung",
               "subtitle": "Fehler behoben und Leistung verbessert."
@@ -1318,24 +1438,54 @@
           "items": [
             {
               "id": "item1",
-              "icon": "sparkles",
+              "icon": "rectangle.split.3x1",
               "title": "Δημιουργία καρουζέλ",
-              "subtitle": "Σχεδιάστε ένα φαρδύ κολάζ και αποθηκεύστε το ως ξεχωριστές διαφάνειες, έτοιμες για δημοσίευση."
+              "subtitle": "Σχεδιάστε ένα φαρδύ κολάζ και αποθηκεύστε το ως ξεχωριστές διαφάνειες. Κάθε διαφάνεια μπορεί να έχει το δικό της φόντο."
             },
             {
               "id": "item2",
-              "icon": "sparkles",
+              "icon": "play.rectangle",
               "title": "Βίντεο καρουζέλ",
-              "subtitle": "Μετατρέψτε τις διαφάνειές σας σε βίντεο με το Pro."
+              "subtitle": "Με το Pro, μετατρέψτε τις διαφάνειές σας σε βίντεο και προσθέστε περισσότερες."
             },
             {
               "id": "item3",
+              "icon": "square.3.layers.3d",
+              "title": "Επίπεδα",
+              "subtitle": "Μετακινήστε αυτοκόλλητα, κείμενο και φωτογραφίες μπροστά ή πίσω το ένα από το άλλο και πάνω από το πλαίσιο."
+            },
+            {
+              "id": "item4",
+              "icon": "textformat",
+              "title": "Κείμενο",
+              "subtitle": "Γράψτε απευθείας πάνω στο κολάζ και αλλάξτε όλη την εμφάνιση με ένα πάτημα."
+            },
+            {
+              "id": "item5",
+              "icon": "scissors",
+              "title": "Αποκοπή AI",
+              "subtitle": "Επιλέξτε ποιος θα μείνει, βελτιώστε τις άκρες και προσθέστε περίγραμμα ή σκιά. Απεριόριστα με το Pro."
+            },
+            {
+              "id": "item6",
+              "icon": "photo",
+              "title": "Πιο καθαρές εικόνες",
+              "subtitle": "Τα φόντα, τα πλαίσια και τα αυτοκόλλητα είναι ευκρινή στον επεξεργαστή και στις αποθηκευμένες εικόνες."
+            },
+            {
+              "id": "item7",
               "icon": "sparkles",
+              "title": "Επίσης νέα",
+              "subtitle": "Καμπύλες κοπές, διατάξεις για τον αριθμό των φωτογραφιών σας και καλύτερη προσαρμογή σε iPhone Duo και iPad."
+            },
+            {
+              "id": "item8",
+              "icon": "party.popper",
               "title": "Πρωτοχρονιά",
               "subtitle": "Νέα πρότυπα, αυτοκόλλητα και φόντα."
             },
             {
-              "id": "item4",
+              "id": "item9",
               "icon": "wrench.and.screwdriver",
               "title": "Διορθώσεις & απόδοση",
               "subtitle": "Διορθώσεις σφαλμάτων και βελτιώσεις απόδοσης."
@@ -1347,24 +1497,54 @@
           "items": [
             {
               "id": "item1",
-              "icon": "sparkles",
+              "icon": "rectangle.split.3x1",
               "title": "Carousel Maker",
-              "subtitle": "Design one wide collage and save it as separate slides, ready to post."
+              "subtitle": "Design one wide collage and save it as separate slides. Each slide can have its own background."
             },
             {
               "id": "item2",
-              "icon": "sparkles",
+              "icon": "play.rectangle",
               "title": "Carousel video",
-              "subtitle": "Turn your slides into a video with Pro."
+              "subtitle": "With Pro, turn your slides into a video and add more slides."
             },
             {
               "id": "item3",
+              "icon": "square.3.layers.3d",
+              "title": "Layers",
+              "subtitle": "Move stickers, text and photos in front of or behind each other, and on top of your frame."
+            },
+            {
+              "id": "item4",
+              "icon": "textformat",
+              "title": "Text",
+              "subtitle": "Write right on your collage and change the whole look with one tap."
+            },
+            {
+              "id": "item5",
+              "icon": "scissors",
+              "title": "AI Cutout",
+              "subtitle": "Choose who to keep, refine the edges, then add an outline or shadow. Unlimited with Pro."
+            },
+            {
+              "id": "item6",
+              "icon": "photo",
+              "title": "Sharper pictures",
+              "subtitle": "Backgrounds, frames and stickers look crisp in the editor and in saved images."
+            },
+            {
+              "id": "item7",
               "icon": "sparkles",
+              "title": "Also new",
+              "subtitle": "Curved slice cuts, layouts that fit your number of photos, and a better fit on iPhone Duo and iPad."
+            },
+            {
+              "id": "item8",
+              "icon": "party.popper",
               "title": "New Year",
               "subtitle": "New templates, stickers and backgrounds."
             },
             {
-              "id": "item4",
+              "id": "item9",
               "icon": "wrench.and.screwdriver",
               "title": "Fixes & performance",
               "subtitle": "Bug fixes and performance improvements."
@@ -1376,24 +1556,54 @@
           "items": [
             {
               "id": "item1",
-              "icon": "sparkles",
+              "icon": "rectangle.split.3x1",
               "title": "Carousel Maker",
-              "subtitle": "Design one wide collage and save it as separate slides, ready to post."
+              "subtitle": "Design one wide collage and save it as separate slides. Each slide can have its own background."
             },
             {
               "id": "item2",
-              "icon": "sparkles",
+              "icon": "play.rectangle",
               "title": "Carousel video",
-              "subtitle": "Turn your slides into a video with Pro."
+              "subtitle": "With Pro, turn your slides into a video and add more slides."
             },
             {
               "id": "item3",
+              "icon": "square.3.layers.3d",
+              "title": "Layers",
+              "subtitle": "Move stickers, text and photos in front of or behind each other, and on top of your frame."
+            },
+            {
+              "id": "item4",
+              "icon": "textformat",
+              "title": "Text",
+              "subtitle": "Write right on your collage and change the whole look with one tap."
+            },
+            {
+              "id": "item5",
+              "icon": "scissors",
+              "title": "AI Cutout",
+              "subtitle": "Choose who to keep, refine the edges, then add an outline or shadow. Unlimited with Pro."
+            },
+            {
+              "id": "item6",
+              "icon": "photo",
+              "title": "Sharper pictures",
+              "subtitle": "Backgrounds, frames and stickers look crisp in the editor and in saved images."
+            },
+            {
+              "id": "item7",
               "icon": "sparkles",
+              "title": "Also new",
+              "subtitle": "Curved slice cuts, layouts that fit your number of photos, and a better fit on iPhone Duo and iPad."
+            },
+            {
+              "id": "item8",
+              "icon": "party.popper",
               "title": "New Year",
               "subtitle": "New templates, stickers and backgrounds."
             },
             {
-              "id": "item4",
+              "id": "item9",
               "icon": "wrench.and.screwdriver",
               "title": "Fixes & performance",
               "subtitle": "Bug fixes and performance improvements."
@@ -1405,24 +1615,54 @@
           "items": [
             {
               "id": "item1",
-              "icon": "sparkles",
+              "icon": "rectangle.split.3x1",
               "title": "Carousel Maker",
-              "subtitle": "Design one wide collage and save it as separate slides, ready to post."
+              "subtitle": "Design one wide collage and save it as separate slides. Each slide can have its own background."
             },
             {
               "id": "item2",
-              "icon": "sparkles",
+              "icon": "play.rectangle",
               "title": "Carousel video",
-              "subtitle": "Turn your slides into a video with Pro."
+              "subtitle": "With Pro, turn your slides into a video and add more slides."
             },
             {
               "id": "item3",
+              "icon": "square.3.layers.3d",
+              "title": "Layers",
+              "subtitle": "Move stickers, text and photos in front of or behind each other, and on top of your frame."
+            },
+            {
+              "id": "item4",
+              "icon": "textformat",
+              "title": "Text",
+              "subtitle": "Write right on your collage and change the whole look with one tap."
+            },
+            {
+              "id": "item5",
+              "icon": "scissors",
+              "title": "AI Cutout",
+              "subtitle": "Choose who to keep, refine the edges, then add an outline or shadow. Unlimited with Pro."
+            },
+            {
+              "id": "item6",
+              "icon": "photo",
+              "title": "Sharper pictures",
+              "subtitle": "Backgrounds, frames and stickers look crisp in the editor and in saved images."
+            },
+            {
+              "id": "item7",
               "icon": "sparkles",
+              "title": "Also new",
+              "subtitle": "Curved slice cuts, layouts that fit your number of photos, and a better fit on iPhone Duo and iPad."
+            },
+            {
+              "id": "item8",
+              "icon": "party.popper",
               "title": "New Year",
               "subtitle": "New templates, stickers and backgrounds."
             },
             {
-              "id": "item4",
+              "id": "item9",
               "icon": "wrench.and.screwdriver",
               "title": "Fixes & performance",
               "subtitle": "Bug fixes and performance improvements."
@@ -1434,24 +1674,54 @@
           "items": [
             {
               "id": "item1",
-              "icon": "sparkles",
+              "icon": "rectangle.split.3x1",
               "title": "Carousel Maker",
-              "subtitle": "Design one wide collage and save it as separate slides, ready to post."
+              "subtitle": "Design one wide collage and save it as separate slides. Each slide can have its own background."
             },
             {
               "id": "item2",
-              "icon": "sparkles",
+              "icon": "play.rectangle",
               "title": "Carousel video",
-              "subtitle": "Turn your slides into a video with Pro."
+              "subtitle": "With Pro, turn your slides into a video and add more slides."
             },
             {
               "id": "item3",
+              "icon": "square.3.layers.3d",
+              "title": "Layers",
+              "subtitle": "Move stickers, text and photos in front of or behind each other, and on top of your frame."
+            },
+            {
+              "id": "item4",
+              "icon": "textformat",
+              "title": "Text",
+              "subtitle": "Write right on your collage and change the whole look with one tap."
+            },
+            {
+              "id": "item5",
+              "icon": "scissors",
+              "title": "AI Cutout",
+              "subtitle": "Choose who to keep, refine the edges, then add an outline or shadow. Unlimited with Pro."
+            },
+            {
+              "id": "item6",
+              "icon": "photo",
+              "title": "Sharper pictures",
+              "subtitle": "Backgrounds, frames and stickers look crisp in the editor and in saved images."
+            },
+            {
+              "id": "item7",
               "icon": "sparkles",
+              "title": "Also new",
+              "subtitle": "Curved slice cuts, layouts that fit your number of photos, and a better fit on iPhone Duo and iPad."
+            },
+            {
+              "id": "item8",
+              "icon": "party.popper",
               "title": "New Year",
               "subtitle": "New templates, stickers and backgrounds."
             },
             {
-              "id": "item4",
+              "id": "item9",
               "icon": "wrench.and.screwdriver",
               "title": "Fixes & performance",
               "subtitle": "Bug fixes and performance improvements."
@@ -1463,24 +1733,54 @@
           "items": [
             {
               "id": "item1",
-              "icon": "sparkles",
+              "icon": "rectangle.split.3x1",
               "title": "Creador de carruseles",
-              "subtitle": "Diseña un collage ancho y guárdalo en diapositivas separadas, listas para publicar."
+              "subtitle": "Diseña un collage ancho y guárdalo en diapositivas separadas. Cada diapositiva puede tener su propio fondo."
             },
             {
               "id": "item2",
-              "icon": "sparkles",
+              "icon": "play.rectangle",
               "title": "Vídeo del carrusel",
-              "subtitle": "Convierte tus diapositivas en un vídeo con Pro."
+              "subtitle": "Con Pro, convierte tus diapositivas en un vídeo y añade más diapositivas."
             },
             {
               "id": "item3",
+              "icon": "square.3.layers.3d",
+              "title": "Capas",
+              "subtitle": "Mueve pegatinas, texto y fotos delante o detrás unos de otros, y por encima del marco."
+            },
+            {
+              "id": "item4",
+              "icon": "textformat",
+              "title": "Texto",
+              "subtitle": "Escribe directamente sobre tu collage y cambia todo el estilo con un toque."
+            },
+            {
+              "id": "item5",
+              "icon": "scissors",
+              "title": "Recorte con IA",
+              "subtitle": "Elige quién se queda, perfecciona los bordes y añade un contorno o una sombra. Sin límites con Pro."
+            },
+            {
+              "id": "item6",
+              "icon": "photo",
+              "title": "Imágenes más nítidas",
+              "subtitle": "Los fondos, marcos y pegatinas se ven nítidos en el editor y en las imágenes guardadas."
+            },
+            {
+              "id": "item7",
               "icon": "sparkles",
+              "title": "También nuevo",
+              "subtitle": "Cortes curvos, diseños que se adaptan a tu número de fotos y mejor ajuste en iPhone Duo y iPad."
+            },
+            {
+              "id": "item8",
+              "icon": "party.popper",
               "title": "Año Nuevo",
               "subtitle": "Nuevas plantillas, pegatinas y fondos."
             },
             {
-              "id": "item4",
+              "id": "item9",
               "icon": "wrench.and.screwdriver",
               "title": "Correcciones y rendimiento",
               "subtitle": "Corrección de errores y mejoras de rendimiento."
@@ -1492,24 +1792,54 @@
           "items": [
             {
               "id": "item1",
-              "icon": "sparkles",
+              "icon": "rectangle.split.3x1",
               "title": "Creador de carruseles",
-              "subtitle": "Diseña un collage ancho y guárdalo en diapositivas separadas, listas para publicar."
+              "subtitle": "Diseña un collage ancho y guárdalo en diapositivas separadas. Cada diapositiva puede tener su propio fondo."
             },
             {
               "id": "item2",
-              "icon": "sparkles",
+              "icon": "play.rectangle",
               "title": "Video del carrusel",
-              "subtitle": "Convierte tus diapositivas en un video con Pro."
+              "subtitle": "Con Pro, convierte tus diapositivas en un video y agrega más diapositivas."
             },
             {
               "id": "item3",
+              "icon": "square.3.layers.3d",
+              "title": "Capas",
+              "subtitle": "Mueve stickers, texto y fotos delante o detrás unos de otros, y por encima del marco."
+            },
+            {
+              "id": "item4",
+              "icon": "textformat",
+              "title": "Texto",
+              "subtitle": "Escribe directamente sobre tu collage y cambia todo el estilo con un toque."
+            },
+            {
+              "id": "item5",
+              "icon": "scissors",
+              "title": "Recorte con IA",
+              "subtitle": "Elige quién se queda, perfecciona los bordes y agrega un contorno o una sombra. Sin límites con Pro."
+            },
+            {
+              "id": "item6",
+              "icon": "photo",
+              "title": "Imágenes más nítidas",
+              "subtitle": "Los fondos, marcos y stickers se ven nítidos en el editor y en las imágenes guardadas."
+            },
+            {
+              "id": "item7",
               "icon": "sparkles",
+              "title": "También nuevo",
+              "subtitle": "Cortes curvos, diseños que se adaptan a tu número de fotos y mejor ajuste en iPhone Duo y iPad."
+            },
+            {
+              "id": "item8",
+              "icon": "party.popper",
               "title": "Año Nuevo",
               "subtitle": "Nuevas plantillas, stickers y fondos."
             },
             {
-              "id": "item4",
+              "id": "item9",
               "icon": "wrench.and.screwdriver",
               "title": "Correcciones y rendimiento",
               "subtitle": "Corrección de errores y mejoras de rendimiento."
@@ -1521,24 +1851,54 @@
           "items": [
             {
               "id": "item1",
-              "icon": "sparkles",
+              "icon": "rectangle.split.3x1",
               "title": "Karusellityökalu",
-              "subtitle": "Suunnittele yksi leveä kollaasi ja tallenna se erillisinä dioina, valmiina julkaistavaksi."
+              "subtitle": "Suunnittele yksi leveä kollaasi ja tallenna se erillisinä dioina. Jokaisella dialla voi olla oma tausta."
             },
             {
               "id": "item2",
-              "icon": "sparkles",
+              "icon": "play.rectangle",
               "title": "Karusellivideo",
-              "subtitle": "Muuta diasi videoksi Pro-versiolla."
+              "subtitle": "Pro-versiolla muutat diasi videoksi ja lisäät dioja."
             },
             {
               "id": "item3",
+              "icon": "square.3.layers.3d",
+              "title": "Tasot",
+              "subtitle": "Siirrä tarroja, tekstiä ja kuvia toistensa eteen tai taakse sekä kehyksen päälle."
+            },
+            {
+              "id": "item4",
+              "icon": "textformat",
+              "title": "Teksti",
+              "subtitle": "Kirjoita suoraan kollaasiin ja vaihda koko tyyli yhdellä napautuksella."
+            },
+            {
+              "id": "item5",
+              "icon": "scissors",
+              "title": "Tekoälyrajaus",
+              "subtitle": "Valitse, ketkä jäävät, viimeistele reunat ja lisää ääriviiva tai varjo. Rajattomasti Pro-versiolla."
+            },
+            {
+              "id": "item6",
+              "icon": "photo",
+              "title": "Terävämmät kuvat",
+              "subtitle": "Taustat, kehykset ja tarrat näkyvät terävinä muokkaimessa ja tallennetuissa kuvissa."
+            },
+            {
+              "id": "item7",
               "icon": "sparkles",
+              "title": "Lisäksi uutta",
+              "subtitle": "Kaarevat leikkaukset, kuvien määrään sopivat asettelut ja parempi sovitus iPhone Duolle ja iPadille."
+            },
+            {
+              "id": "item8",
+              "icon": "party.popper",
               "title": "Uusivuosi",
               "subtitle": "Uusia malleja, tarroja ja taustoja."
             },
             {
-              "id": "item4",
+              "id": "item9",
               "icon": "wrench.and.screwdriver",
               "title": "Korjaukset ja suorituskyky",
               "subtitle": "Virhekorjauksia ja suorituskyvyn parannuksia."
@@ -1550,24 +1910,54 @@
           "items": [
             {
               "id": "item1",
-              "icon": "sparkles",
+              "icon": "rectangle.split.3x1",
               "title": "Créateur de carrousels",
-              "subtitle": "Composez un large collage et enregistrez-le en diapositives séparées, prêtes à publier."
+              "subtitle": "Composez un large collage et enregistrez-le en diapositives séparées. Chaque diapositive peut avoir son propre fond."
             },
             {
               "id": "item2",
-              "icon": "sparkles",
+              "icon": "play.rectangle",
               "title": "Vidéo du carrousel",
-              "subtitle": "Transformez vos diapositives en vidéo avec Pro."
+              "subtitle": "Avec Pro, transformez vos diapositives en vidéo et ajoutez-en davantage."
             },
             {
               "id": "item3",
+              "icon": "square.3.layers.3d",
+              "title": "Calques",
+              "subtitle": "Placez autocollants, textes et photos les uns devant ou derrière les autres, et par-dessus votre cadre."
+            },
+            {
+              "id": "item4",
+              "icon": "textformat",
+              "title": "Texte",
+              "subtitle": "Écrivez directement sur votre collage et changez tout le style en un toucher."
+            },
+            {
+              "id": "item5",
+              "icon": "scissors",
+              "title": "Détourage IA",
+              "subtitle": "Choisissez qui garder, affinez les contours, puis ajoutez un liseré ou une ombre. Illimité avec Pro."
+            },
+            {
+              "id": "item6",
+              "icon": "photo",
+              "title": "Images plus nettes",
+              "subtitle": "Les fonds, cadres et autocollants sont nets dans l’éditeur et dans les images enregistrées."
+            },
+            {
+              "id": "item7",
               "icon": "sparkles",
+              "title": "Autres nouveautés",
+              "subtitle": "Découpes courbes, mises en page adaptées à votre nombre de photos et meilleur affichage sur iPhone Duo et iPad."
+            },
+            {
+              "id": "item8",
+              "icon": "party.popper",
               "title": "Nouvel An",
               "subtitle": "Nouveaux modèles, autocollants et fonds."
             },
             {
-              "id": "item4",
+              "id": "item9",
               "icon": "wrench.and.screwdriver",
               "title": "Corrections et performances",
               "subtitle": "Correction de bugs et amélioration des performances."
@@ -1579,24 +1969,54 @@
           "items": [
             {
               "id": "item1",
-              "icon": "sparkles",
+              "icon": "rectangle.split.3x1",
               "title": "Créateur de carrousels",
-              "subtitle": "Composez un large collage et enregistrez-le en diapositives séparées, prêtes à publier."
+              "subtitle": "Composez un large collage et enregistrez-le en diapositives séparées. Chaque diapositive peut avoir son propre fond."
             },
             {
               "id": "item2",
-              "icon": "sparkles",
+              "icon": "play.rectangle",
               "title": "Vidéo du carrousel",
-              "subtitle": "Transformez vos diapositives en vidéo avec Pro."
+              "subtitle": "Avec Pro, transformez vos diapositives en vidéo et ajoutez-en davantage."
             },
             {
               "id": "item3",
+              "icon": "square.3.layers.3d",
+              "title": "Calques",
+              "subtitle": "Placez autocollants, textes et photos les uns devant ou derrière les autres, et par-dessus votre cadre."
+            },
+            {
+              "id": "item4",
+              "icon": "textformat",
+              "title": "Texte",
+              "subtitle": "Écrivez directement sur votre collage et changez tout le style en un toucher."
+            },
+            {
+              "id": "item5",
+              "icon": "scissors",
+              "title": "Détourage IA",
+              "subtitle": "Choisissez qui garder, affinez les contours, puis ajoutez un liseré ou une ombre. Illimité avec Pro."
+            },
+            {
+              "id": "item6",
+              "icon": "photo",
+              "title": "Images plus nettes",
+              "subtitle": "Les fonds, cadres et autocollants sont nets dans l’éditeur et dans les images enregistrées."
+            },
+            {
+              "id": "item7",
               "icon": "sparkles",
+              "title": "Autres nouveautés",
+              "subtitle": "Découpes courbes, mises en page adaptées à votre nombre de photos et meilleur affichage sur iPhone Duo et iPad."
+            },
+            {
+              "id": "item8",
+              "icon": "party.popper",
               "title": "Nouvel An",
               "subtitle": "Nouveaux modèles, autocollants et fonds."
             },
             {
-              "id": "item4",
+              "id": "item9",
               "icon": "wrench.and.screwdriver",
               "title": "Corrections et performances",
               "subtitle": "Correction de bugs et amélioration des performances."
@@ -1608,24 +2028,54 @@
           "items": [
             {
               "id": "item1",
-              "icon": "sparkles",
+              "icon": "rectangle.split.3x1",
               "title": "Izrada karusela",
-              "subtitle": "Osmislite jedan široki kolaž i spremite ga kao zasebne slajdove, spremne za objavu."
+              "subtitle": "Osmislite jedan široki kolaž i spremite ga kao zasebne slajdove. Svaki slajd može imati vlastitu pozadinu."
             },
             {
               "id": "item2",
-              "icon": "sparkles",
+              "icon": "play.rectangle",
               "title": "Videozapis karusela",
-              "subtitle": "Pretvorite slajdove u videozapis uz Pro."
+              "subtitle": "Uz Pro pretvorite slajdove u videozapis i dodajte još slajdova."
             },
             {
               "id": "item3",
+              "icon": "square.3.layers.3d",
+              "title": "Slojevi",
+              "subtitle": "Pomičite naljepnice, tekst i fotografije ispred ili iza drugih elemenata te iznad okvira."
+            },
+            {
+              "id": "item4",
+              "icon": "textformat",
+              "title": "Tekst",
+              "subtitle": "Pišite izravno na kolažu i promijenite cijeli izgled jednim dodirom."
+            },
+            {
+              "id": "item5",
+              "icon": "scissors",
+              "title": "AI izrezivanje",
+              "subtitle": "Odaberite tko ostaje, dotjerajte rubove pa dodajte obrub ili sjenu. Neograničeno uz Pro."
+            },
+            {
+              "id": "item6",
+              "icon": "photo",
+              "title": "Oštrije slike",
+              "subtitle": "Pozadine, okviri i naljepnice oštri su u uređivaču i na spremljenim slikama."
+            },
+            {
+              "id": "item7",
               "icon": "sparkles",
+              "title": "Također novo",
+              "subtitle": "Zakrivljeni rezovi, rasporedi prema broju fotografija i bolji prikaz na uređajima iPhone Duo i iPad."
+            },
+            {
+              "id": "item8",
+              "icon": "party.popper",
               "title": "Nova godina",
               "subtitle": "Novi predlošci, naljepnice i pozadine."
             },
             {
-              "id": "item4",
+              "id": "item9",
               "icon": "wrench.and.screwdriver",
               "title": "Ispravci i performanse",
               "subtitle": "Ispravci pogrešaka i poboljšanja performansi."
@@ -1637,24 +2087,54 @@
           "items": [
             {
               "id": "item1",
-              "icon": "sparkles",
+              "icon": "rectangle.split.3x1",
               "title": "Karusszelkészítő",
-              "subtitle": "Tervezz egy széles kollázst, és mentsd külön diákként, posztolásra készen."
+              "subtitle": "Tervezz egy széles kollázst, és mentsd külön diákként. Minden diának saját háttere lehet."
             },
             {
               "id": "item2",
-              "icon": "sparkles",
+              "icon": "play.rectangle",
               "title": "Karusszelvideó",
-              "subtitle": "Alakítsd videóvá a diáidat a Pro verzióval."
+              "subtitle": "A Pro verzióval videóvá alakíthatod a diáidat, és több diát adhatsz hozzá."
             },
             {
               "id": "item3",
+              "icon": "square.3.layers.3d",
+              "title": "Rétegek",
+              "subtitle": "Helyezd a matricákat, szövegeket és fotókat egymás elé vagy mögé, akár a keret fölé is."
+            },
+            {
+              "id": "item4",
+              "icon": "textformat",
+              "title": "Szöveg",
+              "subtitle": "Írj közvetlenül a kollázsra, és változtasd meg a teljes stílust egyetlen koppintással."
+            },
+            {
+              "id": "item5",
+              "icon": "scissors",
+              "title": "AI-kivágás",
+              "subtitle": "Válaszd ki, ki maradjon, finomítsd a széleket, majd adj hozzá körvonalat vagy árnyékot. A Pro verzióval korlátlanul."
+            },
+            {
+              "id": "item6",
+              "icon": "photo",
+              "title": "Élesebb képek",
+              "subtitle": "A hátterek, keretek és matricák élesek a szerkesztőben és a mentett képeken is."
+            },
+            {
+              "id": "item7",
               "icon": "sparkles",
+              "title": "További újdonságok",
+              "subtitle": "Íves vágások, a fotóid számához illő elrendezések és jobb megjelenés iPhone Duón és iPaden."
+            },
+            {
+              "id": "item8",
+              "icon": "party.popper",
               "title": "Újév",
               "subtitle": "Új sablonok, matricák és hátterek."
             },
             {
-              "id": "item4",
+              "id": "item9",
               "icon": "wrench.and.screwdriver",
               "title": "Javítások és teljesítmény",
               "subtitle": "Hibajavítások és jobb teljesítmény."
@@ -1666,24 +2146,54 @@
           "items": [
             {
               "id": "item1",
-              "icon": "sparkles",
+              "icon": "rectangle.split.3x1",
               "title": "Pembuat Carousel",
-              "subtitle": "Rancang satu kolase lebar dan simpan sebagai slide terpisah yang siap diposting."
+              "subtitle": "Rancang satu kolase lebar dan simpan sebagai slide terpisah. Setiap slide bisa punya latar sendiri."
             },
             {
               "id": "item2",
-              "icon": "sparkles",
+              "icon": "play.rectangle",
               "title": "Video carousel",
-              "subtitle": "Ubah slide Anda menjadi video dengan Pro."
+              "subtitle": "Dengan Pro, ubah slide Anda menjadi video dan tambahkan lebih banyak slide."
             },
             {
               "id": "item3",
+              "icon": "square.3.layers.3d",
+              "title": "Lapisan",
+              "subtitle": "Pindahkan stiker, teks, dan foto ke depan atau ke belakang satu sama lain, dan ke atas bingkai."
+            },
+            {
+              "id": "item4",
+              "icon": "textformat",
+              "title": "Teks",
+              "subtitle": "Tulis langsung di kolase dan ubah seluruh gayanya dengan sekali ketuk."
+            },
+            {
+              "id": "item5",
+              "icon": "scissors",
+              "title": "Potong AI",
+              "subtitle": "Pilih siapa yang dipertahankan, rapikan tepinya, lalu tambahkan garis tepi atau bayangan. Tanpa batas dengan Pro."
+            },
+            {
+              "id": "item6",
+              "icon": "photo",
+              "title": "Gambar lebih tajam",
+              "subtitle": "Latar, bingkai, dan stiker terlihat tajam di editor dan di gambar yang disimpan."
+            },
+            {
+              "id": "item7",
               "icon": "sparkles",
+              "title": "Juga baru",
+              "subtitle": "Potongan melengkung, tata letak sesuai jumlah foto, dan tampilan lebih pas di iPhone Duo dan iPad."
+            },
+            {
+              "id": "item8",
+              "icon": "party.popper",
               "title": "Tahun Baru",
               "subtitle": "Templat, stiker, dan latar baru."
             },
             {
-              "id": "item4",
+              "id": "item9",
               "icon": "wrench.and.screwdriver",
               "title": "Perbaikan & performa",
               "subtitle": "Perbaikan bug dan peningkatan performa."
@@ -1695,24 +2205,54 @@
           "items": [
             {
               "id": "item1",
-              "icon": "sparkles",
+              "icon": "rectangle.split.3x1",
               "title": "Creazione caroselli",
-              "subtitle": "Progetta un collage largo e salvalo in slide separate, pronte da pubblicare."
+              "subtitle": "Progetta un collage largo e salvalo in slide separate. Ogni slide può avere il proprio sfondo."
             },
             {
               "id": "item2",
-              "icon": "sparkles",
+              "icon": "play.rectangle",
               "title": "Video del carosello",
-              "subtitle": "Trasforma le tue slide in un video con Pro."
+              "subtitle": "Con Pro trasformi le tue slide in un video e ne aggiungi altre."
             },
             {
               "id": "item3",
+              "icon": "square.3.layers.3d",
+              "title": "Livelli",
+              "subtitle": "Sposta adesivi, testo e foto uno davanti o dietro l’altro, e sopra la cornice."
+            },
+            {
+              "id": "item4",
+              "icon": "textformat",
+              "title": "Testo",
+              "subtitle": "Scrivi direttamente sul collage e cambia tutto lo stile con un tocco."
+            },
+            {
+              "id": "item5",
+              "icon": "scissors",
+              "title": "Ritaglio IA",
+              "subtitle": "Scegli chi tenere, rifinisci i bordi e aggiungi un contorno o un’ombra. Senza limiti con Pro."
+            },
+            {
+              "id": "item6",
+              "icon": "photo",
+              "title": "Immagini più nitide",
+              "subtitle": "Sfondi, cornici e adesivi sono nitidi nell’editor e nelle immagini salvate."
+            },
+            {
+              "id": "item7",
               "icon": "sparkles",
+              "title": "Altre novità",
+              "subtitle": "Tagli curvi, layout adatti al numero di foto e una resa migliore su iPhone Duo e iPad."
+            },
+            {
+              "id": "item8",
+              "icon": "party.popper",
               "title": "Capodanno",
               "subtitle": "Nuovi modelli, adesivi e sfondi."
             },
             {
-              "id": "item4",
+              "id": "item9",
               "icon": "wrench.and.screwdriver",
               "title": "Correzioni e prestazioni",
               "subtitle": "Correzione di bug e miglioramento delle prestazioni."
@@ -1724,24 +2264,54 @@
           "items": [
             {
               "id": "item1",
-              "icon": "sparkles",
+              "icon": "rectangle.split.3x1",
               "title": "カルーセルメーカー",
-              "subtitle": "横長のコラージュを1枚デザインして、投稿しやすい別々のスライドとして保存できます。"
+              "subtitle": "横長のコラージュを1枚デザインして、別々のスライドとして保存できます。背景はスライドごとに変えられます。"
             },
             {
               "id": "item2",
-              "icon": "sparkles",
+              "icon": "play.rectangle",
               "title": "カルーセル動画",
-              "subtitle": "Proならスライドを動画にできます。"
+              "subtitle": "Proならスライドを動画にしたり、スライドを増やしたりできます。"
             },
             {
               "id": "item3",
+              "icon": "square.3.layers.3d",
+              "title": "レイヤー",
+              "subtitle": "ステッカー、テキスト、写真の重なり順を変えたり、フレームの上に重ねたりできます。"
+            },
+            {
+              "id": "item4",
+              "icon": "textformat",
+              "title": "テキスト",
+              "subtitle": "コラージュに直接文字を入力して、ワンタップで雰囲気を変えられます。"
+            },
+            {
+              "id": "item5",
+              "icon": "scissors",
+              "title": "AI切り抜き",
+              "subtitle": "残す人を選び、輪郭を整えて、縁取りや影を追加できます。Proなら回数無制限です。"
+            },
+            {
+              "id": "item6",
+              "icon": "photo",
+              "title": "より鮮明な画像",
+              "subtitle": "背景、フレーム、ステッカーが編集画面でも保存した画像でもくっきり表示されます。"
+            },
+            {
+              "id": "item7",
               "icon": "sparkles",
+              "title": "その他の新機能",
+              "subtitle": "曲線カット、写真の枚数に合うレイアウト、iPhone DuoとiPadでの表示の改善。"
+            },
+            {
+              "id": "item8",
+              "icon": "party.popper",
               "title": "お正月",
               "subtitle": "新しいテンプレート、ステッカー、背景を追加しました。"
             },
             {
-              "id": "item4",
+              "id": "item9",
               "icon": "wrench.and.screwdriver",
               "title": "不具合修正と改善",
               "subtitle": "不具合の修正とパフォーマンスの向上。"
@@ -1753,24 +2323,54 @@
           "items": [
             {
               "id": "item1",
-              "icon": "sparkles",
+              "icon": "rectangle.split.3x1",
               "title": "캐러셀 메이커",
-              "subtitle": "넓은 콜라주 하나를 디자인하고 바로 게시할 수 있는 개별 슬라이드로 저장하세요."
+              "subtitle": "넓은 콜라주 하나를 디자인하고 개별 슬라이드로 저장하세요. 슬라이드마다 배경을 다르게 할 수 있어요."
             },
             {
               "id": "item2",
-              "icon": "sparkles",
+              "icon": "play.rectangle",
               "title": "캐러셀 동영상",
-              "subtitle": "Pro로 슬라이드를 동영상으로 만드세요."
+              "subtitle": "Pro로 슬라이드를 동영상으로 만들고 슬라이드를 더 추가하세요."
             },
             {
               "id": "item3",
+              "icon": "square.3.layers.3d",
+              "title": "레이어",
+              "subtitle": "스티커, 텍스트, 사진의 앞뒤 순서를 바꾸고 프레임 위에도 올려 보세요."
+            },
+            {
+              "id": "item4",
+              "icon": "textformat",
+              "title": "텍스트",
+              "subtitle": "콜라주에 바로 글을 쓰고 탭 한 번으로 전체 스타일을 바꿔 보세요."
+            },
+            {
+              "id": "item5",
+              "icon": "scissors",
+              "title": "AI 컷아웃",
+              "subtitle": "남길 사람을 고르고 가장자리를 다듬은 뒤 윤곽선이나 그림자를 추가하세요. Pro는 무제한이에요."
+            },
+            {
+              "id": "item6",
+              "icon": "photo",
+              "title": "더 선명한 이미지",
+              "subtitle": "배경, 프레임, 스티커가 편집 화면과 저장한 이미지에서 또렷하게 보여요."
+            },
+            {
+              "id": "item7",
               "icon": "sparkles",
+              "title": "그 밖의 새 기능",
+              "subtitle": "곡선 자르기, 사진 수에 맞는 레이아웃, iPhone Duo와 iPad에 더 잘 맞는 화면."
+            },
+            {
+              "id": "item8",
+              "icon": "party.popper",
               "title": "새해",
               "subtitle": "새 템플릿, 스티커, 배경을 추가했어요."
             },
             {
-              "id": "item4",
+              "id": "item9",
               "icon": "wrench.and.screwdriver",
               "title": "오류 수정 및 성능",
               "subtitle": "버그를 수정하고 성능을 개선했어요."
@@ -1782,24 +2382,54 @@
           "items": [
             {
               "id": "item1",
-              "icon": "sparkles",
+              "icon": "rectangle.split.3x1",
               "title": "Pembuat Karusel",
-              "subtitle": "Reka satu kolaj lebar dan simpan sebagai slaid berasingan, sedia untuk disiarkan."
+              "subtitle": "Reka satu kolaj lebar dan simpan sebagai slaid berasingan. Setiap slaid boleh mempunyai latar sendiri."
             },
             {
               "id": "item2",
-              "icon": "sparkles",
+              "icon": "play.rectangle",
               "title": "Video karusel",
-              "subtitle": "Tukar slaid anda menjadi video dengan Pro."
+              "subtitle": "Dengan Pro, tukar slaid anda menjadi video dan tambah lebih banyak slaid."
             },
             {
               "id": "item3",
+              "icon": "square.3.layers.3d",
+              "title": "Lapisan",
+              "subtitle": "Alihkan pelekat, teks dan foto ke hadapan atau ke belakang satu sama lain, dan ke atas bingkai."
+            },
+            {
+              "id": "item4",
+              "icon": "textformat",
+              "title": "Teks",
+              "subtitle": "Tulis terus pada kolaj dan ubah keseluruhan gaya dengan satu ketikan."
+            },
+            {
+              "id": "item5",
+              "icon": "scissors",
+              "title": "Potongan AI",
+              "subtitle": "Pilih siapa yang kekal, perhalusi tepinya, kemudian tambah garis luar atau bayang. Tanpa had dengan Pro."
+            },
+            {
+              "id": "item6",
+              "icon": "photo",
+              "title": "Gambar lebih tajam",
+              "subtitle": "Latar, bingkai dan pelekat kelihatan tajam dalam editor dan dalam imej yang disimpan."
+            },
+            {
+              "id": "item7",
               "icon": "sparkles",
+              "title": "Turut baharu",
+              "subtitle": "Potongan melengkung, reka letak mengikut bilangan foto dan paparan lebih sesuai pada iPhone Duo dan iPad."
+            },
+            {
+              "id": "item8",
+              "icon": "party.popper",
               "title": "Tahun Baru",
               "subtitle": "Templat, pelekat dan latar baharu."
             },
             {
-              "id": "item4",
+              "id": "item9",
               "icon": "wrench.and.screwdriver",
               "title": "Pembaikan & prestasi",
               "subtitle": "Pembaikan pepijat dan peningkatan prestasi."
@@ -1811,24 +2441,54 @@
           "items": [
             {
               "id": "item1",
-              "icon": "sparkles",
+              "icon": "rectangle.split.3x1",
               "title": "Carrouselmaker",
-              "subtitle": "Ontwerp één brede collage en bewaar die als losse slides, klaar om te plaatsen."
+              "subtitle": "Ontwerp één brede collage en bewaar die als losse slides. Elke slide kan een eigen achtergrond hebben."
             },
             {
               "id": "item2",
-              "icon": "sparkles",
+              "icon": "play.rectangle",
               "title": "Carrouselvideo",
-              "subtitle": "Maak met Pro een video van je slides."
+              "subtitle": "Maak met Pro een video van je slides en voeg meer slides toe."
             },
             {
               "id": "item3",
+              "icon": "square.3.layers.3d",
+              "title": "Lagen",
+              "subtitle": "Zet stickers, tekst en foto's voor of achter elkaar en boven op je kader."
+            },
+            {
+              "id": "item4",
+              "icon": "textformat",
+              "title": "Tekst",
+              "subtitle": "Schrijf direct op je collage en verander de hele stijl met één tik."
+            },
+            {
+              "id": "item5",
+              "icon": "scissors",
+              "title": "AI-uitsnede",
+              "subtitle": "Kies wie blijft, werk de randen bij en voeg een omlijning of schaduw toe. Onbeperkt met Pro."
+            },
+            {
+              "id": "item6",
+              "icon": "photo",
+              "title": "Scherpere beelden",
+              "subtitle": "Achtergronden, kaders en stickers zijn scherp in de editor en in bewaarde afbeeldingen."
+            },
+            {
+              "id": "item7",
               "icon": "sparkles",
+              "title": "Ook nieuw",
+              "subtitle": "Gebogen sneden, lay-outs die passen bij je aantal foto's en een betere weergave op iPhone Duo en iPad."
+            },
+            {
+              "id": "item8",
+              "icon": "party.popper",
               "title": "Nieuwjaar",
               "subtitle": "Nieuwe sjablonen, stickers en achtergronden."
             },
             {
-              "id": "item4",
+              "id": "item9",
               "icon": "wrench.and.screwdriver",
               "title": "Fixes & prestaties",
               "subtitle": "Bugfixes en prestatieverbeteringen."
@@ -1840,24 +2500,54 @@
           "items": [
             {
               "id": "item1",
-              "icon": "sparkles",
+              "icon": "rectangle.split.3x1",
               "title": "Karusellverktøy",
-              "subtitle": "Design én bred kollasj og lagre den som separate lysbilder, klare til å publiseres."
+              "subtitle": "Design én bred kollasj og lagre den som separate lysbilder. Hvert lysbilde kan ha sin egen bakgrunn."
             },
             {
               "id": "item2",
-              "icon": "sparkles",
+              "icon": "play.rectangle",
               "title": "Karusellvideo",
-              "subtitle": "Gjør lysbildene om til en video med Pro."
+              "subtitle": "Med Pro kan du gjøre lysbildene om til en video og legge til flere lysbilder."
             },
             {
               "id": "item3",
+              "icon": "square.3.layers.3d",
+              "title": "Lag",
+              "subtitle": "Flytt klistremerker, tekst og bilder foran eller bak hverandre og oppå rammen."
+            },
+            {
+              "id": "item4",
+              "icon": "textformat",
+              "title": "Tekst",
+              "subtitle": "Skriv rett på kollasjen og endre hele stilen med ett trykk."
+            },
+            {
+              "id": "item5",
+              "icon": "scissors",
+              "title": "AI-utklipp",
+              "subtitle": "Velg hvem som skal bli, finpuss kantene og legg til omriss eller skygge. Ubegrenset med Pro."
+            },
+            {
+              "id": "item6",
+              "icon": "photo",
+              "title": "Skarpere bilder",
+              "subtitle": "Bakgrunner, rammer og klistremerker er skarpe i redigeringen og i lagrede bilder."
+            },
+            {
+              "id": "item7",
               "icon": "sparkles",
+              "title": "Også nytt",
+              "subtitle": "Buede snitt, oppsett som passer antall bilder, og bedre tilpasning til iPhone Duo og iPad."
+            },
+            {
+              "id": "item8",
+              "icon": "party.popper",
               "title": "Nyttår",
               "subtitle": "Nye maler, klistremerker og bakgrunner."
             },
             {
-              "id": "item4",
+              "id": "item9",
               "icon": "wrench.and.screwdriver",
               "title": "Feilrettinger og ytelse",
               "subtitle": "Feilrettinger og bedre ytelse."
@@ -1869,24 +2559,54 @@
           "items": [
             {
               "id": "item1",
-              "icon": "sparkles",
+              "icon": "rectangle.split.3x1",
               "title": "Kreator karuzeli",
-              "subtitle": "Zaprojektuj jeden szeroki kolaż i zapisz go jako osobne slajdy, gotowe do publikacji."
+              "subtitle": "Zaprojektuj jeden szeroki kolaż i zapisz go jako osobne slajdy. Każdy slajd może mieć własne tło."
             },
             {
               "id": "item2",
-              "icon": "sparkles",
+              "icon": "play.rectangle",
               "title": "Wideo z karuzeli",
-              "subtitle": "Zamień slajdy w wideo dzięki Pro."
+              "subtitle": "Dzięki Pro zamienisz slajdy w wideo i dodasz więcej slajdów."
             },
             {
               "id": "item3",
+              "icon": "square.3.layers.3d",
+              "title": "Warstwy",
+              "subtitle": "Umieszczaj naklejki, tekst i zdjęcia przed innymi elementami lub za nimi, a także nad ramką."
+            },
+            {
+              "id": "item4",
+              "icon": "textformat",
+              "title": "Tekst",
+              "subtitle": "Pisz bezpośrednio na kolażu i zmień cały styl jednym dotknięciem."
+            },
+            {
+              "id": "item5",
+              "icon": "scissors",
+              "title": "Wycinanie AI",
+              "subtitle": "Wybierz, kto zostaje, dopracuj krawędzie i dodaj kontur lub cień. Bez limitu z Pro."
+            },
+            {
+              "id": "item6",
+              "icon": "photo",
+              "title": "Ostrzejsze obrazy",
+              "subtitle": "Tła, ramki i naklejki są ostre w edytorze i na zapisanych obrazach."
+            },
+            {
+              "id": "item7",
               "icon": "sparkles",
+              "title": "Inne nowości",
+              "subtitle": "Zakrzywione cięcia, układy dopasowane do liczby zdjęć i lepszy wygląd na iPhonie Duo i iPadzie."
+            },
+            {
+              "id": "item8",
+              "icon": "party.popper",
               "title": "Nowy Rok",
               "subtitle": "Nowe szablony, naklejki i tła."
             },
             {
-              "id": "item4",
+              "id": "item9",
               "icon": "wrench.and.screwdriver",
               "title": "Poprawki i wydajność",
               "subtitle": "Poprawki błędów i lepsza wydajność."
@@ -1898,24 +2618,54 @@
           "items": [
             {
               "id": "item1",
-              "icon": "sparkles",
+              "icon": "rectangle.split.3x1",
               "title": "Criador de carrosséis",
-              "subtitle": "Monte uma colagem larga e salve em slides separados, prontos para postar."
+              "subtitle": "Monte uma colagem larga e salve em slides separados. Cada slide pode ter seu próprio fundo."
             },
             {
               "id": "item2",
-              "icon": "sparkles",
+              "icon": "play.rectangle",
               "title": "Vídeo do carrossel",
-              "subtitle": "Transforme seus slides em vídeo com o Pro."
+              "subtitle": "Com o Pro, transforme seus slides em vídeo e adicione mais slides."
             },
             {
               "id": "item3",
+              "icon": "square.3.layers.3d",
+              "title": "Camadas",
+              "subtitle": "Mova adesivos, texto e fotos para a frente ou para trás uns dos outros, e para cima da moldura."
+            },
+            {
+              "id": "item4",
+              "icon": "textformat",
+              "title": "Texto",
+              "subtitle": "Escreva direto na colagem e mude todo o visual com um toque."
+            },
+            {
+              "id": "item5",
+              "icon": "scissors",
+              "title": "Recorte com IA",
+              "subtitle": "Escolha quem fica, refine as bordas e adicione um contorno ou uma sombra. Ilimitado com o Pro."
+            },
+            {
+              "id": "item6",
+              "icon": "photo",
+              "title": "Imagens mais nítidas",
+              "subtitle": "Fundos, molduras e adesivos ficam nítidos no editor e nas imagens salvas."
+            },
+            {
+              "id": "item7",
               "icon": "sparkles",
+              "title": "Outras novidades",
+              "subtitle": "Cortes curvos, layouts que combinam com o número de fotos e melhor ajuste no iPhone Duo e no iPad."
+            },
+            {
+              "id": "item8",
+              "icon": "party.popper",
               "title": "Ano Novo",
               "subtitle": "Novos modelos, adesivos e fundos."
             },
             {
-              "id": "item4",
+              "id": "item9",
               "icon": "wrench.and.screwdriver",
               "title": "Correções e desempenho",
               "subtitle": "Correções de erros e melhorias de desempenho."
@@ -1927,24 +2677,54 @@
           "items": [
             {
               "id": "item1",
-              "icon": "sparkles",
+              "icon": "rectangle.split.3x1",
               "title": "Criador de carrosséis",
-              "subtitle": "Crie uma colagem larga e guarde-a em diapositivos separados, prontos a publicar."
+              "subtitle": "Crie uma colagem larga e guarde-a em diapositivos separados. Cada diapositivo pode ter o seu próprio fundo."
             },
             {
               "id": "item2",
-              "icon": "sparkles",
+              "icon": "play.rectangle",
               "title": "Vídeo do carrossel",
-              "subtitle": "Transforme os seus diapositivos num vídeo com o Pro."
+              "subtitle": "Com o Pro, transforme os seus diapositivos num vídeo e adicione mais diapositivos."
             },
             {
               "id": "item3",
+              "icon": "square.3.layers.3d",
+              "title": "Camadas",
+              "subtitle": "Mova autocolantes, texto e fotos para a frente ou para trás uns dos outros, e para cima da moldura."
+            },
+            {
+              "id": "item4",
+              "icon": "textformat",
+              "title": "Texto",
+              "subtitle": "Escreva diretamente na colagem e mude todo o estilo com um toque."
+            },
+            {
+              "id": "item5",
+              "icon": "scissors",
+              "title": "Recorte com IA",
+              "subtitle": "Escolha quem fica, aperfeiçoe as margens e adicione um contorno ou uma sombra. Ilimitado com o Pro."
+            },
+            {
+              "id": "item6",
+              "icon": "photo",
+              "title": "Imagens mais nítidas",
+              "subtitle": "Os fundos, as molduras e os autocolantes ficam nítidos no editor e nas imagens guardadas."
+            },
+            {
+              "id": "item7",
               "icon": "sparkles",
+              "title": "Outras novidades",
+              "subtitle": "Cortes curvos, esquemas adequados ao número de fotos e melhor ajuste no iPhone Duo e no iPad."
+            },
+            {
+              "id": "item8",
+              "icon": "party.popper",
               "title": "Ano Novo",
               "subtitle": "Novos modelos, autocolantes e fundos."
             },
             {
-              "id": "item4",
+              "id": "item9",
               "icon": "wrench.and.screwdriver",
               "title": "Correções e desempenho",
               "subtitle": "Correções de erros e melhorias de desempenho."
@@ -1956,24 +2736,54 @@
           "items": [
             {
               "id": "item1",
-              "icon": "sparkles",
+              "icon": "rectangle.split.3x1",
               "title": "Creator de carusele",
-              "subtitle": "Proiectează un colaj lat și salvează-l ca slide-uri separate, gata de postat."
+              "subtitle": "Proiectează un colaj lat și salvează-l ca slide-uri separate. Fiecare slide poate avea propriul fundal."
             },
             {
               "id": "item2",
-              "icon": "sparkles",
+              "icon": "play.rectangle",
               "title": "Video din carusel",
-              "subtitle": "Transformă slide-urile într-un videoclip cu Pro."
+              "subtitle": "Cu Pro, transformă slide-urile într-un videoclip și adaugă mai multe slide-uri."
             },
             {
               "id": "item3",
+              "icon": "square.3.layers.3d",
+              "title": "Straturi",
+              "subtitle": "Mută stickere, text și fotografii în fața sau în spatele altor elemente și deasupra ramei."
+            },
+            {
+              "id": "item4",
+              "icon": "textformat",
+              "title": "Text",
+              "subtitle": "Scrie direct pe colaj și schimbă tot stilul cu o singură atingere."
+            },
+            {
+              "id": "item5",
+              "icon": "scissors",
+              "title": "Decupare AI",
+              "subtitle": "Alege cine rămâne, finisează marginile, apoi adaugă un contur sau o umbră. Nelimitat cu Pro."
+            },
+            {
+              "id": "item6",
+              "icon": "photo",
+              "title": "Imagini mai clare",
+              "subtitle": "Fundalurile, ramele și stickerele sunt clare în editor și în imaginile salvate."
+            },
+            {
+              "id": "item7",
               "icon": "sparkles",
+              "title": "Alte noutăți",
+              "subtitle": "Tăieturi curbe, aspecte potrivite numărului de fotografii și o afișare mai bună pe iPhone Duo și iPad."
+            },
+            {
+              "id": "item8",
+              "icon": "party.popper",
               "title": "Anul Nou",
               "subtitle": "Șabloane, stickere și fundaluri noi."
             },
             {
-              "id": "item4",
+              "id": "item9",
               "icon": "wrench.and.screwdriver",
               "title": "Remedieri și performanță",
               "subtitle": "Remedieri de erori și îmbunătățiri de performanță."
@@ -1985,24 +2795,54 @@
           "items": [
             {
               "id": "item1",
-              "icon": "sparkles",
+              "icon": "rectangle.split.3x1",
               "title": "Конструктор каруселей",
-              "subtitle": "Создайте один широкий коллаж и сохраните его отдельными слайдами, готовыми к публикации."
+              "subtitle": "Создайте один широкий коллаж и сохраните его отдельными слайдами. У каждого слайда может быть свой фон."
             },
             {
               "id": "item2",
-              "icon": "sparkles",
+              "icon": "play.rectangle",
               "title": "Видео из карусели",
-              "subtitle": "Превратите слайды в видео с Pro."
+              "subtitle": "С Pro можно превратить слайды в видео и добавить больше слайдов."
             },
             {
               "id": "item3",
+              "icon": "square.3.layers.3d",
+              "title": "Слои",
+              "subtitle": "Перемещайте стикеры, текст и фото вперёд или назад, а также поверх рамки."
+            },
+            {
+              "id": "item4",
+              "icon": "textformat",
+              "title": "Текст",
+              "subtitle": "Пишите прямо на коллаже и меняйте весь стиль одним касанием."
+            },
+            {
+              "id": "item5",
+              "icon": "scissors",
+              "title": "Вырезание с ИИ",
+              "subtitle": "Выберите, кого оставить, уточните края и добавьте контур или тень. Без ограничений с Pro."
+            },
+            {
+              "id": "item6",
+              "icon": "photo",
+              "title": "Более чёткие изображения",
+              "subtitle": "Фоны, рамки и стикеры чётко выглядят в редакторе и на сохранённых изображениях."
+            },
+            {
+              "id": "item7",
               "icon": "sparkles",
+              "title": "Другие новинки",
+              "subtitle": "Изогнутые разрезы, макеты под количество ваших фото и улучшенный вид на iPhone Duo и iPad."
+            },
+            {
+              "id": "item8",
+              "icon": "party.popper",
               "title": "Новый год",
               "subtitle": "Новые шаблоны, стикеры и фоны."
             },
             {
-              "id": "item4",
+              "id": "item9",
               "icon": "wrench.and.screwdriver",
               "title": "Исправления и скорость",
               "subtitle": "Исправлены ошибки, повышена производительность."
@@ -2014,24 +2854,54 @@
           "items": [
             {
               "id": "item1",
-              "icon": "sparkles",
+              "icon": "rectangle.split.3x1",
               "title": "Karusellverktyg",
-              "subtitle": "Designa ett brett kollage och spara det som separata bilder, redo att publicera."
+              "subtitle": "Designa ett brett kollage och spara det som separata bilder. Varje bild kan ha sin egen bakgrund."
             },
             {
               "id": "item2",
-              "icon": "sparkles",
+              "icon": "play.rectangle",
               "title": "Karusellvideo",
-              "subtitle": "Gör om dina bilder till en video med Pro."
+              "subtitle": "Med Pro kan du göra om bilderna till en video och lägga till fler bilder."
             },
             {
               "id": "item3",
+              "icon": "square.3.layers.3d",
+              "title": "Lager",
+              "subtitle": "Flytta klistermärken, text och foton framför eller bakom varandra och ovanpå ramen."
+            },
+            {
+              "id": "item4",
+              "icon": "textformat",
+              "title": "Text",
+              "subtitle": "Skriv direkt på kollaget och ändra hela stilen med ett tryck."
+            },
+            {
+              "id": "item5",
+              "icon": "scissors",
+              "title": "AI-urklipp",
+              "subtitle": "Välj vem som ska vara kvar, finjustera kanterna och lägg till en kontur eller skugga. Obegränsat med Pro."
+            },
+            {
+              "id": "item6",
+              "icon": "photo",
+              "title": "Skarpare bilder",
+              "subtitle": "Bakgrunder, ramar och klistermärken är skarpa i redigeraren och i sparade bilder."
+            },
+            {
+              "id": "item7",
               "icon": "sparkles",
+              "title": "Också nytt",
+              "subtitle": "Böjda snitt, layouter som passar antalet foton och bättre anpassning till iPhone Duo och iPad."
+            },
+            {
+              "id": "item8",
+              "icon": "party.popper",
               "title": "Nyår",
               "subtitle": "Nya mallar, klistermärken och bakgrunder."
             },
             {
-              "id": "item4",
+              "id": "item9",
               "icon": "wrench.and.screwdriver",
               "title": "Rättningar och prestanda",
               "subtitle": "Buggfixar och förbättrad prestanda."
@@ -2043,24 +2913,54 @@
           "items": [
             {
               "id": "item1",
-              "icon": "sparkles",
+              "icon": "rectangle.split.3x1",
               "title": "เครื่องมือสร้างแคโรเซล",
-              "subtitle": "ออกแบบคอลลาจแนวกว้างหนึ่งภาพ แล้วบันทึกเป็นสไลด์แยกกัน พร้อมโพสต์"
+              "subtitle": "ออกแบบคอลลาจแนวกว้างหนึ่งภาพ แล้วบันทึกเป็นสไลด์แยกกัน แต่ละสไลด์มีพื้นหลังของตัวเองได้"
             },
             {
               "id": "item2",
-              "icon": "sparkles",
+              "icon": "play.rectangle",
               "title": "วิดีโอแคโรเซล",
-              "subtitle": "เปลี่ยนสไลด์ของคุณเป็นวิดีโอด้วย Pro"
+              "subtitle": "ใช้ Pro เพื่อเปลี่ยนสไลด์เป็นวิดีโอและเพิ่มสไลด์ได้มากขึ้น"
             },
             {
               "id": "item3",
+              "icon": "square.3.layers.3d",
+              "title": "เลเยอร์",
+              "subtitle": "ย้ายสติกเกอร์ ข้อความ และรูปภาพไปไว้ด้านหน้าหรือด้านหลังกัน และวางทับบนกรอบได้"
+            },
+            {
+              "id": "item4",
+              "icon": "textformat",
+              "title": "ข้อความ",
+              "subtitle": "พิมพ์ลงบนคอลลาจได้โดยตรง และเปลี่ยนสไตล์ทั้งหมดได้ในแตะเดียว"
+            },
+            {
+              "id": "item5",
+              "icon": "scissors",
+              "title": "ตัดภาพด้วย AI",
+              "subtitle": "เลือกคนที่จะเก็บไว้ ปรับขอบให้เนียน แล้วเพิ่มเส้นขอบหรือเงา ใช้ได้ไม่จำกัดด้วย Pro"
+            },
+            {
+              "id": "item6",
+              "icon": "photo",
+              "title": "ภาพคมชัดขึ้น",
+              "subtitle": "พื้นหลัง กรอบ และสติกเกอร์คมชัดทั้งในหน้าแก้ไขและในภาพที่บันทึก"
+            },
+            {
+              "id": "item7",
               "icon": "sparkles",
+              "title": "ใหม่เช่นกัน",
+              "subtitle": "การตัดแบบโค้ง เลย์เอาต์ที่พอดีกับจำนวนรูปภาพ และการแสดงผลที่ดีขึ้นบน iPhone Duo และ iPad"
+            },
+            {
+              "id": "item8",
+              "icon": "party.popper",
               "title": "ปีใหม่",
               "subtitle": "เทมเพลต สติกเกอร์ และพื้นหลังใหม่"
             },
             {
-              "id": "item4",
+              "id": "item9",
               "icon": "wrench.and.screwdriver",
               "title": "แก้ไขและประสิทธิภาพ",
               "subtitle": "แก้ไขข้อบกพร่องและปรับปรุงประสิทธิภาพ"
@@ -2072,24 +2972,54 @@
           "items": [
             {
               "id": "item1",
-              "icon": "sparkles",
+              "icon": "rectangle.split.3x1",
               "title": "Carousel Oluşturucu",
-              "subtitle": "Tek bir geniş kolaj tasarlayın ve paylaşıma hazır ayrı slaytlar olarak kaydedin."
+              "subtitle": "Tek bir geniş kolaj tasarlayın ve ayrı slaytlar olarak kaydedin. Her slaydın kendi arka planı olabilir."
             },
             {
               "id": "item2",
-              "icon": "sparkles",
+              "icon": "play.rectangle",
               "title": "Carousel videosu",
-              "subtitle": "Pro ile slaytlarınızı videoya dönüştürün."
+              "subtitle": "Pro ile slaytlarınızı videoya dönüştürün ve daha fazla slayt ekleyin."
             },
             {
               "id": "item3",
+              "icon": "square.3.layers.3d",
+              "title": "Katmanlar",
+              "subtitle": "Çıkartmaları, metinleri ve fotoğrafları birbirinin önüne, arkasına ve çerçevenin üstüne taşıyın."
+            },
+            {
+              "id": "item4",
+              "icon": "textformat",
+              "title": "Metin",
+              "subtitle": "Doğrudan kolajın üzerine yazın ve tüm görünümü tek dokunuşla değiştirin."
+            },
+            {
+              "id": "item5",
+              "icon": "scissors",
+              "title": "Yapay Zekâ ile Kesme",
+              "subtitle": "Kimin kalacağını seçin, kenarları düzeltin, ardından kontur veya gölge ekleyin. Pro ile sınırsız."
+            },
+            {
+              "id": "item6",
+              "icon": "photo",
+              "title": "Daha net görseller",
+              "subtitle": "Arka planlar, çerçeveler ve çıkartmalar düzenleyicide ve kaydedilen görsellerde net görünür."
+            },
+            {
+              "id": "item7",
               "icon": "sparkles",
+              "title": "Diğer yenilikler",
+              "subtitle": "Kavisli kesimler, fotoğraf sayınıza uygun düzenler, iPhone Duo ve iPad'e daha iyi uyum."
+            },
+            {
+              "id": "item8",
+              "icon": "party.popper",
               "title": "Yılbaşı",
               "subtitle": "Yeni şablonlar, çıkartmalar ve arka planlar."
             },
             {
-              "id": "item4",
+              "id": "item9",
               "icon": "wrench.and.screwdriver",
               "title": "Düzeltmeler ve performans",
               "subtitle": "Hata düzeltmeleri ve performans iyileştirmeleri."
@@ -2101,24 +3031,54 @@
           "items": [
             {
               "id": "item1",
-              "icon": "sparkles",
+              "icon": "rectangle.split.3x1",
               "title": "Trình tạo carousel",
-              "subtitle": "Thiết kế một ảnh ghép rộng và lưu thành các slide riêng, sẵn sàng để đăng."
+              "subtitle": "Thiết kế một ảnh ghép rộng và lưu thành các slide riêng. Mỗi slide có thể có hình nền riêng."
             },
             {
               "id": "item2",
-              "icon": "sparkles",
+              "icon": "play.rectangle",
               "title": "Video carousel",
-              "subtitle": "Biến các slide thành video với Pro."
+              "subtitle": "Với Pro, biến các slide thành video và thêm nhiều slide hơn."
             },
             {
               "id": "item3",
+              "icon": "square.3.layers.3d",
+              "title": "Lớp",
+              "subtitle": "Di chuyển nhãn dán, văn bản và ảnh ra trước hoặc ra sau nhau, và lên trên khung."
+            },
+            {
+              "id": "item4",
+              "icon": "textformat",
+              "title": "Văn bản",
+              "subtitle": "Viết ngay trên ảnh ghép và đổi toàn bộ phong cách chỉ với một lần chạm."
+            },
+            {
+              "id": "item5",
+              "icon": "scissors",
+              "title": "Tách nền AI",
+              "subtitle": "Chọn người muốn giữ lại, tinh chỉnh mép rồi thêm đường viền hoặc bóng. Không giới hạn với Pro."
+            },
+            {
+              "id": "item6",
+              "icon": "photo",
+              "title": "Hình ảnh sắc nét hơn",
+              "subtitle": "Hình nền, khung và nhãn dán sắc nét trong trình chỉnh sửa và trong ảnh đã lưu."
+            },
+            {
+              "id": "item7",
               "icon": "sparkles",
+              "title": "Cũng mới",
+              "subtitle": "Đường cắt cong, bố cục vừa với số ảnh của bạn và hiển thị tốt hơn trên iPhone Duo và iPad."
+            },
+            {
+              "id": "item8",
+              "icon": "party.popper",
               "title": "Năm mới",
               "subtitle": "Mẫu, nhãn dán và hình nền mới."
             },
             {
-              "id": "item4",
+              "id": "item9",
               "icon": "wrench.and.screwdriver",
               "title": "Sửa lỗi & hiệu năng",
               "subtitle": "Sửa lỗi và cải thiện hiệu năng."
@@ -2130,24 +3090,54 @@
           "items": [
             {
               "id": "item1",
-              "icon": "sparkles",
+              "icon": "rectangle.split.3x1",
               "title": "轮播图制作",
-              "subtitle": "设计一张宽幅拼图，并保存为多张独立图片，随时可发布。"
+              "subtitle": "设计一张宽幅拼图，并保存为多张独立图片。每一页都可以有自己的背景。"
             },
             {
               "id": "item2",
-              "icon": "sparkles",
+              "icon": "play.rectangle",
               "title": "轮播视频",
-              "subtitle": "使用 Pro 将轮播图片变成视频。"
+              "subtitle": "使用 Pro 可将轮播图片变成视频，并添加更多页。"
             },
             {
               "id": "item3",
+              "icon": "square.3.layers.3d",
+              "title": "图层",
+              "subtitle": "将贴纸、文字和照片移到彼此的前面或后面，也可以放在相框上方。"
+            },
+            {
+              "id": "item4",
+              "icon": "textformat",
+              "title": "文字",
+              "subtitle": "直接在拼图上输入文字，轻点一下即可更换整体风格。"
+            },
+            {
+              "id": "item5",
+              "icon": "scissors",
+              "title": "AI 抠图",
+              "subtitle": "选择要保留的人物，优化边缘，再添加描边或阴影。使用 Pro 不限次数。"
+            },
+            {
+              "id": "item6",
+              "icon": "photo",
+              "title": "画面更清晰",
+              "subtitle": "背景、相框和贴纸在编辑器和保存的图片中都清晰锐利。"
+            },
+            {
+              "id": "item7",
               "icon": "sparkles",
+              "title": "其他新功能",
+              "subtitle": "曲线切割、适合照片数量的布局，以及对 iPhone Duo 和 iPad 更好的适配。"
+            },
+            {
+              "id": "item8",
+              "icon": "party.popper",
               "title": "新年",
               "subtitle": "新增模板、贴纸和背景。"
             },
             {
-              "id": "item4",
+              "id": "item9",
               "icon": "wrench.and.screwdriver",
               "title": "修复与性能",
               "subtitle": "修复问题并提升性能。"
@@ -2159,24 +3149,54 @@
           "items": [
             {
               "id": "item1",
-              "icon": "sparkles",
+              "icon": "rectangle.split.3x1",
               "title": "輪播圖製作",
-              "subtitle": "設計一張寬幅拼貼，並儲存為多張獨立圖片，隨時可發佈。"
+              "subtitle": "設計一張寬幅拼貼，並儲存為多張獨立圖片。每一頁都可以有自己的背景。"
             },
             {
               "id": "item2",
-              "icon": "sparkles",
+              "icon": "play.rectangle",
               "title": "輪播影片",
-              "subtitle": "使用 Pro 將輪播圖片變成影片。"
+              "subtitle": "使用 Pro 可將輪播圖片變成影片，並加入更多頁。"
             },
             {
               "id": "item3",
+              "icon": "square.3.layers.3d",
+              "title": "圖層",
+              "subtitle": "將貼圖、文字和照片移到彼此的前面或後面，也可以放在相框上方。"
+            },
+            {
+              "id": "item4",
+              "icon": "textformat",
+              "title": "文字",
+              "subtitle": "直接在拼貼上輸入文字，輕點一下即可更換整體風格。"
+            },
+            {
+              "id": "item5",
+              "icon": "scissors",
+              "title": "AI 去背",
+              "subtitle": "選擇要保留的人物，修整邊緣，再加上外框或陰影。使用 Pro 不限次數。"
+            },
+            {
+              "id": "item6",
+              "icon": "photo",
+              "title": "畫面更清晰",
+              "subtitle": "背景、相框和貼圖在編輯器和儲存的圖片中都清晰銳利。"
+            },
+            {
+              "id": "item7",
               "icon": "sparkles",
+              "title": "其他新功能",
+              "subtitle": "曲線切割、適合照片數量的版面，以及對 iPhone Duo 和 iPad 更好的支援。"
+            },
+            {
+              "id": "item8",
+              "icon": "party.popper",
               "title": "新年",
               "subtitle": "新增模板、貼圖和背景。"
             },
             {
-              "id": "item4",
+              "id": "item9",
               "icon": "wrench.and.screwdriver",
               "title": "修正與效能",
               "subtitle": "修正問題並提升效能。"
