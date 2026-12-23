@@ -5,7 +5,7 @@ Auto-tag OTA assets for in-app search (macOS only — uses Apple Vision on-devic
 Reads the generated manifests to find each item's image, runs Vision (object/scene labels,
 plus OCR text for template previews) and a simple dominant-colour pass, then writes
 ``search_tags.json`` at the repo root. The manifest generator merges those tags into
-``templates_index.json`` / sticker / background manifests as each item's ``tags`` list.
+``templates_index.json`` / ``carousel_index.json`` / sticker / background manifests as each item's ``tags`` list.
 
 Run on your Mac after adding new content (CI can't run Vision; it only reads search_tags.json):
 
@@ -52,7 +52,7 @@ TRANSLATE_LANGS = [
 NO_SPACE_LANGS = {"ja", "zh-Hans", "zh-Hant", "th"}
 TITLE_WORD_DROP = {"asset", "untitled", "copy", "final", "new", "template", "collage", "frame", "sticker"}
 MAX_AUTO_TAGS = 14
-LABEL_MIN_CONFIDENCE = {"templates": 0.3, "stickers": 0.25, "backgrounds": 0.3}
+LABEL_MIN_CONFIDENCE = {"templates": 0.3, "carousels": 0.3, "stickers": 0.25, "backgrounds": 0.3}
 
 # Vision labels that say nothing useful to a person searching for a design.
 LABEL_DROP = {
@@ -235,7 +235,7 @@ def tags_from_vision(rec: dict, kind: str) -> list[str]:
         if lab.get("c", 0) < min_c:
             continue
         ident = lab.get("id", "")
-        if ident in LABEL_DROP or (kind == "templates" and ident in LABEL_DROP_TEMPLATES):
+        if ident in LABEL_DROP or (kind in TEMPLATE_INDEXES and ident in LABEL_DROP_TEMPLATES):
             continue
         tags.append(norm_tag(LABEL_RENAME.get(ident, ident)))
     return tags
@@ -264,10 +264,19 @@ def glob_escape(s: str) -> str:
     return re.sub(r"([\[\]\*\?])", r"[\1]", s)
 
 
-def walk_templates():
-    doc = json.loads((REPO / "Templates" / "templates_index.json").read_text())
-    for e in doc.get("templates", []):
-        p = REPO / "Templates" / e.get("category_folder", "") / e.get("preview", "")
+TEMPLATE_INDEXES = {
+    "templates": REPO / "Templates" / "templates_index.json",
+    "carousels": REPO / "CarouselTemplates" / "carousel_index.json",  # tagged from the cover image
+}
+
+
+def template_entries(kind: str) -> list[dict]:
+    return json.loads(TEMPLATE_INDEXES[kind].read_text()).get("templates", [])
+
+
+def walk_templates(kind: str):
+    for e in template_entries(kind):
+        p = TEMPLATE_INDEXES[kind].parent / e.get("category_folder", "") / e.get("preview", "")
         yield e["id"], e.get("title", ""), (p if p.exists() else None), ""
 
 
@@ -282,7 +291,8 @@ def walk_category_manifest(path: Path, items_key: str, root: Path):
 
 
 KINDS = {
-    "templates": (walk_templates, True),
+    "templates": (lambda: walk_templates("templates"), True),
+    "carousels": (lambda: walk_templates("carousels"), True),
     "stickers": (lambda: walk_category_manifest(REPO / "Stickers" / "sticker_store_manifest.json", "stickers", REPO / "Stickers"), False),
     "backgrounds": (lambda: walk_category_manifest(REPO / "Backgrounds" / "background_store_manifest.json", "backgrounds", REPO / "Backgrounds"), False),
 }
@@ -304,7 +314,7 @@ def search_vocabulary(store: dict) -> list[str]:
             vocab += final_tags(rec)
     cats: list[str] = []
     try:
-        for e in json.loads((REPO / "Templates" / "templates_index.json").read_text()).get("templates", []):
+        for e in template_entries("templates") + template_entries("carousels"):
             cats.append(e.get("category", ""))
             cats += [w for w in norm_tag(e.get("title", "")).split() if is_real_word(w)]
         for mf, key in (("Stickers/sticker_store_manifest.json", "stickers"),
@@ -415,7 +425,7 @@ def write_search_tag_files(cache: dict, vocab: list[str]) -> None:
 
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--kinds", default="templates,stickers,backgrounds")
+    ap.add_argument("--kinds", default="templates,carousels,stickers,backgrounds")
     ap.add_argument("--refresh", action="store_true", help="re-tag items even if the image is unchanged")
     ap.add_argument("--dry-run", action="store_true", help="print tags, don't write search_tags.json")
     ap.add_argument("--limit", type=int, default=0, help="only process the first N items per kind (testing)")

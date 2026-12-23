@@ -63,7 +63,7 @@ except ImportError:
 
 try:
     import cairosvg
-except ImportError:
+except (ImportError, OSError):  # OSError: installed, but the native cairo library can't be loaded
     cairosvg = None
 
 try:
@@ -3498,6 +3498,14 @@ def _find_template_preview_in_category(cat_dir: Path, stem: str) -> Path | None:
     return min(matches, key=_preview_rank)
 
 
+def _is_carousel_recipe(path: Path) -> bool:
+    """Whether a template recipe has slides. Unreadable recipes count as regular templates, as before."""
+    recipe = _load_json_if_exists(path)
+    chrome = recipe.get("chrome") if isinstance(recipe, dict) else None
+    slides = chrome.get("canvas_carousel_slides") if isinstance(chrome, dict) else None
+    return isinstance(slides, int) and slides > 1
+
+
 _TEMPLATE_STORE_ORDER_FILE = "store_order.json"
 
 
@@ -3614,7 +3622,8 @@ def generate_json_template_index(templates_dir: Path, output_path: Path) -> int:
     Per folder, every ``*.json`` except ``templates_index.json`` is a recipe. The preview is the first
     existing file with the same stem: ``.png`` → ``.jpg`` → ``.jpeg`` → ``.webp``.
 
-    Skips ``Recipes`` and ``Previews`` (old split layout). Premium follows the same ``_PR`` / ``_F`` stem
+    Skips ``Recipes`` and ``Previews`` (old split layout) and carousels, which have their own index
+    (``scripts/generate_carousel_index.py``). Premium follows the same ``_PR`` / ``_F`` stem
     rules as other store manifests.
     """
     entries: list[dict] = []
@@ -3635,6 +3644,13 @@ def generate_json_template_index(templates_dir: Path, output_path: Path) -> int:
         folder_base, folder_fd = _folder_display_base_and_premium_default(cat_dir.name)
         for jf in json_files:
             stem = jf.stem
+            if _is_carousel_recipe(jf):
+                # App versions before 3.2.5 read this index and would open the slides as one very wide canvas.
+                print(
+                    f"[template-index] skip (carousel): {jf} — move it to CarouselTemplates/{cat_dir.name}/",
+                    file=sys.stderr,
+                )
+                continue
             preview_path = _find_template_preview_in_category(cat_dir, stem)
             if preview_path is None:
                 preview_name = None

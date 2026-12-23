@@ -1,0 +1,6 @@
+{
+  "_help": "Order of the Carousel tab in the Template Store and of carousel rows on Home. top = shown first; packs = pack folder order (unlisted packs follow A-Z); templates = order inside a pack (unlisted follow A-Z). Name a template by title, file name without .json, or 'Pack/name'.",
+  "top": [],
+  "packs": [],
+  "templates": {}
+}
