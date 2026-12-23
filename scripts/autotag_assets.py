@@ -266,7 +266,7 @@ def glob_escape(s: str) -> str:
 
 TEMPLATE_INDEXES = {
     "templates": REPO / "Templates" / "templates_index.json",
-    "carousels": REPO / "CarouselTemplates" / "carousel_index.json",  # tagged from the cover image
+    "carousels": REPO / "Templates" / "carousel_index.json",  # tagged from the cover image
 }
 
 
@@ -314,7 +314,10 @@ def search_vocabulary(store: dict) -> list[str]:
             vocab += final_tags(rec)
     cats: list[str] = []
     try:
-        for e in template_entries("templates") + template_entries("carousels"):
+        carousels = template_entries("carousels")
+        if carousels:
+            cats.append("carousel")  # the app finds every carousel by this word
+        for e in template_entries("templates") + carousels:
             cats.append(e.get("category", ""))
             cats += [w for w in norm_tag(e.get("title", "")).split() if is_real_word(w)]
         for mf, key in (("Stickers/sticker_store_manifest.json", "stickers"),

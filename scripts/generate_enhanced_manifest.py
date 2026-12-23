@@ -3498,18 +3498,89 @@ def _find_template_preview_in_category(cat_dir: Path, stem: str) -> Path | None:
     return min(matches, key=_preview_rank)
 
 
-def _is_carousel_recipe(path: Path) -> bool:
-    """Whether a template recipe has slides. Unreadable recipes count as regular templates, as before."""
-    recipe = _load_json_if_exists(path)
-    chrome = recipe.get("chrome") if isinstance(recipe, dict) else None
-    slides = chrome.get("canvas_carousel_slides") if isinstance(chrome, dict) else None
-    return isinstance(slides, int) and slides > 1
+_SLIDE_IMAGE_STEM = re.compile(r"^(?P<name>.+)_s(?P<number>\d+)$", re.IGNORECASE)
+
+
+def _template_key(stem: str) -> str:
+    """Same for a recipe and its images, whatever their case and with or without ``_F`` / ``_PR``."""
+    return _clean_stem_premium_suffix(stem).lower()
+
+
+def _template_packs(templates_dir: Path) -> list[Path]:
+    """Event folders under ``Templates/``, A–Z."""
+    return sorted(
+        (
+            p
+            for p in templates_dir.iterdir()
+            if p.is_dir() and p.name not in _JSON_TEMPLATE_INDEX_SKIP_DIRS and not p.name.startswith(".")
+        ),
+        key=lambda p: p.name.lower(),
+    )
+
+
+def _slide_images(pack: Path) -> dict[str, dict[int, Path]]:
+    """A folder's slide images (``Name_s1.jpg``), by template key and slide number."""
+    files = [p for p in pack.iterdir() if p.is_file()]
+    recipe_stems = {p.stem.lower() for p in files if p.suffix.lower() == ".json"}
+    images = [
+        p for p in files if p.suffix.lower() in _JSON_TEMPLATE_PREVIEW_EXTS and p.stem.lower() not in recipe_stems
+    ]
+    # Two files for the same slide: the better-ranked extension wins, as for previews.
+    images.sort(key=lambda p: (_JSON_TEMPLATE_PREVIEW_EXTS.index(p.suffix.lower()), p.name.lower()))
+    slides: dict[str, dict[int, Path]] = {}
+    for path in images:
+        if match := _SLIDE_IMAGE_STEM.match(path.stem):
+            slides.setdefault(_template_key(match["name"]), {}).setdefault(int(match["number"]), path)
+    return slides
+
+
+def _split_template_recipes(pack: Path) -> tuple[list[Path], list[Path]]:
+    """(regular recipes, all the others) in an event folder, A–Z.
+
+    Regular templates and carousels share folders but not indexes: app versions before 3.2.5 read
+    ``templates_index.json`` and would open a carousel as one very wide picture. So a recipe is regular only
+    when that is certain. Carousels, unreadable files and recipes that have slide images but no slides go to
+    ``generate_carousel_index.py``, which publishes them for 3.2.5+ or reports what is wrong. A carousel named
+    like a regular template never pushes that one out: the slide images are the carousel's.
+    """
+    recipes = [
+        p
+        for p in pack.iterdir()
+        if p.is_file() and p.suffix.lower() == ".json" and p.name != "templates_index.json"
+    ]
+    recipes.sort(key=lambda p: p.name.lower())
+
+    def has_no_slides(path: Path) -> bool:
+        recipe = _load_json_if_exists(path)
+        if not isinstance(recipe, dict):
+            return False
+        chrome = recipe.get("chrome")
+        return not isinstance(chrome, dict) or chrome.get("canvas_carousel_slides") in (None, 0, 1)
+
+    regular = [p for p in recipes if has_no_slides(p)]
+    carousel_names = {_template_key(p.stem) for p in recipes if p not in regular}
+    incomplete = _slide_images(pack).keys() - carousel_names
+    regular = [p for p in regular if _template_key(p.stem) not in incomplete]
+    return regular, [p for p in recipes if p not in regular]
+
+
+def _spread_carousels(entries: list[dict]) -> list[dict]:
+    """Puts carousels (entries with ``slides``) evenly between the regular templates, the first in second place."""
+    carousels = [e for e in entries if "slides" in e]
+    mixed = [e for e in entries if "slides" not in e]
+    if not mixed or not carousels:
+        return entries
+    for i, carousel in enumerate(carousels):
+        mixed.insert(1 + i * len(entries) // len(carousels), carousel)
+    return mixed
 
 
 _TEMPLATE_STORE_ORDER_FILE = "store_order.json"
 
 
-def _apply_template_store_order(entries: list[dict], order_path: Path) -> tuple[list[dict], list[str]]:
+def _apply_template_store_order(
+    entries: list[dict], order_path: Path, *, elsewhere: list[dict] | None = None
+) -> tuple[list[dict], list[str]]:
     """Orders template entries by ``Templates/store_order.json`` (Template Store "Featured" order).
 
     The app shows templates in manifest order, so this changes the live store with no app update.
@@ -3523,9 +3594,9 @@ def _apply_template_store_order(entries: list[dict], order_path: Path) -> tuple[
 
     - ``top``: shown first in "All" (and first in their own pack).
     - ``packs``: pack order (folder name or display name). Unlisted packs follow, A–Z.
-    - ``templates``: order inside a pack. Unlisted templates follow, A–Z.
+    - ``templates``: order inside a pack. Unlisted templates follow, A–Z, with carousels spread among them.
     A template is named by id, title, recipe file stem, or ``Folder/stem``. Unknown names are
-    reported and skipped. Returns (ordered entries, pack folder order) — the pack order is also
+    reported and skipped; ``elsewhere`` lists templates of the other index, which are skipped quietly. Returns (ordered entries, pack folder order) — the pack order is also
     written as ``pack_order`` so newer app builds order the category pills the same way.
     """
     def norm(x) -> str:
@@ -3542,7 +3613,12 @@ def _apply_template_store_order(entries: list[dict], order_path: Path) -> tuple[
 
     doc = _load_json_if_exists(order_path) if order_path.is_file() else None
     if not isinstance(doc, dict):
-        return entries, folders
+        if not any("slides" in e for e in entries):
+            return entries, folders
+        doc = {}
+
+    elsewhere = elsewhere or []
+    elsewhere_packs = {norm(x) for e in elsewhere for x in (e["category_folder"], e["category"], _slugify(e["category_folder"]))}
 
     def find_folder(name) -> str | None:
         n = norm(name)
@@ -3570,7 +3646,8 @@ def _apply_template_store_order(entries: list[dict], order_path: Path) -> tuple[
     for name in doc.get("packs") or []:
         f = find_folder(name)
         if f is None:
-            warn(f"unknown pack {name!r} in {order_path.name}")
+            if norm(name) not in elsewhere_packs:
+                warn(f"unknown pack {name!r} in {order_path.name}")
         elif f not in pack_order:
             pack_order.append(f)
     pack_order += [f for f in folders if f not in pack_order]
@@ -3579,7 +3656,8 @@ def _apply_template_store_order(entries: list[dict], order_path: Path) -> tuple[
     for name, items in (doc.get("templates") or {}).items():
         f = find_folder(name)
         if f is None:
-            warn(f"unknown pack {name!r} in templates")
+            if norm(name) not in elsewhere_packs:
+                warn(f"unknown pack {name!r} in templates")
             continue
         per_pack[f] = items or []
 
@@ -3594,7 +3672,8 @@ def _apply_template_store_order(entries: list[dict], order_path: Path) -> tuple[
     for name in doc.get("top") or []:
         e = find_entry(name, entries)
         if e is None:
-            warn(f"unknown template {name!r} in top")
+            if find_entry(name, elsewhere) is None:
+                warn(f"unknown template {name!r} in top")
         else:
             take(e)
 
@@ -3603,14 +3682,52 @@ def _apply_template_store_order(entries: list[dict], order_path: Path) -> tuple[
         for name in per_pack.get(f, []):
             e = find_entry(name, pool)
             if e is None:
-                warn(f"unknown template {name!r} in pack {f!r}")
+                if find_entry(name, [x for x in elsewhere if x["category_folder"] == f]) is None:
+                    warn(f"unknown template {name!r} in pack {f!r}")
             else:
                 take(e)
-        for e in pool:  # already id-sorted
+        for e in _spread_carousels([e for e in pool if e["id"] not in used]):  # already id-sorted
             take(e)
 
     print(f"[template-order] applied {order_path.name}: {len(pack_order)} pack(s), {len(doc.get('top') or [])} pinned")
     return ordered, pack_order
+
+
+def _collect_regular_templates(templates_dir: Path) -> tuple[list[dict], list[dict]]:
+    """Regular templates as index entries, sorted by id, and the recipes that belong to the carousel index."""
+    entries: list[dict] = []
+    others: list[dict] = []
+    for cat_dir in _template_packs(templates_dir):
+        folder_base, folder_fd = _folder_display_base_and_premium_default(cat_dir.name)
+
+        def entry(recipe: Path, preview: str) -> dict:
+            display_name, is_premium = _store_stem_to_name_and_premium(
+                recipe.stem, default_premium=True, folder_premium_default=folder_fd
+            )
+            return {
+                "id": f"{_slugify(cat_dir.name)}__{_slugify(_clean_stem_premium_suffix(recipe.stem))}",
+                "title": display_name,
+                "category": _title_from_stem(folder_base),
+                "category_folder": cat_dir.name,
+                "recipe": recipe.name,
+                "preview": preview,
+                "is_premium": is_premium,
+                "neutral_empty_slots": True,
+            }
+
+        regular, other = _split_template_recipes(cat_dir)
+        others += [entry(recipe, "") for recipe in other]
+        for recipe in regular:
+            preview_path = _find_template_preview_in_category(cat_dir, recipe.stem)
+            if preview_path is None:
+                print(
+                    f"[template-index] skip (no preview for stem “{recipe.stem}”): {recipe} — "
+                    f"add same-stem {list(_JSON_TEMPLATE_PREVIEW_EXTS)} in {cat_dir.name}/",
+                    file=sys.stderr,
+                )
+                continue
+            entries.append(entry(recipe, preview_path.name))
+    return sorted(entries, key=lambda e: e["id"]), others
 
 
 def generate_json_template_index(templates_dir: Path, output_path: Path) -> int:
@@ -3622,71 +3739,16 @@ def generate_json_template_index(templates_dir: Path, output_path: Path) -> int:
     Per folder, every ``*.json`` except ``templates_index.json`` is a recipe. The preview is the first
     existing file with the same stem: ``.png`` → ``.jpg`` → ``.jpeg`` → ``.webp``.
 
-    Skips ``Recipes`` and ``Previews`` (old split layout) and carousels, which have their own index
-    (``scripts/generate_carousel_index.py``). Premium follows the same ``_PR`` / ``_F`` stem
-    rules as other store manifests.
+    Skips ``Recipes`` and ``Previews`` (old split layout). Every app version reads this index, so carousels in
+    the same folders are left out (``_split_template_recipes``); ``scripts/generate_carousel_index.py`` lists
+    them for 3.2.5+. Premium follows the same ``_PR`` / ``_F`` stem rules as other store manifests.
     """
-    entries: list[dict] = []
-    if not templates_dir.is_dir():
-        templates_dir.mkdir(parents=True, exist_ok=True)
-
-    for cat_dir in sorted([p for p in templates_dir.iterdir() if p.is_dir()], key=lambda p: p.name.lower()):
-        if cat_dir.name in _JSON_TEMPLATE_INDEX_SKIP_DIRS or cat_dir.name.startswith("."):
-            continue
-
-        json_files = [
-            p
-            for p in cat_dir.iterdir()
-            if p.is_file() and p.suffix.lower() == ".json" and p.name != "templates_index.json"
-        ]
-        json_files.sort(key=lambda p: p.name.lower())
-
-        folder_base, folder_fd = _folder_display_base_and_premium_default(cat_dir.name)
-        for jf in json_files:
-            stem = jf.stem
-            if _is_carousel_recipe(jf):
-                # App versions before 3.2.5 read this index and would open the slides as one very wide canvas.
-                print(
-                    f"[template-index] skip (carousel): {jf} — move it to CarouselTemplates/{cat_dir.name}/",
-                    file=sys.stderr,
-                )
-                continue
-            preview_path = _find_template_preview_in_category(cat_dir, stem)
-            if preview_path is None:
-                preview_name = None
-            else:
-                preview_name = preview_path.name
-            if preview_name is None:
-                print(
-                    f"[template-index] skip (no preview for stem “{stem}”): {jf} — "
-                    f"add same-stem {list(_JSON_TEMPLATE_PREVIEW_EXTS)} in {cat_dir.name}/",
-                    file=sys.stderr,
-                )
-                continue
-
-            display_name, is_premium = _store_stem_to_name_and_premium(
-                stem, default_premium=True, folder_premium_default=folder_fd
-            )
-            clean = _clean_stem_premium_suffix(stem)
-            entry_id = f"{_slugify(cat_dir.name)}__{_slugify(clean)}"
-            category_label = _title_from_stem(folder_base)
-
-            entries.append(
-                {
-                    "id": entry_id,
-                    "title": display_name,
-                    "category": category_label,
-                    "category_folder": cat_dir.name,
-                    "recipe": jf.name,
-                    "preview": preview_name,
-                    "is_premium": is_premium,
-                    "neutral_empty_slots": True,
-                }
-            )
-
+    templates_dir.mkdir(parents=True, exist_ok=True)
+    entries, others = _collect_regular_templates(templates_dir)
     _attach_search_tags("templates", entries)
-    entries.sort(key=lambda e: e["id"])
-    entries, pack_order = _apply_template_store_order(entries, templates_dir / _TEMPLATE_STORE_ORDER_FILE)
+    entries, pack_order = _apply_template_store_order(
+        entries, templates_dir / _TEMPLATE_STORE_ORDER_FILE, elsewhere=others
+    )
     version = _write_versioned_manifest(
         output_path, "templates", entries, preserve_order=True, extra={"pack_order": pack_order}
     )

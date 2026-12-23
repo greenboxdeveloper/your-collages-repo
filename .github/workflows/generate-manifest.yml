@@ -19,7 +19,6 @@ on:
       - "PNGTemplates/**"
       - "PolaroidFrame/**"
       - "Templates/**"
-      - "CarouselTemplates/**"
       - "scripts/**"
       - "HomeScreen/**"
       - "AIModels/**"
@@ -71,8 +70,9 @@ jobs:
         run: |
           python -c "from PIL import Image; import cairosvg; import scipy; print('Pillow', Image.__version__); print('cairosvg', cairosvg.__version__); print('scipy', scipy.__version__)"
 
-      # Carousel templates (app 3.2.5+): CarouselTemplates/<Pack>/ -> CarouselTemplates/carousel_index.json.
-      # A template with a problem is left out and shown as an error on the run's page; the rest are published.
+      # Carousels sit beside the regular templates in Templates/<Event>/ but are listed in their own
+      # Templates/carousel_index.json, which only app 3.2.5+ reads. A carousel with a problem is left out and
+      # shown as an error on the run's page; the rest are published.
       - name: Generate carousel template index
         run: python scripts/generate_carousel_index.py
 
@@ -330,7 +330,7 @@ jobs:
             PNGTemplates/png_template_manifest.json \
             PolaroidFrame/polaroid_frame_manifest.json \
             Templates/templates_index.json \
-            CarouselTemplates/carousel_index.json \
+            Templates/carousel_index.json \
             HomeScreen/home_config.json \
             PhotoCollageMaker/PhotoCollage/Resource/home_config.json \
             WhatsNew/whats_new.json \
