@@ -1,6 +1,73 @@
 {
-  "version": "1.1",
-  "templates": [],
+  "version": "1.2",
+  "templates": [
+    {
+      "id": "carousel_christmas__friendsmas_dump",
+      "title": "Friendsmas Dump",
+      "category": "Christmas",
+      "category_folder": "Christmas",
+      "recipe": "Friendsmas Dump.json",
+      "preview": "Friendsmas Dump.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true,
+      "min_app": "3.2.5",
+      "slides": 5,
+      "slide_width": 1080,
+      "slide_height": 1350,
+      "slide_previews": [
+        "Friendsmas Dump_s1.jpg",
+        "Friendsmas Dump_s2.jpg",
+        "Friendsmas Dump_s3.jpg",
+        "Friendsmas Dump_s4.jpg",
+        "Friendsmas Dump_s5.jpg"
+      ],
+      "after": "christmas__candy_post"
+    },
+    {
+      "id": "carousel_christmas__nostalgic_christmas",
+      "title": "Nostalgic Christmas",
+      "category": "Christmas",
+      "category_folder": "Christmas",
+      "recipe": "Nostalgic Christmas.json",
+      "preview": "Nostalgic Christmas.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true,
+      "min_app": "3.2.5",
+      "slides": 5,
+      "slide_width": 1080,
+      "slide_height": 1350,
+      "slide_previews": [
+        "Nostalgic Christmas_s1.jpg",
+        "Nostalgic Christmas_s2.jpg",
+        "Nostalgic Christmas_s3.jpg",
+        "Nostalgic Christmas_s4.jpg",
+        "Nostalgic Christmas_s5.jpg"
+      ],
+      "after": "christmas__hello_2027_grid"
+    },
+    {
+      "id": "carousel_christmas__ribbon_memories",
+      "title": "Ribbon Memories",
+      "category": "Christmas",
+      "category_folder": "Christmas",
+      "recipe": "Ribbon Memories_F.json",
+      "preview": "Ribbon Memories.jpg",
+      "is_premium": false,
+      "neutral_empty_slots": true,
+      "min_app": "3.2.5",
+      "slides": 5,
+      "slide_width": 1080,
+      "slide_height": 1350,
+      "slide_previews": [
+        "Ribbon Memories_s1.jpg",
+        "Ribbon Memories_s2.jpg",
+        "Ribbon Memories_s3.jpg",
+        "Ribbon Memories_s4.jpg",
+        "Ribbon Memories_s5.jpg"
+      ],
+      "after": "christmas__playful_merry"
+    }
+  ],
   "pack_order": [
     "Christmas",
     "New Year",
