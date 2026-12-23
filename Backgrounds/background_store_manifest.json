@@ -1,5 +1,5 @@
 {
-  "version": "3.7",
+  "version": "3.8",
   "categories": [
     {
       "id": "bold_hearts",
@@ -2766,6 +2766,16 @@
           ]
         },
         {
+          "id": "winter_nights_pr__candy_lights_jpg",
+          "name": "Candy Lights",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Candy Lights.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Winter%20Nights_PR/Candy%20Lights.jpg_store_preview.webp"
+        },
+        {
           "id": "winter_nights_pr__cranberry_glow_jpg",
           "name": "Cranberry Glow",
           "isPremium": true,
@@ -2812,6 +2822,16 @@
           ]
         },
         {
+          "id": "winter_nights_pr__heritage_tartan_jpg",
+          "name": "Heritage Tartan",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Heritage Tartan.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Winter%20Nights_PR/Heritage%20Tartan.jpg_store_preview.webp"
+        },
+        {
           "id": "winter_nights_pr__navy_gold_night_jpg",
           "name": "Navy Gold Night",
           "isPremium": false,
@@ -2855,6 +2875,16 @@
             "winter",
             "nights"
           ]
+        },
+        {
+          "id": "winter_nights_pr__ribbon_linen_jpg",
+          "name": "Ribbon Linen",
+          "isPremium": false,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Ribbon Linen_F.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Winter%20Nights_PR/Ribbon%20Linen_F.jpg_store_preview.webp"
         },
         {
           "id": "winter_nights_pr__sage_garland_jpg",

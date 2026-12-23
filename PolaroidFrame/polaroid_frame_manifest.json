@@ -1,5 +1,5 @@
 {
-  "version": "2.2",
+  "version": "2.3",
   "categories": [
     {
       "id": "polaroidframe",
@@ -909,6 +909,48 @@
               "width": 0.938333,
               "height": 0.950667,
               "areaFraction": 0.875096,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid8_1_b",
+          "name": "Polaroid8.1 B",
+          "fileName": "Polaroid8.1_B",
+          "isPremium": false,
+          "holeCount": 4,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.006836,
+              "y": 0.122951,
+              "width": 0.243164,
+              "height": 0.754098,
+              "areaFraction": 0.173116,
+              "source": "transparency"
+            },
+            {
+              "x": 0.254883,
+              "y": 0.122951,
+              "width": 0.243164,
+              "height": 0.754098,
+              "areaFraction": 0.173116,
+              "source": "transparency"
+            },
+            {
+              "x": 0.50293,
+              "y": 0.122951,
+              "width": 0.242188,
+              "height": 0.754098,
+              "areaFraction": 0.172403,
+              "source": "transparency"
+            },
+            {
+              "x": 0.75,
+              "y": 0.122951,
+              "width": 0.243164,
+              "height": 0.754098,
+              "areaFraction": 0.173116,
               "source": "transparency"
             }
           ]
