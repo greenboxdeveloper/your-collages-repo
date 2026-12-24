@@ -19,5 +19,12 @@
     "4th July",
     "Halloween"
   ],
-  "templates": {}
+  "templates": {
+    "Christmas": [
+      "Candy Post",
+      "Slow Morning",
+      "Christmas Eve Strip",
+      "Friendsmas Dump"
+    ]
+  }
 }

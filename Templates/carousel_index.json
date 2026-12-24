@@ -1,6 +1,51 @@
 {
-  "version": "1.3",
+  "version": "1.4",
   "templates": [
+    {
+      "id": "carousel_christmas__slow_morning",
+      "title": "Slow Morning",
+      "category": "Christmas",
+      "category_folder": "Christmas",
+      "recipe": "Slow Morning_F.json",
+      "preview": "Slow Morning.jpg",
+      "is_premium": false,
+      "neutral_empty_slots": true,
+      "min_app": "3.2.5",
+      "slides": 6,
+      "slide_width": 1080,
+      "slide_height": 1350,
+      "slide_previews": [
+        "Slow Morning_s1.jpg",
+        "Slow Morning_s2.jpg",
+        "Slow Morning_s3.jpg",
+        "Slow Morning_s4.jpg",
+        "Slow Morning_s5.jpg",
+        "Slow Morning_s6.jpg"
+      ],
+      "after": "christmas__candy_post"
+    },
+    {
+      "id": "carousel_christmas__friendsmas_dump",
+      "title": "Friendsmas Dump",
+      "category": "Christmas",
+      "category_folder": "Christmas",
+      "recipe": "Friendsmas Dump_F.json",
+      "preview": "Friendsmas Dump.jpg",
+      "is_premium": false,
+      "neutral_empty_slots": true,
+      "min_app": "3.2.5",
+      "slides": 5,
+      "slide_width": 1080,
+      "slide_height": 1350,
+      "slide_previews": [
+        "Friendsmas Dump_s1.jpg",
+        "Friendsmas Dump_s2.jpg",
+        "Friendsmas Dump_s3.jpg",
+        "Friendsmas Dump_s4.jpg",
+        "Friendsmas Dump_s5.jpg"
+      ],
+      "after": "christmas__christmas_eve_strip"
+    },
     {
       "id": "carousel_christmas__24_to_1",
       "title": "24 To 1",
@@ -23,7 +68,7 @@
         "24 to 1_s6.jpg",
         "24 to 1_s7.jpg"
       ],
-      "after": "christmas__candy_post"
+      "after": "christmas__christmas_wish_list"
     },
     {
       "id": "carousel_christmas__an_evening_in_december",
@@ -46,7 +91,7 @@
         "An Evening in December_s5.jpg",
         "An Evening in December_s6.jpg"
       ],
-      "after": "christmas__christmas_eve_strip"
+      "after": "christmas__cozy_cocoa"
     },
     {
       "id": "carousel_christmas__christmas_developed",
@@ -69,7 +114,7 @@
         "Christmas Developed_s5.jpg",
         "Christmas Developed_s6.jpg"
       ],
-      "after": "christmas__cozy_cocoa"
+      "after": "christmas__december_diary"
     },
     {
       "id": "carousel_christmas__christmas_mixtape",
@@ -92,7 +137,7 @@
         "Christmas Mixtape_s5.jpg",
         "Christmas Mixtape_s6.jpg"
       ],
-      "after": "christmas__december_diary"
+      "after": "christmas__family_christmas_card"
     },
     {
       "id": "carousel_christmas__cookies_for_breakfast",
@@ -114,29 +159,7 @@
         "Cookies for Breakfast_s4.jpg",
         "Cookies for Breakfast_s5.jpg"
       ],
-      "after": "christmas__evergreen_wishes"
-    },
-    {
-      "id": "carousel_christmas__friendsmas_dump",
-      "title": "Friendsmas Dump",
-      "category": "Christmas",
-      "category_folder": "Christmas",
-      "recipe": "Friendsmas Dump_F.json",
-      "preview": "Friendsmas Dump.jpg",
-      "is_premium": false,
-      "neutral_empty_slots": true,
-      "min_app": "3.2.5",
-      "slides": 5,
-      "slide_width": 1080,
-      "slide_height": 1350,
-      "slide_previews": [
-        "Friendsmas Dump_s1.jpg",
-        "Friendsmas Dump_s2.jpg",
-        "Friendsmas Dump_s3.jpg",
-        "Friendsmas Dump_s4.jpg",
-        "Friendsmas Dump_s5.jpg"
-      ],
-      "after": "christmas__gingham_garden"
+      "after": "christmas__golden_baubles"
     },
     {
       "id": "carousel_christmas__greetings_from_december",
@@ -159,7 +182,7 @@
         "Greetings from December_s5.jpg",
         "Greetings from December_s6.jpg"
       ],
-      "after": "christmas__golden_gift"
+      "after": "christmas__hanging_memories"
     },
     {
       "id": "carousel_christmas__hung_with_care",
@@ -203,7 +226,7 @@
         "I Can Explain_s4.jpg",
         "I Can Explain_s5.jpg"
       ],
-      "after": "christmas__hello_2027_grid"
+      "after": "christmas__home_for_the_holidays"
     },
     {
       "id": "carousel_christmas__leave_the_lights_on",
@@ -226,7 +249,7 @@
         "Leave the Lights On_s5.jpg",
         "Leave the Lights On_s6.jpg"
       ],
-      "after": "christmas__joy_panel"
+      "after": "christmas__kraft_scrapbook"
     },
     {
       "id": "carousel_christmas__mistletoe_booth",
@@ -248,7 +271,7 @@
         "Mistletoe Booth_s4.jpg",
         "Mistletoe Booth_s5.jpg"
       ],
-      "after": "christmas__merry_and_bright"
+      "after": "christmas__merry_little_scrapbook"
     },
     {
       "id": "carousel_christmas__no_peeking",
@@ -270,7 +293,7 @@
         "No Peeking_s4.jpg",
         "No Peeking_s5.jpg"
       ],
-      "after": "christmas__nice_list_strip"
+      "after": "christmas__north_pole_post"
     },
     {
       "id": "carousel_christmas__nostalgic_christmas",
@@ -292,7 +315,7 @@
         "Nostalgic Christmas_s4.jpg",
         "Nostalgic Christmas_s5.jpg"
       ],
-      "after": "christmas__north_pole_post"
+      "after": "christmas__ornament_tree"
     },
     {
       "id": "carousel_christmas__pajama_day",
@@ -314,7 +337,7 @@
         "Pajama Day_s4.jpg",
         "Pajama Day_s5.jpg"
       ],
-      "after": "christmas__ornament_wall"
+      "after": "christmas__our_christmas_in_6"
     },
     {
       "id": "carousel_christmas__ribbon_memories",
@@ -336,7 +359,7 @@
         "Ribbon Memories_s4.jpg",
         "Ribbon Memories_s5.jpg"
       ],
-      "after": "christmas__peppermint_grid"
+      "after": "christmas__photo_tree"
     },
     {
       "id": "carousel_christmas__same_table",
@@ -357,29 +380,6 @@
         "Same Table_s3.jpg",
         "Same Table_s4.jpg",
         "Same Table_s5.jpg"
-      ],
-      "after": "christmas__playful_merry"
-    },
-    {
-      "id": "carousel_christmas__slow_morning",
-      "title": "Slow Morning",
-      "category": "Christmas",
-      "category_folder": "Christmas",
-      "recipe": "Slow Morning_F.json",
-      "preview": "Slow Morning.jpg",
-      "is_premium": false,
-      "neutral_empty_slots": true,
-      "min_app": "3.2.5",
-      "slides": 6,
-      "slide_width": 1080,
-      "slide_height": 1350,
-      "slide_previews": [
-        "Slow Morning_s1.jpg",
-        "Slow Morning_s2.jpg",
-        "Slow Morning_s3.jpg",
-        "Slow Morning_s4.jpg",
-        "Slow Morning_s5.jpg",
-        "Slow Morning_s6.jpg"
       ],
       "after": "christmas__poinsettia_wishes"
     },
@@ -427,7 +427,7 @@
         "The Christmas Special_s5.jpg",
         "The Christmas Special_s6.jpg"
       ],
-      "after": "christmas__silent_night"
+      "after": "christmas__sage_trio"
     },
     {
       "id": "carousel_christmas__the_nice_list",
@@ -450,7 +450,7 @@
         "The Nice List_s5.jpg",
         "The Nice List_s6.jpg"
       ],
-      "after": "christmas__tartan_classic"
+      "after": "christmas__six_merry_moments"
     },
     {
       "id": "carousel_christmas__the_quiet_week",

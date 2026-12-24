@@ -3884,6 +3884,9 @@ def _load_home_catalog_index(
     fonts_doc = _load_json_if_exists(font_manifest_path) or {}
     templates_doc = _load_json_if_exists(templates_index_path) or {}
     frames_doc = _load_json_if_exists(frame_manifest_path) if frame_manifest_path else {}
+    # App 3.2.5+ reads the pack "Carousel" as the carousels of every event; older versions find nothing and hide the row.
+    carousels_doc = _load_json_if_exists(templates_index_path.with_name("carousel_index.json")) or {}
+    carousel_row = [("Carousel", "Carousel", "Carousel")] if carousels_doc.get("templates") else []
 
     return {
         "filters": _home_catalog_entries_from_categories(filters_doc.get("categories")),
@@ -3894,7 +3897,7 @@ def _load_home_catalog_index(
         "templates": [
             (folder, label, folder)
             for folder, label, _, _ in _home_template_categories(templates_doc.get("templates"))
-        ],
+        ] + carousel_row,
         "template_rows_meta": _home_template_categories(templates_doc.get("templates")),
         "templates_raw": templates_doc.get("templates") or [],
         "filters_doc": filters_doc,

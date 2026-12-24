@@ -79,6 +79,8 @@ python scripts/generate_enhanced_manifest.py \
 
 Template rows (and the Template Store) list a pack's templates alphabetically by template id, which is built from the file name. To show some first (e.g. free ones), give them names that sort first. There is no order field.
 
+A row with `"store": "Templates", "pack": "Carousel"` shows the carousels of **every** event (app 3.2.5+; older versions hide the row). Its order follows `Templates/store_order.json`. Give it a general title once a second event has carousels.
+
 ## Pinning sections above Continue Projects
 
 Add `"pin_top": true` to a blueprint section to place it inside the fixed header, right after the fixed section named by top-level `"pin_top_after"` (default `trending_layouts`). Pinned sections keep their blueprint order. Remove `pin_top` to send them back below the fixed header.

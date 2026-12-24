@@ -1,5 +1,5 @@
 {
-  "version": "23.6",
+  "version": "23.7",
   "sections": [
     {
       "id": "slideshow",
@@ -40,6 +40,15 @@
       "display_size": "small",
       "category": "templates",
       "sub_category": "Christmas",
+      "count": "all"
+    },
+    {
+      "id": "templates_carousel_christmas_carousels",
+      "title": "Christmas Carousels",
+      "subtitle": "Swipeable posts for Instagram",
+      "display_size": "small",
+      "category": "templates",
+      "sub_category": "Carousel",
       "count": "all"
     },
     {
