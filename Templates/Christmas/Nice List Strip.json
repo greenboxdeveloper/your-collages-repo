@@ -29,10 +29,10 @@
       "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Winter%20Nights_PR/Twinkle%20Tree.jpg"
     },
     {
-      "asset_ref": "Polaroid6.15_F.png",
-      "id": "polaroidframe__polaroid6_15_f",
+      "asset_ref": "Polaroid6.15.png",
+      "id": "polaroidframe__polaroid6_15",
       "type": "sticker",
-      "url": "https://photocollagemaker.john4shine.workers.dev/PolaroidFrame/Polaroid6.15_F.png"
+      "url": "https://photocollagemaker.john4shine.workers.dev/PolaroidFrame/Polaroid6.15.png"
     },
     {
       "asset_ref": "Christmas_Botanicals_07.png",
@@ -72,7 +72,7 @@
         0.219545
       ],
       "id": "3381C664-B278-4D14-81A4-E72B068E44FC",
-      "image_name": "polaroidframe__polaroid6_15_f",
+      "image_name": "polaroidframe__polaroid6_15",
       "is_transform_locked": true,
       "linked_canvas_photo_id": "DA536B79-BB95-4AE1-BF15-33E7884922D5",
       "n_position_x": 0.29,

@@ -39,10 +39,10 @@
       "type": "font"
     },
     {
-      "asset_ref": "Polaroid6.15_F.png",
-      "id": "polaroidframe__polaroid6_15_f",
+      "asset_ref": "Polaroid6.15.png",
+      "id": "polaroidframe__polaroid6_15",
       "type": "sticker",
-      "url": "https://photocollagemaker.john4shine.workers.dev/PolaroidFrame/Polaroid6.15_F.png"
+      "url": "https://photocollagemaker.john4shine.workers.dev/PolaroidFrame/Polaroid6.15.png"
     },
     {
       "id": "Allura-Regular",
@@ -84,7 +84,7 @@
         0.219545
       ],
       "id": "371C4908-D8BC-4970-870B-5335BBD5470E",
-      "image_name": "polaroidframe__polaroid6_15_f",
+      "image_name": "polaroidframe__polaroid6_15",
       "is_transform_locked": true,
       "linked_canvas_photo_id": "509D832A-C218-4F5B-8878-B35EFEBED199",
       "n_position_x": 0.5,

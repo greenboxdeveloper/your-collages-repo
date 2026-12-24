@@ -35,10 +35,10 @@
       "url": "https://photocollagemaker.john4shine.workers.dev/Stickers/Christmas%20Botanicals_PR/Christmas_Botanicals_18.png"
     },
     {
-      "asset_ref": "Polaroid6.15_F.png",
-      "id": "polaroidframe__polaroid6_15_f",
+      "asset_ref": "Polaroid6.15.png",
+      "id": "polaroidframe__polaroid6_15",
       "type": "sticker",
-      "url": "https://photocollagemaker.john4shine.workers.dev/PolaroidFrame/Polaroid6.15_F.png"
+      "url": "https://photocollagemaker.john4shine.workers.dev/PolaroidFrame/Polaroid6.15.png"
     },
     {
       "id": "PlayfairDisplayItalic-MediumItalic",
@@ -96,7 +96,7 @@
         0.219545
       ],
       "id": "E2E3BE43-5278-44A5-84CE-6981615BF1CB",
-      "image_name": "polaroidframe__polaroid6_15_f",
+      "image_name": "polaroidframe__polaroid6_15",
       "is_transform_locked": true,
       "linked_canvas_photo_id": "B06AAE04-FA90-487E-84C7-74BEE5834187",
       "n_position_x": 0.71,
