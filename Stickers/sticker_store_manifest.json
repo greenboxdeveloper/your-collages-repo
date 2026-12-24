@@ -1,5 +1,5 @@
 {
-  "version": "5.8",
+  "version": "5.9",
   "categories": [
     {
       "id": "animals",
@@ -7128,7 +7128,7 @@
     {
       "id": "match_day",
       "name": "Match Day",
-      "count": 13,
+      "count": 10,
       "remoteFolderName": "Match Day",
       "stickers": [
         {
@@ -7251,22 +7251,6 @@
           ]
         },
         {
-          "id": "match_day__football_png_24994",
-          "name": "Football Png 24994",
-          "isPremium": false,
-          "source": "ota",
-          "fileName": "football-png-24994",
-          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Match%20Day/football-png-24994_preview.webp",
-          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Match%20Day/football-png-24994_store_preview.webp",
-          "tags": [
-            "match",
-            "day",
-            "party",
-            "mask",
-            "blue"
-          ]
-        },
-        {
           "id": "match_day__football_png_25013",
           "name": "Football Png 25013",
           "isPremium": false,
@@ -7301,21 +7285,6 @@
           ]
         },
         {
-          "id": "match_day__pngtree_2026_fifa_world_cup_logo_21016269",
-          "name": "—Pngtree—2026 Fifa World Cup Logo 21016269",
-          "isPremium": false,
-          "source": "ota",
-          "fileName": "—Pngtree—2026 fifa world cup logo_21016269",
-          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Match%20Day/%E2%80%94Pngtree%E2%80%942026%20fifa%20world%20cup%20logo_21016269_preview.webp",
-          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Match%20Day/%E2%80%94Pngtree%E2%80%942026%20fifa%20world%20cup%20logo_21016269_store_preview.webp",
-          "tags": [
-            "match",
-            "day",
-            "green",
-            "black"
-          ]
-        },
-        {
           "id": "match_day__trophy",
           "name": "Trophy",
           "isPremium": false,
@@ -7328,22 +7297,6 @@
             "day",
             "pink",
             "yellow"
-          ]
-        },
-        {
-          "id": "match_day__wc",
-          "name": "Wc",
-          "isPremium": false,
-          "source": "ota",
-          "fileName": "wc",
-          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Match%20Day/wc_preview.webp",
-          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Match%20Day/wc_store_preview.webp",
-          "tags": [
-            "match",
-            "day",
-            "statue",
-            "orange",
-            "brown"
           ]
         }
       ],

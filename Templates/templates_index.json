@@ -1,5 +1,5 @@
 {
-  "version": "6.4",
+  "version": "6.5",
   "templates": [
     {
       "id": "christmas__candy_post",
@@ -91,7 +91,7 @@
       "category": "Christmas",
       "category_folder": "Christmas",
       "recipe": "December Diary.json",
-      "preview": "December Diary.jpg",
+      "preview": "December Diary.jpeg",
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
@@ -255,7 +255,7 @@
       "category": "Christmas",
       "category_folder": "Christmas",
       "recipe": "Home for the Holidays.json",
-      "preview": "Home for the Holidays.jpg",
+      "preview": "Home for the Holidays.jpeg",
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
@@ -345,7 +345,7 @@
       "category": "Christmas",
       "category_folder": "Christmas",
       "recipe": "Nice List Strip.json",
-      "preview": "Nice List Strip.jpg",
+      "preview": "Nice List Strip.jpeg",
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
@@ -1995,74 +1995,6 @@
       ]
     },
     {
-      "id": "football_fever__fifa1",
-      "title": "Fifa1",
-      "category": "Football Fever",
-      "category_folder": "Football Fever",
-      "recipe": "Fifa1.json",
-      "preview": "Fifa1.jpg",
-      "is_premium": true,
-      "neutral_empty_slots": true,
-      "tags": [
-        "sport",
-        "ballgames",
-        "soccer",
-        "grass",
-        "green",
-        "blue"
-      ]
-    },
-    {
-      "id": "football_fever__fifa2",
-      "title": "Fifa2",
-      "category": "Football Fever",
-      "category_folder": "Football Fever",
-      "recipe": "Fifa2.json",
-      "preview": "Fifa2.jpg",
-      "is_premium": true,
-      "neutral_empty_slots": true,
-      "tags": [
-        "football",
-        "world",
-        "cup",
-        "grass"
-      ]
-    },
-    {
-      "id": "football_fever__fifa4",
-      "title": "Fifa4",
-      "category": "Football Fever",
-      "category_folder": "Football Fever",
-      "recipe": "Fifa4.json",
-      "preview": "Fifa4.jpg",
-      "is_premium": true,
-      "neutral_empty_slots": true,
-      "tags": [
-        "argentina",
-        "crowd",
-        "arena",
-        "stadium",
-        "green",
-        "black"
-      ]
-    },
-    {
-      "id": "football_fever__fifa5",
-      "title": "Fifa5",
-      "category": "Football Fever",
-      "category_folder": "Football Fever",
-      "recipe": "Fifa5.json",
-      "preview": "Fifa5.jpg",
-      "is_premium": true,
-      "neutral_empty_slots": true,
-      "tags": [
-        "world",
-        "cup",
-        "crowd",
-        "blue"
-      ]
-    },
-    {
       "id": "fathers_day__fathersday_1_1",
       "title": "Fathersday 1.1",
       "category": "Fathers Day",
@@ -2549,7 +2481,6 @@
     "Dreamy",
     "Mood",
     "Holiday",
-    "Football Fever",
     "Fathers Day",
     "4th July",
     "Halloween"
