@@ -58,7 +58,7 @@
   "layout": {
     "category": "TemplateBuilder",
     "dividers": [],
-    "id": "template-builder-D0E4B80D",
+    "id": "template-builder-99DA7D4B",
     "isPremium": false,
     "name": "Template builder",
     "shared_vertices": [],
@@ -73,10 +73,10 @@
         0.581081,
         0.581081
       ],
-      "id": "9B4CBF13-A824-5D38-978C-800C99C37F17",
+      "id": "E84585CD-A4F7-5F1C-8A34-15CE21B5E746",
       "image_name": "polaroidframe__polaroid11_3_o",
       "is_transform_locked": true,
-      "linked_canvas_photo_id": "8D9D40E0-CAB6-52A0-B2E4-50627EB07E03",
+      "linked_canvas_photo_id": "924C6ADE-0E01-5A55-B2DE-384005BBE766",
       "n_position_x": 0.75,
       "n_position_y": 0.2740740740740741,
       "offset_height": 0,
@@ -87,7 +87,7 @@
       "z_index": 110
     },
     {
-      "id": "8D9D40E0-CAB6-52A0-B2E4-50627EB07E03",
+      "id": "924C6ADE-0E01-5A55-B2DE-384005BBE766",
       "inner_offset_height": 0,
       "inner_offset_width": 0,
       "inner_scale": 1,
@@ -95,7 +95,7 @@
       "n_position_y": 0.2740740740740741,
       "offset_height": 0,
       "offset_width": 0,
-      "parent_frame_sticker_id": "9B4CBF13-A824-5D38-978C-800C99C37F17",
+      "parent_frame_sticker_id": "E84585CD-A4F7-5F1C-8A34-15CE21B5E746",
       "placement_kind": "canvas_photo",
       "rotation_radians": 0.0,
       "scale": 1.5661375661375663,
@@ -108,10 +108,10 @@
         0.664557,
         0.620787
       ],
-      "id": "4DAA0E3E-319E-593F-B332-AEB9AADB3EE5",
+      "id": "2A64C2DC-19FE-596B-8A9D-2E027ED7D8CA",
       "image_name": "polaroidframe__polaroid11_3_p",
       "is_transform_locked": true,
-      "linked_canvas_photo_id": "3B6E4130-68C5-56CA-A03F-3277DD6BC557",
+      "linked_canvas_photo_id": "6381CC85-542B-5069-A3FC-3F2EB2167280",
       "n_position_x": 0.8537037037037037,
       "n_position_y": 0.6759259259259259,
       "offset_height": 0,
@@ -122,7 +122,7 @@
       "z_index": 120
     },
     {
-      "id": "3B6E4130-68C5-56CA-A03F-3277DD6BC557",
+      "id": "6381CC85-542B-5069-A3FC-3F2EB2167280",
       "inner_offset_height": 0,
       "inner_offset_width": 0,
       "inner_scale": 1,
@@ -130,23 +130,22 @@
       "n_position_y": 0.6759259259259259,
       "offset_height": 0,
       "offset_width": 0,
-      "parent_frame_sticker_id": "4DAA0E3E-319E-593F-B332-AEB9AADB3EE5",
+      "parent_frame_sticker_id": "2A64C2DC-19FE-596B-8A9D-2E027ED7D8CA",
       "placement_kind": "canvas_photo",
       "rotation_radians": 0.12217304763960307,
       "scale": 0.9417989417989419,
       "z_index": 120
     },
     {
-      "id": "7D65C2BE-38EA-5932-8BA5-8A747F00FD65",
+      "id": "BC77B571-F27B-58DE-9CC3-6D1AF995DCF8",
       "image_name": "football_pages_pr__goal_label",
-      "is_user_locked": true,
-      "n_position_x": 0.4740740740740741,
+      "n_position_x": 0.4,
       "n_position_y": 0.5074074074074074,
       "offset_height": 0,
       "offset_width": 0,
       "placement_kind": "sticker",
       "rotation_radians": -0.04363323129985824,
-      "scale": 2.5925925925925926,
+      "scale": 2.2962962962962963,
       "z_index": 130
     }
   ],
@@ -157,13 +156,13 @@
       "backgroundOpacity": 1,
       "cornerRadius": 8,
       "fontName": "CoveredByYourGrace",
-      "fontSize": 22.848,
-      "id": "605D341D-7B5E-5409-ACF8-1955E38D40BE",
+      "fontSize": 20.269,
+      "id": "49139AF7-064E-5030-83A2-EF46C13A02EF",
       "layoutCanvasMinSide": 398,
       "letterSpacing": 0.0,
       "lineSpacing": 0.0,
       "nPosition": [
-        0.4740740740740741,
+        0.4,
         0.5055555555555555
       ],
       "outlineColorHex": "#00000000",
