@@ -1,0 +1,545 @@
+{
+  "chrome": {
+    "background_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "background_hazy_blur_radius": 48,
+    "border_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "border_corner_radius": 0,
+    "border_width": 0,
+    "canvas_aspect": 4.8,
+    "canvas_carousel_slides": 6,
+    "canvas_custom_height": 1350,
+    "canvas_custom_width": 6480,
+    "editor_canvas_min_side": 400,
+    "has_background_image": false,
+    "slide_backgrounds": [
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "christmas_pages_pr__leave_the_lights_on_1_jpg",
+        "slide": 0
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "christmas_pages_pr__leave_the_lights_on_2_jpg",
+        "slide": 1
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "christmas_pages_pr__leave_the_lights_on_3_jpg",
+        "slide": 2
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "christmas_pages_pr__leave_the_lights_on_4_jpg",
+        "slide": 3
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "christmas_pages_pr__leave_the_lights_on_5_jpg",
+        "slide": 4
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "christmas_pages_pr__leave_the_lights_on_6_jpg",
+        "slide": 5
+      }
+    ]
+  },
+  "dependencies": [
+    {
+      "asset_ref": "Leave the Lights On 1.jpg",
+      "id": "christmas_pages_pr__leave_the_lights_on_1_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Christmas%20Pages_PR/Leave%20the%20Lights%20On%201.jpg"
+    },
+    {
+      "asset_ref": "Leave the Lights On 2.jpg",
+      "id": "christmas_pages_pr__leave_the_lights_on_2_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Christmas%20Pages_PR/Leave%20the%20Lights%20On%202.jpg"
+    },
+    {
+      "asset_ref": "Leave the Lights On 3.jpg",
+      "id": "christmas_pages_pr__leave_the_lights_on_3_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Christmas%20Pages_PR/Leave%20the%20Lights%20On%203.jpg"
+    },
+    {
+      "asset_ref": "Leave the Lights On 4.jpg",
+      "id": "christmas_pages_pr__leave_the_lights_on_4_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Christmas%20Pages_PR/Leave%20the%20Lights%20On%204.jpg"
+    },
+    {
+      "asset_ref": "Leave the Lights On 5.jpg",
+      "id": "christmas_pages_pr__leave_the_lights_on_5_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Christmas%20Pages_PR/Leave%20the%20Lights%20On%205.jpg"
+    },
+    {
+      "asset_ref": "Leave the Lights On 6.jpg",
+      "id": "christmas_pages_pr__leave_the_lights_on_6_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Christmas%20Pages_PR/Leave%20the%20Lights%20On%206.jpg"
+    },
+    {
+      "asset_ref": "Dusk.png",
+      "id": "christmas_pages_pr__dusk",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Stickers/Christmas%20Pages_PR/Dusk.png"
+    },
+    {
+      "id": "JosefinSansRoman-SemiBold",
+      "type": "font"
+    },
+    {
+      "asset_ref": "Lights_1.png",
+      "id": "christmas_pages_pr__lights_1",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Stickers/Christmas%20Pages_PR/Lights_1.png"
+    },
+    {
+      "asset_ref": "Lights_2.png",
+      "id": "christmas_pages_pr__lights_2",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Stickers/Christmas%20Pages_PR/Lights_2.png"
+    },
+    {
+      "asset_ref": "Lights_3.png",
+      "id": "christmas_pages_pr__lights_3",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Stickers/Christmas%20Pages_PR/Lights_3.png"
+    },
+    {
+      "asset_ref": "Lights_4.png",
+      "id": "christmas_pages_pr__lights_4",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Stickers/Christmas%20Pages_PR/Lights_4.png"
+    },
+    {
+      "asset_ref": "Lights_5.png",
+      "id": "christmas_pages_pr__lights_5",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Stickers/Christmas%20Pages_PR/Lights_5.png"
+    },
+    {
+      "asset_ref": "Lights_6.png",
+      "id": "christmas_pages_pr__lights_6",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Stickers/Christmas%20Pages_PR/Lights_6.png"
+    }
+  ],
+  "editor": {
+    "divider_positions": {},
+    "shared_vertex_positions": {}
+  },
+  "layout": {
+    "category": "TemplateBuilder",
+    "dividers": [],
+    "id": "template-builder-38D2C23E",
+    "isPremium": false,
+    "name": "Template builder",
+    "shared_vertices": [],
+    "slots": [
+      {
+        "id": "s0-c50000-slot_0",
+        "n_rect": [
+          0.0,
+          0.0,
+          0.1666666,
+          1.0
+        ]
+      },
+      {
+        "id": "s0-c50001-slot_0",
+        "n_rect": [
+          0.1805556,
+          0.3481482,
+          0.1388888,
+          0.511111
+        ]
+      },
+      {
+        "id": "s0-c50002-slot_0",
+        "n_rect": [
+          0.3611112,
+          0.3481482,
+          0.2314812,
+          0.511111
+        ]
+      },
+      {
+        "id": "s0-c50003-slot_0",
+        "n_rect": [
+          0.6064815,
+          0.3481482,
+          0.0509258,
+          0.511111
+        ]
+      },
+      {
+        "id": "s0-c50004-slot_0",
+        "n_rect": [
+          0.6805556,
+          0.3481482,
+          0.1388887,
+          0.511111
+        ]
+      },
+      {
+        "id": "s0-c50005-slot_0",
+        "n_rect": [
+          0.8333334,
+          0.0,
+          0.1666666,
+          1.0
+        ]
+      }
+    ],
+    "type": "grid"
+  },
+  "stickers": [
+    {
+      "id": "714A6804-9CDB-42B7-A0E7-5B74A957CC6C",
+      "image_name": "christmas_pages_pr__dusk",
+      "is_user_locked": true,
+      "n_position_x": 0.08333333333333333,
+      "n_position_y": 0.7333333333333333,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.0,
+      "scale": 3.2,
+      "z_index": 110
+    },
+    {
+      "id": "2607D661-5095-4E64-909A-04238CB52A42",
+      "image_name": "christmas_pages_pr__dusk",
+      "is_user_locked": true,
+      "n_position_x": 0.9166666666666666,
+      "n_position_y": 0.7333333333333333,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.0,
+      "scale": 3.2,
+      "z_index": 180
+    },
+    {
+      "id": "805FB541-3010-4ADD-BB28-A2279ECAAA01",
+      "image_name": "christmas_pages_pr__lights_1",
+      "is_user_locked": true,
+      "n_position_x": 0.08333333333333333,
+      "n_position_y": 0.2222222222222222,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.0,
+      "scale": 3.2,
+      "z_index": 200
+    },
+    {
+      "id": "9CA81A3E-1A15-4AB4-B6E5-72ED5F8DA3E7",
+      "image_name": "christmas_pages_pr__lights_2",
+      "is_user_locked": true,
+      "n_position_x": 0.25,
+      "n_position_y": 0.2222222222222222,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.0,
+      "scale": 3.2,
+      "z_index": 210
+    },
+    {
+      "id": "F619CCE6-865B-447C-A59E-6D2F28B97FB5",
+      "image_name": "christmas_pages_pr__lights_3",
+      "is_user_locked": true,
+      "n_position_x": 0.4166666666666667,
+      "n_position_y": 0.2222222222222222,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.0,
+      "scale": 3.2,
+      "z_index": 220
+    },
+    {
+      "id": "33B97D95-571E-460E-B948-CB5232F256A1",
+      "image_name": "christmas_pages_pr__lights_4",
+      "is_user_locked": true,
+      "n_position_x": 0.5833333333333334,
+      "n_position_y": 0.2222222222222222,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.0,
+      "scale": 3.2,
+      "z_index": 230
+    },
+    {
+      "id": "75BC9E94-D048-4924-8152-7E6CD28D1B90",
+      "image_name": "christmas_pages_pr__lights_5",
+      "is_user_locked": true,
+      "n_position_x": 0.75,
+      "n_position_y": 0.2222222222222222,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.0,
+      "scale": 3.2,
+      "z_index": 240
+    },
+    {
+      "id": "3CAFD820-D884-4FC8-B738-7F72948EA630",
+      "image_name": "christmas_pages_pr__lights_6",
+      "is_user_locked": true,
+      "n_position_x": 0.9166666666666666,
+      "n_position_y": 0.2222222222222222,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.0,
+      "scale": 3.2,
+      "z_index": 250
+    }
+  ],
+  "text_items": [
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "JosefinSansRoman-SemiBold",
+      "fontSize": 36.557,
+      "id": "4C62D49F-42AA-4AEF-89FA-A895EE084E6E",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.5896296296296296,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.08333333333333333,
+        0.7481481481481481
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "leave the",
+      "textCase": "none",
+      "textColorHex": "#FFE9C9",
+      "textOpacity": 1,
+      "zIndex": 120
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "JosefinSansRoman-SemiBold",
+      "fontSize": 36.557,
+      "id": "C8496294-D15C-41B8-A4B1-CC372B0E0813",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.5896296296296296,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.08333333333333333,
+        0.8407407407407408
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "lights on",
+      "textCase": "none",
+      "textColorHex": "#FFE9C9",
+      "textOpacity": 1,
+      "zIndex": 130
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "JosefinSansRoman-SemiBold",
+      "fontSize": 15.92,
+      "id": "3373F4A2-698A-48C8-94A9-C45E492B4568",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.2948148148148148,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.25,
+        0.9185185185185185
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "just one more story",
+      "textCase": "none",
+      "textColorHex": "#FFE9C9",
+      "textOpacity": 1,
+      "zIndex": 140
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "JosefinSansRoman-SemiBold",
+      "fontSize": 15.92,
+      "id": "43DD9335-8C74-402C-B082-F0005A134FC9",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.2948148148148148,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.4305555555555556,
+        0.9185185185185185
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "nobody is going home yet",
+      "textCase": "none",
+      "textColorHex": "#FFE9C9",
+      "textOpacity": 1,
+      "zIndex": 150
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "JosefinSansRoman-SemiBold",
+      "fontSize": 15.92,
+      "id": "1777034F-AAFC-4DD7-90D5-4E3E1040C7EA",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.2948148148148148,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.5833333333333334,
+        0.9185185185185185
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "the dishes can wait",
+      "textCase": "none",
+      "textColorHex": "#FFE9C9",
+      "textOpacity": 1,
+      "zIndex": 160
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "JosefinSansRoman-SemiBold",
+      "fontSize": 15.92,
+      "id": "CEE54B04-1072-47EE-AC2F-402403BE1781",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.2948148148148148,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.75,
+        0.9185185185185185
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "quiet enough to hear it",
+      "textCase": "none",
+      "textColorHex": "#FFE9C9",
+      "textOpacity": 1,
+      "zIndex": 170
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "JosefinSansRoman-SemiBold",
+      "fontSize": 33.019,
+      "id": "D21975BC-078B-4604-A0A8-E72519943985",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.5896296296296296,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.9166666666666666,
+        0.837037037037037
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "until January",
+      "textCase": "none",
+      "textColorHex": "#FFE9C9",
+      "textOpacity": 1,
+      "zIndex": 190
+    }
+  ],
+  "version": "1"
+}

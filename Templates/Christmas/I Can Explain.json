@@ -1,0 +1,567 @@
+{
+  "chrome": {
+    "background_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "background_hazy_blur_radius": 48,
+    "border_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "border_corner_radius": 0,
+    "border_width": 0,
+    "canvas_aspect": 4.0,
+    "canvas_carousel_slides": 5,
+    "canvas_custom_height": 1350,
+    "canvas_custom_width": 5400,
+    "editor_canvas_min_side": 400,
+    "has_background_image": false,
+    "slide_backgrounds": [
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "christmas_pages_pr__i_can_explain_1_jpg",
+        "slide": 0
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "christmas_pages_pr__i_can_explain_2_jpg",
+        "slide": 1
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "christmas_pages_pr__i_can_explain_3_jpg",
+        "slide": 2
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "christmas_pages_pr__i_can_explain_4_jpg",
+        "slide": 3
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "christmas_pages_pr__i_can_explain_5_jpg",
+        "slide": 4
+      }
+    ]
+  },
+  "dependencies": [
+    {
+      "asset_ref": "I Can Explain 1.jpg",
+      "id": "christmas_pages_pr__i_can_explain_1_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Christmas%20Pages_PR/I%20Can%20Explain%201.jpg"
+    },
+    {
+      "asset_ref": "I Can Explain 2.jpg",
+      "id": "christmas_pages_pr__i_can_explain_2_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Christmas%20Pages_PR/I%20Can%20Explain%202.jpg"
+    },
+    {
+      "asset_ref": "I Can Explain 3.jpg",
+      "id": "christmas_pages_pr__i_can_explain_3_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Christmas%20Pages_PR/I%20Can%20Explain%203.jpg"
+    },
+    {
+      "asset_ref": "I Can Explain 4.jpg",
+      "id": "christmas_pages_pr__i_can_explain_4_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Christmas%20Pages_PR/I%20Can%20Explain%204.jpg"
+    },
+    {
+      "asset_ref": "I Can Explain 5.jpg",
+      "id": "christmas_pages_pr__i_can_explain_5_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Christmas%20Pages_PR/I%20Can%20Explain%205.jpg"
+    },
+    {
+      "asset_ref": "Santa_Title.png",
+      "id": "christmas_pages_pr__santa_title",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Stickers/Christmas%20Pages_PR/Santa_Title.png"
+    },
+    {
+      "asset_ref": "Polaroid9.15_R.png",
+      "id": "polaroidframe__polaroid9_15_r",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/PolaroidFrame/Polaroid9.15_R.png"
+    },
+    {
+      "asset_ref": "Polaroid9.15_B.png",
+      "id": "polaroidframe__polaroid9_15_b",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/PolaroidFrame/Polaroid9.15_B.png"
+    },
+    {
+      "id": "MountainsofChristmas-Bold",
+      "type": "font"
+    },
+    {
+      "asset_ref": "Polaroid9.15_M.png",
+      "id": "polaroidframe__polaroid9_15_m",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/PolaroidFrame/Polaroid9.15_M.png"
+    }
+  ],
+  "editor": {
+    "divider_positions": {},
+    "shared_vertex_positions": {}
+  },
+  "layout": {
+    "category": "TemplateBuilder",
+    "dividers": [],
+    "id": "template-builder-6EFA1A58",
+    "isPremium": false,
+    "name": "Template builder",
+    "shared_vertices": [],
+    "slots": [],
+    "type": "grid"
+  },
+  "stickers": [
+    {
+      "id": "DA364890-6E7A-4ED6-8473-3AF4A64CF15E",
+      "image_name": "christmas_pages_pr__santa_title",
+      "n_position_x": 0.1,
+      "n_position_y": 0.2414814814814815,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.0,
+      "scale": 2.725925925925926,
+      "z_index": 110
+    },
+    {
+      "hole_n_rect": [
+        0.139241,
+        0.117021,
+        0.721519,
+        0.765957
+      ],
+      "id": "7ACBEEBF-AC60-4965-9B37-8846F6629B4B",
+      "image_name": "polaroidframe__polaroid9_15_r",
+      "is_transform_locked": true,
+      "linked_canvas_photo_id": "D11C515E-DBB9-473F-98C5-F1CADC95A6D1",
+      "n_position_x": 0.07592592592592592,
+      "n_position_y": 0.6488888888888888,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": -0.05235987755982989,
+      "scale": 1.4603174603174605,
+      "z_index": 120
+    },
+    {
+      "id": "D11C515E-DBB9-473F-98C5-F1CADC95A6D1",
+      "inner_offset_height": 0,
+      "inner_offset_width": 0,
+      "inner_scale": 1,
+      "n_position_x": 0.07592592592592592,
+      "n_position_y": 0.6488888888888888,
+      "offset_height": 0,
+      "offset_width": 0,
+      "parent_frame_sticker_id": "7ACBEEBF-AC60-4965-9B37-8846F6629B4B",
+      "placement_kind": "canvas_photo",
+      "rotation_radians": -0.05235987755982989,
+      "scale": 1.4603174603174605,
+      "z_index": 120
+    },
+    {
+      "hole_n_rect": [
+        0.113014,
+        0.143791,
+        0.773973,
+        0.712418
+      ],
+      "id": "6981A65C-9FE8-46D8-9B20-8D11390487E0",
+      "image_name": "polaroidframe__polaroid9_15_b",
+      "is_transform_locked": true,
+      "linked_canvas_photo_id": "A718BEA4-80BE-445B-AD22-1E3E3530172C",
+      "n_position_x": 0.3,
+      "n_position_y": 0.37037037037037035,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.03490658503988659,
+      "scale": 1.523809523809524,
+      "z_index": 130
+    },
+    {
+      "id": "A718BEA4-80BE-445B-AD22-1E3E3530172C",
+      "inner_offset_height": 0,
+      "inner_offset_width": 0,
+      "inner_scale": 1,
+      "n_position_x": 0.3,
+      "n_position_y": 0.37037037037037035,
+      "offset_height": 0,
+      "offset_width": 0,
+      "parent_frame_sticker_id": "6981A65C-9FE8-46D8-9B20-8D11390487E0",
+      "placement_kind": "canvas_photo",
+      "rotation_radians": 0.03490658503988659,
+      "scale": 1.523809523809524,
+      "z_index": 130
+    },
+    {
+      "hole_n_rect": [
+        0.136364,
+        0.136364,
+        0.727273,
+        0.727273
+      ],
+      "id": "FE5AA5C8-FD13-4FB5-9F88-9A25BB743B7A",
+      "image_name": "polaroidframe__polaroid9_15_m",
+      "is_transform_locked": true,
+      "linked_canvas_photo_id": "25C953D3-F89C-442B-8CE5-ABBF8F310B6F",
+      "n_position_x": 0.5,
+      "n_position_y": 0.37777777777777777,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": -0.03490658503988659,
+      "scale": 1.6084656084656086,
+      "z_index": 160
+    },
+    {
+      "id": "25C953D3-F89C-442B-8CE5-ABBF8F310B6F",
+      "inner_offset_height": 0,
+      "inner_offset_width": 0,
+      "inner_scale": 1,
+      "n_position_x": 0.5,
+      "n_position_y": 0.37777777777777777,
+      "offset_height": 0,
+      "offset_width": 0,
+      "parent_frame_sticker_id": "FE5AA5C8-FD13-4FB5-9F88-9A25BB743B7A",
+      "placement_kind": "canvas_photo",
+      "rotation_radians": -0.03490658503988659,
+      "scale": 1.6084656084656086,
+      "z_index": 160
+    },
+    {
+      "hole_n_rect": [
+        0.139241,
+        0.117021,
+        0.721519,
+        0.765957
+      ],
+      "id": "0F73D30A-FFC3-4663-879E-05B55C91642F",
+      "image_name": "polaroidframe__polaroid9_15_r",
+      "is_transform_locked": true,
+      "linked_canvas_photo_id": "4AEB400C-D614-4DB4-8817-D54D58B5B144",
+      "n_position_x": 0.6796296296296296,
+      "n_position_y": 0.3888888888888889,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.03490658503988659,
+      "scale": 1.6931216931216932,
+      "z_index": 190
+    },
+    {
+      "id": "4AEB400C-D614-4DB4-8817-D54D58B5B144",
+      "inner_offset_height": 0,
+      "inner_offset_width": 0,
+      "inner_scale": 1,
+      "n_position_x": 0.6796296296296296,
+      "n_position_y": 0.3888888888888889,
+      "offset_height": 0,
+      "offset_width": 0,
+      "parent_frame_sticker_id": "0F73D30A-FFC3-4663-879E-05B55C91642F",
+      "placement_kind": "canvas_photo",
+      "rotation_radians": 0.03490658503988659,
+      "scale": 1.6931216931216932,
+      "z_index": 190
+    },
+    {
+      "hole_n_rect": [
+        0.136364,
+        0.136364,
+        0.727273,
+        0.727273
+      ],
+      "id": "CB06EAA0-6531-4D74-8501-66E6F3D8FF83",
+      "image_name": "polaroidframe__polaroid9_15_m",
+      "is_transform_locked": true,
+      "linked_canvas_photo_id": "E5ACBA79-269D-4A4C-A695-5E73EEEDDCE6",
+      "n_position_x": 0.9,
+      "n_position_y": 0.5185185185185185,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": -0.05235987755982989,
+      "scale": 1.4814814814814816,
+      "z_index": 230
+    },
+    {
+      "id": "E5ACBA79-269D-4A4C-A695-5E73EEEDDCE6",
+      "inner_offset_height": 0,
+      "inner_offset_width": 0,
+      "inner_scale": 1,
+      "n_position_x": 0.9,
+      "n_position_y": 0.5185185185185185,
+      "offset_height": 0,
+      "offset_width": 0,
+      "parent_frame_sticker_id": "CB06EAA0-6531-4D74-8501-66E6F3D8FF83",
+      "placement_kind": "canvas_photo",
+      "rotation_radians": -0.05235987755982989,
+      "scale": 1.4814814814814816,
+      "z_index": 230
+    }
+  ],
+  "text_items": [
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "MountainsofChristmas-Bold",
+      "fontSize": 30.661,
+      "id": "37A9435C-7214-49E2-AC68-7A3A1139B7DA",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.31825185185185184,
+        0.7037037037037037
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0It was already\u00a0",
+      "textCase": "none",
+      "textColorHex": "#2D3A6B",
+      "textOpacity": 1,
+      "zIndex": 140
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "MountainsofChristmas-Bold",
+      "fontSize": 30.661,
+      "id": "9E70F83F-4B58-475E-966E-2F66B5C92EE3",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.31825185185185184,
+        0.7777777777777778
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0broken.\u00a0",
+      "textCase": "none",
+      "textColorHex": "#2D3A6B",
+      "textOpacity": 1,
+      "zIndex": 150
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "MountainsofChristmas-Bold",
+      "fontSize": 34.199,
+      "id": "4517EACC-49BF-494D-A480-8FABA50F48F4",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.4939333333333333,
+        0.725925925925926
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0I did share.\u00a0",
+      "textCase": "none",
+      "textColorHex": "#2D3A6B",
+      "textOpacity": 1,
+      "zIndex": 170
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "MountainsofChristmas-Bold",
+      "fontSize": 28.302,
+      "id": "08252E5C-831B-42D1-B53F-7272076F196B",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.4962962962962963,
+        0.8074074074074075
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "(once)",
+      "textCase": "none",
+      "textColorHex": "#2D3A6B",
+      "textOpacity": 1,
+      "zIndex": 180
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "MountainsofChristmas-Bold",
+      "fontSize": 34.199,
+      "id": "CEF200C6-0B78-4966-96A5-A263F3025A6B",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.6865259259259259,
+        0.7288888888888889
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0The cat\u00a0",
+      "textCase": "none",
+      "textColorHex": "#2D3A6B",
+      "textOpacity": 1,
+      "zIndex": 200
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "MountainsofChristmas-Bold",
+      "fontSize": 34.199,
+      "id": "9184ABE4-FC8A-4CAE-908F-4A6CA32E0499",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.6865259259259259,
+        0.8044444444444444
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0helped.\u00a0",
+      "textCase": "none",
+      "textColorHex": "#2D3A6B",
+      "textOpacity": 1,
+      "zIndex": 210
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "MountainsofChristmas-Bold",
+      "fontSize": 38.916,
+      "id": "C78FC947-8F0E-4111-8F1E-FB50BC680C03",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.8973111111111111,
+        0.1962962962962963
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0P.S. Thank you.\u00a0",
+      "textCase": "none",
+      "textColorHex": "#2D3A6B",
+      "textOpacity": 1,
+      "zIndex": 220
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "MountainsofChristmas-Bold",
+      "fontSize": 31.84,
+      "id": "330AE42A-4EE9-44BB-A1F5-A863E34E60F4",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.8977999999999999,
+        0.837037037037037
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0love, me\u00a0",
+      "textCase": "none",
+      "textColorHex": "#2D3A6B",
+      "textOpacity": 1,
+      "zIndex": 240
+    }
+  ],
+  "version": "1"
+}
