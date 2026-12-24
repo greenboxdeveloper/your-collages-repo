@@ -1,5 +1,5 @@
 {
-  "version": "6.6",
+  "version": "6.7",
   "templates": [
     {
       "id": "christmas__candy_post",
@@ -2020,7 +2020,7 @@
       "category": "Football Fever",
       "category_folder": "Football Fever",
       "recipe": "First Goal.json",
-      "preview": "First Goal.jpg",
+      "preview": "First Goal.jpeg",
       "is_premium": true,
       "neutral_empty_slots": true
     },
@@ -2030,7 +2030,7 @@
       "category": "Football Fever",
       "category_folder": "Football Fever",
       "recipe": "Full Time.json",
-      "preview": "Full Time.jpg",
+      "preview": "Full Time.jpeg",
       "is_premium": true,
       "neutral_empty_slots": true
     },
