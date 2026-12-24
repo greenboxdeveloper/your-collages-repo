@@ -1,5 +1,5 @@
 {
-  "version": "5.6",
+  "version": "5.7",
   "categories": [
     {
       "id": "animals",
@@ -3391,6 +3391,476 @@
       "storeOrder": 4
     },
     {
+      "id": "christmas_pages_pr",
+      "name": "Christmas Pages",
+      "count": 51,
+      "remoteFolderName": "Christmas Pages_PR",
+      "stickers": [
+        {
+          "id": "christmas_pages_pr__button_cream",
+          "name": "Button Cream",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Button_Cream",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Button_Cream_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Button_Cream_store_preview.webp"
+        },
+        {
+          "id": "christmas_pages_pr__button_green",
+          "name": "Button Green",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Button_Green",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Button_Green_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Button_Green_store_preview.webp"
+        },
+        {
+          "id": "christmas_pages_pr__button_red",
+          "name": "Button Red",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Button_Red",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Button_Red_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Button_Red_store_preview.webp"
+        },
+        {
+          "id": "christmas_pages_pr__card_back",
+          "name": "Card Back",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Card_Back",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Card_Back_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Card_Back_store_preview.webp"
+        },
+        {
+          "id": "christmas_pages_pr__care_label",
+          "name": "Care Label",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Care_Label",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Care_Label_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Care_Label_store_preview.webp"
+        },
+        {
+          "id": "christmas_pages_pr__cookie_sign",
+          "name": "Cookie Sign",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Cookie_Sign",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Cookie_Sign_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Cookie_Sign_store_preview.webp"
+        },
+        {
+          "id": "christmas_pages_pr__december_letters",
+          "name": "December Letters",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "December_Letters",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/December_Letters_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/December_Letters_store_preview.webp"
+        },
+        {
+          "id": "christmas_pages_pr__dusk",
+          "name": "Dusk",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Dusk",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Dusk_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Dusk_store_preview.webp"
+        },
+        {
+          "id": "christmas_pages_pr__flat_fork",
+          "name": "Flat Fork",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Flat_Fork",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Flat_Fork_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Flat_Fork_store_preview.webp"
+        },
+        {
+          "id": "christmas_pages_pr__flat_knife",
+          "name": "Flat Knife",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Flat_Knife",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Flat_Knife_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Flat_Knife_store_preview.webp"
+        },
+        {
+          "id": "christmas_pages_pr__fork",
+          "name": "Fork",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Fork",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Fork_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Fork_store_preview.webp"
+        },
+        {
+          "id": "christmas_pages_pr__hung_tag",
+          "name": "Hung Tag",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Hung_Tag",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Hung_Tag_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Hung_Tag_store_preview.webp"
+        },
+        {
+          "id": "christmas_pages_pr__ink_tick_1",
+          "name": "Ink Tick 1",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Ink_Tick_1",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Ink_Tick_1_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Ink_Tick_1_store_preview.webp"
+        },
+        {
+          "id": "christmas_pages_pr__ink_tick_2",
+          "name": "Ink Tick 2",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Ink_Tick_2",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Ink_Tick_2_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Ink_Tick_2_store_preview.webp"
+        },
+        {
+          "id": "christmas_pages_pr__knife",
+          "name": "Knife",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Knife",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Knife_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Knife_store_preview.webp"
+        },
+        {
+          "id": "christmas_pages_pr__lights_1",
+          "name": "Lights 1",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Lights_1",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Lights_1_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Lights_1_store_preview.webp"
+        },
+        {
+          "id": "christmas_pages_pr__lights_2",
+          "name": "Lights 2",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Lights_2",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Lights_2_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Lights_2_store_preview.webp"
+        },
+        {
+          "id": "christmas_pages_pr__lights_3",
+          "name": "Lights 3",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Lights_3",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Lights_3_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Lights_3_store_preview.webp"
+        },
+        {
+          "id": "christmas_pages_pr__lights_4",
+          "name": "Lights 4",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Lights_4",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Lights_4_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Lights_4_store_preview.webp"
+        },
+        {
+          "id": "christmas_pages_pr__lights_5",
+          "name": "Lights 5",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Lights_5",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Lights_5_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Lights_5_store_preview.webp"
+        },
+        {
+          "id": "christmas_pages_pr__lights_6",
+          "name": "Lights 6",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Lights_6",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Lights_6_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Lights_6_store_preview.webp"
+        },
+        {
+          "id": "christmas_pages_pr__mistletoe",
+          "name": "Mistletoe",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Mistletoe",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Mistletoe_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Mistletoe_store_preview.webp"
+        },
+        {
+          "id": "christmas_pages_pr__pajama_title",
+          "name": "Pajama Title",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Pajama_Title",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Pajama_Title_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Pajama_Title_store_preview.webp"
+        },
+        {
+          "id": "christmas_pages_pr__peek_bow",
+          "name": "Peek Bow",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Peek_Bow",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Peek_Bow_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Peek_Bow_store_preview.webp"
+        },
+        {
+          "id": "christmas_pages_pr__peek_tag",
+          "name": "Peek Tag",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Peek_Tag",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Peek_Tag_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Peek_Tag_store_preview.webp"
+        },
+        {
+          "id": "christmas_pages_pr__place_card",
+          "name": "Place Card",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Place_Card",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Place_Card_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Place_Card_store_preview.webp"
+        },
+        {
+          "id": "christmas_pages_pr__plate_empty",
+          "name": "Plate Empty",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Plate_Empty",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Plate_Empty_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Plate_Empty_store_preview.webp"
+        },
+        {
+          "id": "christmas_pages_pr__postmark_a",
+          "name": "Postmark",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Postmark_A",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Postmark_A_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Postmark_A_store_preview.webp"
+        },
+        {
+          "id": "christmas_pages_pr__postmark_b",
+          "name": "Postmark B",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Postmark_B",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Postmark_B_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Postmark_B_store_preview.webp"
+        },
+        {
+          "id": "christmas_pages_pr__recipe_card",
+          "name": "Recipe Card",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Recipe_Card",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Recipe_Card_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Recipe_Card_store_preview.webp"
+        },
+        {
+          "id": "christmas_pages_pr__santa_title",
+          "name": "Santa Title",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Santa_Title",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Santa_Title_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Santa_Title_store_preview.webp"
+        },
+        {
+          "id": "christmas_pages_pr__snow_end",
+          "name": "Snow End",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Snow_End",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Snow_End_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Snow_End_store_preview.webp"
+        },
+        {
+          "id": "christmas_pages_pr__snow_top",
+          "name": "Snow Top",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Snow_Top",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Snow_Top_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Snow_Top_store_preview.webp"
+        },
+        {
+          "id": "christmas_pages_pr__special_tiles",
+          "name": "Special Tiles",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Special_Tiles",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Special_Tiles_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Special_Tiles_store_preview.webp"
+        },
+        {
+          "id": "christmas_pages_pr__star_kraft",
+          "name": "Star Kraft",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Star_Kraft",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Star_Kraft_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Star_Kraft_store_preview.webp"
+        },
+        {
+          "id": "christmas_pages_pr__star_red",
+          "name": "Star Red",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Star_Red",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Star_Red_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Star_Red_store_preview.webp"
+        },
+        {
+          "id": "christmas_pages_pr__tealight",
+          "name": "Tealight",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Tealight",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Tealight_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Tealight_store_preview.webp"
+        },
+        {
+          "id": "christmas_pages_pr__tear_1",
+          "name": "Tear 1",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Tear_1",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Tear_1_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Tear_1_store_preview.webp"
+        },
+        {
+          "id": "christmas_pages_pr__tear_2",
+          "name": "Tear 2",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Tear_2",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Tear_2_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Tear_2_store_preview.webp"
+        },
+        {
+          "id": "christmas_pages_pr__tear_3",
+          "name": "Tear 3",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Tear_3",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Tear_3_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Tear_3_store_preview.webp"
+        },
+        {
+          "id": "christmas_pages_pr__tear_4",
+          "name": "Tear 4",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Tear_4",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Tear_4_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Tear_4_store_preview.webp"
+        },
+        {
+          "id": "christmas_pages_pr__tear_5",
+          "name": "Tear 5",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Tear_5",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Tear_5_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Tear_5_store_preview.webp"
+        },
+        {
+          "id": "christmas_pages_pr__vinyl_a",
+          "name": "Vinyl",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Vinyl_A",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Vinyl_A_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Vinyl_A_store_preview.webp"
+        },
+        {
+          "id": "christmas_pages_pr__wax_arrow",
+          "name": "Wax Arrow",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Wax_Arrow",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Wax_Arrow_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Wax_Arrow_store_preview.webp"
+        },
+        {
+          "id": "christmas_pages_pr__wax_circle",
+          "name": "Wax Circle",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Wax_Circle",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Wax_Circle_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Wax_Circle_store_preview.webp"
+        },
+        {
+          "id": "christmas_pages_pr__wax_cross",
+          "name": "Wax Cross",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Wax_Cross",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Wax_Cross_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Wax_Cross_store_preview.webp"
+        },
+        {
+          "id": "christmas_pages_pr__wax_line",
+          "name": "Wax Line",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Wax_Line",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Wax_Line_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Wax_Line_store_preview.webp"
+        },
+        {
+          "id": "christmas_pages_pr__wax_seal",
+          "name": "Wax Seal",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Wax_Seal",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Wax_Seal_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Wax_Seal_store_preview.webp"
+        },
+        {
+          "id": "christmas_pages_pr__wax_star",
+          "name": "Wax Star",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Wax_Star",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Wax_Star_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Wax_Star_store_preview.webp"
+        },
+        {
+          "id": "christmas_pages_pr__wax_tick",
+          "name": "Wax Tick",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Wax_Tick",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Wax_Tick_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Wax_Tick_store_preview.webp"
+        },
+        {
+          "id": "christmas_pages_pr__wine",
+          "name": "Wine",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Wine",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Wine_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Christmas%20Pages_PR/Wine_store_preview.webp"
+        }
+      ],
+      "bannerImageUrl": null,
+      "promoHeaderUrl": null,
+      "storeOrder": 20
+    },
+    {
       "id": "christmas_props_pr",
       "name": "Christmas Props",
       "count": 12,
@@ -4000,7 +4470,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 20
+      "storeOrder": 21
     },
     {
       "id": "cocktail_hour_pr",
@@ -4168,7 +4638,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 21
+      "storeOrder": 22
     },
     {
       "id": "coffee_donuts_pr",
@@ -4317,7 +4787,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 22
+      "storeOrder": 23
     },
     {
       "id": "cut_out_letters_pr",
@@ -4703,7 +5173,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 23
+      "storeOrder": 24
     },
     {
       "id": "frame_tape_pr",
@@ -4740,7 +5210,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 24
+      "storeOrder": 25
     },
     {
       "id": "fresh_blooms",
@@ -4951,7 +5421,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 25
+      "storeOrder": 26
     },
     {
       "id": "halloween_cute",
@@ -5142,7 +5612,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 41
+      "storeOrder": 43
     },
     {
       "id": "halloween_decor_pr",
@@ -5352,7 +5822,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 42
+      "storeOrder": 44
     },
     {
       "id": "halloween_party_pr",
@@ -5631,7 +6101,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 43
+      "storeOrder": 45
     },
     {
       "id": "halloween_props_pr",
@@ -5897,7 +6367,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 44
+      "storeOrder": 46
     },
     {
       "id": "hand_drawn_arrows",
@@ -6188,7 +6658,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 26
+      "storeOrder": 27
     },
     {
       "id": "independence_day_badges",
@@ -6358,7 +6828,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 40
+      "storeOrder": 42
     },
     {
       "id": "kawaii_snacks_pr",
@@ -6653,7 +7123,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 27
+      "storeOrder": 28
     },
     {
       "id": "match_day",
@@ -6879,7 +7349,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 28
+      "storeOrder": 29
     },
     {
       "id": "month_labels_pr",
@@ -7062,7 +7532,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 29
+      "storeOrder": 30
     },
     {
       "id": "mood_badges_pr",
@@ -7315,7 +7785,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 30
+      "storeOrder": 31
     },
     {
       "id": "morning_brew_pr",
@@ -7477,7 +7947,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 31
+      "storeOrder": 32
     },
     {
       "id": "movie_night_pr",
@@ -7748,7 +8218,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 32
+      "storeOrder": 33
     },
     {
       "id": "new_year_basics",
@@ -8311,7 +8781,45 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 33
+      "storeOrder": 34
+    },
+    {
+      "id": "satin_ribbons",
+      "name": "Satin Ribbons",
+      "count": 3,
+      "remoteFolderName": "Satin Ribbons",
+      "stickers": [
+        {
+          "id": "satin_ribbons__slow_band",
+          "name": "Slow Band",
+          "isPremium": false,
+          "source": "ota",
+          "fileName": "Slow_Band",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Satin%20Ribbons/Slow_Band_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Satin%20Ribbons/Slow_Band_store_preview.webp"
+        },
+        {
+          "id": "satin_ribbons__slow_bow",
+          "name": "Slow Bow",
+          "isPremium": false,
+          "source": "ota",
+          "fileName": "Slow_Bow",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Satin%20Ribbons/Slow_Bow_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Satin%20Ribbons/Slow_Bow_store_preview.webp"
+        },
+        {
+          "id": "satin_ribbons__slow_tag",
+          "name": "Slow Tag",
+          "isPremium": false,
+          "source": "ota",
+          "fileName": "Slow_Tag",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Satin%20Ribbons/Slow_Tag_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Satin%20Ribbons/Slow_Tag_store_preview.webp"
+        }
+      ],
+      "bannerImageUrl": null,
+      "promoHeaderUrl": null,
+      "storeOrder": 35
     },
     {
       "id": "science_lab_pr",
@@ -8521,7 +9029,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 34
+      "storeOrder": 36
     },
     {
       "id": "social_buzz_pr",
@@ -8957,7 +9465,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 35
+      "storeOrder": 37
     },
     {
       "id": "sparkle_moods_pr",
@@ -9287,7 +9795,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 36
+      "storeOrder": 38
     },
     {
       "id": "spooky_friends_pr",
@@ -9454,7 +9962,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 45
+      "storeOrder": 47
     },
     {
       "id": "stars_stripes",
@@ -9758,7 +10266,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 39
+      "storeOrder": 41
     },
     {
       "id": "tiger_roar_pr",
@@ -9811,7 +10319,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 37
+      "storeOrder": 39
     },
     {
       "id": "unicorn_crowns_pr",
@@ -9959,7 +10467,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 38
+      "storeOrder": 40
     }
   ]
 }

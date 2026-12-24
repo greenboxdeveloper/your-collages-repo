@@ -1,5 +1,5 @@
 {
-  "version": "2.3",
+  "version": "2.4",
   "categories": [
     {
       "id": "polaroidframe",
@@ -951,6 +951,1258 @@
               "width": 0.243164,
               "height": 0.754098,
               "areaFraction": 0.173116,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid9_10_b",
+          "name": "Polaroid9.10 B",
+          "fileName": "Polaroid9.10_B",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.139706,
+              "y": 0.11875,
+              "width": 0.720588,
+              "height": 0.695,
+              "areaFraction": 0.489338,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid9_10_e",
+          "name": "Polaroid9.10 E",
+          "fileName": "Polaroid9.10_E",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.103516,
+              "y": 0.17256,
+              "width": 0.53418,
+              "height": 0.65488,
+              "areaFraction": 0.340967,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid9_10_l",
+          "name": "Polaroid9.10 L",
+          "fileName": "Polaroid9.10_L",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.06543,
+              "y": 0.089812,
+              "width": 0.869141,
+              "height": 0.820375,
+              "areaFraction": 0.701256,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid9_10_m",
+          "name": "Polaroid9.10 M",
+          "fileName": "Polaroid9.10_M",
+          "isPremium": false,
+          "holeCount": 4,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.080774,
+              "y": 0.069336,
+              "width": 0.379977,
+              "height": 0.356445,
+              "areaFraction": 0.130822,
+              "source": "transparency"
+            },
+            {
+              "x": 0.539249,
+              "y": 0.069336,
+              "width": 0.379977,
+              "height": 0.356445,
+              "areaFraction": 0.130822,
+              "source": "transparency"
+            },
+            {
+              "x": 0.080774,
+              "y": 0.533203,
+              "width": 0.379977,
+              "height": 0.356445,
+              "areaFraction": 0.130822,
+              "source": "transparency"
+            },
+            {
+              "x": 0.539249,
+              "y": 0.533203,
+              "width": 0.379977,
+              "height": 0.356445,
+              "areaFraction": 0.130822,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid9_10_p",
+          "name": "Polaroid9.10 P",
+          "fileName": "Polaroid9.10_P",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.090206,
+              "y": 0.068359,
+              "width": 0.819588,
+              "height": 0.863281,
+              "areaFraction": 0.696088,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid9_10_r",
+          "name": "Polaroid9.10 R",
+          "fileName": "Polaroid9.10_R",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.139706,
+              "y": 0.11875,
+              "width": 0.720588,
+              "height": 0.695,
+              "areaFraction": 0.489338,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid9_11_g",
+          "name": "Polaroid9.11 G",
+          "fileName": "Polaroid9.11_G",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.213867,
+              "y": 0.245117,
+              "width": 0.568359,
+              "height": 0.5625,
+              "areaFraction": 0.237885,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid9_11_w",
+          "name": "Polaroid9.11 W",
+          "fileName": "Polaroid9.11_W",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.213867,
+              "y": 0.245117,
+              "width": 0.568359,
+              "height": 0.5625,
+              "areaFraction": 0.237885,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid9_11_y",
+          "name": "Polaroid9.11 Y",
+          "fileName": "Polaroid9.11_Y",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.213867,
+              "y": 0.245117,
+              "width": 0.568359,
+              "height": 0.5625,
+              "areaFraction": 0.237885,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid9_12_h",
+          "name": "Polaroid9.12 H",
+          "fileName": "Polaroid9.12_H",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.171,
+              "y": 0.165263,
+              "width": 0.658,
+              "height": 0.645263,
+              "areaFraction": 0.259702,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid9_12_o",
+          "name": "Polaroid9.12 O",
+          "fileName": "Polaroid9.12_O",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.138542,
+              "y": 0.138542,
+              "width": 0.723958,
+              "height": 0.723958,
+              "areaFraction": 0.404314,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid9_12_s",
+          "name": "Polaroid9.12 S",
+          "fileName": "Polaroid9.12_S",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.176758,
+              "y": 0.178711,
+              "width": 0.646484,
+              "height": 0.618164,
+              "areaFraction": 0.215112,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid9_13_r",
+          "name": "Polaroid9.13 R",
+          "fileName": "Polaroid9.13_R",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.117708,
+              "y": 0.303333,
+              "width": 0.604167,
+              "height": 0.528889,
+              "areaFraction": 0.302753,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid9_13_s",
+          "name": "Polaroid9.13 S",
+          "fileName": "Polaroid9.13_S",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.227539,
+              "y": 0.227539,
+              "width": 0.545898,
+              "height": 0.545898,
+              "areaFraction": 0.228948,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid9_13_t",
+          "name": "Polaroid9.13 T",
+          "fileName": "Polaroid9.13_T",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.117708,
+              "y": 0.303333,
+              "width": 0.604167,
+              "height": 0.528889,
+              "areaFraction": 0.302753,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid9_13_w",
+          "name": "Polaroid9.13 W",
+          "fileName": "Polaroid9.13_W",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.097656,
+              "y": 0.127226,
+              "width": 0.600586,
+              "height": 0.636132,
+              "areaFraction": 0.362458,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid9_14_p",
+          "name": "Polaroid9.14 P",
+          "fileName": "Polaroid9.14_P",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.119952,
+              "y": 0.098633,
+              "width": 0.760095,
+              "height": 0.802734,
+              "areaFraction": 0.599969,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid9_14_s",
+          "name": "Polaroid9.14 S",
+          "fileName": "Polaroid9.14_S",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.128289,
+              "y": 0.128289,
+              "width": 0.743421,
+              "height": 0.743421,
+              "areaFraction": 0.542863,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid9_15_b",
+          "name": "Polaroid9.15 B",
+          "fileName": "Polaroid9.15_B",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.110352,
+              "y": 0.140373,
+              "width": 0.779297,
+              "height": 0.719255,
+              "areaFraction": 0.55051,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid9_15_m",
+          "name": "Polaroid9.15 M",
+          "fileName": "Polaroid9.15_M",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.133264,
+              "y": 0.133264,
+              "width": 0.733471,
+              "height": 0.733471,
+              "areaFraction": 0.528891,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid9_15_r",
+          "name": "Polaroid9.15 R",
+          "fileName": "Polaroid9.15_R",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.135889,
+              "y": 0.114258,
+              "width": 0.728223,
+              "height": 0.771484,
+              "areaFraction": 0.552183,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid9_16_c",
+          "name": "Polaroid9.16 C",
+          "fileName": "Polaroid9.16_C",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.110059,
+              "y": 0.09082,
+              "width": 0.779882,
+              "height": 0.818359,
+              "areaFraction": 0.627885,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid9_16_h",
+          "name": "Polaroid9.16 H",
+          "fileName": "Polaroid9.16_H",
+          "isPremium": false,
+          "holeCount": 3,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.051758,
+              "y": 0.136951,
+              "width": 0.291016,
+              "height": 0.726098,
+              "areaFraction": 0.20262,
+              "source": "transparency"
+            },
+            {
+              "x": 0.350586,
+              "y": 0.136951,
+              "width": 0.291016,
+              "height": 0.726098,
+              "areaFraction": 0.20262,
+              "source": "transparency"
+            },
+            {
+              "x": 0.650391,
+              "y": 0.136951,
+              "width": 0.291016,
+              "height": 0.726098,
+              "areaFraction": 0.20262,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid9_16_v",
+          "name": "Polaroid9.16 V",
+          "fileName": "Polaroid9.16_V",
+          "isPremium": false,
+          "holeCount": 4,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.136951,
+              "y": 0.051758,
+              "width": 0.726098,
+              "height": 0.209961,
+              "areaFraction": 0.145023,
+              "source": "transparency"
+            },
+            {
+              "x": 0.136951,
+              "y": 0.269531,
+              "width": 0.726098,
+              "height": 0.209961,
+              "areaFraction": 0.145018,
+              "source": "transparency"
+            },
+            {
+              "x": 0.136951,
+              "y": 0.488281,
+              "width": 0.726098,
+              "height": 0.209961,
+              "areaFraction": 0.145023,
+              "source": "transparency"
+            },
+            {
+              "x": 0.136951,
+              "y": 0.706055,
+              "width": 0.726098,
+              "height": 0.209961,
+              "areaFraction": 0.145023,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid9_17_l",
+          "name": "Polaroid9.17 L",
+          "fileName": "Polaroid9.17_L",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.073242,
+              "y": 0.151122,
+              "width": 0.853516,
+              "height": 0.760331,
+              "areaFraction": 0.630789,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid9_17_p",
+          "name": "Polaroid9.17 P",
+          "fileName": "Polaroid9.17_P",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.092478,
+              "y": 0.125,
+              "width": 0.815043,
+              "height": 0.801758,
+              "areaFraction": 0.634761,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid9_1_l",
+          "name": "Polaroid9.1 L",
+          "fileName": "Polaroid9.1_L",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.077148,
+              "y": 0.100251,
+              "width": 0.845703,
+              "height": 0.799499,
+              "areaFraction": 0.665139,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid9_1_p",
+          "name": "Polaroid9.1 P",
+          "fileName": "Polaroid9.1_P",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.09416,
+              "y": 0.077148,
+              "width": 0.811681,
+              "height": 0.845703,
+              "areaFraction": 0.675674,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid9_1_s",
+          "name": "Polaroid9.1 S",
+          "fileName": "Polaroid9.1_S",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.101087,
+              "y": 0.101087,
+              "width": 0.797826,
+              "height": 0.797826,
+              "areaFraction": 0.626163,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid9_2_g",
+          "name": "Polaroid9.2 G",
+          "fileName": "Polaroid9.2_G",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.162943,
+              "y": 0.164258,
+              "width": 0.676741,
+              "height": 0.675427,
+              "areaFraction": 0.350376,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid9_2_r",
+          "name": "Polaroid9.2 R",
+          "fileName": "Polaroid9.2_R",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.162202,
+              "y": 0.165179,
+              "width": 0.677083,
+              "height": 0.674107,
+              "areaFraction": 0.349477,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid9_2_w",
+          "name": "Polaroid9.2 W",
+          "fileName": "Polaroid9.2_W",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.154725,
+              "y": 0.155763,
+              "width": 0.692627,
+              "height": 0.691589,
+              "areaFraction": 0.369464,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid9_3_a",
+          "name": "Polaroid9.3",
+          "fileName": "Polaroid9.3_A",
+          "isPremium": false,
+          "holeCount": 4,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.009766,
+              "y": 0.159836,
+              "width": 0.242188,
+              "height": 0.680328,
+              "areaFraction": 0.154969,
+              "source": "transparency"
+            },
+            {
+              "x": 0.255859,
+              "y": 0.159836,
+              "width": 0.242188,
+              "height": 0.680328,
+              "areaFraction": 0.154969,
+              "source": "transparency"
+            },
+            {
+              "x": 0.501953,
+              "y": 0.159836,
+              "width": 0.242188,
+              "height": 0.680328,
+              "areaFraction": 0.154969,
+              "source": "transparency"
+            },
+            {
+              "x": 0.748047,
+              "y": 0.159836,
+              "width": 0.242188,
+              "height": 0.680328,
+              "areaFraction": 0.154969,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid9_3_b",
+          "name": "Polaroid9.3 B",
+          "fileName": "Polaroid9.3_B",
+          "isPremium": false,
+          "holeCount": 4,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.009766,
+              "y": 0.159836,
+              "width": 0.242188,
+              "height": 0.680328,
+              "areaFraction": 0.154969,
+              "source": "transparency"
+            },
+            {
+              "x": 0.255859,
+              "y": 0.159836,
+              "width": 0.242188,
+              "height": 0.680328,
+              "areaFraction": 0.154969,
+              "source": "transparency"
+            },
+            {
+              "x": 0.501953,
+              "y": 0.159836,
+              "width": 0.242188,
+              "height": 0.680328,
+              "areaFraction": 0.154969,
+              "source": "transparency"
+            },
+            {
+              "x": 0.748047,
+              "y": 0.159836,
+              "width": 0.242188,
+              "height": 0.680328,
+              "areaFraction": 0.154969,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid9_3_c",
+          "name": "Polaroid9.3 C",
+          "fileName": "Polaroid9.3_C",
+          "isPremium": false,
+          "holeCount": 4,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.009766,
+              "y": 0.159836,
+              "width": 0.242188,
+              "height": 0.680328,
+              "areaFraction": 0.154969,
+              "source": "transparency"
+            },
+            {
+              "x": 0.255859,
+              "y": 0.159836,
+              "width": 0.242188,
+              "height": 0.680328,
+              "areaFraction": 0.154969,
+              "source": "transparency"
+            },
+            {
+              "x": 0.501953,
+              "y": 0.159836,
+              "width": 0.242188,
+              "height": 0.680328,
+              "areaFraction": 0.154969,
+              "source": "transparency"
+            },
+            {
+              "x": 0.748047,
+              "y": 0.159836,
+              "width": 0.242188,
+              "height": 0.680328,
+              "areaFraction": 0.154969,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid9_4_l",
+          "name": "Polaroid9.4 L",
+          "fileName": "Polaroid9.4_L",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.082031,
+              "y": 0.111851,
+              "width": 0.835938,
+              "height": 0.776298,
+              "areaFraction": 0.637756,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid9_4_p",
+          "name": "Polaroid9.4 P",
+          "fileName": "Polaroid9.4_P",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.102748,
+              "y": 0.083984,
+              "width": 0.794504,
+              "height": 0.832031,
+              "areaFraction": 0.650475,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid9_5_a",
+          "name": "Polaroid9.5",
+          "fileName": "Polaroid9.5_A",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.046774,
+              "y": 0.033721,
+              "width": 0.906452,
+              "height": 0.932558,
+              "areaFraction": 0.767881,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid9_5_b",
+          "name": "Polaroid9.5 B",
+          "fileName": "Polaroid9.5_B",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.072059,
+              "y": 0.230488,
+              "width": 0.855882,
+              "height": 0.709756,
+              "areaFraction": 0.467805,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid9_5_c",
+          "name": "Polaroid9.5 C",
+          "fileName": "Polaroid9.5_C",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.11625,
+              "y": 0.11625,
+              "width": 0.7675,
+              "height": 0.7675,
+              "areaFraction": 0.454094,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid9_5_d",
+          "name": "Polaroid9.5 D",
+          "fileName": "Polaroid9.5_D",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.121795,
+              "y": 0.121795,
+              "width": 0.75641,
+              "height": 0.75641,
+              "areaFraction": 0.440725,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid9_5_g",
+          "name": "Polaroid9.5 G",
+          "fileName": "Polaroid9.5_G",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.067143,
+              "y": 0.264634,
+              "width": 0.865714,
+              "height": 0.678049,
+              "areaFraction": 0.574913,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid9_5_h",
+          "name": "Polaroid9.5 H",
+          "fileName": "Polaroid9.5_H",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.1125,
+              "y": 0.17093,
+              "width": 0.775,
+              "height": 0.786047,
+              "areaFraction": 0.485137,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid9_5_o",
+          "name": "Polaroid9.5 O",
+          "fileName": "Polaroid9.5_O",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.041304,
+              "y": 0.041304,
+              "width": 0.917391,
+              "height": 0.917391,
+              "areaFraction": 0.643233,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid9_5_s",
+          "name": "Polaroid9.5 S",
+          "fileName": "Polaroid9.5_S",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.055208,
+              "y": 0.087755,
+              "width": 0.889583,
+              "height": 0.877551,
+              "areaFraction": 0.60044,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid9_6_c",
+          "name": "Polaroid9.6 C",
+          "fileName": "Polaroid9.6_C",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.104492,
+              "y": 0.172232,
+              "width": 0.580078,
+              "height": 0.655536,
+              "areaFraction": 0.370344,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid9_6_g",
+          "name": "Polaroid9.6 G",
+          "fileName": "Polaroid9.6_G",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.171,
+              "y": 0.343878,
+              "width": 0.658,
+              "height": 0.414286,
+              "areaFraction": 0.266104,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid9_6_l",
+          "name": "Polaroid9.6 L",
+          "fileName": "Polaroid9.6_L",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.253906,
+              "y": 0.29396,
+              "width": 0.492188,
+              "height": 0.283221,
+              "areaFraction": 0.133752,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid9_6_r",
+          "name": "Polaroid9.6 R",
+          "fileName": "Polaroid9.6_R",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.171,
+              "y": 0.343878,
+              "width": 0.658,
+              "height": 0.414286,
+              "areaFraction": 0.266104,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid9_6_t",
+          "name": "Polaroid9.6 T",
+          "fileName": "Polaroid9.6_T",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.104492,
+              "y": 0.172232,
+              "width": 0.580078,
+              "height": 0.655536,
+              "areaFraction": 0.370344,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid9_6_w",
+          "name": "Polaroid9.6 W",
+          "fileName": "Polaroid9.6_W",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.132857,
+              "y": 0.132857,
+              "width": 0.734286,
+              "height": 0.734286,
+              "areaFraction": 0.4139,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid9_7_l",
+          "name": "Polaroid9.7 L",
+          "fileName": "Polaroid9.7_L",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.109375,
+              "y": 0.138786,
+              "width": 0.78125,
+              "height": 0.722429,
+              "areaFraction": 0.554399,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid9_7_p",
+          "name": "Polaroid9.7 P",
+          "fileName": "Polaroid9.7_P",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.133175,
+              "y": 0.109375,
+              "width": 0.73365,
+              "height": 0.78125,
+              "areaFraction": 0.563334,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid9_7_s",
+          "name": "Polaroid9.7 S",
+          "fileName": "Polaroid9.7_S",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.148678,
+              "y": 0.148678,
+              "width": 0.702643,
+              "height": 0.702643,
+              "areaFraction": 0.484465,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid9_8_a",
+          "name": "Polaroid9.8",
+          "fileName": "Polaroid9.8_A",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.082016,
+              "y": 0.147233,
+              "width": 0.835968,
+              "height": 0.770751,
+              "areaFraction": 0.634833,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid9_8_b",
+          "name": "Polaroid9.8 B",
+          "fileName": "Polaroid9.8_B",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.082016,
+              "y": 0.147233,
+              "width": 0.835968,
+              "height": 0.770751,
+              "areaFraction": 0.634833,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid9_8_d",
+          "name": "Polaroid9.8 D",
+          "fileName": "Polaroid9.8_D",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.124023,
+              "y": 0.161198,
+              "width": 0.75293,
+              "height": 0.399429,
+              "areaFraction": 0.291943,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid9_8_r",
+          "name": "Polaroid9.8 R",
+          "fileName": "Polaroid9.8_R",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.124023,
+              "y": 0.161198,
+              "width": 0.75293,
+              "height": 0.399429,
+              "areaFraction": 0.291943,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid9_8_v",
+          "name": "Polaroid9.8 V",
+          "fileName": "Polaroid9.8_V",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.228516,
+              "y": 0.228516,
+              "width": 0.542969,
+              "height": 0.542969,
+              "areaFraction": 0.226831,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid9_9_a",
+          "name": "Polaroid9.9",
+          "fileName": "Polaroid9.9_A",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.119171,
+              "y": 0.089844,
+              "width": 0.762953,
+              "height": 0.821289,
+              "areaFraction": 0.569818,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid9_9_l",
+          "name": "Polaroid9.9 L",
+          "fileName": "Polaroid9.9_L",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.082031,
+              "y": 0.114911,
+              "width": 0.835938,
+              "height": 0.770178,
+              "areaFraction": 0.622137,
+              "source": "transparency"
+            }
+          ]
+        },
+        {
+          "id": "polaroidframe__polaroid9_9_o",
+          "name": "Polaroid9.9 O",
+          "fileName": "Polaroid9.9_O",
+          "isPremium": false,
+          "holeCount": 1,
+          "fileExtension": "png",
+          "precomputedHoles": [
+            {
+              "x": 0.137778,
+              "y": 0.137778,
+              "width": 0.724444,
+              "height": 0.724444,
+              "areaFraction": 0.404731,
               "source": "transparency"
             }
           ]
