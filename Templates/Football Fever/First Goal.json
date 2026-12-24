@@ -1,0 +1,184 @@
+{
+  "chrome": {
+    "background_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "background_hazy_blur_radius": 48,
+    "background_image_name": "football_pages_pr__first_goal_jpg",
+    "border_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "border_corner_radius": 0,
+    "border_width": 0,
+    "canvas_aspect": 1.0,
+    "canvas_ratio_preset": "1:1",
+    "editor_canvas_min_side": 400,
+    "has_background_image": true
+  },
+  "dependencies": [
+    {
+      "asset_ref": "First Goal.jpg",
+      "id": "football_pages_pr__first_goal_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Football%20Pages_PR/First%20Goal.jpg"
+    },
+    {
+      "asset_ref": "Polaroid11.3_O.png",
+      "id": "polaroidframe__polaroid11_3_o",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/PolaroidFrame/Polaroid11.3_O.png"
+    },
+    {
+      "asset_ref": "Polaroid11.3_P.png",
+      "id": "polaroidframe__polaroid11_3_p",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/PolaroidFrame/Polaroid11.3_P.png"
+    },
+    {
+      "asset_ref": "Goal_Label.png",
+      "id": "football_pages_pr__goal_label",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Stickers/Football%20Pages_PR/Goal_Label.png"
+    },
+    {
+      "id": "CoveredByYourGrace",
+      "type": "font"
+    }
+  ],
+  "editor": {
+    "divider_positions": {},
+    "shared_vertex_positions": {}
+  },
+  "layout": {
+    "category": "TemplateBuilder",
+    "dividers": [],
+    "id": "template-builder-D0E4B80D",
+    "isPremium": false,
+    "name": "Template builder",
+    "shared_vertices": [],
+    "slots": [],
+    "type": "grid"
+  },
+  "stickers": [
+    {
+      "hole_n_rect": [
+        0.209459,
+        0.209459,
+        0.581081,
+        0.581081
+      ],
+      "id": "9B4CBF13-A824-5D38-978C-800C99C37F17",
+      "image_name": "polaroidframe__polaroid11_3_o",
+      "is_transform_locked": true,
+      "linked_canvas_photo_id": "8D9D40E0-CAB6-52A0-B2E4-50627EB07E03",
+      "n_position_x": 0.75,
+      "n_position_y": 0.2740740740740741,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.0,
+      "scale": 1.5661375661375663,
+      "z_index": 110
+    },
+    {
+      "id": "8D9D40E0-CAB6-52A0-B2E4-50627EB07E03",
+      "inner_offset_height": 0,
+      "inner_offset_width": 0,
+      "inner_scale": 1,
+      "n_position_x": 0.75,
+      "n_position_y": 0.2740740740740741,
+      "offset_height": 0,
+      "offset_width": 0,
+      "parent_frame_sticker_id": "9B4CBF13-A824-5D38-978C-800C99C37F17",
+      "placement_kind": "canvas_photo",
+      "rotation_radians": 0.0,
+      "scale": 1.5661375661375663,
+      "z_index": 110
+    },
+    {
+      "hole_n_rect": [
+        0.167722,
+        0.148876,
+        0.664557,
+        0.620787
+      ],
+      "id": "4DAA0E3E-319E-593F-B332-AEB9AADB3EE5",
+      "image_name": "polaroidframe__polaroid11_3_p",
+      "is_transform_locked": true,
+      "linked_canvas_photo_id": "3B6E4130-68C5-56CA-A03F-3277DD6BC557",
+      "n_position_x": 0.8537037037037037,
+      "n_position_y": 0.6759259259259259,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.12217304763960307,
+      "scale": 0.9417989417989419,
+      "z_index": 120
+    },
+    {
+      "id": "3B6E4130-68C5-56CA-A03F-3277DD6BC557",
+      "inner_offset_height": 0,
+      "inner_offset_width": 0,
+      "inner_scale": 1,
+      "n_position_x": 0.8537037037037037,
+      "n_position_y": 0.6759259259259259,
+      "offset_height": 0,
+      "offset_width": 0,
+      "parent_frame_sticker_id": "4DAA0E3E-319E-593F-B332-AEB9AADB3EE5",
+      "placement_kind": "canvas_photo",
+      "rotation_radians": 0.12217304763960307,
+      "scale": 0.9417989417989419,
+      "z_index": 120
+    },
+    {
+      "id": "7D65C2BE-38EA-5932-8BA5-8A747F00FD65",
+      "image_name": "football_pages_pr__goal_label",
+      "is_user_locked": true,
+      "n_position_x": 0.4740740740740741,
+      "n_position_y": 0.5074074074074074,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": -0.04363323129985824,
+      "scale": 2.5925925925925926,
+      "z_index": 130
+    }
+  ],
+  "text_items": [
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "CoveredByYourGrace",
+      "fontSize": 22.848,
+      "id": "605D341D-7B5E-5409-ACF8-1955E38D40BE",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.4740740740740741,
+        0.5055555555555555
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": -2.5,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "Milo\u2019s first, Saturday 9:40",
+      "textCase": "none",
+      "textColorHex": "#20222B",
+      "textOpacity": 1,
+      "zIndex": 140
+    }
+  ],
+  "version": "1"
+}
