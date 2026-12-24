@@ -1,5 +1,5 @@
 {
-  "version": "3.9",
+  "version": "4.0",
   "categories": [
     {
       "id": "en",
@@ -47,6 +47,26 @@
           "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/anton-ofl.txt"
         },
         {
+          "id": "en__archivo_black",
+          "displayName": "Archivo Black",
+          "postScriptName": "ArchivoBlack-Regular",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Archivo Black_PR.ttf",
+          "remoteDirectory": "English",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/archivo-black-ofl.txt"
+        },
+        {
+          "id": "en__barlow_condensed",
+          "displayName": "Barlow Condensed",
+          "postScriptName": "BarlowCondensed-SemiBold",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Barlow Condensed_PR.ttf",
+          "remoteDirectory": "English",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/barlow-condensed-ofl.txt"
+        },
+        {
           "id": "en__bebas_neue",
           "displayName": "Bebas Neue",
           "postScriptName": "BebasNeue-Regular",
@@ -67,6 +87,26 @@
           "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/berkshire-swash-ofl.txt"
         },
         {
+          "id": "en__bodoni_moda",
+          "displayName": "Bodoni Moda",
+          "postScriptName": "BodoniModa-SemiBold",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Bodoni Moda_PR.ttf",
+          "remoteDirectory": "English",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/bodoni-moda-ofl.txt"
+        },
+        {
+          "id": "en__bowlby_one",
+          "displayName": "Bowlby One",
+          "postScriptName": "BowlbyOne-Regular",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Bowlby One_PR.ttf",
+          "remoteDirectory": "English",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/bowlby-one-ofl.txt"
+        },
+        {
           "id": "en__caveat",
           "displayName": "Caveat",
           "postScriptName": "CaveatRoman-Bold",
@@ -75,6 +115,16 @@
           "fileName": "Caveat_PR.ttf",
           "remoteDirectory": "English",
           "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/caveat-ofl.txt"
+        },
+        {
+          "id": "en__chango",
+          "displayName": "Chango",
+          "postScriptName": "Chango-Regular",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Chango_PR.ttf",
+          "remoteDirectory": "English",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/chango-ofl.txt"
         },
         {
           "id": "en__chrisye",
@@ -105,6 +155,16 @@
           "fileName": "Cormorant Garamond_PR.ttf",
           "remoteDirectory": "English",
           "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/cormorant-garamond-ofl.txt"
+        },
+        {
+          "id": "en__covered_by_your_grace",
+          "displayName": "Covered By Your Grace",
+          "postScriptName": "CoveredByYourGrace",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Covered By Your Grace_PR.ttf",
+          "remoteDirectory": "English",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/covered-by-your-grace-ofl.txt"
         },
         {
           "id": "en__dancing_script",
@@ -144,7 +204,7 @@
           "source": "ota",
           "fileName": "FIFA 26 Inspired Font_F.ttf",
           "remoteDirectory": "English",
-          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/josefin-sans-ofl.txt"
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/barlow-condensed-ofl.txt"
         },
         {
           "id": "en__flaemische_kanzleischrift_a",
@@ -175,6 +235,36 @@
           "fileName": "Homemade Apple_PR.ttf",
           "remoteDirectory": "English",
           "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/homemadeapple-apache.txt"
+        },
+        {
+          "id": "en__instrument_serif",
+          "displayName": "Instrument Serif",
+          "postScriptName": "InstrumentSerif-Regular",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Instrument Serif_PR.ttf",
+          "remoteDirectory": "English",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/instrument-serif-ofl.txt"
+        },
+        {
+          "id": "en__instrument_serif_italic",
+          "displayName": "Instrument Serif Italic",
+          "postScriptName": "InstrumentSerif-Italic",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Instrument Serif Italic_PR.ttf",
+          "remoteDirectory": "English",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/instrument-serif-ofl.txt"
+        },
+        {
+          "id": "en__inter_tight",
+          "displayName": "Inter Tight",
+          "postScriptName": "InterTight-SemiBold",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Inter Tight_PR.ttf",
+          "remoteDirectory": "English",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/inter-tight-ofl.txt"
         },
         {
           "id": "en__jastyka",
@@ -233,7 +323,8 @@
           "isPremium": false,
           "source": "ota",
           "fileName": "Manbow Clear.otf",
-          "remoteDirectory": "English"
+          "remoteDirectory": "English",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/bowlby-one-ofl.txt"
         },
         {
           "id": "en__manbow_solid",
@@ -243,7 +334,7 @@
           "source": "ota",
           "fileName": "Manbow Solid.otf",
           "remoteDirectory": "English",
-          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/1001fonts-embolism-spark-eula.txt"
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/bowlby-one-ofl.txt"
         },
         {
           "id": "en__manbow_stripe",
@@ -253,7 +344,7 @@
           "source": "ota",
           "fileName": "Manbow Stripe.otf",
           "remoteDirectory": "English",
-          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/pinyon-script-ofl.txt"
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/bowlby-one-ofl.txt"
         },
         {
           "id": "en__mbantul",
@@ -334,6 +425,16 @@
           "fileName": "Shrikhand_PR.ttf",
           "remoteDirectory": "English",
           "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/shrikhand-ofl.txt"
+        },
+        {
+          "id": "en__space_mono",
+          "displayName": "Space Mono",
+          "postScriptName": "SpaceMono-Bold",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Space Mono_PR.ttf",
+          "remoteDirectory": "English",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/space-mono-ofl.txt"
         },
         {
           "id": "en__special_elite",

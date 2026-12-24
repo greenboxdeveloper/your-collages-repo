@@ -1,5 +1,5 @@
 {
-  "version": "23.9",
+  "version": "24.0",
   "sections": [
     {
       "id": "slideshow",
@@ -43,12 +43,21 @@
       "count": "all"
     },
     {
-      "id": "templates_carousel_christmas_carousels",
+      "id": "templates_christmas_carousels_christmas_carousels",
       "title": "Christmas Carousels",
       "subtitle": "Swipeable posts for Instagram",
       "display_size": "small",
       "category": "templates",
-      "sub_category": "Carousel",
+      "sub_category": "Christmas Carousels",
+      "count": "all"
+    },
+    {
+      "id": "templates_new_year_carousels_new_year_carousels",
+      "title": "New Year Carousels",
+      "subtitle": "Your 2026 in a swipe",
+      "display_size": "small",
+      "category": "templates",
+      "sub_category": "New Year Carousels",
       "count": "all"
     },
     {

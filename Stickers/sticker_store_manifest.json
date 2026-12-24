@@ -1,5 +1,5 @@
 {
-  "version": "5.7",
+  "version": "5.8",
   "categories": [
     {
       "id": "animals",
@@ -5612,7 +5612,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 43
+      "storeOrder": 44
     },
     {
       "id": "halloween_decor_pr",
@@ -5822,7 +5822,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 44
+      "storeOrder": 45
     },
     {
       "id": "halloween_party_pr",
@@ -6101,7 +6101,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 45
+      "storeOrder": 46
     },
     {
       "id": "halloween_props_pr",
@@ -6367,7 +6367,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 46
+      "storeOrder": 47
     },
     {
       "id": "hand_drawn_arrows",
@@ -6828,7 +6828,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 42
+      "storeOrder": 43
     },
     {
       "id": "kawaii_snacks_pr",
@@ -8307,6 +8307,206 @@
       "storeOrder": 7
     },
     {
+      "id": "new_year_pages_pr",
+      "name": "New Year Pages",
+      "count": 21,
+      "remoteFolderName": "New Year Pages_PR",
+      "stickers": [
+        {
+          "id": "new_year_pages_pr__blank_note",
+          "name": "Blank Note",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Blank_Note",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Pages_PR/Blank_Note_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Pages_PR/Blank_Note_store_preview.webp"
+        },
+        {
+          "id": "new_year_pages_pr__champagne_cork",
+          "name": "Champagne Cork",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Champagne_Cork",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Pages_PR/Champagne_Cork_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Pages_PR/Champagne_Cork_store_preview.webp"
+        },
+        {
+          "id": "new_year_pages_pr__confetti_1",
+          "name": "Confetti 1",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Confetti_1",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Pages_PR/Confetti_1_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Pages_PR/Confetti_1_store_preview.webp"
+        },
+        {
+          "id": "new_year_pages_pr__confetti_2",
+          "name": "Confetti 2",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Confetti_2",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Pages_PR/Confetti_2_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Pages_PR/Confetti_2_store_preview.webp"
+        },
+        {
+          "id": "new_year_pages_pr__flap_digits",
+          "name": "Flap Digits",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Flap_Digits",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Pages_PR/Flap_Digits_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Pages_PR/Flap_Digits_store_preview.webp"
+        },
+        {
+          "id": "new_year_pages_pr__flap_letters",
+          "name": "Flap Letters",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Flap_Letters",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Pages_PR/Flap_Letters_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Pages_PR/Flap_Letters_store_preview.webp"
+        },
+        {
+          "id": "new_year_pages_pr__issue_barcode",
+          "name": "Issue Barcode",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Issue_Barcode",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Pages_PR/Issue_Barcode_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Pages_PR/Issue_Barcode_store_preview.webp"
+        },
+        {
+          "id": "new_year_pages_pr__issue_caption",
+          "name": "Issue Caption",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Issue_Caption",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Pages_PR/Issue_Caption_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Pages_PR/Issue_Caption_store_preview.webp"
+        },
+        {
+          "id": "new_year_pages_pr__issue_patch",
+          "name": "Issue Patch",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Issue_Patch",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Pages_PR/Issue_Patch_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Pages_PR/Issue_Patch_store_preview.webp"
+        },
+        {
+          "id": "new_year_pages_pr__issue_shade",
+          "name": "Issue Shade",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Issue_Shade",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Pages_PR/Issue_Shade_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Pages_PR/Issue_Shade_store_preview.webp"
+        },
+        {
+          "id": "new_year_pages_pr__label_card",
+          "name": "Label Card",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Label_Card",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Pages_PR/Label_Card_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Pages_PR/Label_Card_store_preview.webp"
+        },
+        {
+          "id": "new_year_pages_pr__map_title",
+          "name": "Map Title",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Map_Title",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Pages_PR/Map_Title_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Pages_PR/Map_Title_store_preview.webp"
+        },
+        {
+          "id": "new_year_pages_pr__noon_clock_1",
+          "name": "Noon Clock 1",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Noon_Clock_1",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Pages_PR/Noon_Clock_1_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Pages_PR/Noon_Clock_1_store_preview.webp"
+        },
+        {
+          "id": "new_year_pages_pr__noon_clock_2",
+          "name": "Noon Clock 2",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Noon_Clock_2",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Pages_PR/Noon_Clock_2_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Pages_PR/Noon_Clock_2_store_preview.webp"
+        },
+        {
+          "id": "new_year_pages_pr__noon_clock_3",
+          "name": "Noon Clock 3",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Noon_Clock_3",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Pages_PR/Noon_Clock_3_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Pages_PR/Noon_Clock_3_store_preview.webp"
+        },
+        {
+          "id": "new_year_pages_pr__page_fold",
+          "name": "Page Fold",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Page_Fold",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Pages_PR/Page_Fold_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Pages_PR/Page_Fold_store_preview.webp"
+        },
+        {
+          "id": "new_year_pages_pr__react_fire_4",
+          "name": "React Fire 4",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "React_Fire_4",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Pages_PR/React_Fire_4_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Pages_PR/React_Fire_4_store_preview.webp"
+        },
+        {
+          "id": "new_year_pages_pr__react_haha_4",
+          "name": "React Haha 4",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "React_Haha_4",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Pages_PR/React_Haha_4_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Pages_PR/React_Haha_4_store_preview.webp"
+        },
+        {
+          "id": "new_year_pages_pr__react_heart_4",
+          "name": "React Heart 4",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "React_Heart_4",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Pages_PR/React_Heart_4_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Pages_PR/React_Heart_4_store_preview.webp"
+        },
+        {
+          "id": "new_year_pages_pr__rosette_1",
+          "name": "Rosette 1",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Rosette_1",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Pages_PR/Rosette_1_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Pages_PR/Rosette_1_store_preview.webp"
+        },
+        {
+          "id": "new_year_pages_pr__rosette_3",
+          "name": "Rosette 3",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Rosette_3",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Pages_PR/Rosette_3_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/New%20Year%20Pages_PR/Rosette_3_store_preview.webp"
+        }
+      ],
+      "bannerImageUrl": null,
+      "promoHeaderUrl": null,
+      "storeOrder": 34
+    },
+    {
       "id": "new_year_party_pr",
       "name": "New Year Party",
       "count": 23,
@@ -8781,7 +8981,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 34
+      "storeOrder": 35
     },
     {
       "id": "satin_ribbons",
@@ -8819,7 +9019,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 35
+      "storeOrder": 36
     },
     {
       "id": "science_lab_pr",
@@ -9029,7 +9229,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 36
+      "storeOrder": 37
     },
     {
       "id": "social_buzz_pr",
@@ -9465,7 +9665,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 37
+      "storeOrder": 38
     },
     {
       "id": "sparkle_moods_pr",
@@ -9795,7 +9995,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 38
+      "storeOrder": 39
     },
     {
       "id": "spooky_friends_pr",
@@ -9962,7 +10162,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 47
+      "storeOrder": 48
     },
     {
       "id": "stars_stripes",
@@ -10266,7 +10466,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 41
+      "storeOrder": 42
     },
     {
       "id": "tiger_roar_pr",
@@ -10319,7 +10519,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 39
+      "storeOrder": 40
     },
     {
       "id": "unicorn_crowns_pr",
@@ -10467,7 +10667,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 40
+      "storeOrder": 41
     }
   ]
 }
