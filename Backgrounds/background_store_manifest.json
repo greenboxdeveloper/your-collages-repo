@@ -1,5 +1,5 @@
 {
-  "version": "4.0",
+  "version": "4.1",
   "categories": [
     {
       "id": "bold_hearts",
@@ -1931,6 +1931,54 @@
       "storeOrder": 7
     },
     {
+      "id": "football_pages_pr",
+      "name": "Football Pages",
+      "remoteFolderName": "Football Pages_PR",
+      "backgrounds": [
+        {
+          "id": "football_pages_pr__first_goal_jpg",
+          "name": "First Goal",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "First Goal.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Football%20Pages_PR/First%20Goal.jpg_store_preview.webp"
+        },
+        {
+          "id": "football_pages_pr__full_time_jpg",
+          "name": "Full Time",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Full Time.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Football%20Pages_PR/Full%20Time.jpg_store_preview.webp"
+        },
+        {
+          "id": "football_pages_pr__match_day_jpg",
+          "name": "Match Day",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Match Day.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Football%20Pages_PR/Match%20Day.jpg_store_preview.webp"
+        },
+        {
+          "id": "football_pages_pr__the_squad_jpg",
+          "name": "The Squad",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "The Squad.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Football%20Pages_PR/The%20Squad.jpg_store_preview.webp"
+        }
+      ],
+      "storeOrder": 8
+    },
+    {
       "id": "halloween_patterns_pr",
       "name": "Halloween Patterns",
       "remoteFolderName": "Halloween Patterns_PR",
@@ -2118,7 +2166,7 @@
           ]
         }
       ],
-      "storeOrder": 18
+      "storeOrder": 19
     },
     {
       "id": "large_polka_dots",
@@ -2288,7 +2336,7 @@
           ]
         }
       ],
-      "storeOrder": 8
+      "storeOrder": 9
     },
     {
       "id": "medium_polka_dots",
@@ -2462,7 +2510,7 @@
           ]
         }
       ],
-      "storeOrder": 9
+      "storeOrder": 10
     },
     {
       "id": "mini_polka_dots",
@@ -2630,7 +2678,7 @@
           ]
         }
       ],
-      "storeOrder": 10
+      "storeOrder": 11
     },
     {
       "id": "new_year_nights_pr",
@@ -4025,7 +4073,7 @@
           "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/New%20Year%20Pages_PR/Year%20Total%204_F.jpg_store_preview.webp"
         }
       ],
-      "storeOrder": 11
+      "storeOrder": 12
     },
     {
       "id": "ocean_sand_photos",
@@ -4194,7 +4242,7 @@
           ]
         }
       ],
-      "storeOrder": 12
+      "storeOrder": 13
     },
     {
       "id": "paper_textures",
@@ -4307,7 +4355,7 @@
           ]
         }
       ],
-      "storeOrder": 13
+      "storeOrder": 14
     },
     {
       "id": "petite_hearts",
@@ -4451,7 +4499,7 @@
           ]
         }
       ],
-      "storeOrder": 14
+      "storeOrder": 15
     },
     {
       "id": "retro_geometric",
@@ -4582,7 +4630,7 @@
           ]
         }
       ],
-      "storeOrder": 15
+      "storeOrder": 16
     },
     {
       "id": "small_polka_dots",
@@ -4750,7 +4798,7 @@
           ]
         }
       ],
-      "storeOrder": 16
+      "storeOrder": 17
     },
     {
       "id": "spooky_nights_pr",
@@ -4885,7 +4933,7 @@
           ]
         }
       ],
-      "storeOrder": 19
+      "storeOrder": 20
     },
     {
       "id": "stars_stripes_patterns",
@@ -5027,7 +5075,7 @@
           ]
         }
       ],
-      "storeOrder": 17
+      "storeOrder": 18
     },
     {
       "id": "winter_nights_pr",

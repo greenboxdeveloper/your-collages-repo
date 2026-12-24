@@ -1,5 +1,5 @@
 {
-  "version": "6.5",
+  "version": "6.6",
   "templates": [
     {
       "id": "christmas__candy_post",
@@ -1995,6 +1995,46 @@
       ]
     },
     {
+      "id": "football_fever__match_day",
+      "title": "Match Day",
+      "category": "Football Fever",
+      "category_folder": "Football Fever",
+      "recipe": "Match Day.json",
+      "preview": "Match Day.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "football_fever__the_squad",
+      "title": "The Squad",
+      "category": "Football Fever",
+      "category_folder": "Football Fever",
+      "recipe": "The Squad.json",
+      "preview": "The Squad.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "football_fever__first_goal",
+      "title": "First Goal",
+      "category": "Football Fever",
+      "category_folder": "Football Fever",
+      "recipe": "First Goal.json",
+      "preview": "First Goal.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "football_fever__full_time",
+      "title": "Full Time",
+      "category": "Football Fever",
+      "category_folder": "Football Fever",
+      "recipe": "Full Time.json",
+      "preview": "Full Time.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
       "id": "fathers_day__fathersday_1_1",
       "title": "Fathersday 1.1",
       "category": "Fathers Day",
@@ -2481,6 +2521,7 @@
     "Dreamy",
     "Mood",
     "Holiday",
+    "Football Fever",
     "Fathers Day",
     "4th July",
     "Halloween"

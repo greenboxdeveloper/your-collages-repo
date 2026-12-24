@@ -1,5 +1,5 @@
 {
-  "version": "5.9",
+  "version": "6.0",
   "categories": [
     {
       "id": "animals",
@@ -5176,6 +5176,62 @@
       "storeOrder": 24
     },
     {
+      "id": "football_pages_pr",
+      "name": "Football Pages",
+      "count": 5,
+      "remoteFolderName": "Football Pages_PR",
+      "stickers": [
+        {
+          "id": "football_pages_pr__ball_kickoff",
+          "name": "Ball Kickoff",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Ball_Kickoff",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Football%20Pages_PR/Ball_Kickoff_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Football%20Pages_PR/Ball_Kickoff_store_preview.webp"
+        },
+        {
+          "id": "football_pages_pr__ball_result",
+          "name": "Ball Result",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Ball_Result",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Football%20Pages_PR/Ball_Result_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Football%20Pages_PR/Ball_Result_store_preview.webp"
+        },
+        {
+          "id": "football_pages_pr__card_red",
+          "name": "Card Red",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Card_Red",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Football%20Pages_PR/Card_Red_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Football%20Pages_PR/Card_Red_store_preview.webp"
+        },
+        {
+          "id": "football_pages_pr__card_yellow",
+          "name": "Card Yellow",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Card_Yellow",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Football%20Pages_PR/Card_Yellow_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Football%20Pages_PR/Card_Yellow_store_preview.webp"
+        },
+        {
+          "id": "football_pages_pr__goal_label",
+          "name": "Goal Label",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Goal_Label",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Football%20Pages_PR/Goal_Label_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Football%20Pages_PR/Goal_Label_store_preview.webp"
+        }
+      ],
+      "bannerImageUrl": null,
+      "promoHeaderUrl": null,
+      "storeOrder": 25
+    },
+    {
       "id": "frame_tape_pr",
       "name": "Frame & Tape",
       "count": 2,
@@ -5210,7 +5266,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 25
+      "storeOrder": 26
     },
     {
       "id": "fresh_blooms",
@@ -5421,7 +5477,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 26
+      "storeOrder": 27
     },
     {
       "id": "halloween_cute",
@@ -5612,7 +5668,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 44
+      "storeOrder": 45
     },
     {
       "id": "halloween_decor_pr",
@@ -5822,7 +5878,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 45
+      "storeOrder": 46
     },
     {
       "id": "halloween_party_pr",
@@ -6101,7 +6157,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 46
+      "storeOrder": 47
     },
     {
       "id": "halloween_props_pr",
@@ -6367,7 +6423,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 47
+      "storeOrder": 48
     },
     {
       "id": "hand_drawn_arrows",
@@ -6658,7 +6714,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 27
+      "storeOrder": 28
     },
     {
       "id": "independence_day_badges",
@@ -6828,7 +6884,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 43
+      "storeOrder": 44
     },
     {
       "id": "kawaii_snacks_pr",
@@ -7123,7 +7179,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 28
+      "storeOrder": 29
     },
     {
       "id": "match_day",
@@ -7302,7 +7358,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 29
+      "storeOrder": 30
     },
     {
       "id": "month_labels_pr",
@@ -7485,7 +7541,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 30
+      "storeOrder": 31
     },
     {
       "id": "mood_badges_pr",
@@ -7738,7 +7794,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 31
+      "storeOrder": 32
     },
     {
       "id": "morning_brew_pr",
@@ -7900,7 +7956,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 32
+      "storeOrder": 33
     },
     {
       "id": "movie_night_pr",
@@ -8171,7 +8227,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 33
+      "storeOrder": 34
     },
     {
       "id": "new_year_basics",
@@ -8457,7 +8513,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 34
+      "storeOrder": 35
     },
     {
       "id": "new_year_party_pr",
@@ -8934,7 +8990,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 35
+      "storeOrder": 36
     },
     {
       "id": "satin_ribbons",
@@ -8972,7 +9028,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 36
+      "storeOrder": 37
     },
     {
       "id": "science_lab_pr",
@@ -9182,7 +9238,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 37
+      "storeOrder": 38
     },
     {
       "id": "social_buzz_pr",
@@ -9618,7 +9674,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 38
+      "storeOrder": 39
     },
     {
       "id": "sparkle_moods_pr",
@@ -9948,7 +10004,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 39
+      "storeOrder": 40
     },
     {
       "id": "spooky_friends_pr",
@@ -10115,7 +10171,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 48
+      "storeOrder": 49
     },
     {
       "id": "stars_stripes",
@@ -10419,7 +10475,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 42
+      "storeOrder": 43
     },
     {
       "id": "tiger_roar_pr",
@@ -10472,7 +10528,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 40
+      "storeOrder": 41
     },
     {
       "id": "unicorn_crowns_pr",
@@ -10620,7 +10676,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 41
+      "storeOrder": 42
     }
   ]
 }
