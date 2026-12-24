@@ -3467,7 +3467,8 @@ def generate_polaroid_frame_manifest(
 # Legacy flat layout under ``Templates/Recipes`` and ``Templates/Previews`` (still supported in the app;
 # this generator only emits the **category-folder** layout: ``Templates/<CategoryFolder>/*.json`` + preview.)
 _JSON_TEMPLATE_INDEX_SKIP_DIRS = frozenset({"Recipes", "Previews"})
-_JSON_TEMPLATE_PREVIEW_EXTS = (".png", ".jpg", ".jpeg", ".webp")
+# .jpeg before .jpg: a corrected picture is published as .jpeg beside the old .jpg (apps keep pictures by address)
+_JSON_TEMPLATE_PREVIEW_EXTS = (".png", ".jpeg", ".jpg", ".webp")
 
 
 def _find_template_preview_in_category(cat_dir: Path, stem: str) -> Path | None:
