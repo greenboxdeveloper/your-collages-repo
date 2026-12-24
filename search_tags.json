@@ -1922,6 +1922,815 @@
       "remove": []
     }
   },
+  "carousels": {
+    "carousel_christmas__24_to_1": {
+      "add": [
+        "countdown",
+        "advent",
+        "calendar",
+        "december",
+        "new years eve",
+        "family",
+        "kids",
+        "party",
+        "recap",
+        "numbers",
+        "story",
+        "colorful",
+        "red",
+        "green"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_christmas__an_evening_in_december": {
+      "add": [
+        "party",
+        "elegant",
+        "art deco",
+        "glam",
+        "friends",
+        "couple",
+        "toast",
+        "sparkle",
+        "sparkler",
+        "night",
+        "gold",
+        "green",
+        "luxury"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_christmas__christmas_developed": {
+      "add": [
+        "film strip",
+        "analog",
+        "camera",
+        "vintage",
+        "retro",
+        "photo dump",
+        "memories",
+        "handwriting",
+        "couple",
+        "friends",
+        "family",
+        "black"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_christmas__christmas_mixtape": {
+      "add": [
+        "music",
+        "playlist",
+        "vinyl record",
+        "cassette",
+        "70s",
+        "retro",
+        "vintage",
+        "party",
+        "friends",
+        "orange",
+        "brown"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_christmas__cookies_for_breakfast": {
+      "add": [
+        "cookie",
+        "gingerbread",
+        "baking",
+        "kitchen",
+        "recipe",
+        "food",
+        "kids",
+        "family",
+        "heart",
+        "star",
+        "gingham",
+        "cute",
+        "brown",
+        "blue"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_christmas__friendsmas_dump": {
+      "add": [
+        "friends",
+        "party",
+        "photo dump",
+        "photo booth",
+        "polaroid",
+        "music",
+        "disco ball",
+        "string lights",
+        "bow",
+        "cute",
+        "pink",
+        "red",
+        "photobooth"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_christmas__greetings_from_december": {
+      "add": [
+        "postcard",
+        "letter",
+        "mail",
+        "envelope",
+        "stamp",
+        "card",
+        "travel",
+        "trip",
+        "family",
+        "friends",
+        "gift",
+        "vintage",
+        "blue",
+        "red"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_christmas__hung_with_care": {
+      "add": [
+        "ornament",
+        "baubles",
+        "christmas tree",
+        "decoration",
+        "family",
+        "grandma",
+        "memories",
+        "elegant",
+        "classic",
+        "pink",
+        "red",
+        "gold"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_christmas__i_can_explain": {
+      "add": [
+        "santa",
+        "letter",
+        "kids",
+        "funny",
+        "cute",
+        "drawing",
+        "crayon",
+        "doodle",
+        "snowman",
+        "reindeer",
+        "family",
+        "colorful"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_christmas__leave_the_lights_on": {
+      "add": [
+        "string lights",
+        "sparkler",
+        "night",
+        "cozy",
+        "warm",
+        "romantic",
+        "couple",
+        "friends",
+        "family",
+        "party",
+        "minimalist",
+        "story",
+        "black",
+        "gold"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_christmas__mistletoe_booth": {
+      "add": [
+        "photo booth",
+        "photo strip",
+        "couple",
+        "love",
+        "kiss",
+        "romantic",
+        "friends",
+        "party",
+        "theater",
+        "elegant",
+        "red",
+        "photobooth"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_christmas__no_peeking": {
+      "add": [
+        "gift",
+        "present",
+        "surprise",
+        "kids",
+        "family",
+        "torn paper",
+        "bow",
+        "ribbon",
+        "cute",
+        "green",
+        "red",
+        "wrapped"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_christmas__nostalgic_christmas": {
+      "add": [
+        "vintage",
+        "retro",
+        "scrapbook",
+        "film strip",
+        "polaroid",
+        "plaid",
+        "tartan",
+        "old fashioned",
+        "family",
+        "memories",
+        "black and white",
+        "santa",
+        "green",
+        "red"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_christmas__pajama_day": {
+      "add": [
+        "pajamas",
+        "matching",
+        "family",
+        "kids",
+        "cozy",
+        "home",
+        "plaid",
+        "tartan",
+        "quilt",
+        "patchwork",
+        "movie night",
+        "red",
+        "blue",
+        "green"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_christmas__ribbon_memories": {
+      "add": [
+        "scrapbook",
+        "polaroid",
+        "bow",
+        "family",
+        "cozy",
+        "elegant",
+        "classic",
+        "love",
+        "gift",
+        "photo dump",
+        "red"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_christmas__same_table": {
+      "add": [
+        "dinner",
+        "food",
+        "feast",
+        "family",
+        "friends",
+        "grandma",
+        "plate",
+        "garland",
+        "wine",
+        "toast",
+        "elegant",
+        "red",
+        "green"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_christmas__slow_morning": {
+      "add": [
+        "family",
+        "kids",
+        "gift",
+        "present",
+        "pajamas",
+        "coffee",
+        "cozy",
+        "home",
+        "bow",
+        "ribbon",
+        "minimalist",
+        "story",
+        "red"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_christmas__snow_days": {
+      "add": [
+        "winter",
+        "white",
+        "knitted",
+        "mittens",
+        "cozy",
+        "cocoa",
+        "family",
+        "couple",
+        "kids",
+        "heart",
+        "polaroid",
+        "vacation",
+        "red"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_christmas__the_christmas_special": {
+      "add": [
+        "tv",
+        "television",
+        "movie",
+        "retro",
+        "vintage",
+        "60s",
+        "funny",
+        "family",
+        "friends",
+        "black and white",
+        "cute",
+        "teal"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_christmas__the_nice_list": {
+      "add": [
+        "santa",
+        "letter",
+        "scroll",
+        "naughty",
+        "friends",
+        "party",
+        "family",
+        "funny",
+        "vintage",
+        "handwriting",
+        "green"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_christmas__the_quiet_week": {
+      "add": [
+        "minimalist",
+        "simple",
+        "calm",
+        "cozy",
+        "home",
+        "winter",
+        "stars",
+        "snowflake",
+        "couple",
+        "family",
+        "movie",
+        "white"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_christmas__twelve_photos": {
+      "add": [
+        "numbers",
+        "countdown",
+        "recap",
+        "photo dump",
+        "new years eve",
+        "party",
+        "friends",
+        "family",
+        "modern",
+        "bold",
+        "fireworks",
+        "red",
+        "black"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_christmas__winter_market": {
+      "add": [
+        "ferris wheel",
+        "fair",
+        "ticket",
+        "train",
+        "city",
+        "village",
+        "snow",
+        "night",
+        "string lights",
+        "couple",
+        "friends",
+        "travel",
+        "story",
+        "blue"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_new_year__around_the_sun": {
+      "add": [
+        "space",
+        "galaxy",
+        "rocket",
+        "stars",
+        "retro",
+        "recap",
+        "year in review",
+        "birthday",
+        "month",
+        "orange",
+        "teal"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_new_year__big_balloon_energy": {
+      "add": [
+        "2027",
+        "party",
+        "new years eve",
+        "birthday",
+        "friends",
+        "girls",
+        "glam",
+        "bold",
+        "numbers",
+        "silver",
+        "red",
+        "celebrate"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_new_year__by_the_numbers": {
+      "add": [
+        "countdown",
+        "recap",
+        "year in review",
+        "highlights",
+        "photo dump",
+        "friends",
+        "travel",
+        "birthday",
+        "beach",
+        "concert",
+        "modern",
+        "bold",
+        "colorful",
+        "red",
+        "yellow"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_new_year__deep_end": {
+      "add": [
+        "pool",
+        "swimming",
+        "water",
+        "summer",
+        "vacation",
+        "beach",
+        "travel",
+        "friends",
+        "2027",
+        "blue",
+        "red"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_new_year__eleven_fifty_nine": {
+      "add": [
+        "countdown",
+        "clock",
+        "midnight",
+        "new years eve",
+        "party",
+        "dance",
+        "friends",
+        "night",
+        "retro",
+        "time",
+        "black",
+        "orange"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_new_year__first_light": {
+      "add": [
+        "sunrise",
+        "sun",
+        "morning",
+        "january",
+        "coffee",
+        "calm",
+        "minimalist",
+        "aesthetic",
+        "fresh start",
+        "resolutions",
+        "story",
+        "warm"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_new_year__ins_and_outs": {
+      "add": [
+        "list",
+        "trend",
+        "resolutions",
+        "goals",
+        "bold",
+        "modern",
+        "magazine",
+        "funny",
+        "friends",
+        "girls",
+        "2027",
+        "red",
+        "pink"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_new_year__look_up": {
+      "add": [
+        "fireworks",
+        "city",
+        "skyline",
+        "rooftop",
+        "night",
+        "new years eve",
+        "party",
+        "couple",
+        "lights",
+        "2027",
+        "purple",
+        "blue"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_new_year__most_likely_to": {
+      "add": [
+        "yearbook",
+        "school",
+        "class",
+        "award",
+        "funny",
+        "friends",
+        "family",
+        "team",
+        "office",
+        "game",
+        "retro",
+        "red",
+        "blue",
+        "yellow",
+        "pet"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_new_year__noon_years_eve": {
+      "add": [
+        "kids",
+        "toddler",
+        "baby",
+        "family",
+        "party",
+        "countdown",
+        "confetti",
+        "clock",
+        "new years eve",
+        "cute",
+        "colorful",
+        "blue"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_new_year__note_to_self": {
+      "add": [
+        "resolutions",
+        "goals",
+        "sticky note",
+        "vision board",
+        "motivation",
+        "planner",
+        "self care",
+        "fresh start",
+        "handwriting",
+        "colorful",
+        "pink",
+        "yellow"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_new_year__one_line": {
+      "add": [
+        "couple",
+        "love",
+        "romantic",
+        "relationship",
+        "anniversary",
+        "line art",
+        "drawing",
+        "minimalist",
+        "simple",
+        "home",
+        "story",
+        "2027",
+        "blue"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_new_year__the_2026_file": {
+      "add": [
+        "recap",
+        "year in review",
+        "month",
+        "calendar",
+        "scrapbook",
+        "journal",
+        "memories",
+        "photo dump",
+        "friends",
+        "polaroid",
+        "handwriting",
+        "colorful"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_new_year__the_group_chat": {
+      "add": [
+        "friends",
+        "bestie",
+        "girls",
+        "message",
+        "text",
+        "phone",
+        "emoji",
+        "funny",
+        "pizza",
+        "night out",
+        "recap",
+        "cute",
+        "purple",
+        "pink"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_new_year__the_long_way_round": {
+      "add": [
+        "travel",
+        "trip",
+        "road trip",
+        "map",
+        "adventure",
+        "vacation",
+        "summer",
+        "nature",
+        "hiking",
+        "couple",
+        "friends",
+        "polaroid",
+        "scrapbook",
+        "recap"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_new_year__the_year_end_issue": {
+      "add": [
+        "magazine",
+        "cover",
+        "fashion",
+        "style",
+        "glam",
+        "elegant",
+        "modern",
+        "recap",
+        "party",
+        "city",
+        "january",
+        "pink",
+        "black"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_new_year__twelve_across": {
+      "add": [
+        "crossword",
+        "puzzle",
+        "game",
+        "funny",
+        "cozy",
+        "home",
+        "movie night",
+        "popcorn",
+        "pajamas",
+        "couple",
+        "new years eve",
+        "orange",
+        "pet",
+        "newspaper"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_new_year__vintage_2026": {
+      "add": [
+        "champagne",
+        "bottle",
+        "bubbly",
+        "cheers",
+        "toast",
+        "wine",
+        "party",
+        "new years eve",
+        "friends",
+        "retro",
+        "2027",
+        "orange",
+        "green",
+        "celebrate"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_new_year__what_the_floor_saw": {
+      "add": [
+        "party",
+        "new years eve",
+        "confetti",
+        "balloon",
+        "dance",
+        "night out",
+        "friends",
+        "polaroid",
+        "photo dump",
+        "funny",
+        "midnight",
+        "story",
+        "brown"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_new_year__year_total": {
+      "add": [
+        "receipt",
+        "recap",
+        "year in review",
+        "shopping",
+        "coffee",
+        "funny",
+        "friends",
+        "photo dump",
+        "checkered",
+        "polaroid",
+        "green",
+        "white"
+      ],
+      "auto": [],
+      "remove": []
+    }
+  },
   "stickers": {
     "animals__asset_10_4x": {
       "_fp": "d504b567d62e",
@@ -9559,6 +10368,83 @@
         "sunset",
         "blue"
       ],
+      "remove": []
+    },
+    "football_fever__first_goal": {
+      "add": [
+        "football",
+        "soccer",
+        "kids",
+        "baby",
+        "family",
+        "ball",
+        "team",
+        "match",
+        "game",
+        "sport",
+        "cute",
+        "paper cut",
+        "colorful"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "football_fever__full_time": {
+      "add": [
+        "football",
+        "soccer",
+        "goal",
+        "match",
+        "game",
+        "score",
+        "team",
+        "trophy",
+        "winner",
+        "champion",
+        "friends",
+        "girls",
+        "sport",
+        "red"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "football_fever__match_day": {
+      "add": [
+        "football",
+        "soccer",
+        "game",
+        "goal",
+        "ball",
+        "team",
+        "fans",
+        "friends",
+        "party",
+        "tv",
+        "sport",
+        "score",
+        "green"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "football_fever__the_squad": {
+      "add": [
+        "football",
+        "soccer",
+        "team",
+        "kids",
+        "player",
+        "trading card",
+        "captain",
+        "goal",
+        "score",
+        "match",
+        "sport",
+        "school",
+        "blue"
+      ],
+      "auto": [],
       "remove": []
     },
     "halloween__boo_crew": {

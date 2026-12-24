@@ -28,6 +28,7 @@ import os
 import re
 import subprocess
 import sys
+import unicodedata
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[1]
@@ -93,7 +94,8 @@ COLOR_NAMES = ("red", "orange", "yellow", "green", "teal", "blue", "purple", "pi
 
 def norm_tag(s: str) -> str:
     s = s.lower().replace("_", " ").replace("’", "'")
-    s = re.sub(r"[^\w' ]+", " ", s, flags=re.UNICODE)
+    # Keep combining marks: they are the vowels of Hindi and Thai words.
+    s = "".join(c if c.isalnum() or c in "' " or unicodedata.category(c)[0] == "M" else " " for c in s)
     return re.sub(r"\s+", " ", s).strip()
 
 
