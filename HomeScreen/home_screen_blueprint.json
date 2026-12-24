@@ -31,7 +31,16 @@
       "subtitle": "Swipeable posts for Instagram",
       "display_size": "small",
       "store": "Templates",
-      "pack": "Carousel",
+      "pack": "Christmas Carousels",
+      "count": "all",
+      "pin_top": true
+    },
+    {
+      "title": "New Year Carousels",
+      "subtitle": "Your 2026 in a swipe",
+      "display_size": "small",
+      "store": "Templates",
+      "pack": "New Year Carousels",
       "count": "all",
       "pin_top": true
     },

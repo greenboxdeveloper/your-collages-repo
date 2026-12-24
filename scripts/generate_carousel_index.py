@@ -181,7 +181,7 @@ def _make_entry(
     return {
         "id": f"carousel_{_slugify(folder)}__{_slugify(_clean_stem_premium_suffix(recipe.stem))}",
         "title": title,
-        "category": _title_from_stem(folder_label),  # same as the event's regular templates
+        "category": f"{_title_from_stem(folder_label)} Carousels",  # own store tab and Home row per event; ids and files keep the folder
         "category_folder": folder,
         "recipe": recipe.name,
         "preview": cover.name,

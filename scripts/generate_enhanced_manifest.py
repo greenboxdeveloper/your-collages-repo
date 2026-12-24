@@ -3887,6 +3887,8 @@ def _load_home_catalog_index(
     # App 3.2.5+ reads the pack "Carousel" as the carousels of every event; older versions find nothing and hide the row.
     carousels_doc = _load_json_if_exists(templates_index_path.with_name("carousel_index.json")) or {}
     carousel_row = [("Carousel", "Carousel", "Carousel")] if carousels_doc.get("templates") else []
+    # …and a carousel category ("New Year Carousels") as the carousels of that event only.
+    carousel_row += [(c, c, c) for c in sorted({t["category"] for t in carousels_doc.get("templates") or []})]
 
     return {
         "filters": _home_catalog_entries_from_categories(filters_doc.get("categories")),
