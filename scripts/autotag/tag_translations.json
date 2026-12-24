@@ -7770,13 +7770,18 @@
  },
  "hi": {
   "2027": [],
-  "4th": "4व",
-  "4th july": "4 ई",
+  "4th": [
+   "चौथा",
+   "4वां"
+  ],
+  "4th july": [
+   "4 जुलाई"
+  ],
   "60s": [],
   "70s": [],
-  "acceptance": "व त",
+  "acceptance": [],
   "across": [],
-  "admit": "व र",
+  "admit": [],
   "advent": [
    "आगमन"
   ],
@@ -7788,25 +7793,47 @@
    "सौंदर्यशास्त्र",
    "सौंदर्यशास्त्र संबंधी"
   ],
-  "after": "ब द",
-  "all": "सभ",
+  "after": [
+   "बाद"
+  ],
+  "all": [
+   "सभी"
+  ],
   "analog": [
    "एनालॉग"
   ],
-  "and": "और",
-  "animal": "नवर",
-  "animals": "नवर व",
-  "anniversary": [
-   "यादगार वर्षगांठ का",
-   "यादगार वर्षगांठ"
+  "and": [
+   "और",
+   "जिसमें"
   ],
-  "arena": "एर न",
+  "animal": [
+   "जानवर"
+  ],
+  "animals": [
+   "जानवर"
+  ],
+  "anniversary": [
+   "सालगिरह",
+   "वर्षगांठ"
+  ],
+  "arena": [
+   "एरिना"
+  ],
   "argentina": "अर ट न",
-  "around": "लगभग",
-  "arrows": "प इल व",
+  "around": [
+   "इधर उधर",
+   "लगभग"
+  ],
+  "arrows": [
+   "तीर"
+  ],
   "art deco": [],
-  "auld": "प र न",
-  "autumn": "शरद ऋत",
+  "auld": [],
+  "autumn": [
+   "शरद",
+   "पतझड़",
+   "शरद ऋतु"
+  ],
   "award": [
    "पुरस्कार"
   ],
@@ -7814,114 +7841,196 @@
    "बच्चे",
    "बच्चा"
   ],
-  "badges": "ब",
-  "bag": "ब ग",
-  "baked goods": "पक ह ए ख द य पद र थ",
+  "badges": [
+   "बैज"
+  ],
+  "bag": [
+   "बैग"
+  ],
+  "baked goods": [],
   "baking": [
    "बेकिंग"
   ],
-  "ball": "ब",
-  "ballgames": "ब ख व",
-  "balloon": "ब न",
-  "barista": "ब र त",
-  "barista kit": "ब र त ट",
-  "baubles": "बबल",
-  "beach": [
-   "सम द र तट",
-   "समुद्र तट",
-   "बीच"
+  "ball": [
+   "गेंद",
+   "बॉल"
   ],
-  "beach day": "ब च ड व",
-  "before": "पहल और म",
-  "before after": "पहल और ब द",
-  "begins": "श र ह त ह",
-  "begonia": "ब ग न य",
+  "ballgames": [
+   "गेंद वाले खेल"
+  ],
+  "balloon": [
+   "गुब्बारा",
+   "गुब्बारे",
+   "बैलून"
+  ],
+  "barista": [
+   "बारिस्ता"
+  ],
+  "barista kit": [],
+  "baubles": [],
+  "beach": [
+   "समुद्र तट",
+   "बीच",
+   "नारियल"
+  ],
+  "beach day": [],
+  "before": [
+   "पहले"
+  ],
+  "before after": [
+   "पहले और बाद",
+   "बिफोर आफ्टर"
+  ],
+  "begins": [
+   "शुरुआत"
+  ],
+  "begonia": [
+   "बेगोनिया"
+  ],
   "beige": [
    "बेज"
   ],
-  "best": "सबस अच छ",
+  "best": [
+   "सबसे अच्छा",
+   "सबसे अच्छे"
+  ],
   "bestie": [
    "दोस्त",
    "मित्र"
   ],
-  "bicycle": "इक",
-  "big": [],
-  "bird": "पक ष",
-  "birthday": [
-   "जन मद न",
-   "जन्मदिन"
+  "bicycle": [
+   "साइकिल"
   ],
-  "birthday cake": "जन मद न व",
-  "birthday doodles": "जन मद न क ड र आल स",
+  "big": [],
+  "bird": [
+   "पक्षी",
+   "पक्षियों"
+  ],
+  "birthday": [
+   "जन्मदिन",
+   "बर्थडे"
+  ],
+  "birthday cake": [],
+  "birthday doodles": [],
   "black": [
-   "र ग व",
    "काला"
   ],
   "black and white": [],
-  "blooms": "फ व",
+  "blooms": [
+   "फूल",
+   "खिले फूल"
+  ],
   "blue": [
-   "न ल",
    "नीला"
   ],
-  "boat": "न व",
-  "bold": "मजब त",
-  "bold hearts": "मजब त द व",
-  "boo": "ब",
-  "books": "त ब व",
-  "booth": "ब",
-  "botanical": "प दप व ज ञ न स ब ध",
-  "botanical leaves": "प दप व ज ञ न क पत त य",
-  "bottle": "ब टल",
+  "boat": [
+   "नाव"
+  ],
+  "bold": [
+   "बोल्ड"
+  ],
+  "bold hearts": [],
+  "boo": [
+   "बू"
+  ],
+  "books": [
+   "किताबें",
+   "किताब"
+  ],
+  "booth": [
+   "फोटो बूथ"
+  ],
+  "botanical": [
+   "वनस्पति",
+   "पौधे"
+  ],
+  "botanical leaves": [],
+  "bottle": [
+   "बोतल"
+  ],
   "bow": [
    "बो",
    "रिबन"
   ],
-  "bowling": "ब ग",
-  "brave": "व र",
+  "bowling": [
+   "बॉलिंग"
+  ],
+  "brave": [
+   "बहादुर"
+  ],
   "breakfast": [
    "नाश्ते",
    "नाश्ता"
   ],
-  "brew": "ब र",
-  "bright": "सफ द",
-  "brown": "भ र",
-  "bubbles": "बबल व",
-  "bubbly": "बबल",
-  "bulk": "ब लक",
-  "bunny ears": "खरग श न व",
-  "buzz": "बज",
-  "cactus": "टस",
-  "cafe": "फ",
-  "cafe menu": "फ म न",
-  "cafe minimal": "फ म न मल",
-  "cake": "क क",
-  "calendar": [
-   "डर",
-   "कैलेंडर"
+  "brew": [
+   "कॉफी"
   ],
-  "call": "क ल",
+  "bright": [
+   "चमकदार"
+  ],
+  "brown": [
+   "भूरा"
+  ],
+  "bubbles": [
+   "बुलबुले"
+  ],
+  "bubbly": [
+   "शैम्पेन"
+  ],
+  "bulk": [],
+  "bunny ears": [],
+  "buzz": [],
+  "cactus": [
+   "कैक्टस"
+  ],
+  "cafe": [
+   "कैफे",
+   "कैफ़े"
+  ],
+  "cafe menu": [],
+  "cafe minimal": [],
+  "cake": [
+   "केक"
+  ],
+  "calendar": [
+   "कैलेंडर",
+   "कैलिंडर",
+   "कैलेण्डर"
+  ],
+  "call": [
+   "कॉल",
+   "फोन"
+  ],
   "calm": [
    "शांत"
   ],
-  "cameo": "म",
+  "cameo": [],
   "camera": [
-   "मर",
    "कैमरा"
   ],
   "can": [],
-  "candle": "द य",
-  "candy": "च कल ट",
-  "candy cane": "ड न",
-  "candy doodles": "क ड ड डल स",
+  "candle": [
+   "मोमबत्ती",
+   "कैंडल"
+  ],
+  "candy": [
+   "कैंडी",
+   "टॉफी",
+   "मिठाई"
+  ],
+  "candy cane": [],
+  "candy doodles": [],
   "captain": [
    "कैप्टन"
   ],
-  "card": "र ड",
+  "card": [
+   "कार्ड"
+  ],
   "care": [],
   "carousel": [
    "कैरोसेल"
   ],
-  "cartoon faces": "क र ट न च हर",
+  "cartoon faces": [],
   "cassette": [
    "कसीट",
    "कैसीट"
@@ -7929,7 +8038,11 @@
   "cat": [
    "बिल्ली"
   ],
-  "celebrate": "उत सव मन ए",
+  "celebrate": [
+   "जश्न",
+   "उत्सव",
+   "सेलिब्रेट"
+  ],
   "celebration": [
    "उत्सव"
   ],
@@ -7937,73 +8050,110 @@
    "शाम्पेन"
   ],
   "champion": [
-   "चैंपियन"
+   "विजेता"
   ],
-  "change": "पर वर तन",
-  "chapter": "अध य य",
-  "chat": "च ट",
-  "chat bubbles": "च ट ब लब ल",
-  "chat words": "च ट शब द",
+  "change": [
+   "परिवर्तन"
+  ],
+  "chapter": [
+   "अध्याय"
+  ],
+  "chat": [
+   "चैट"
+  ],
+  "chat bubbles": [],
+  "chat words": [],
   "checkered": [
    "चेक्ड"
   ],
-  "cheers": "हल हल",
+  "cheers": [
+   "चीयर्स"
+  ],
   "christmas": [
-   "र समस",
    "क्रिसमस"
   ],
-  "christmas botanicals": "र समस प ध",
+  "christmas botanicals": [],
   "christmas carousels": [],
   "christmas cute": [],
-  "christmas decor": "र समस सज वट",
-  "christmas greenery": "क र समस हर भर पन",
-  "christmas patterns": "क र समस प टर न",
-  "christmas props": "क र समस प र प स",
-  "christmas tree": [
-   "र समस ट र",
-   "क्रिसमस ट्री"
-  ],
-  "christmas words": "क र समस शब द",
-  "cisted": "ट ड",
+  "christmas decor": [],
+  "christmas greenery": [],
+  "christmas patterns": [],
+  "christmas props": [],
+  "christmas tree": [],
+  "christmas words": [],
+  "cisted": [],
   "city": [
    "शहर"
   ],
-  "class": "कक ष",
-  "classic": "क ल स क",
-  "classic emoji": "इम",
-  "clock": "घड व",
-  "clothesline": "कपड लट",
-  "cloudy": "ध धल",
-  "cocktail": "कट",
-  "cocktail hour": "कट आवर",
-  "cocoa": "क क आ",
+  "class": [
+   "क्लास",
+   "कक्षा"
+  ],
+  "classic": [
+   "क्लासिक"
+  ],
+  "classic emoji": [],
+  "clock": [
+   "घड़ी"
+  ],
+  "clothesline": [
+   "कपड़े की रस्सी"
+  ],
+  "cloudy": [
+   "बादल"
+  ],
+  "cocktail": [
+   "कॉकटेल"
+  ],
+  "cocktail hour": [],
+  "cocoa": [
+   "कोको"
+  ],
   "coffee": [
-   "फ",
    "कॉफी",
    "कॉफ़ी"
   ],
-  "coffee donuts": "फ ड नट",
-  "cold": "ठ ड",
+  "coffee donuts": [],
+  "cold": [
+   "ठंडा",
+   "ठंडे"
+  ],
   "colorful": [
    "रंगीन"
   ],
   "concert": [
    "संगीत कार्यक्रम"
   ],
-  "conch": "क न च",
+  "conch": [
+   "शंख"
+  ],
   "confetti": [
    "कॉन्फेटे"
   ],
   "cookie": [
    "कुकी"
   ],
-  "cool": "क ल",
-  "coral reef": "रल र फ",
-  "cord": "र ड",
-  "corkboard": "क र कब र ड",
-  "corner": "र नर व",
-  "costume": "प",
-  "count": "ग नत",
+  "cool": [
+   "कूल"
+  ],
+  "coral reef": [
+   "मूंगा",
+   "कोरल रीफ"
+  ],
+  "cord": [],
+  "corkboard": [
+   "कॉर्कबोर्ड"
+  ],
+  "corner": [
+   "कोना"
+  ],
+  "costume": [
+   "कॉस्ट्यूम",
+   "पोशाक"
+  ],
+  "count": [
+   "गिनती"
+  ],
   "countdown": [
    "काउंटडाउन"
   ],
@@ -8014,106 +8164,207 @@
   "cover": [
    "कवर"
   ],
-  "cozy": "आ늑त",
-  "crab": "र ब",
+  "cozy": [
+   "आरामदायक",
+   "कोज़ी"
+  ],
+  "crab": [
+   "केकड़ा"
+  ],
   "crayon": [
    "क्रायॉन"
   ],
-  "crew": "र",
+  "crew": [
+   "टीम"
+  ],
   "crossword": [
    "क्रॉसवर्ड"
   ],
   "crowd": "भ ड",
-  "crowns": "coronas",
-  "cup": "कप",
-  "cupcake": "कप प",
-  "curtain": "छतर",
-  "cut": "क ट",
-  "cut out letters": "ट छटकर अक षर व",
+  "crowns": [
+   "ताज",
+   "मुकुट"
+  ],
+  "cup": [
+   "कप"
+  ],
+  "cupcake": [
+   "कपकेक"
+  ],
+  "curtain": [
+   "पर्दा",
+   "परदा"
+  ],
+  "cut": [
+   "कट"
+  ],
+  "cut out letters": [],
   "cute": [
    "प्यारा"
   ],
   "dad": [
-   "प त",
    "पापा",
    "पिता"
   ],
-  "dahlia": "ड हल य",
-  "daisy": "ड",
+  "dahlia": [
+   "डहेलिया"
+  ],
+  "daisy": [
+   "डेज़ी"
+  ],
   "dance": [
    "डांस",
    "नृत्य"
   ],
-  "dartboard": "ड र टब र ड",
-  "day": "द न",
-  "days": "द न व",
-  "dear": "प र य",
-  "december": "द बर",
-  "declaration": "घ षण",
+  "dartboard": [
+   "डार्टबोर्ड"
+  ],
+  "day": [
+   "दिन"
+  ],
+  "days": [
+   "दिन",
+   "दिनों"
+  ],
+  "dear": [
+   "प्रिय",
+   "प्यारे"
+  ],
+  "december": [
+   "दिसंबर"
+  ],
+  "declaration": [],
   "decoration": [
    "सजावट"
   ],
   "deep": [],
-  "desert": "ज गल",
-  "dessert": "ड र सर ट",
-  "dial": "ड यल",
-  "diary": "ड र",
-  "dice": "य हन",
+  "desert": [
+   "रेगिस्तान"
+  ],
+  "dessert": [
+   "मिठाई",
+   "डेज़र्ट"
+  ],
+  "dial": [],
+  "diary": [
+   "डायरी"
+  ],
+  "dice": [
+   "पासा",
+   "डाइस"
+  ],
   "dinner": [
    "रात खाने",
    "डिनर"
   ],
-  "disco ball": "ड ब",
-  "diskette": "ड ट",
+  "disco ball": [
+   "डिस्को बॉल"
+  ],
+  "diskette": [
+   "फ्लॉपी",
+   "डिस्केट"
+  ],
   "dog": [
    "कुत्ते",
    "कुत्ता"
   ],
-  "dom": "ड म",
-  "donut": "ड नट",
-  "donuts": "ड नट",
-  "doodle": "ड डल",
-  "doodles": "ड डल",
-  "dots": "ब द",
-  "dragonfly": "ड र गनफ ल इट",
+  "dom": [],
+  "donut": [
+   "डोनट"
+  ],
+  "donuts": [
+   "डोनट्स"
+  ],
+  "doodle": [
+   "डूडल",
+   "डूडल्स"
+  ],
+  "doodles": [
+   "डूडल",
+   "डूडल्स"
+  ],
+  "dots": [
+   "बिंदु",
+   "डॉट्स"
+  ],
+  "dragonfly": [
+   "ड्रैगनफ्लाई"
+  ],
   "drawing": [
    "चित्र",
    "चित्रण"
   ],
-  "drawn": "र ग गय",
-  "dream": "सपन व",
-  "dreamy": "वप न",
-  "drink": "प न",
-  "dump": "ड प",
-  "ears": "न व",
-  "easter egg": "ईस टर अ ड",
-  "edit": "स प द त कर",
-  "egg": "अ ड व",
+  "drawn": [
+   "हाथ से बना"
+  ],
+  "dream": [
+   "सपना",
+   "सपने"
+  ],
+  "dreamy": [
+   "ड्रीमी",
+   "स्वप्निल"
+  ],
+  "drink": [
+   "ड्रिंक",
+   "पेय"
+  ],
+  "dump": [
+   "डंप"
+  ],
+  "ears": [
+   "कान",
+   "कानों"
+  ],
+  "easter egg": [],
+  "edit": [
+   "संपादित करें",
+   "संपादित"
+  ],
+  "egg": [
+   "अंडा"
+  ],
   "elegant": [
    "सुरुचिपूर्ण"
   ],
   "eleven": [],
-  "emoji": "इम",
-  "end": "अ त",
+  "emoji": [
+   "इमोजी"
+  ],
+  "end": [
+   "अंत"
+  ],
   "energy": [],
   "envelope": [
    "लिफाफे",
    "परोशाक"
   ],
-  "eve": "एव",
+  "eve": [
+   "ईव",
+   "एव"
+  ],
   "evening": [],
-  "ever": "हर च",
-  "evergreen": "हर य",
-  "explain": "व य ख य कर",
-  "explore": "सप र",
-  "eyeglasses": "ग ल ट चश म",
-  "faces": "च हर व",
+  "ever": [],
+  "evergreen": [
+   "सदाबहार"
+  ],
+  "explain": [],
+  "explore": [
+   "घूमना",
+   "एक्सप्लोर"
+  ],
+  "eyeglasses": [
+   "चश्मा"
+  ],
+  "faces": [
+   "चेहरे",
+   "चेहरों"
+  ],
   "fair": [
    "मेले वाला",
    "समान"
   ],
   "family": [
-   "पर व र",
    "परिवार"
   ],
   "fans": [
@@ -8122,61 +8373,115 @@
   "fashion": [
    "फैशन"
   ],
-  "father": "प त",
-  "fathers day": "फ दर ड",
-  "favorite": "पस द द",
+  "father": [
+   "पिता",
+   "पापा",
+   "फादर्स डे",
+   "पितृ दिवस"
+  ],
+  "fathers day": [],
+  "favorite": [
+   "पसंदीदा",
+   "फेवरेट"
+  ],
   "feast": [
    "भोजन"
   ],
-  "fence": "द व र",
-  "ferns": "फर न",
+  "fence": [
+   "बाड़"
+  ],
+  "ferns": [
+   "फर्न"
+  ],
   "ferris wheel": [],
-  "fertile": "उपज ऊ",
+  "fertile": [],
   "fifty": [],
   "file": [],
-  "filled": "भर ह ई",
+  "filled": [],
   "film strip": [],
-  "find": "फ इ ड",
-  "fire": "आग",
+  "find": [],
+  "fire": [
+   "आग"
+  ],
   "fireworks": [
-   "पट ख",
-   "आतिशबाजी"
+   "आतिशबाजी",
+   "पटाखे",
+   "पटाखों"
   ],
-  "first": "पहल",
-  "flag": "झ ड व",
-  "flight": "उड न",
+  "first": [
+   "पहला"
+  ],
+  "flag": [
+   "झंडा",
+   "ध्वज"
+  ],
+  "flight": [
+   "उड़ान",
+   "फ्लाइट"
+  ],
   "floor": [],
-  "floral": "फ व",
-  "floral patterns": "फ ल क प टर न",
-  "flowers": [
-   "फ व",
-   "फूल"
+  "floral": [
+   "फूल",
+   "फ्लोरल"
   ],
-  "follow": "फ",
-  "font": "फ न ट",
+  "floral patterns": [],
+  "flowers": [
+   "फूल",
+   "फूलों"
+  ],
+  "follow": [
+   "फॉलो"
+  ],
+  "font": [
+   "फॉन्ट",
+   "फ़ॉन्ट"
+  ],
   "food": [
    "खाना",
    "भोजन"
   ],
-  "football": "फ टब",
-  "football fever": "फ टब ल ब ख र",
-  "for": "इसक",
-  "forgot": "भ गए",
-  "frame tape": "फ र म ट प",
-  "frames": "फ र म",
-  "free": "म फ त",
-  "freer": "अध क स वत त र",
-  "fresh": "त",
-  "fresh blooms": "त फ व",
+  "football": [
+   "फुटबॉल"
+  ],
+  "football fever": [],
+  "for": [
+   "के लिए",
+   "चार"
+  ],
+  "forgot": [
+   "भूल गया",
+   "भूल गए"
+  ],
+  "frame tape": [],
+  "frames": [
+   "फ्रेम"
+  ],
+  "free": [
+   "फ्री",
+   "मुफ्त",
+   "मुफ़्त"
+  ],
+  "freer": [],
+  "fresh": [
+   "ताज़ा"
+  ],
+  "fresh blooms": [],
   "fresh start": [],
   "friends": [
    "दोस्त",
    "मित्र"
   ],
-  "from": "स",
-  "frozen": "जम ह ए",
-  "frozen dessert": "जम ह ए म ठ ई",
-  "full": "प र ण",
+  "from": [
+   "से"
+  ],
+  "frozen": [
+   "जमे हुए"
+  ],
+  "frozen dessert": [],
+  "full": [
+   "पूर्ण",
+   "पूर्णता"
+  ],
   "funny": [
    "मज़ेदार"
   ],
@@ -8186,26 +8491,46 @@
   "game": [
    "खेल"
   ],
-  "garden": "सज वट उद य न",
+  "garden": [
+   "बगीचा",
+   "गार्डन"
+  ],
   "garland": [
    "गार्लैंड"
   ],
-  "gastropod": "ग स ट र प ड",
-  "geometric": "ज य म त य",
-  "ghost": "भ त",
+  "gastropod": [
+   "घोंघा"
+  ],
+  "geometric": [
+   "ज्यामितीय",
+   "जियोमेट्रिक"
+  ],
+  "ghost": [
+   "भूत"
+  ],
   "gift": [
-   "उपह र",
    "उपहार",
    "गिफ्ट"
   ],
-  "gingerbread": "ज ग र ब र ड",
-  "gingham": "गमड",
-  "girl": "लड",
-  "girls": [
-   "लड़कियों",
-   "लड़कियाँ"
+  "gingerbread": [
+   "जिंजरब्रेड"
   ],
-  "glam": "ग सम",
+  "gingham": [
+   "चेक",
+   "गिंगहम"
+  ],
+  "girl": [
+   "लड़की",
+   "गर्ल"
+  ],
+  "girls": [
+   "लड़की",
+   "गर्ल"
+  ],
+  "glam": [
+   "ग्लैमर",
+   "ग्लैम"
+  ],
   "goal": [
    "गोल"
   ],
@@ -8213,55 +8538,102 @@
    "लक्ष्य"
   ],
   "gold": [
-   "न व",
    "सुनहरा",
    "सोना"
   ],
-  "golden": "ग डन",
-  "grandma": "द द",
-  "grandpa": "द द",
-  "grass": "घ",
+  "golden": [
+   "सुनहरा",
+   "गोल्डन"
+  ],
+  "grandma": [
+   "दादी",
+   "नानी"
+  ],
+  "grandpa": [
+   "दादा",
+   "नाना"
+  ],
+  "grass": [
+   "घास"
+  ],
   "green": [
-   "हर",
    "हरा"
   ],
-  "greetings": "नमस क र",
-  "grid": "ग र ड",
-  "ground": "जम न",
+  "greetings": [
+   "शुभकामनाएं",
+   "शुभकामनाएँ",
+   "बधाई"
+  ],
+  "grid": [
+   "ग्रिड"
+  ],
+  "ground": [
+   "जमीन",
+   "भंडार"
+  ],
   "group": [],
   "halloween": [
-   "ह व न",
    "हैलोवीन"
   ],
   "halloween cute": [],
-  "halloween decor": "ह ल व न सज वट",
-  "halloween party": "ह ल व न प र ट",
-  "halloween patterns": "ह ल व न प टर न",
-  "halloween props": "ह ल व न प र प स",
-  "halloween pumpkin": "ह ल व न कद द",
-  "hamburger": "ह मबर गर",
-  "hand": "ह",
-  "hand drawn arrows": "ह थ स ख च गई त र",
-  "handwriting": "हस त षर",
-  "hanging": "लटकत ह ए",
-  "happiest": "सबस ख श",
-  "happy": "ख श",
-  "hat": "ह ट",
-  "hats": "ह ट व",
-  "haul": "ह",
-  "haunted": "भ त भर",
-  "hazy": "ध धल",
-  "headgear": "स र क ट प",
+  "halloween decor": [],
+  "halloween party": [],
+  "halloween patterns": [],
+  "halloween props": [],
+  "halloween pumpkin": [],
+  "hamburger": [
+   "बर्गर",
+   "हैमबर्गर"
+  ],
+  "hand": [
+   "हाथ"
+  ],
+  "hand drawn arrows": [],
+  "handwriting": [
+   "लिखावट",
+   "हैंडराइटिंग"
+  ],
+  "hanging": [],
+  "happiest": [
+   "सबसे खुश"
+  ],
+  "happy": [
+   "खुश",
+   "हैप्पी",
+   "खुशी"
+  ],
+  "hat": [
+   "टोपी",
+   "हैट"
+  ],
+  "hats": [
+   "टोपी"
+  ],
+  "haul": [],
+  "haunted": [
+   "भूतिया"
+  ],
+  "hazy": [
+   "धुंधला",
+   "धुंध"
+  ],
+  "headgear": [
+   "टोपी"
+  ],
   "heart": [
-   "ह दय व",
    "दिल"
   ],
   "hearts": [
-   "ह दय व",
    "दिल"
   ],
-  "hello": "ह",
-  "her": "उसक",
+  "hello": [
+   "हैलो",
+   "नमस्ते"
+  ],
+  "her": [
+   "उसकी",
+   "उसके"
+  ],
   "highlights": [
    "हलाइट्स",
    "मुख्य बिंदु"
@@ -8269,49 +8641,108 @@
   "hiking": [
    "हाइकिंग"
   ],
-  "hill": "पह ड",
-  "hocus": "ह कस",
-  "holiday": "छ ट ट",
-  "holidays": "छ ट ट य",
+  "hill": [
+   "पहाड़ी",
+   "पहाड़"
+  ],
+  "hocus": [],
+  "holiday": [
+   "छुट्टी",
+   "त्योहार",
+   "हॉलिडे"
+  ],
+  "holidays": [
+   "छुट्टियां",
+   "छुट्टियाँ"
+  ],
   "home": [
    "घर"
   ],
-  "hood": "ह ड व",
-  "horse": "घ ड",
-  "hotdog": "ह टड ग",
-  "hour": "घ ट",
+  "hood": [],
+  "horse": [
+   "घोड़ा",
+   "घोड़े"
+  ],
+  "hotdog": [
+   "हॉट डॉग",
+   "हॉटडॉग"
+  ],
+  "hour": [
+   "घंटा"
+  ],
   "hung": [],
-  "ice cream": "आइसक र म",
-  "independence": "वत त रत",
-  "independence day badges": "स वत त रत द वस ब ज",
+  "ice cream": [
+   "आइसक्रीम"
+  ],
+  "independence": [
+   "आज़ादी",
+   "आजादी",
+   "स्वतंत्रता"
+  ],
+  "independence day badges": [],
   "ins": [],
-  "insect": "ट",
-  "iso": "आईएसओ",
+  "insect": [
+   "कीड़ा",
+   "कीट"
+  ],
+  "iso": [],
   "issue": [],
-  "ivy": "इव",
-  "jan": "न",
-  "january": "जनवर",
-  "jar": "बर तन",
-  "jeans": "न",
-  "jew": "व",
+  "ivy": [
+   "आइवी"
+  ],
+  "jan": [
+   "जनवरी"
+  ],
+  "january": [
+   "जनवरी"
+  ],
+  "jar": [
+   "जार"
+  ],
+  "jeans": [
+   "जीन्स"
+  ],
+  "jew": [],
   "journal": [
    "जर्नल"
   ],
-  "joy": "ख श",
-  "joyful": "ख श भर",
-  "july": "ई",
-  "julys": "ज ल ई क",
-  "jun": "न",
-  "kawaii": "व इ",
-  "kawaii snacks": "व इ न",
-  "kayak": "य",
+  "joy": [
+   "खुशी",
+   "आनंद"
+  ],
+  "joyful": [
+   "खुशमिजाज"
+  ],
+  "july": [
+   "जुलाई"
+  ],
+  "julys": [],
+  "jun": [
+   "जून"
+  ],
+  "kawaii": [
+   "कवाई",
+   "क्यूट"
+  ],
+  "kawaii snacks": [],
+  "kayak": [
+   "कयाक"
+  ],
   "kids": [
    "बच्चे"
   ],
-  "kilt": "ट",
-  "kind": "दय त",
-  "kiss": "च बन",
-  "kit": "ट",
+  "kilt": [],
+  "kind": [
+   "दयालु",
+   "दयालुता"
+  ],
+  "kiss": [
+   "किस",
+   "चुंबन"
+  ],
+  "kit": [
+   "किट"
+  ],
   "kitchen": [
    "रसोई वाला",
    "रसोई"
@@ -8320,110 +8751,190 @@
    "कनिटेड",
    "कनिट किया हुआ"
   ],
-  "koala": "क आल",
-  "kraft": "र फ ट",
-  "lab": "ब",
-  "labels": "बल व",
-  "lake": "जल शय",
-  "lamp": "प",
-  "large": "बड आक र",
-  "large polka dots": "बड प ड ट व",
-  "last": "आख र",
+  "koala": [
+   "कोआला"
+  ],
+  "kraft": [
+   "क्राफ्ट"
+  ],
+  "lab": [
+   "लैब",
+   "प्रयोगशाला",
+   "साइंस लैब"
+  ],
+  "labels": [
+   "लेबल"
+  ],
+  "lake": [
+   "झील"
+  ],
+  "lamp": [
+   "लैंप"
+  ],
+  "large": [
+   "बड़ा"
+  ],
+  "large polka dots": [],
+  "last": [
+   "आखिरी",
+   "अंतिम"
+  ],
   "leave": [],
-  "leaves": "प ड क पत त",
+  "leaves": [
+   "पत्ते",
+   "पत्तियां",
+   "पत्तियाँ"
+  ],
   "letter": [
    "चिट्ठी",
    "पत्र"
   ],
-  "letters": "अक षर व",
-  "lifesaver": "वन रक षक",
-  "light": "प रक श",
-  "light bulb": "ल इट बल ब",
+  "letters": [
+   "अक्षर"
+  ],
+  "lifesaver": [
+   "लाइफबॉय"
+  ],
+  "light": [
+   "लाइट",
+   "रोशनी",
+   "बल्ब"
+  ],
+  "light bulb": [],
   "lights": [
    "रोशनी",
    "लाइट"
   ],
-  "like": "सम",
+  "like": [
+   "लाइक"
+  ],
   "likely": [],
-  "likes": "इक",
+  "likes": [
+   "लाइक"
+  ],
   "line": [],
   "line art": [],
-  "list": "च",
-  "little": "ड",
-  "live": "इव",
-  "lollipop": "प प",
-  "long": "ब",
+  "list": [
+   "सूची"
+  ],
+  "little": [
+   "छोटा"
+  ],
+  "live": [
+   "लाइव"
+  ],
+  "lollipop": [
+   "लॉलीपॉप"
+  ],
+  "long": [
+   "लंबा",
+   "लंबी"
+  ],
   "look": [],
-  "lose": "ख न",
-  "lots": "बह त र",
+  "lose": [],
+  "lots": [],
   "love": [
-   "प य र",
    "प्यार"
   ],
-  "luggage": "म न",
+  "luggage": [
+   "सूटकेस",
+   "सामान"
+  ],
   "luxury": [
    "लग्ज़री"
   ],
-  "macons": "म न",
+  "macons": [],
   "magazine": [
    "पत्रिका"
   ],
-  "magic": "द ई",
+  "magic": [
+   "जादू",
+   "मैजिक"
+  ],
   "mail": [
    "चिट्ठी",
    "पत्र"
   ],
-  "mammal": "म नव स तनध र",
+  "mammal": [
+   "जानवर"
+  ],
   "map": [
-   "मפת वाला",
    "मप"
   ],
-  "maple tree": "म पल प ड",
-  "mar": "म र",
-  "marigold": "मर ग ड",
+  "maple tree": [],
+  "mar": [
+   "मार्च"
+  ],
+  "marigold": [
+   "गेंदा"
+  ],
   "market": [
    "बाज़ार",
    "बाजार"
   ],
-  "martini": "म र ट न",
-  "mask": "म व",
+  "martini": [
+   "मार्टिनी"
+  ],
+  "mask": [
+   "मास्क"
+  ],
   "match": [
-   "म च",
    "मैच"
   ],
   "match day": [],
-  "matches": "म च",
+  "matches": [
+   "मैच"
+  ],
   "matching": [
    "मिलानकारी वाले",
    "मिलान"
   ],
-  "meat": "म",
-  "media": "म ड य",
-  "medium": "मध यम",
-  "medium polka dots": "मध यम प ल ड ट स",
+  "meat": [
+   "मांस"
+  ],
+  "media": [
+   "मीडिया"
+  ],
+  "medium": [
+   "मध्यम",
+   "मध्यम माध्यम"
+  ],
+  "medium polka dots": [],
   "memories": [
    "यादें"
   ],
-  "menu": "म न",
-  "merry": "मर",
+  "menu": [
+   "मेनू"
+  ],
+  "merry": [
+   "मेरी"
+  ],
   "message": [
    "संदेश"
   ],
-  "midnight": "आध र त",
-  "milkshake": "म श क ए ह ए द ध क प य",
-  "mini": "म न",
-  "mini polka dots": "म न प ल ड ट स",
+  "midnight": [
+   "आधी रात"
+  ],
+  "milkshake": [
+   "मिल्कशेक"
+  ],
+  "mini": [
+   "मिनी"
+  ],
+  "mini polka dots": [],
   "minimal": [
-   "न य नतम",
    "मिनिमल",
-   "सरल"
+   "सरल",
+   "न्यूनतम"
   ],
   "minimalist": [
-   "न य नतम",
    "मिनिमल",
-   "सरल"
+   "सरल",
+   "न्यूनतम"
   ],
-  "mistletoe": "म टलट",
+  "mistletoe": [
+   "मिसलटो"
+  ],
   "mittens": [
    "दस्ताने"
   ],
@@ -8431,32 +8942,45 @@
    "आधुनिक"
   ],
   "mom": [
-   "म",
    "माँ",
-   "मम्मी"
+   "मम्मी",
+   "माता"
   ],
-  "moment": "षण",
-  "moments": "षण व",
-  "month": "मह न",
-  "month labels": "मह न बल",
-  "mood": "मन दश व",
-  "mood badges": "म ड ब",
-  "moods": "मन दश ए",
+  "moment": [
+   "पल"
+  ],
+  "moments": [
+   "पल",
+   "लम्हे"
+  ],
+  "month": [
+   "महीना"
+  ],
+  "month labels": [],
+  "mood": [
+   "मूड"
+  ],
+  "mood badges": [],
+  "moods": [
+   "मूड"
+  ],
   "morning": [
-   "बह",
    "सुबह"
   ],
-  "morning brew": "बह फ",
+  "morning brew": [],
   "most": [],
   "motivation": [
    "प्रेरणा"
   ],
   "movie": [
    "फिल्म",
-   "फ़िल्म"
+   "फ़िल्म",
+   "मूवी नाइट"
   ],
-  "movie night": "फ म न इट",
-  "mug": "मग",
+  "movie night": [],
+  "mug": [
+   "मग"
+  ],
   "music": [
    "संगीत"
   ],
@@ -8465,98 +8989,153 @@
   ],
   "naughty": [],
   "new year": [
-   "नए",
    "नया साल"
   ],
-  "new year basics": "नए स ल क ब न य द ब त",
+  "new year basics": [],
   "new year carousels": [],
-  "new year nights": "नए र त व",
-  "new year party": "नए प र ट",
+  "new year nights": [],
+  "new year party": [],
   "new years eve": [],
   "newspaper": [
    "अखबार"
   ],
-  "nice": "अच छ",
+  "nice": [
+   "अच्छा",
+   "सुंदर"
+  ],
   "night": [
-   "र त",
    "रात"
   ],
   "night out": [],
-  "night sky": "र त क आक श",
-  "nights": "नights",
-  "nine": "न",
-  "noel": "न एल",
+  "night sky": [],
+  "nights": [
+   "रातें",
+   "रातों"
+  ],
+  "nine": [
+   "नौ"
+  ],
+  "noel": [
+   "नोएल"
+  ],
   "noon": [
    "दोपहर"
   ],
-  "north": "उत तर",
+  "north": [
+   "उत्तर"
+  ],
   "nostalgic": [
    "नॉस्टैल्जिक",
    "रोचक"
   ],
   "note": [],
-  "now": "अब",
+  "now": [
+   "अब"
+  ],
   "numbers": [
    "नंबरों वाला",
    "नंबर"
   ],
-  "nut": "नट",
-  "nye": "nye",
-  "ocean": "सम द र",
-  "ocean sand photos": "मह स गर क र त क तस व र",
-  "ocean treasures": "मह स गर क खज न",
+  "nut": [
+   "अखरोट",
+   "नट"
+  ],
+  "nye": [
+   "न्यू ईयर ईव"
+  ],
+  "ocean": [
+   "समुद्र",
+   "सागर"
+  ],
+  "ocean sand photos": [],
+  "ocean treasures": [],
   "office": [
    "ऑफिस",
    "कार्यालय"
   ],
   "old fashioned": [],
-  "one": "एक",
-  "only": "वल",
-  "orange": [
-   "न र ग",
-   "नारंगी"
+  "one": [
+   "एक"
   ],
-  "orchid": "ऑर ड ट",
-  "origami": "ओर ग म",
-  "ornament": "आभ षण",
-  "our": "हम र",
-  "out": "ब न",
+  "only": [
+   "केवल"
+  ],
+  "orange": [
+   "नारंगी",
+   "संतरे"
+  ],
+  "orchid": [
+   "ऑर्किड"
+  ],
+  "origami": [
+   "ओरिगामी"
+  ],
+  "ornament": [
+   "सजावट",
+   "आभूषण"
+  ],
+  "our": [
+   "हमारा",
+   "हमारे"
+  ],
+  "out": [],
   "outs": [],
-  "pacifier": "प फ यर",
+  "pacifier": [
+   "चुसनी"
+  ],
   "pajama": [
    "पैजामा"
   ],
   "pajamas": [
    "पैजामा"
   ],
-  "palm tree": "प म प ड",
-  "panel": "प नल",
-  "paper": "गज",
+  "palm tree": [],
+  "panel": [
+   "पैनल"
+  ],
+  "paper": [
+   "कागज",
+   "कागज़",
+   "पेपर"
+  ],
   "paper cut": [],
-  "paper textures": "गज बन वट व",
-  "parker": "प र कर",
-  "parkers": "प र करर",
+  "paper textures": [],
+  "parker": [],
+  "parkers": [],
   "party": [
-   "प र ट",
    "पार्टी"
   ],
-  "patch": "प टच",
+  "patch": [
+   "पैच"
+  ],
   "patchwork": [
    "पैचवर्क वाला",
    "पैचवर्क"
   ],
-  "patterns": "र पक",
-  "peace": "श त",
-  "penguin": "प ग इन",
-  "peppermint": "म टप पर",
-  "pet": "प लत नवर",
-  "petite": "छ ट",
-  "petite hearts": "छ ट द व",
+  "patterns": [
+   "पैटर्न"
+  ],
+  "peace": [
+   "शांति"
+  ],
+  "penguin": [
+   "पेंगुइन"
+  ],
+  "peppermint": [
+   "पुदीना",
+   "पेपरमिंट"
+  ],
+  "pet": [
+   "पालतू जानवर"
+  ],
+  "petite": [
+   "छोटा"
+  ],
+  "petite hearts": [],
   "phone": [
    "फ़ोन"
   ],
   "photo": [
-   "फ ट",
    "फोटो",
    "फ़ोटो"
   ],
@@ -8564,16 +9143,23 @@
   "photo dump": [],
   "photo strip": [],
   "photobooth": [],
-  "photos": "फ ट",
-  "pieces": "पर द",
+  "photos": [
+   "फोटो",
+   "फ़ोटो",
+   "तस्वीरें"
+  ],
+  "pieces": [
+   "टुकड़े"
+  ],
   "pink": [
-   "ग ल ब",
    "गुलाबी"
   ],
   "pizza": [
    "पिज्जा"
   ],
-  "place": "न",
+  "place": [
+   "स्थान"
+  ],
   "plaid": [
    "चेक"
   ],
@@ -8581,52 +9167,79 @@
    "ग्रह"
   ],
   "planner": [
-   "डर",
-   "कैलेंडर"
+   "कैलेंडर",
+   "कैलिंडर",
+   "कैलेण्डर"
   ],
-  "plant": "प ध",
+  "plant": [
+   "पौधा",
+   "पौधे"
+  ],
   "plate": [
    "प्लेट"
   ],
   "player": [
    "खिलाड़ी"
   ],
-  "playful": "ख लख ल त",
+  "playful": [
+   "मज़ाकिया",
+   "खिलौने जैसा"
+  ],
   "playlist": [
    "प्लेलिस्ट"
   ],
-  "poinsettia": "प इन स ट य",
+  "poinsettia": [
+   "पॉइन्सेटिया"
+  ],
   "polaroid": [
-   "प र इड",
-   "पोलरॉइड"
+   "पोलरॉइड",
+   "पोलारॉइड्स"
   ],
   "polaroids": [
-   "प र इड",
-   "पोलरॉइड"
+   "पोलरॉइड",
+   "पोलारॉइड्स"
   ],
-  "pole": "प",
-  "polka": "प लक",
+  "pole": [
+   "खंभा"
+  ],
+  "polka": [
+   "पोल्का"
+  ],
   "pool": [
    "स्विमिंग पूल"
   ],
-  "pop": "प प",
+  "pop": [
+   "पॉप"
+  ],
   "popcorn": [
    "पॉपकॉर्न"
   ],
-  "popsicle": "प पक र न क न",
-  "post": "प ट",
+  "popsicle": [
+   "कुल्फी",
+   "आइसक्रीम"
+  ],
+  "post": [
+   "पोस्ट"
+  ],
   "postcard": [
    "पोस्टकार्ड"
   ],
-  "precious": "मत च व",
-  "present": "वर तम न",
-  "pry": "प र",
-  "pumpkin": "कद द",
+  "precious": [
+   "मूल्यवान"
+  ],
+  "present": [
+   "गिफ्ट",
+   "उपहार",
+   "तोहफा"
+  ],
+  "pry": [],
+  "pumpkin": [
+   "कद्दू"
+  ],
   "purple": [
-   "ब गन",
    "बैंगनी"
   ],
-  "purr": "प रर",
+  "purr": [],
   "puzzle": [
    "पज़ल वाला",
    "पहेली"
@@ -8636,10 +9249,12 @@
    "किल्ट",
    "क्विलट"
   ],
-  "ransom": "र सम",
-  "read": "पढ न व",
+  "ransom": [],
+  "read": [
+   "पढ़ें",
+   "पढ़ने"
+  ],
   "recap": [
-   "र श",
    "रीकैप",
    "सारांश"
   ],
@@ -8650,34 +9265,51 @@
    "रेसिपी"
   ],
   "red": [
-   "र ग व",
    "लाल"
   ],
-  "red wine": "शर ब",
+  "red wine": [],
   "reindeer": [
    "रेनडियर"
   ],
   "relationship": [
    "संबंध"
   ],
-  "reptile": "सर प",
-  "resolutions": "सम ध न",
+  "reptile": [
+   "सरीसृप"
+  ],
+  "resolutions": [
+   "संकल्प",
+   "नए साल का संकल्प"
+  ],
   "retro": [
-   "र ट र",
    "रेट्रो"
   ],
-  "retro geometric": "र ट र ज य म त य",
-  "reveal": "प रदर शक",
-  "review": "सम ष",
-  "ribbon": "र बन",
+  "retro geometric": [],
+  "reveal": [],
+  "review": [
+   "रिव्यू",
+   "समीक्षा"
+  ],
+  "ribbon": [
+   "रिबन"
+  ],
   "road trip": [],
-  "roar": "र यर",
+  "roar": [
+   "दहाड़"
+  ],
   "rocket": [
    "रोकेट"
   ],
-  "rocks": "पत थर व",
-  "rodent": "rodent",
-  "roll": "र",
+  "rocks": [
+   "पत्थर",
+   "पत्थरों"
+  ],
+  "rodent": [
+   "चूहा"
+  ],
+  "roll": [
+   "रोल"
+  ],
   "romantic": [
    "रोमांटिक"
   ],
@@ -8685,152 +9317,267 @@
    "चहचहाघर",
    "चहचहाड़ा"
   ],
-  "root": "जड",
-  "rose": "ग ब",
-  "round": [],
-  "sage": "ब द ध म न",
-  "sailboat": "न व",
-  "same": [],
-  "sand": "र ग बन",
-  "sand dune": "स ड ड य न",
-  "sandal": "डल",
-  "santa": [
-   "त",
-   "सांता"
+  "root": [
+   "मूल"
   ],
-  "santas": "तस",
+  "rose": [
+   "गुलाब"
+  ],
+  "round": [],
+  "sage": [
+   "सेज"
+  ],
+  "sailboat": [
+   "नाव",
+   "पाल वाली नाव"
+  ],
+  "same": [],
+  "sand": [
+   "रेत",
+   "रेग"
+  ],
+  "sand dune": [],
+  "sandal": [
+   "सैंडल",
+   "चप्पल"
+  ],
+  "santa": [
+   "सांता",
+   "सेंटा"
+  ],
+  "santas": [
+   "सांता",
+   "सैंटा"
+  ],
   "saw": [],
-  "say": "कहन व",
-  "scallop": "प ट",
+  "say": [],
+  "scallop": [
+   "सीप"
+  ],
   "school": [
    "स्कूल"
   ],
-  "science lab": "व ज ञ न प रय गश ल",
+  "science lab": [],
   "score": [
    "स्कोर"
   ],
-  "scorpion": "कस मकल",
-  "scrapbook": "र पब",
+  "scorpion": [
+   "बिच्छू"
+  ],
+  "scrapbook": [
+   "स्क्रैपबुक"
+  ],
   "scroll": [
    "स्क्रॉल",
    "स्क्रॉल करें"
   ],
-  "seafood": "सम द र भ जन",
-  "seashell": "कड ख व",
-  "season": "म सम",
-  "see": "द खन व",
+  "seafood": [
+   "सीफूड"
+  ],
+  "seashell": [
+   "सीप",
+   "शंख"
+  ],
+  "season": [
+   "मौसम",
+   "सीजन"
+  ],
+  "see": [],
   "self": [],
   "self care": [],
-  "sending": "भ जन व",
-  "seven": "त",
-  "shellfish": "सम द र ख ल व ल ज व",
-  "shine": "चमकद र",
-  "shoes": "त व",
+  "sending": [],
+  "seven": [
+   "सात"
+  ],
+  "shellfish": [
+   "सीप"
+  ],
+  "shine": [
+   "चमक"
+  ],
+  "shoes": [
+   "जूते"
+  ],
   "shopping": [
    "खरीदारी"
   ],
-  "silent": "ब चस",
+  "silent": [
+   "शांत"
+  ],
   "silver": [
-   "वर",
-   "चांदी"
+   "चांदी",
+   "सिल्वर"
   ],
   "simple": [
    "सरल"
   ],
-  "six": "छह",
-  "sky": "आक श",
+  "six": [
+   "छह"
+  ],
+  "sky": [
+   "आसमान",
+   "आकाश"
+  ],
   "skyline": [
    "शहरी क्षितिज"
   ],
   "slow": [],
-  "small": "छ ट",
-  "small polka dots": "छ ट प ल ड ट स",
-  "snapshots": "न पश ट",
+  "small": [
+   "छोटा"
+  ],
+  "small polka dots": [],
+  "snapshots": [
+   "स्नैपशॉट",
+   "तस्वीरें"
+  ],
   "snow": [
-   "बर फ",
    "बर्फ"
   ],
   "snowflake": [
    "बर्फ क्रिस्टल",
    "बर्फ़ीला snowflake"
   ],
-  "snowman": "न म न",
+  "snowman": [
+   "स्नोमैन"
+  ],
   "soccer": [
-   "फ टब",
    "फुटबॉल"
   ],
-  "social": "म",
-  "social buzz": "म हलचल",
-  "soda": "ड",
-  "sofa": "फ",
-  "somewhere": "कह",
+  "social": [
+   "सोशल",
+   "सोशल मीडिया"
+  ],
+  "social buzz": [],
+  "soda": [
+   "सोडा"
+  ],
+  "sofa": [
+   "सोफा"
+  ],
+  "somewhere": [],
   "song": [
    "गीत"
   ],
   "space": [
    "अंतरिक्ष"
   ],
-  "sparkle": "प र लक",
-  "sparkle moods": "चमकद र म ड स",
-  "sparkler": "प र कलर",
+  "sparkle": [
+   "चमक",
+   "स्पार्कल"
+  ],
+  "sparkle moods": [],
+  "sparkler": [
+   "फुलझड़ी"
+  ],
   "special": [],
-  "spider": "मकड",
-  "spooky": "डर वन",
+  "spider": [
+   "मकड़ी"
+  ],
+  "spooky": [
+   "डरावना",
+   "डरावनी"
+  ],
   "spooky friends": [],
-  "spooky nights": "डर वन र त",
-  "sport": "ख",
-  "spotlight": "प टल इट",
-  "spring": "वस त",
-  "squad": "ट म",
-  "squares": "वर ग व",
-  "squirrel": "च ह य",
-  "stadium": "ट ड यम",
+  "spooky nights": [],
+  "sport": [
+   "खेल",
+   "स्पोर्ट"
+  ],
+  "spotlight": [
+   "स्पॉटलाइट"
+  ],
+  "spring": [
+   "वसंत",
+   "बसंत"
+  ],
+  "squad": [
+   "टीम",
+   "गैंग"
+  ],
+  "squares": [
+   "चौकोर"
+  ],
+  "squirrel": [
+   "गिलहरी"
+  ],
+  "stadium": [
+   "स्टेडियम"
+  ],
   "stamp": [
    "स्टैम्प"
   ],
   "star": [
-   "त र व",
    "तारे",
-   "सितारे"
+   "सितारे",
+   "सितारों"
   ],
-  "starfish": "ट रफ श",
+  "starfish": [
+   "स्टारफिश",
+   "तारामछली"
+  ],
   "stars": [
-   "त र व",
    "तारे",
-   "सितारे"
+   "सितारे",
+   "सितारों"
   ],
-  "stars stripes": "त र ध र य",
-  "stars stripes patterns": "त र ध रद र प टर न",
-  "start": "श र आत",
-  "state": "र य",
+  "stars stripes": [],
+  "stars stripes patterns": [],
+  "start": [
+   "शुरुआत"
+  ],
+  "state": [],
   "statue": "शर ट",
-  "sticky note": "ट न ट",
+  "sticky note": [
+   "स्टिकी नोट"
+  ],
   "story": [
    "कहानी",
    "स्टोरी"
   ],
-  "straw drinking": "स ट र स प न",
+  "straw drinking": [],
   "string lights": [],
-  "strip": "ट र प",
-  "stripes": "पट ट य",
+  "strip": [
+   "फोटो स्ट्रिप"
+  ],
+  "stripes": [
+   "धारियां",
+   "धारीदार"
+  ],
   "style": [
    "शैली वाला",
    "शैली"
   ],
-  "suit": "इट",
-  "summer": [
-   "गर म य",
-   "गर्मी"
+  "suit": [
+   "सूट"
   ],
-  "sun": "रज",
-  "sunflower": "रजम ख",
-  "sunhat": "सनह ट",
+  "summer": [
+   "गर्मी",
+   "गर्मियों का मौसम",
+   "गर्मियों"
+  ],
+  "sun": [
+   "सूरज"
+  ],
+  "sunflower": [
+   "सूरजमुखी"
+  ],
+  "sunhat": [
+   "टोपी"
+  ],
   "sunrise": [
    "सूर्यास्त"
   ],
-  "sunset": "स र य स त",
-  "sunsets": "स र य स त",
-  "super": "पर",
+  "sunset": [
+   "सूर्यास्त",
+   "सनसेट"
+  ],
+  "sunsets": [
+   "सूर्यास्त",
+   "सनसेट"
+  ],
+  "super": [
+   "सुपर"
+  ],
   "surprise": [
    "सरप्राइज़",
    "सरप्राइज"
@@ -8839,147 +9586,247 @@
    "तैराकी वाला",
    "तैराकी"
   ],
-  "swimsuit": "व मव यर",
-  "syne": "न",
-  "table": "म",
-  "tableware": "बर तन",
-  "takes": "त कड व",
-  "tape": "ट प",
-  "tartan": "ट र टन",
-  "teal": "ट र ग",
+  "swimsuit": [
+   "स्विमसूट",
+   "बिकिनी"
+  ],
+  "syne": [],
+  "table": [
+   "टेबल",
+   "मेज"
+  ],
+  "tableware": [
+   "बर्तन"
+  ],
+  "takes": [],
+  "tape": [
+   "टेप"
+  ],
+  "tartan": [
+   "टार्टन",
+   "चेक"
+  ],
+  "teal": [
+   "फिरोजी"
+  ],
   "team": [
    "टीम"
   ],
-  "telescope": "द रब न",
+  "telescope": [
+   "टेलीस्कोप",
+   "दूरबीन"
+  ],
   "television": [
    "टेलीविज़न",
    "टेलीविजन"
   ],
-  "test": "ट ट",
+  "test": [],
   "text": [
    "संदेश"
   ],
-  "textures": "ट सचर",
-  "thank": "धन यव द",
-  "that": "उसस",
-  "the": "उस",
+  "textures": [
+   "टेक्सचर",
+   "बनावट"
+  ],
+  "thank": [
+   "धन्यवाद",
+   "थैंक यू"
+  ],
+  "that": [],
+  "the": [],
   "theater": [
    "थिएटर"
   ],
   "ticket": [
-   "ट कट",
    "टिकट"
   ],
-  "tiger roar": "श र दह ड",
+  "tiger roar": [],
   "time": [],
-  "timepiece": "समयदर शक",
-  "toast": "ट ट",
+  "timepiece": [
+   "घड़ी"
+  ],
+  "toast": [
+   "चीयर्स"
+  ],
   "toddler": [
    "छोटे बच्चे"
   ],
-  "together": "एक स थ",
+  "together": [
+   "साथ",
+   "एक साथ"
+  ],
   "torn paper": [],
   "total": [],
   "trading card": [],
   "train": [
    "ट्रेन"
   ],
-  "transformation": "पर वर तन",
+  "transformation": [
+   "बदलाव",
+   "ट्रांसफॉर्मेशन"
+  ],
   "travel": [
-   "य त र",
    "यात्रा",
    "ट्रैवल"
   ],
-  "treasures": "धन व",
-  "treat": "ट र ट",
-  "tree": "प ड",
+  "treasures": [
+   "खजाना"
+  ],
+  "treat": [
+   "ट्रीट",
+   "मिठाई"
+  ],
+  "tree": [
+   "पेड़"
+  ],
   "trend": [
    "ट्रेंड"
   ],
-  "trick": "ट र व",
-  "trio": "त र भ",
+  "trick": [
+   "ट्रिक"
+  ],
+  "trio": [
+   "तीन दोस्त",
+   "तीन"
+  ],
   "trip": [
-   "य त र",
    "यात्रा",
    "ट्रिप"
   ],
-  "tripod": "ट र इप ड",
+  "tripod": [
+   "ट्राइपॉड"
+  ],
   "trophy": [
    "ट्रॉफी"
   ],
-  "turtle": "कछ ए",
+  "turtle": [
+   "कछुआ"
+  ],
   "tv": [],
   "twelve": [],
-  "twenty": "ब",
-  "two": "द",
-  "uncork": "कनकर ख ल",
-  "under": "न च",
-  "underwater": "प न क न च",
-  "unfavorites": "अस व ध जनक फ व र ट स",
-  "ungulates": "अ ग ट",
-  "unicorn crowns": "य न क र न त ज",
-  "usa": "अम र",
-  "utensil": "उपकरण व",
+  "twenty": [
+   "बीस"
+  ],
+  "two": [
+   "दो"
+  ],
+  "uncork": [
+   "शैम्पेन"
+  ],
+  "under": [],
+  "underwater": [
+   "पानी के नीचे"
+  ],
+  "unfavorites": [],
+  "ungulates": [
+   "जानवर"
+  ],
+  "unicorn crowns": [],
+  "usa": [
+   "अमेरिका",
+   "यूएसए"
+  ],
+  "utensil": [
+   "बर्तन"
+  ],
   "vacation": [
    "छुट्टी"
   ],
-  "valentine": "व ट इन",
-  "valentines day": "व ट इन ड",
-  "vegetable": "सब य व",
+  "valentine": [
+   "वैलेंटाइन",
+   "वैलेंटाइन डे"
+  ],
+  "valentines day": [],
+  "vegetable": [
+   "सब्जी",
+   "सब्जियां"
+  ],
   "village": [
    "गांव",
    "गाँव"
   ],
   "vintage": [
-   "व ट",
    "विंटेज"
   ],
   "vinyl record": [],
   "vision board": [],
-  "visit": "भ रमण",
-  "wall": "द व र",
-  "warm": "गर मज श",
-  "watch": "घड",
-  "water": "प न",
-  "watercraft": "जलय न",
+  "visit": [
+   "घूमना"
+  ],
+  "wall": [
+   "दीवार"
+  ],
+  "warm": [
+   "गर्म"
+  ],
+  "watch": [
+   "घड़ी"
+  ],
+  "water": [
+   "पानी"
+  ],
+  "watercraft": [
+   "नाव"
+  ],
   "way": [],
   "week": [],
-  "weekly": "हफ तल",
+  "weekly": [
+   "साप्ताहिक"
+  ],
   "what": [],
-  "where": "जह",
+  "where": [],
   "white": [
-   "सफ द",
    "सफेद",
    "सफ़ेद"
   ],
-  "wight": "व इथ",
-  "wine": "व इन",
+  "wight": [],
+  "wine": [
+   "वाइन",
+   "शराब"
+  ],
   "winner": [
    "विजेता"
   ],
   "winter": [
-   "सर द य",
-   "सर्दी"
+   "सर्दी",
+   "सर्दियों"
   ],
-  "winter nights": "सर द य क र त",
-  "wish": "श",
-  "wishing": "मन ओ व",
-  "with": "सम",
-  "words": "शब द व",
-  "world": "द न य",
-  "wrapped": "फ ल ड क य गय",
-  "yea": "ह",
-  "year": "वर ष",
+  "winter nights": [],
+  "wish": [
+   "इच्छा",
+   "शुभकामना"
+  ],
+  "wishing": [
+   "शुभकामना"
+  ],
+  "with": [
+   "के साथ",
+   "जिसमें"
+  ],
+  "words": [
+   "शब्द"
+  ],
+  "world": [
+   "दुनिया",
+   "विश्व"
+  ],
+  "wrapped": [
+   "रैप्ड"
+  ],
+  "yea": [],
+  "year": [
+   "साल",
+   "वर्ष"
+  ],
   "year in review": [],
   "yearbook": [
    "ईयरबुक"
   ],
   "years": [],
   "yellow": [
-   "प र ग",
    "पीला"
   ],
-  "yourself": "अपन"
+  "yourself": []
  },
  "id": {
   "2027": [],
@@ -20759,13 +21606,17 @@
  },
  "th": {
   "2027": [],
-  "4th": "ท 4",
-  "4th july": "4 กรกฎาคม",
+  "4th": [
+   "ที่ 4"
+  ],
+  "4th july": [
+   "4 กรกฎาคม"
+  ],
   "60s": [],
   "70s": [],
-  "acceptance": "การยอมร บ",
+  "acceptance": [],
   "across": [],
-  "admit": "ยอมร บ",
+  "admit": [],
   "advent": [
    "เทศกาลเตรียมรับเสด็จ"
   ],
@@ -20775,145 +21626,251 @@
   "aesthetic": [
    "ความสวยงาม"
   ],
-  "after": "หล งจาก",
-  "all": "ท งหมด",
+  "after": [
+   "หลังจากนั้น"
+  ],
+  "all": [
+   "ทั้งหมด"
+  ],
   "analog": [
    "แบบอะนาล็อก"
   ],
-  "and": "และ",
-  "animal": "ส ตว",
-  "animals": "ส ตว",
-  "anniversary": [
-   "ครบรอบปี"
+  "and": [
+   "และ"
   ],
-  "arena": "สนามแข งข น",
+  "animal": [
+   "สัตว์"
+  ],
+  "animals": [
+   "สัตว์"
+  ],
+  "anniversary": [
+   "วันครบรอบ",
+   "ครบรอบ"
+  ],
+  "arena": [
+   "สนามแข่ง"
+  ],
   "argentina": "อาร เจนต นา",
-  "around": "รอบๆ",
-  "arrows": "ล กศร",
+  "around": [
+   "รอบๆ"
+  ],
+  "arrows": [
+   "ลูกศร"
+  ],
   "art deco": [],
-  "auld": "เก า",
-  "autumn": "ฤด ใบไม ร วง",
+  "auld": [],
+  "autumn": [
+   "ฤดูใบไม้ร่วง"
+  ],
   "award": [
    "รางวัล"
   ],
   "baby": [
    "ทารก"
   ],
-  "badges": "ตราประจำต ว",
-  "bag": "กระเป า",
-  "baked goods": "ขนมอบ",
+  "badges": [
+   "ป้าย",
+   "ตรา"
+  ],
+  "bag": [
+   "กระเป๋า"
+  ],
+  "baked goods": [],
   "baking": [
    "ทำขนม",
    "อบขนม"
   ],
-  "ball": "ล กบอล",
-  "ballgames": "ก ฬาบอล",
-  "balloon": "ล กโป ง",
-  "barista": "บาร สต า",
-  "barista kit": "ช ดเคร องคร วบาร สต า",
-  "baubles": "ของตกแต ง",
+  "ball": [
+   "ลูกบอล",
+   "บอล"
+  ],
+  "ballgames": [
+   "กีฬาบอล"
+  ],
+  "balloon": [
+   "ลูกโป่ง"
+  ],
+  "barista": [
+   "บาริสต้า"
+  ],
+  "barista kit": [],
+  "baubles": [
+   "ลูกบอลคริสต์มาส"
+  ],
   "beach": [
    "ชายหาด",
-   "ทะเล"
+   "ทะเล",
+   "วันเที่ยวทะเล",
+   "ต้นมะพร้าว",
+   "ต้นปาล์ม"
   ],
-  "beach day": "ว นว นหย ดท ชายหาด",
-  "before": "ก อน",
-  "before after": "ก อน หล ง",
-  "begins": "เร มต น",
-  "begonia": "เบกโฮเน ย",
+  "beach day": [],
+  "before": [
+   "ก่อน"
+  ],
+  "before after": [
+   "ก่อนหลัง",
+   "ก่อนและหลัง"
+  ],
+  "begins": [
+   "เริ่มต้น"
+  ],
+  "begonia": [
+   "บีโกเนีย"
+  ],
   "beige": [
    "สีเบจ"
   ],
-  "best": "ท ด ท ส ด",
+  "best": [
+   "ที่ดีที่สุด"
+  ],
   "bestie": [
    "เพื่อน"
   ],
-  "bicycle": "จ กรยาน",
-  "big": [],
-  "bird": "นก",
-  "birthday": [
-   "ว นเก ด",
-   "วันเกิด"
+  "bicycle": [
+   "จักรยาน"
   ],
-  "birthday cake": "เค กว นเก ด",
-  "birthday doodles": "ภาพวาดสไตล ว นเก ด",
+  "big": [],
+  "bird": [
+   "นก"
+  ],
+  "birthday": [
+   "วันเกิด",
+   "เค้กวันเกิด"
+  ],
+  "birthday cake": [],
+  "birthday doodles": [],
   "black": [
-   "ส ดำ",
    "สีดำ",
    "ดำ"
   ],
   "black and white": [],
-  "blooms": "ดอกไม บาน",
+  "blooms": [
+   "ดอกไม้บาน"
+  ],
   "blue": [
-   "ส น ำเง น",
    "สีน้ำเงิน",
    "สีฟ้า",
    "ฟ้า"
   ],
-  "boat": "เร อ",
-  "bold": "กล าหาญ",
-  "bold hearts": "ห วใจท กล าหาญ",
-  "boo": "บ",
-  "books": "หน งส อ",
-  "booth": "บ ธ",
-  "botanical": "ทางพฤกษศาสตร",
-  "botanical leaves": "ใบพ ช",
-  "bottle": "ขวด",
+  "boat": [
+   "เรือ"
+  ],
+  "bold": [
+   "ตัวหนา",
+   "โดดเด่น"
+  ],
+  "bold hearts": [],
+  "boo": [
+   "บู"
+  ],
+  "books": [
+   "หนังสือ"
+  ],
+  "booth": [
+   "โฟโต้บูธ",
+   "ตู้ถ่ายรูป"
+  ],
+  "botanical": [
+   "พฤกษศาสตร์",
+   "พืช"
+  ],
+  "botanical leaves": [],
+  "bottle": [
+   "ขวด"
+  ],
   "bow": [
    "โบว์"
   ],
-  "bowling": "โบว ล ง",
-  "brave": "กล าหาญ",
+  "bowling": [
+   "โบว์ลิ่ง"
+  ],
+  "brave": [
+   "กล้าหาญ"
+  ],
   "breakfast": [
    "อาหารเช้า"
   ],
-  "brew": "การชง",
-  "bright": "สว าง",
-  "brown": "ส น ำตาล",
-  "bubbles": "ฟองน ำ",
-  "bubbly": "ฟองน ำ",
-  "bulk": "จำนวนมาก",
-  "bunny ears": "ห กระต าย",
-  "buzz": "เส ยงกระซ บ",
-  "cactus": "พ ชทะเลทราย",
-  "cafe": "คาเฟ",
-  "cafe menu": "เมน คาเฟ",
-  "cafe minimal": "คาเฟ แบบม น มอล",
-  "cake": "เค ก",
+  "brew": [
+   "ชงกาแฟ"
+  ],
+  "bright": [
+   "สว่าง"
+  ],
+  "brown": [
+   "สีน้ำตาล"
+  ],
+  "bubbles": [
+   "ฟองสบู่",
+   "ฟอง"
+  ],
+  "bubbly": [
+   "แชมเปญ"
+  ],
+  "bulk": [],
+  "bunny ears": [],
+  "buzz": [],
+  "cactus": [
+   "กระบองเพชร",
+   "แคคตัส"
+  ],
+  "cafe": [
+   "คาเฟ่",
+   "ร้านกาแฟ"
+  ],
+  "cafe menu": [],
+  "cafe minimal": [],
+  "cake": [
+   "เค้ก"
+  ],
   "calendar": [
-   "ปฏ ท น",
    "ปฏิทิน"
   ],
-  "call": "โทร",
+  "call": [
+   "โทร",
+   "โทรศัพท์"
+  ],
   "calm": [
    "สงบ"
   ],
-  "cameo": "ภาพปรากฏต วแบบแวมไพร",
+  "cameo": [],
   "camera": [
-   "กล อง",
    "กล้อง"
   ],
   "can": [],
-  "candle": "เท ยน",
-  "candy": "ขนมหวาน",
-  "candy cane": "ไม กางเกงขาส นน ำตาล",
-  "candy doodles": "ภาพวาดสไตล ล กอม",
+  "candle": [
+   "เทียน"
+  ],
+  "candy": [
+   "ลูกอม",
+   "ขนมหวาน",
+   "แคนดี้เคน",
+   "ไม้เท้าลูกกวาด"
+  ],
+  "candy cane": [],
+  "candy doodles": [],
   "captain": [
    "กัปตัน"
   ],
-  "card": "บ ตร",
+  "card": [
+   "การ์ด"
+  ],
   "care": [],
   "carousel": [
    "คารูเซล"
   ],
-  "cartoon faces": "ใบหน าการ ต น",
+  "cartoon faces": [],
   "cassette": [
    "แคสเซ็ตต์"
   ],
   "cat": [
    "แมว"
   ],
-  "celebrate": "เฉล มฉลอง",
+  "celebrate": [
+   "ฉลอง",
+   "เฉลิมฉลอง"
+  ],
   "celebration": [
    "การเฉลิมฉลอง"
   ],
@@ -20921,71 +21878,116 @@
    "แชมเปญ"
   ],
   "champion": [
-   "แชมป์"
+   "ผู้ชนะ"
   ],
-  "change": "เปล ยนแปลง",
-  "chapter": "บท",
-  "chat": "แชท",
-  "chat bubbles": "ฟองกระดาษแชท",
-  "chat words": "คำพ ดในการแชท",
+  "change": [
+   "เปลี่ยน"
+  ],
+  "chapter": [
+   "บท"
+  ],
+  "chat": [
+   "แชท",
+   "กล่องข้อความแชท"
+  ],
+  "chat bubbles": [],
+  "chat words": [],
   "checkered": [
    "ลายตาราง"
   ],
-  "cheers": "เช ยร",
-  "christmas": [
-   "คร สต มาส",
-   "คริสต์มาส"
+  "cheers": [
+   "ไชโย",
+   "ชนแก้ว"
   ],
-  "christmas botanicals": "สม นไพรคร สต มาส",
+  "christmas": [
+   "คริสต์มาส",
+   "ของตกแต่งคริสต์มาส",
+   "ลายคริสต์มาส"
+  ],
+  "christmas botanicals": [],
   "christmas carousels": [],
   "christmas cute": [],
-  "christmas decor": "การตกแต งคร สต มาส",
-  "christmas greenery": "ต นไม เข ยวขจ สำหร บคร",
-  "christmas patterns": "ลวดลายคร สต มาส",
-  "christmas props": "ของตกแต งคร สต มาส",
-  "christmas tree": [
-   "ต นคร สต มาส",
-   "ต้นคริสต์มาส"
-  ],
-  "christmas words": "คำศ พท ว นคร สต มาส",
-  "cisted": "ค สเตด",
+  "christmas decor": [],
+  "christmas greenery": [],
+  "christmas patterns": [],
+  "christmas props": [],
+  "christmas tree": [],
+  "christmas words": [],
+  "cisted": [],
   "city": [
    "เมือง"
   ],
-  "class": "ช นเร ยน",
-  "classic": "คลาสส ก",
-  "classic emoji": "อ โมจ คลาสส ก",
-  "clock": "นาฬ กา",
-  "clothesline": "เช อกแขวนผ า",
-  "cloudy": "เมฆมาก",
-  "cocktail": "ค อกเทล",
-  "cocktail hour": "ช วโมงค อกเทล",
-  "cocoa": "โกโก",
-  "coffee": [
-   "กาแฟ"
+  "class": [
+   "ชั้นเรียน",
+   "ห้องเรียน"
   ],
-  "coffee donuts": "โดน ทกาแฟ",
-  "cold": "หนาว",
+  "classic": [
+   "คลาสสิก"
+  ],
+  "classic emoji": [],
+  "clock": [
+   "นาฬิกา"
+  ],
+  "clothesline": [
+   "ราวตากผ้า"
+  ],
+  "cloudy": [
+   "เมฆ",
+   "เมฆมาก"
+  ],
+  "cocktail": [
+   "ค็อกเทล"
+  ],
+  "cocktail hour": [],
+  "cocoa": [
+   "โกโก้"
+  ],
+  "coffee": [
+   "กาแฟ",
+   "กาแฟตอนเช้า"
+  ],
+  "coffee donuts": [],
+  "cold": [
+   "เย็น"
+  ],
   "colorful": [
    "สีสันสดใส"
   ],
   "concert": [
    "คอนเสิร์ต"
   ],
-  "conch": "หอยทาก",
+  "conch": [
+   "หอยสังข์",
+   "เปลือกหอย"
+  ],
   "confetti": [
    "ลูกโป่งสีสันสดใส"
   ],
   "cookie": [
    "คุกกี้"
   ],
-  "cool": "เจ ง",
-  "coral reef": "แนวปะการ ง",
-  "cord": "สายเคเบ ล",
-  "corkboard": "กระดานกระดาษแข ง",
-  "corner": "ม ม",
-  "costume": "ช ดแต งกาย",
-  "count": "น บ",
+  "cool": [
+   "เท่",
+   "เจ๋ง"
+  ],
+  "coral reef": [
+   "ปะการัง",
+   "แนวปะการัง"
+  ],
+  "cord": [],
+  "corkboard": [
+   "กระดานไม้ก๊อก"
+  ],
+  "corner": [
+   "มุม"
+  ],
+  "costume": [
+   "ชุดแฟนซี",
+   "คอสตูม"
+  ],
+  "count": [
+   "นับ"
+  ],
   "countdown": [
    "เคานต์ดาวน์",
    "นับถอยหลัง"
@@ -20996,100 +21998,196 @@
   "cover": [
    "ปก"
   ],
-  "cozy": "อบอ น",
-  "crab": "ก งม าลาย",
+  "cozy": [
+   "อบอุ่น"
+  ],
+  "crab": [
+   "ปู"
+  ],
   "crayon": [
    "ดินสอสี"
   ],
-  "crew": "ล กเร อ",
+  "crew": [
+   "ทีม",
+   "แก๊ง"
+  ],
   "crossword": [
    "คริสสอรัฟฟ์"
   ],
   "crowd": "ฝ งชน",
-  "crowns": "มงก ฎ",
-  "cup": "แก ว",
-  "cupcake": "เค กช บ",
-  "curtain": "ม าน",
-  "cut": "ต ด",
-  "cut out letters": "ต ดต วอ กษรออก",
+  "crowns": [
+   "มงกุฎ"
+  ],
+  "cup": [
+   "ถ้วย"
+  ],
+  "cupcake": [
+   "คัพเค้ก"
+  ],
+  "curtain": [
+   "ผ้าม่าน",
+   "ม่าน"
+  ],
+  "cut": [
+   "ตัด"
+  ],
+  "cut out letters": [],
   "cute": [
    "น่ารัก"
   ],
   "dad": [
-   "พ อ",
    "พ่อ"
   ],
-  "dahlia": "ดาล อ า",
-  "daisy": "ดอกดาวเร อง",
+  "dahlia": [
+   "ดอกรักเร่",
+   "ดาเลีย"
+  ],
+  "daisy": [
+   "เดซี่"
+  ],
   "dance": [
    "เต้น",
    "เต้นรำ"
   ],
-  "dartboard": "กระดานย งล กสไนเปอร",
-  "day": "ว น",
-  "days": "ว น",
-  "dear": "ท ร ก",
-  "december": "ธ นวาคม",
-  "declaration": "การประกาศ",
+  "dartboard": [
+   "กระดานปาเป้า"
+  ],
+  "day": [
+   "วัน"
+  ],
+  "days": [
+   "วัน"
+  ],
+  "dear": [
+   "ที่รัก"
+  ],
+  "december": [
+   "ธันวาคม"
+  ],
+  "declaration": [],
   "decoration": [
    "การตกแต่ง"
   ],
   "deep": [],
-  "desert": "ทะเลทราย",
-  "dessert": "ของหวาน",
-  "dial": "กดหมายเลข",
-  "diary": "สม ดบ นท กประจำว น",
-  "dice": "ล กเต า",
+  "desert": [
+   "ทะเลทราย"
+  ],
+  "dessert": [
+   "ของหวาน",
+   "ขนม"
+  ],
+  "dial": [],
+  "diary": [
+   "ไดอารี่",
+   "สมุดบันทึก"
+  ],
+  "dice": [
+   "ลูกเต๋า"
+  ],
   "dinner": [
    "อาหารเย็น"
   ],
-  "disco ball": "ล กบอลด สโก",
-  "diskette": "ด สก เท ต",
+  "disco ball": [
+   "ดิสโก้บอล",
+   "ลูกบอลดิสโก้"
+  ],
+  "diskette": [
+   "แผ่นดิสก์"
+  ],
   "dog": [
    "สุนัข"
   ],
-  "dom": "โดม",
-  "donut": "โดน ท",
-  "donuts": "โดน ท",
-  "doodle": "ภาพวาดส ม",
-  "doodles": "ภาพวาดส ม",
-  "dots": "จ ดๆ",
-  "dragonfly": "ผ เส อกลางค น",
+  "dom": [],
+  "donut": [
+   "โดนัท"
+  ],
+  "donuts": [
+   "โดนัท"
+  ],
+  "doodle": [
+   "ดูเดิล",
+   "ลายเส้น"
+  ],
+  "doodles": [
+   "ดูเดิล",
+   "ลายเส้น"
+  ],
+  "dots": [
+   "จุด",
+   "ลายจุด"
+  ],
+  "dragonfly": [
+   "แมลงปอ"
+  ],
   "drawing": [
    "การวาดภาพ"
   ],
-  "drawn": "ถ กวาด",
-  "dream": "ความฝ น",
-  "dreamy": "เหม อนฝ น",
-  "drink": "ด ม",
-  "dump": "ท ง",
-  "ears": "ห",
-  "easter egg": "ไข อ สเตอร",
-  "edit": "แก ไข",
-  "egg": "ไข",
+  "drawn": [
+   "วาดมือ",
+   "วาด"
+  ],
+  "dream": [
+   "ความฝัน",
+   "ฝัน"
+  ],
+  "dreamy": [
+   "ชวนฝัน",
+   "ฟุ้งฝัน"
+  ],
+  "drink": [
+   "เครื่องดื่ม"
+  ],
+  "dump": [
+   "ดัมพ์"
+  ],
+  "ears": [
+   "หู"
+  ],
+  "easter egg": [],
+  "edit": [
+   "แก้ไข"
+  ],
+  "egg": [
+   "ไข่",
+   "ไข่อีสเตอร์"
+  ],
   "elegant": [
    "หรูหรา"
   ],
   "eleven": [],
-  "emoji": "อ โมจ คลาสส ก",
-  "end": "จ ดจบ",
+  "emoji": [
+   "อีโมจิ"
+  ],
+  "end": [
+   "จุดจบ"
+  ],
   "energy": [],
   "envelope": [
    "ซองจดหมาย"
   ],
-  "eve": "อ ฟ",
+  "eve": [
+   "อีฟ"
+  ],
   "evening": [],
-  "ever": "ตลอดไป",
-  "evergreen": "ตลอดฤด ใบไม ร วง",
-  "explain": "อธ บาย",
-  "explore": "สำรวจ",
-  "eyeglasses": "แว นตา",
-  "faces": "ใบหน า",
+  "ever": [],
+  "evergreen": [
+   "ต้นสน"
+  ],
+  "explain": [],
+  "explore": [
+   "สำรวจ",
+   "เที่ยว"
+  ],
+  "eyeglasses": [
+   "แว่นตา"
+  ],
+  "faces": [
+   "ใบหน้า"
+  ],
   "fair": [
    "ยุติธรรม"
   ],
   "family": [
-   "ครอบคร ว",
    "ครอบครัว"
   ],
   "fans": [
@@ -21098,60 +22196,104 @@
   "fashion": [
    "แฟชั่น"
   ],
-  "father": "พ อ",
-  "fathers day": "ว นพ อ",
-  "favorite": "ท ช นชอบ",
+  "father": [
+   "พ่อ",
+   "วันพ่อ"
+  ],
+  "fathers day": [],
+  "favorite": [
+   "โปรด",
+   "ชื่นชอบ"
+  ],
   "feast": [
    "งานเลี้ยง"
   ],
-  "fence": "ร ว",
-  "ferns": "เฟอร น",
+  "fence": [
+   "รั้ว"
+  ],
+  "ferns": [
+   "เฟิร์น"
+  ],
   "ferris wheel": [],
-  "fertile": "เจร ญพ นธ",
+  "fertile": [],
   "fifty": [],
   "file": [],
-  "filled": "เต ม",
+  "filled": [],
   "film strip": [],
-  "find": "ค นหา",
-  "fire": "ไฟ",
+  "find": [],
+  "fire": [
+   "ไฟ"
+  ],
   "fireworks": [
-   "ดอกไม ไฟ",
    "ดอกไม้ไฟ",
    "พลุ"
   ],
-  "first": "อ นด บแรก",
-  "flag": "ธง",
-  "flight": "เท ยวบ น",
+  "first": [
+   "ครั้งแรก"
+  ],
+  "flag": [
+   "ธง"
+  ],
+  "flight": [
+   "เที่ยวบิน",
+   "เครื่องบิน"
+  ],
   "floor": [],
-  "floral": "ดอกไม",
-  "floral patterns": "ลวดลายดอกไม",
+  "floral": [
+   "ดอกไม้",
+   "ลายดอกไม้"
+  ],
+  "floral patterns": [],
   "flowers": [
-   "ดอกไม",
    "ดอกไม้"
   ],
-  "follow": "ต ดตาม",
-  "font": "ฟอนต",
+  "follow": [
+   "ติดตาม"
+  ],
+  "font": [
+   "ฟอนต์",
+   "ตัวอักษร"
+  ],
   "food": [
    "อาหาร"
   ],
-  "football": "ฟ ตบอล",
-  "football fever": "อาการคล งไคล ฟ ตบอล",
-  "for": "สำหร บ",
-  "forgot": "ล ม",
-  "frame tape": "เทปก นกรอบ",
-  "frames": "กรอบ",
-  "free": "ฟร",
-  "freer": "อ สระกว า",
-  "fresh": "สดใหม",
-  "fresh blooms": "ดอกไม บานใหม",
+  "football": [
+   "ฟุตบอล"
+  ],
+  "football fever": [],
+  "for": [
+   "สำหรับ"
+  ],
+  "forgot": [
+   "ลืม"
+  ],
+  "frame tape": [],
+  "frames": [
+   "กรอบ",
+   "กรอบรูป"
+  ],
+  "free": [
+   "ฟรี"
+  ],
+  "freer": [],
+  "fresh": [
+   "สดใหม่"
+  ],
+  "fresh blooms": [],
   "fresh start": [],
   "friends": [
    "เพื่อน"
   ],
-  "from": "จาก",
-  "frozen": "แช แข ง",
-  "frozen dessert": "ของหวานแช แข ง",
-  "full": "เต ม",
+  "from": [
+   "จาก"
+  ],
+  "frozen": [
+   "แช่แข็ง"
+  ],
+  "frozen dessert": [],
+  "full": [
+   "เต็ม"
+  ],
   "funny": [
    "ตลก"
   ],
@@ -21161,24 +22303,45 @@
   "game": [
    "เกม"
   ],
-  "garden": "สวน",
+  "garden": [
+   "สวน"
+  ],
   "garland": [
    "พวงมาลัย"
   ],
-  "gastropod": "ส ตว เปล อกหอย",
-  "geometric": "เรขาคณ ต",
-  "ghost": "ผ",
+  "gastropod": [
+   "หอยทาก"
+  ],
+  "geometric": [
+   "เรขาคณิต"
+  ],
+  "ghost": [
+   "ผีหลอก",
+   "วิญญาณ",
+   "ผี"
+  ],
   "gift": [
-   "ของขว ญ",
    "ของขวัญ"
   ],
-  "gingerbread": "ค กก อบกระเท ยม",
-  "gingham": "จ งก ม",
-  "girl": "เด กผ หญ ง",
-  "girls": [
-   "เด็กผู้หญิง"
+  "gingerbread": [
+   "ขนมปังขิง",
+   "คุกกี้ขิง"
   ],
-  "glam": "แกลม",
+  "gingham": [
+   "ลายสก๊อต",
+   "ลายตาราง"
+  ],
+  "girl": [
+   "เด็กผู้หญิง",
+   "ผู้หญิง"
+  ],
+  "girls": [
+   "เด็กผู้หญิง",
+   "ผู้หญิง"
+  ],
+  "glam": [
+   "หรูหรา"
+  ],
   "goal": [
    "ประตู"
   ],
@@ -21186,212 +22349,387 @@
    "เป้าหมาย"
   ],
   "gold": [
-   "ทองคำ",
+   "สีทอง",
+   "ทอง",
+   "ทองคำ"
+  ],
+  "golden": [
    "สีทอง",
    "ทอง"
   ],
-  "golden": "ส ทอง",
-  "grandma": "ค ณยาย",
-  "grandpa": "ค ณป",
-  "grass": "หญ า",
+  "grandma": [
+   "คุณยาย",
+   "คุณย่า",
+   "ยาย",
+   "ย่า"
+  ],
+  "grandpa": [
+   "คุณปู่",
+   "คุณตา",
+   "ปู่",
+   "ตา"
+  ],
+  "grass": [
+   "หญ้า"
+  ],
   "green": [
-   "ส เข ยว",
    "สีเขียว",
    "เขียว"
   ],
-  "greetings": "คำท กทาย",
-  "grid": "ตาราง",
-  "ground": "พ นด น",
+  "greetings": [
+   "คำอวยพร",
+   "อวยพร"
+  ],
+  "grid": [
+   "ตาราง"
+  ],
+  "ground": [
+   "พื้นดิน"
+  ],
   "group": [],
   "halloween": [
-   "ฮาโลว น",
    "ฮาโลวีน",
-   "ฮัลโลวีน"
+   "ฮัลโลวีน",
+   "ของตกแต่งฮาโลวีน",
+   "ลายฮาโลวีน",
+   "ปาร์ตี้ฮาโลวีน"
   ],
   "halloween cute": [],
-  "halloween decor": "การตกแต งฮาโลว น",
-  "halloween party": "ปาร ต ฮาโลว น",
-  "halloween patterns": "ลวดลายฮาโลว น",
-  "halloween props": "ของตกแต งฮาโลว น",
-  "halloween pumpkin": "ฟ กทองฮาโลว น",
-  "hamburger": "แฮมเบอร เกอร",
-  "hand": "ม อ",
-  "hand drawn arrows": "ล กศรท วาดด วยม อ",
-  "handwriting": "ลายม อเข ยน",
-  "hanging": "แขวน",
-  "happiest": "ม ความส ขท ส ด",
-  "happy": "ม ความส ข",
-  "hat": "หมวก",
-  "hats": "หมวก",
-  "haul": "ลาก",
-  "haunted": "ถ กผ หลอก",
-  "hazy": "พร าม ว",
-  "headgear": "อ ปกรณ ป องก นศ รษะ",
+  "halloween decor": [],
+  "halloween party": [],
+  "halloween patterns": [],
+  "halloween props": [],
+  "halloween pumpkin": [],
+  "hamburger": [
+   "เบอร์เกอร์",
+   "แฮมเบอร์เกอร์"
+  ],
+  "hand": [
+   "มือ"
+  ],
+  "hand drawn arrows": [],
+  "handwriting": [
+   "ลายมือ"
+  ],
+  "hanging": [],
+  "happiest": [
+   "มีความสุขที่สุด"
+  ],
+  "happy": [
+   "มีความสุข",
+   "สุขสันต์"
+  ],
+  "hat": [
+   "หมวก"
+  ],
+  "hats": [
+   "หมวก"
+  ],
+  "haul": [],
+  "haunted": [
+   "ถูกผีหลอก"
+  ],
+  "hazy": [
+   "พร่ามัว",
+   "หมอก"
+  ],
+  "headgear": [
+   "หมวก"
+  ],
   "heart": [
-   "ห วใจ",
    "หัวใจ"
   ],
   "hearts": [
-   "ห วใจ",
    "หัวใจ"
   ],
-  "hello": "สว สด",
-  "her": "เธอ",
+  "hello": [
+   "สวัสดี"
+  ],
+  "her": [
+   "ของเธอ"
+  ],
   "highlights": [
    "ไฮไลท์"
   ],
   "hiking": [
    "การเดินป่า"
   ],
-  "hill": "เน นเขา",
-  "hocus": "เวทมนตร",
-  "holiday": "ว นหย ด",
-  "holidays": "ว นหย ด",
+  "hill": [
+   "ภูเขา",
+   "เนินเขา"
+  ],
+  "hocus": [],
+  "holiday": [
+   "วันหยุด",
+   "เทศกาล"
+  ],
+  "holidays": [
+   "วันหยุด"
+  ],
   "home": [
-   "บ าน",
    "บ้าน"
   ],
-  "hood": "ฮ ด",
-  "horse": "ม า",
-  "hotdog": "ฮอตด อก",
-  "hour": "ช วโมง",
+  "hood": [],
+  "horse": [
+   "ม้า"
+  ],
+  "hotdog": [
+   "ฮอตดอก"
+  ],
+  "hour": [
+   "ชั่วโมง"
+  ],
   "hung": [],
-  "ice cream": "ไอศกร ม",
-  "independence": "ความเป นอ สระ",
-  "independence day badges": "ตราส ญล กษณ ว นประกาศอ สรภาพ",
+  "ice cream": [
+   "ไอศกรีม"
+  ],
+  "independence": [
+   "อิสรภาพ",
+   "เอกราช"
+  ],
+  "independence day badges": [],
   "ins": [],
-  "insect": "แมลง",
-  "iso": "ไอโซ",
+  "insect": [
+   "แมลง"
+  ],
+  "iso": [],
   "issue": [],
-  "ivy": "ไวน แอปเป ล",
-  "jan": "มกราคม",
-  "january": "มกราคม",
-  "jar": "ขวด",
-  "jeans": "กางเกงย นส",
-  "jew": "ชาวชาวย ว",
+  "ivy": [
+   "ไอวี่"
+  ],
+  "jan": [
+   "มกราคม"
+  ],
+  "january": [
+   "มกราคม"
+  ],
+  "jar": [
+   "ขวดโหล",
+   "โหล"
+  ],
+  "jeans": [
+   "ยีนส์"
+  ],
+  "jew": [],
   "journal": [
    "วารสาร"
   ],
-  "joy": "ความส ข",
-  "joyful": "ม ความส ข",
-  "july": "กรกฎาคม",
-  "julys": "จ ล ส",
-  "jun": "จ น",
-  "kawaii": "น าร ก",
-  "kawaii snacks": "ของว างน าร ก",
-  "kayak": "เร อคาย ค",
+  "joy": [
+   "ความสุข"
+  ],
+  "joyful": [
+   "มีความสุข"
+  ],
+  "july": [
+   "กรกฎาคม"
+  ],
+  "julys": [],
+  "jun": [
+   "มิถุนายน"
+  ],
+  "kawaii": [
+   "คาวาอี้"
+  ],
+  "kawaii snacks": [],
+  "kayak": [
+   "คายัค",
+   "เรือคายัค"
+  ],
   "kids": [
    "เด็ก",
    "ลูก"
   ],
-  "kilt": "ก ลต",
-  "kind": "ใจด",
-  "kiss": "จ บ",
-  "kit": "ช ด",
+  "kilt": [],
+  "kind": [
+   "ใจดี"
+  ],
+  "kiss": [
+   "จูบ"
+  ],
+  "kit": [
+   "ชุดอุปกรณ์"
+  ],
   "kitchen": [
    "ห้องครัว"
   ],
   "knitted": [
    "ถัก"
   ],
-  "koala": "โคอาล า",
-  "kraft": "คราฟต",
-  "lab": "ห องปฏ บ ต การ",
-  "labels": "ป ายกำก บ",
-  "lake": "ทะเลสาบ",
-  "lamp": "โคมไฟ",
-  "large": "ขนาดใหญ",
-  "large polka dots": "จ ดโปลาขนาดใหญ",
-  "last": "คร งส ดท าย",
+  "koala": [
+   "โคอาล่า"
+  ],
+  "kraft": [
+   "กระดาษคราฟท์",
+   "คราฟต์"
+  ],
+  "lab": [
+   "แล็บ",
+   "ห้องแล็บ",
+   "แล็บวิทยาศาสตร์"
+  ],
+  "labels": [
+   "ป้ายกำกับ"
+  ],
+  "lake": [
+   "ทะเลสาบ"
+  ],
+  "lamp": [
+   "โคมไฟ"
+  ],
+  "large": [
+   "ใหญ่"
+  ],
+  "large polka dots": [],
+  "last": [
+   "สุดท้าย"
+  ],
   "leave": [],
-  "leaves": "ใบไม",
+  "leaves": [
+   "ใบไม้"
+  ],
   "letter": [
    "จดหมาย"
   ],
-  "letters": "จดหมาย",
-  "lifesaver": "ผ ช วยช ว ต",
-  "light": "แสงสว าง",
-  "light bulb": "หลอดไฟ",
+  "letters": [
+   "ตัวอักษร"
+  ],
+  "lifesaver": [
+   "ห่วงยาง"
+  ],
+  "light": [
+   "แสง",
+   "ไฟ",
+   "หลอดไฟ"
+  ],
+  "light bulb": [],
   "lights": [
    "ไฟประดับ",
    "แสงไฟ"
   ],
-  "like": "ชอบ",
+  "like": [
+   "ไลก์"
+  ],
   "likely": [],
-  "likes": "ชอบ",
+  "likes": [
+   "ไลก์",
+   "ถูกใจ"
+  ],
   "line": [],
   "line art": [],
-  "list": "รายการ",
-  "little": "เล กน อย",
-  "live": "ม ช ว ตอย",
-  "lollipop": "ล กอมลายดอกก หลาบ",
-  "long": "ยาว",
+  "list": [
+   "รายการ"
+  ],
+  "little": [
+   "เล็ก"
+  ],
+  "live": [
+   "ไลฟ์"
+  ],
+  "lollipop": [
+   "อมยิ้ม"
+  ],
+  "long": [
+   "ยาว"
+  ],
   "look": [],
-  "lose": "แพ",
-  "lots": "จำนวนมาก",
+  "lose": [],
+  "lots": [],
   "love": [
-   "ความร ก",
    "ความรัก",
    "รัก"
   ],
-  "luggage": "กระเป าเด นทาง",
+  "luggage": [
+   "กระเป๋าเดินทาง"
+  ],
   "luxury": [
    "หรู"
   ],
-  "macons": "แมคออนส",
+  "macons": [],
   "magazine": [
    "นิตยสาร"
   ],
-  "magic": "เวทมนตร",
+  "magic": [
+   "เวทมนตร์",
+   "มหัศจรรย์"
+  ],
   "mail": [
    "จดหมาย"
   ],
-  "mammal": "ส ตว เล ยงล กด วยนม",
+  "mammal": [
+   "สัตว์"
+  ],
   "map": [
    "แผนที่"
   ],
-  "maple tree": "ต นเมเป ล",
-  "mar": "มาร",
-  "marigold": "ดอกมะล",
+  "maple tree": [],
+  "mar": [
+   "มีนาคม"
+  ],
+  "marigold": [
+   "ดาวเรือง"
+  ],
   "market": [
    "ตลาด"
   ],
-  "martini": "มาร ต น",
-  "mask": "หน ากาก",
+  "martini": [
+   "มาร์ตินี"
+  ],
+  "mask": [
+   "หน้ากาก"
+  ],
   "match": [
-   "การแข งข น",
    "การแข่งขัน"
   ],
   "match day": [],
-  "matches": "การแข งข น",
+  "matches": [
+   "การแข่งขัน"
+  ],
   "matching": [
    "จับคู่"
   ],
-  "meat": "เน อส ตว",
-  "media": "ส อ",
-  "medium": "ระด บกลาง",
-  "medium polka dots": "จ ดโปลาขนาดกลาง",
+  "meat": [
+   "เนื้อสัตว์"
+  ],
+  "media": [
+   "สื่อ"
+  ],
+  "medium": [
+   "ระดับกลาง"
+  ],
+  "medium polka dots": [],
   "memories": [
    "ความทรงจำ"
   ],
-  "menu": "เมน",
-  "merry": "ม ความส ข",
+  "menu": [
+   "เมนู"
+  ],
+  "merry": [
+   "สุขสันต์"
+  ],
   "message": [
    "ข้อความ"
   ],
-  "midnight": "เท ยงค น",
-  "milkshake": "มอคค า",
-  "mini": "ม น",
-  "mini polka dots": "จ ดโปลาเล กๆ",
+  "midnight": [
+   "เที่ยงคืน"
+  ],
+  "milkshake": [
+   "มิลค์เชค"
+  ],
+  "mini": [
+   "มินิ"
+  ],
+  "mini polka dots": [],
   "minimal": [
-   "ข นต ำ",
-   "มินิมอล"
+   "มินิมอล",
+   "ขั้นต่ำ"
   ],
   "minimalist": [
-   "ข นต ำ",
-   "มินิมอล"
+   "มินิมอล",
+   "ขั้นต่ำ"
   ],
-  "mistletoe": "พ มไม หอม",
+  "mistletoe": [
+   "มิสเซิลโท"
+  ],
   "mittens": [
    "ถุงมือ"
   ],
@@ -21400,32 +22738,48 @@
    "โมเดิร์น"
   ],
   "mom": [
-   "แม",
-   "แม่"
+   "แม่",
+   "คุณแม่"
   ],
-  "moment": "ช วงเวลา",
-  "moments": "ช วงเวลา",
-  "month": "เด อน",
-  "month labels": "ป ายกำก บเด อน",
-  "mood": "อารมณ",
-  "mood badges": "ตราส ญล กษณ อารมณ",
-  "moods": "อารมณ",
+  "moment": [
+   "ช่วงเวลา"
+  ],
+  "moments": [
+   "ช่วงเวลา",
+   "โมเมนต์"
+  ],
+  "month": [
+   "เดือน"
+  ],
+  "month labels": [],
+  "mood": [
+   "อารมณ์",
+   "มู้ด"
+  ],
+  "mood badges": [],
+  "moods": [
+   "อารมณ์",
+   "มู้ด"
+  ],
   "morning": [
-   "เช า",
    "ตอนเช้า",
    "เช้า"
   ],
-  "morning brew": "เคร องด มเช า",
+  "morning brew": [],
   "most": [],
   "motivation": [
    "แรงจูงใจ"
   ],
   "movie": [
    "หนัง",
-   "ภาพยนตร์"
+   "ภาพยนตร์",
+   "คืนดูหนัง"
   ],
-  "movie night": "ค นด หน ง",
-  "mug": "แก ว",
+  "movie night": [],
+  "mug": [
+   "แก้ว",
+   "แก้วกาแฟ"
+  ],
   "music": [
    "ดนตรี",
    "เพลง"
@@ -21435,98 +22789,153 @@
   ],
   "naughty": [],
   "new year": [
-   "ป ใหม",
    "ปีใหม่",
    "สวัสดีปีใหม่"
   ],
-  "new year basics": "พ นฐานของป ใหม",
+  "new year basics": [],
   "new year carousels": [],
-  "new year nights": "ค นว นป ใหม",
-  "new year party": "งานปาร ต ป ใหม",
+  "new year nights": [],
+  "new year party": [],
   "new years eve": [],
   "newspaper": [
    "หนังสือพิมพ์"
   ],
-  "nice": "ด",
+  "nice": [
+   "ดี"
+  ],
   "night": [
-   "ค น",
    "กลางคืน",
    "คืน"
   ],
   "night out": [],
-  "night sky": "ท องฟ ายามค ำค น",
-  "nights": "ค น",
-  "nine": "เก า",
-  "noel": "โนเอล",
+  "night sky": [],
+  "nights": [
+   "คืน"
+  ],
+  "nine": [
+   "เก้า"
+  ],
+  "noel": [
+   "โนเอล"
+  ],
   "noon": [
    "เที่ยงวัน"
   ],
-  "north": "ทางเหน อ",
+  "north": [
+   "ทางเหนือ"
+  ],
   "nostalgic": [
    "รู้สึกโหยหาอดีต"
   ],
   "note": [],
-  "now": "ตอนน",
+  "now": [
+   "ตอนนี้"
+  ],
   "numbers": [
    "ตัวเลข"
   ],
-  "nut": "ถ ว",
-  "nye": "น ย",
-  "ocean": "มหาสม ทร",
-  "ocean sand photos": "ร ปภาพทรายทะเล",
-  "ocean treasures": "สมบ ต แห งมหาสม ทร",
+  "nut": [
+   "ถั่ว"
+  ],
+  "nye": [
+   "คืนส่งท้ายปี",
+   "เคาท์ดาวน์",
+   "ปาร์ตี้ปีใหม่",
+   "คืนปีใหม่"
+  ],
+  "ocean": [
+   "ทะเล",
+   "มหาสมุทร"
+  ],
+  "ocean sand photos": [],
+  "ocean treasures": [],
   "office": [
    "สำนักงาน"
   ],
   "old fashioned": [],
-  "one": "หน ง",
-  "only": "เพ ยงอย างเด ยว",
+  "one": [
+   "หนึ่ง"
+  ],
+  "only": [
+   "เพียง"
+  ],
   "orange": [
-   "ส ม",
    "สีส้ม",
    "ส้ม"
   ],
-  "orchid": "ดอกกล วยไม",
-  "origami": "ออร จาม",
-  "ornament": "เคร องประด บ",
-  "our": "ของเรา",
-  "out": "ออกไป",
+  "orchid": [
+   "กล้วยไม้"
+  ],
+  "origami": [
+   "โอริกามิ"
+  ],
+  "ornament": [
+   "ของตกแต่ง",
+   "เครื่องประดับ"
+  ],
+  "our": [
+   "ของเรา"
+  ],
+  "out": [],
   "outs": [],
-  "pacifier": "ล กอมอม",
+  "pacifier": [
+   "จุกนม"
+  ],
   "pajama": [
    "ชุดนอน"
   ],
   "pajamas": [
    "ชุดนอน"
   ],
-  "palm tree": "ต นปาล ม",
-  "panel": "แผง",
-  "paper": "กระดาษ",
-  "paper cut": [],
-  "paper textures": "พ นผ วกระดาษ",
-  "parker": "พาร คเกอร",
-  "parkers": "คนจอดรถ",
-  "party": [
-   "งานปาร ต",
-   "ปาร์ตี้",
-   "งานเลี้ยง"
+  "palm tree": [],
+  "panel": [
+   "แผง"
   ],
-  "patch": "แผ นซ อม",
+  "paper": [
+   "กระดาษ"
+  ],
+  "paper cut": [],
+  "paper textures": [],
+  "parker": [],
+  "parkers": [],
+  "party": [
+   "ปาร์ตี้",
+   "งานเลี้ยง",
+   "งานปาร์ตี้"
+  ],
+  "patch": [
+   "แพทช์"
+  ],
   "patchwork": [
    "ผ้า patchwork"
   ],
-  "patterns": "ร ปแบบ",
-  "peace": "ส นต ภาพ",
-  "penguin": "ก ปป ง",
-  "peppermint": "ข งดำ",
-  "pet": "ส ตว เล ยง",
-  "petite": "ต วเล ก",
-  "petite hearts": "ห วใจเล ก",
+  "patterns": [
+   "ลวดลาย",
+   "ลาย",
+   "แพทเทิร์น",
+   "ลายดอกไม้"
+  ],
+  "peace": [
+   "สันติภาพ"
+  ],
+  "penguin": [
+   "เพนกวิน"
+  ],
+  "peppermint": [
+   "มินต์",
+   "เปปเปอร์มินต์"
+  ],
+  "pet": [
+   "สัตว์เลี้ยง"
+  ],
+  "petite": [
+   "ตัวเล็ก"
+  ],
+  "petite hearts": [],
   "phone": [
    "โทรศัพท์"
   ],
   "photo": [
-   "ร ปภาพ",
    "รูปภาพ",
    "รูป",
    "ภาพถ่าย"
@@ -21535,17 +22944,24 @@
   "photo dump": [],
   "photo strip": [],
   "photobooth": [],
-  "photos": "ร ปภาพ",
-  "pieces": "ช นส วน",
+  "photos": [
+   "รูปภาพ",
+   "รูปถ่าย",
+   "รูป"
+  ],
+  "pieces": [
+   "ชิ้น"
+  ],
   "pink": [
-   "ส ชมพ",
    "สีชมพู",
    "ชมพู"
   ],
   "pizza": [
    "พิซซ่า"
   ],
-  "place": "สถานท",
+  "place": [
+   "สถานที่"
+  ],
   "plaid": [
    "ลายตาราง"
   ],
@@ -21553,53 +22969,74 @@
    "ดาวเคราะห์"
   ],
   "planner": [
-   "ปฏ ท น",
    "ปฏิทิน"
   ],
-  "plant": "พ ช",
+  "plant": [
+   "ต้นไม้",
+   "พืช"
+  ],
   "plate": [
    "แผ่น"
   ],
   "player": [
    "นักเตะ"
   ],
-  "playful": "ข เล น",
+  "playful": [
+   "ขี้เล่น"
+  ],
   "playlist": [
    "เพลย์ลิสต์"
   ],
-  "poinsettia": "พอยน เซ ตต อา",
+  "poinsettia": [
+   "พอยน์เซตเทีย"
+  ],
   "polaroid": [
-   "โปลาไรด",
    "โพลารอยด์"
   ],
   "polaroids": [
-   "โปลาไรด",
    "โพลารอยด์"
   ],
-  "pole": "เสา",
-  "polka": "โปลา",
+  "pole": [
+   "เสา"
+  ],
+  "polka": [
+   "ลายจุด"
+  ],
   "pool": [
    "สระว่ายน้ำ"
   ],
-  "pop": "ป อป",
+  "pop": [
+   "ป๊อป"
+  ],
   "popcorn": [
    "พ็อปคอร์น"
   ],
-  "popsicle": "ล กอมแข ง",
-  "post": "โพสต",
+  "popsicle": [
+   "ไอติมแท่ง",
+   "ไอศกรีม"
+  ],
+  "post": [
+   "โพสต์"
+  ],
   "postcard": [
    "โปสการ์ด"
   ],
-  "precious": "ม ค า",
-  "present": "ของขว ญ",
-  "pry": "ด ง",
-  "pumpkin": "ฟ กทอง",
+  "precious": [
+   "มีค่า"
+  ],
+  "present": [
+   "ของขวัญ"
+  ],
+  "pry": [],
+  "pumpkin": [
+   "ฟักทอง",
+   "ฟักทองฮาโลวีน"
+  ],
   "purple": [
-   "ม วง",
    "สีม่วง",
    "ม่วง"
   ],
-  "purr": "เส ยงกระซ บ",
+  "purr": [],
   "puzzle": [
    "ปริศนา"
   ],
@@ -21607,10 +23044,13 @@
   "quilt": [
    "ผ้าห่ม"
   ],
-  "ransom": "ค าไถ ต ว",
-  "read": "อ าน",
+  "ransom": [
+   "ตัวอักษรตัดแปะ"
+  ],
+  "read": [
+   "อ่าน"
+  ],
   "recap": [
-   "สร ป",
    "สรุป",
    "ย้อนหลัง"
   ],
@@ -21621,334 +23061,552 @@
    "สูตรอาหาร"
   ],
   "red": [
-   "ส แดง",
    "สีแดง",
    "แดง"
   ],
-  "red wine": "ไวน แดง",
+  "red wine": [],
   "reindeer": [
    "กวางเรนเดียร์"
   ],
   "relationship": [
    "ความสัมพันธ์"
   ],
-  "reptile": "ส ตว เล อยคลาน",
-  "resolutions": "การแก ไขป ญหา",
+  "reptile": [
+   "สัตว์เลื้อยคลาน"
+  ],
+  "resolutions": [
+   "ปณิธาน",
+   "ปณิธานปีใหม่"
+  ],
   "retro": [
    "เรโทร",
    "ย้อนยุค"
   ],
-  "retro geometric": "เรโทรแบบเรขาคณ ต",
-  "reveal": "เป ดเผย",
-  "review": "การทบทวน",
-  "ribbon": "ร บบ น",
+  "retro geometric": [],
+  "reveal": [],
+  "review": [
+   "รีวิว",
+   "ทบทวน"
+  ],
+  "ribbon": [
+   "ริบบิ้น",
+   "โบว์"
+  ],
   "road trip": [],
-  "roar": "คำราม",
+  "roar": [
+   "คำราม"
+  ],
   "rocket": [
    "จรวด"
   ],
-  "rocks": "ห น",
-  "rodent": "ส ตว เล ยงล กด วยนมขนาดเล ก",
-  "roll": "กล ง",
+  "rocks": [
+   "หิน"
+  ],
+  "rodent": [
+   "หนู"
+  ],
+  "roll": [
+   "ม้วน"
+  ],
   "romantic": [
    "โรแมนติก"
   ],
   "rooftop": [
    "ดาดฟ้า"
   ],
-  "root": "ราก",
-  "rose": "ก หลาบ",
+  "root": [
+   "ราก"
+  ],
+  "rose": [
+   "กุหลาบ"
+  ],
   "round": [],
-  "sage": "ปราชญ",
-  "sailboat": "เร อใบ",
+  "sage": [
+   "เซจ"
+  ],
+  "sailboat": [
+   "เรือใบ"
+  ],
   "same": [],
-  "sand": "ทราย",
-  "sand dune": "เน นทราย",
-  "sandal": "รองเท าแตะ",
+  "sand": [
+   "ทราย"
+  ],
+  "sand dune": [],
+  "sandal": [
+   "รองเท้าแตะ"
+  ],
   "santa": [
-   "ซานตา",
    "ซานต้า",
    "ซานตาคลอส"
   ],
-  "santas": "ซานตา",
+  "santas": [
+   "ซานต้า"
+  ],
   "saw": [],
-  "say": "พ ด",
-  "scallop": "หอยแมลงภ",
+  "say": [],
+  "scallop": [
+   "หอยเชลล์"
+  ],
   "school": [
    "โรงเรียน"
   ],
-  "science lab": "ห องปฏ บ ต การว ทยาศาสตร",
+  "science lab": [],
   "score": [
    "คะแนน"
   ],
-  "scorpion": "ตะขาบ",
-  "scrapbook": "สม ดบ นท กภาพ",
+  "scorpion": [
+   "แมงป่อง"
+  ],
+  "scrapbook": [
+   "สมุดภาพ",
+   "สแครปบุ๊ค"
+  ],
   "scroll": [
    "เลื่อน"
   ],
-  "seafood": "อาหารทะเล",
-  "seashell": "เปล อกหอย",
-  "season": "ฤด กาล",
-  "see": "เห น",
+  "seafood": [
+   "อาหารทะเล"
+  ],
+  "seashell": [
+   "เปลือกหอย"
+  ],
+  "season": [
+   "ฤดูกาล",
+   "ฤดู"
+  ],
+  "see": [],
   "self": [],
   "self care": [],
-  "sending": "กำล งส ง",
-  "seven": "เจ ด",
-  "shellfish": "หอยทะเล",
-  "shine": "เปล งประกาย",
-  "shoes": "รองเท า",
+  "sending": [],
+  "seven": [
+   "เจ็ด"
+  ],
+  "shellfish": [
+   "หอย"
+  ],
+  "shine": [
+   "เปล่งประกาย",
+   "ส่องแสง"
+  ],
+  "shoes": [
+   "รองเท้า"
+  ],
   "shopping": [
    "การช้อปปิ้ง"
   ],
-  "silent": "เง ยบ",
+  "silent": [
+   "เงียบ"
+  ],
   "silver": [
-   "เง น",
    "สีเงิน",
    "เงิน"
   ],
   "simple": [
    "ง่าย"
   ],
-  "six": "หก",
-  "sky": "ท องฟ า",
+  "six": [
+   "หก"
+  ],
+  "sky": [
+   "ท้องฟ้า",
+   "ท้องฟ้ากลางคืน",
+   "ท้องฟ้ายามค่ำคืน"
+  ],
   "skyline": [
    "แนวขอบฟ้า"
   ],
   "slow": [],
-  "small": "เล ก",
-  "small polka dots": "จ ดโปลาเล กๆ",
-  "snapshots": "ภาพสแนปช อต",
+  "small": [
+   "เล็ก"
+  ],
+  "small polka dots": [],
+  "snapshots": [
+   "ภาพถ่าย",
+   "สแนปชอต"
+  ],
   "snow": [
-   "ห มะ",
    "หิมะ"
   ],
   "snowflake": [
    "หิมะหยด"
   ],
-  "snowman": "ต กตาห มะ",
+  "snowman": [
+   "ตุ๊กตาหิมะ",
+   "สโนว์แมน"
+  ],
   "soccer": [
-   "ฟ ตบอล",
    "ฟุตบอล"
   ],
-  "social": "ส งคม",
-  "social buzz": "กระแสส งคม",
-  "soda": "โซดา",
-  "sofa": "โซฟา",
-  "somewhere": "ท ไหนส กแห ง",
+  "social": [
+   "โซเชียล",
+   "โซเชียลมีเดีย"
+  ],
+  "social buzz": [],
+  "soda": [
+   "โซดา"
+  ],
+  "sofa": [
+   "โซฟา"
+  ],
+  "somewhere": [],
   "song": [
    "เพลง"
   ],
   "space": [
    "อวกาศ"
   ],
-  "sparkle": "ประกาย",
-  "sparkle moods": "อารมณ ส องประกาย",
-  "sparkler": "ไฟวาบ",
+  "sparkle": [
+   "ประกาย",
+   "วิบวับ"
+  ],
+  "sparkle moods": [],
+  "sparkler": [
+   "ไฟเย็น"
+  ],
   "special": [],
-  "spider": "แมงม ม",
-  "spooky": "น าขนล ก",
+  "spider": [
+   "แมงมุม"
+  ],
+  "spooky": [
+   "น่ากลัว",
+   "หลอน"
+  ],
   "spooky friends": [],
-  "spooky nights": "ค นท น าขนล ก",
-  "sport": "ก ฬา",
-  "spotlight": "แสงส องสว าง",
-  "spring": "ฤด ใบไม ผล",
-  "squad": "ท ม",
-  "squares": "ส เหล ยมจ ต ร ส",
-  "squirrel": "กระรอก",
-  "stadium": "สนามก ฬา",
+  "spooky nights": [],
+  "sport": [
+   "กีฬา"
+  ],
+  "spotlight": [
+   "สปอตไลท์"
+  ],
+  "spring": [
+   "ฤดูใบไม้ผลิ"
+  ],
+  "squad": [
+   "ทีม",
+   "แก๊ง"
+  ],
+  "squares": [
+   "สี่เหลี่ยม"
+  ],
+  "squirrel": [
+   "กระรอก"
+  ],
+  "stadium": [
+   "สนามกีฬา",
+   "สนาม"
+  ],
   "stamp": [
    "เครื่องหมายประทับ"
   ],
   "star": [
-   "ดวงดาว",
-   "ดาว"
+   "ดาว",
+   "ดวงดาว"
   ],
-  "starfish": "ดาวทะเล",
+  "starfish": [
+   "ปลาดาว"
+  ],
   "stars": [
-   "ดวงดาว",
-   "ดาว"
+   "ดาว",
+   "ดวงดาว"
   ],
-  "stars stripes": "แถบดาว",
-  "stars stripes patterns": "ลวดลายแถบดาว",
-  "start": "เร มต น",
-  "state": "ร ฐ",
+  "stars stripes": [],
+  "stars stripes patterns": [],
+  "start": [
+   "เริ่มต้น"
+  ],
+  "state": [],
   "statue": "ร ปป น",
-  "sticky note": "โน ตต ดผน ง",
+  "sticky note": [
+   "โพสต์อิท",
+   "กระดาษโน้ต"
+  ],
   "story": [
    "สตอรี่",
    "เรื่องราว"
   ],
-  "straw drinking": "การด มด วยกระดาษท ชช",
+  "straw drinking": [],
   "string lights": [],
-  "strip": "แถบ",
-  "stripes": "แถบ",
+  "strip": [
+   "แถบรูปถ่าย"
+  ],
+  "stripes": [
+   "ลายทาง"
+  ],
   "style": [
    "สไตล์"
   ],
-  "suit": "ช ดส ท",
+  "suit": [
+   "สูท"
+  ],
   "summer": [
-   "ฤด ร อน",
    "ฤดูร้อน",
    "หน้าร้อน",
    "ซัมเมอร์"
   ],
-  "sun": "ดวงอาท ตย",
-  "sunflower": "ดอกทานตะว น",
-  "sunhat": "หมวกก นแดด",
+  "sun": [
+   "พระอาทิตย์",
+   "ดวงอาทิตย์"
+  ],
+  "sunflower": [
+   "ทานตะวัน",
+   "ดอกทานตะวัน"
+  ],
+  "sunhat": [
+   "หมวกกันแดด"
+  ],
   "sunrise": [
    "พระอาทิตย์ขึ้น"
   ],
-  "sunset": "พระอาท ตย ตกด น",
-  "sunsets": "พระอาท ตย ตกด น",
-  "super": "ส ดยอด",
+  "sunset": [
+   "พระอาทิตย์ตก"
+  ],
+  "sunsets": [
+   "พระอาทิตย์ตก"
+  ],
+  "super": [
+   "ซูเปอร์"
+  ],
   "surprise": [
    "ความประหลาดใจ"
   ],
   "swimming": [
    "ว่ายน้ำ"
   ],
-  "swimsuit": "ช ดว ายน ำ",
-  "syne": "ไซน",
-  "table": "โต ะ",
-  "tableware": "เคร องใช บนโต ะอาหาร",
-  "takes": "ใช",
-  "tape": "เทป",
-  "tartan": "ทาร ตาน",
-  "teal": "ส น ำเง นเข ม",
+  "swimsuit": [
+   "ชุดว่ายน้ำ",
+   "บิกินี่"
+  ],
+  "syne": [],
+  "table": [
+   "โต๊ะ"
+  ],
+  "tableware": [
+   "จานชาม"
+  ],
+  "takes": [],
+  "tape": [
+   "เทป"
+  ],
+  "tartan": [
+   "ลายสก๊อต"
+  ],
+  "teal": [
+   "เขียวหัวเป็ด",
+   "สีเขียวอมฟ้า"
+  ],
   "team": [
    "ทีม"
   ],
-  "telescope": "กล องโทรทรรศน",
+  "telescope": [
+   "กล้องโทรทรรศน์",
+   "กล้องดูดาว"
+  ],
   "television": [
    "โทรทัศน์"
   ],
-  "test": "การทดสอบ",
+  "test": [],
   "text": [
    "ข้อความ"
   ],
-  "textures": "พ นผ ว",
-  "thank": "ขอบค ณ",
-  "that": "น น",
-  "the": "ส งน น",
+  "textures": [
+   "พื้นผิว"
+  ],
+  "thank": [
+   "ขอบคุณ"
+  ],
+  "that": [],
+  "the": [],
   "theater": [
    "โรงละคร"
   ],
   "ticket": [
-   "ต ว",
    "ตั๋ว"
   ],
-  "tiger roar": "เส ยงคำรามของเส อ",
+  "tiger roar": [],
   "time": [],
-  "timepiece": "นาฬ กาจ บเวลา",
-  "toast": "ท อสต",
+  "timepiece": [
+   "นาฬิกา"
+  ],
+  "toast": [
+   "ชนแก้ว"
+  ],
   "toddler": [
    "เด็กเล็ก"
   ],
-  "together": "ด วยก น",
+  "together": [
+   "ด้วยกัน"
+  ],
   "torn paper": [],
   "total": [],
   "trading card": [],
   "train": [
    "รถไฟ"
   ],
-  "transformation": "การเปล ยนแปลง",
+  "transformation": [
+   "การเปลี่ยนแปลง"
+  ],
   "travel": [
-   "การเด นทาง",
    "ท่องเที่ยว",
    "เที่ยว",
-   "เดินทาง"
+   "เดินทาง",
+   "การเดินทาง"
   ],
-  "treasures": "สมบ ต",
-  "treat": "ปฏ บ ต",
-  "tree": "ต นไม",
+  "treasures": [
+   "สมบัติ"
+  ],
+  "treat": [
+   "ขนม"
+  ],
+  "tree": [
+   "ต้นไม้",
+   "ต้นคริสต์มาส"
+  ],
   "trend": [
    "แนวโน้ม"
   ],
-  "trick": "กลโกง",
-  "trio": "สามคน",
-  "trip": [
-   "การเด นทาง",
-   "ทริป"
+  "trick": [
+   "ทริค"
   ],
-  "tripod": "ขาต งกล องสามขา",
+  "trio": [
+   "สามคน"
+  ],
+  "trip": [
+   "ทริป",
+   "การเดินทาง"
+  ],
+  "tripod": [
+   "ขาตั้งกล้อง"
+  ],
   "trophy": [
    "ถ้วยรางวัล"
   ],
-  "turtle": "เต า",
+  "turtle": [
+   "เต่า"
+  ],
   "tv": [],
   "twelve": [],
-  "twenty": "ย ส บ",
-  "two": "สอง",
-  "uncork": "เป ดฝาขวด",
-  "under": "ใต",
-  "underwater": "ใต น ำ",
-  "unfavorites": "ยกเล กการบ นท กในรายการโปร",
-  "ungulates": "ส ตว ก บ",
-  "unicorn crowns": "มงก ฎม งกรย น",
-  "usa": "สหร ฐอเมร กา",
-  "utensil": "เคร องใช",
+  "twenty": [
+   "ยี่สิบ"
+  ],
+  "two": [
+   "สอง"
+  ],
+  "uncork": [
+   "เปิดขวด"
+  ],
+  "under": [],
+  "underwater": [
+   "ใต้น้ำ"
+  ],
+  "unfavorites": [],
+  "ungulates": [
+   "สัตว์"
+  ],
+  "unicorn crowns": [],
+  "usa": [
+   "อเมริกา",
+   "สหรัฐ"
+  ],
+  "utensil": [
+   "ช้อนส้อม"
+  ],
   "vacation": [
    "วันหยุด",
    "พักร้อน"
   ],
-  "valentine": "ว นวาเลนไทน",
-  "valentines day": "ว นวาเลนไทน",
-  "vegetable": "ผ ก",
+  "valentine": [
+   "วาเลนไทน์",
+   "วันวาเลนไทน์"
+  ],
+  "valentines day": [],
+  "vegetable": [
+   "ผัก"
+  ],
   "village": [
    "หมู่บ้าน"
   ],
   "vintage": [
-   "ว นเทจ",
    "วินเทจ"
   ],
   "vinyl record": [],
   "vision board": [],
-  "visit": "เย ยมชม",
-  "wall": "กำแพง",
-  "warm": "อบอ น",
-  "watch": "ด",
-  "water": "น ำ",
-  "watercraft": "ยานพาหนะทางน ำ",
+  "visit": [
+   "เที่ยว"
+  ],
+  "wall": [
+   "กำแพง",
+   "ผนัง"
+  ],
+  "warm": [
+   "อบอุ่น"
+  ],
+  "watch": [
+   "นาฬิกา"
+  ],
+  "water": [
+   "น้ำ"
+  ],
+  "watercraft": [
+   "เรือ"
+  ],
   "way": [],
   "week": [],
-  "weekly": "รายส ปดาห",
+  "weekly": [
+   "รายสัปดาห์"
+  ],
   "what": [],
-  "where": "ท ไหน",
+  "where": [],
   "white": [
-   "ส ขาว",
    "สีขาว",
    "ขาว"
   ],
-  "wight": "น ำหน ก",
-  "wine": "ไวน",
+  "wight": [],
+  "wine": [
+   "ไวน์",
+   "ไวน์แดง"
+  ],
   "winner": [
    "ผู้ชนะ"
   ],
   "winter": [
-   "ฤด หนาว",
    "ฤดูหนาว",
    "หน้าหนาว"
   ],
-  "winter nights": "ค นฤด หนาว",
-  "wish": "ความปรารถนา",
-  "wishing": "ขอพร",
-  "with": "ก บ",
-  "words": "คำพ ด",
-  "world": "โลก",
-  "wrapped": "ห อห ม",
-  "yea": "ใช",
-  "year": "ป",
+  "winter nights": [],
+  "wish": [
+   "คำอวยพร",
+   "ขอพร"
+  ],
+  "wishing": [
+   "อวยพร"
+  ],
+  "with": [
+   "กับ"
+  ],
+  "words": [
+   "คำ"
+  ],
+  "world": [
+   "โลก"
+  ],
+  "wrapped": [
+   "ห่อของขวัญ"
+  ],
+  "yea": [],
+  "year": [
+   "ปี"
+  ],
   "year in review": [],
   "yearbook": [
    "หนังสือรุ่น"
   ],
   "years": [],
   "yellow": [
-   "ส เหล อง",
    "สีเหลือง",
    "เหลือง"
   ],
-  "yourself": "ต วค ณเอง"
+  "yourself": []
  },
  "tr": {
   "2027": [],
