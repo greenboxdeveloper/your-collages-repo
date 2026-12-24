@@ -1,5 +1,5 @@
 {
-  "version": "1.8",
+  "version": "1.9",
   "templates": [
     {
       "id": "carousel_christmas__slow_morning",
@@ -22,6 +22,21 @@
         "Slow Morning_s5.jpg",
         "Slow Morning_s6.jpg"
       ],
+      "tags": [
+        "family",
+        "kids",
+        "gift",
+        "present",
+        "pajamas",
+        "coffee",
+        "cozy",
+        "home",
+        "bow",
+        "ribbon",
+        "minimalist",
+        "story",
+        "red"
+      ],
       "after": "christmas__candy_post"
     },
     {
@@ -43,6 +58,21 @@
         "Friendsmas Dump_s3.jpg",
         "Friendsmas Dump_s4.jpg",
         "Friendsmas Dump_s5.jpg"
+      ],
+      "tags": [
+        "friends",
+        "party",
+        "photo dump",
+        "photo booth",
+        "polaroid",
+        "music",
+        "disco ball",
+        "string lights",
+        "bow",
+        "cute",
+        "pink",
+        "red",
+        "photobooth"
       ],
       "after": "christmas__christmas_eve_strip"
     },
@@ -68,6 +98,22 @@
         "24 to 1_s6.jpg",
         "24 to 1_s7.jpg"
       ],
+      "tags": [
+        "countdown",
+        "advent",
+        "calendar",
+        "december",
+        "new years eve",
+        "family",
+        "kids",
+        "party",
+        "recap",
+        "numbers",
+        "story",
+        "colorful",
+        "red",
+        "green"
+      ],
       "after": "christmas__christmas_wish_list"
     },
     {
@@ -90,6 +136,21 @@
         "An Evening in December_s4.jpg",
         "An Evening in December_s5.jpg",
         "An Evening in December_s6.jpg"
+      ],
+      "tags": [
+        "party",
+        "elegant",
+        "art deco",
+        "glam",
+        "friends",
+        "couple",
+        "toast",
+        "sparkle",
+        "sparkler",
+        "night",
+        "gold",
+        "green",
+        "luxury"
       ],
       "after": "christmas__cozy_cocoa"
     },
@@ -114,6 +175,20 @@
         "Christmas Developed_s5.jpg",
         "Christmas Developed_s6.jpg"
       ],
+      "tags": [
+        "film strip",
+        "analog",
+        "camera",
+        "vintage",
+        "retro",
+        "photo dump",
+        "memories",
+        "handwriting",
+        "couple",
+        "friends",
+        "family",
+        "black"
+      ],
       "after": "christmas__december_diary"
     },
     {
@@ -137,6 +212,19 @@
         "Christmas Mixtape_s5.jpg",
         "Christmas Mixtape_s6.jpg"
       ],
+      "tags": [
+        "music",
+        "playlist",
+        "vinyl record",
+        "cassette",
+        "70s",
+        "retro",
+        "vintage",
+        "party",
+        "friends",
+        "orange",
+        "brown"
+      ],
       "after": "christmas__family_christmas_card"
     },
     {
@@ -158,6 +246,22 @@
         "Cookies for Breakfast_s3.jpg",
         "Cookies for Breakfast_s4.jpg",
         "Cookies for Breakfast_s5.jpg"
+      ],
+      "tags": [
+        "cookie",
+        "gingerbread",
+        "baking",
+        "kitchen",
+        "recipe",
+        "food",
+        "kids",
+        "family",
+        "heart",
+        "star",
+        "gingham",
+        "cute",
+        "brown",
+        "blue"
       ],
       "after": "christmas__golden_baubles"
     },
@@ -182,6 +286,22 @@
         "Greetings from December_s5.jpg",
         "Greetings from December_s6.jpg"
       ],
+      "tags": [
+        "postcard",
+        "letter",
+        "mail",
+        "envelope",
+        "stamp",
+        "card",
+        "travel",
+        "trip",
+        "family",
+        "friends",
+        "gift",
+        "vintage",
+        "blue",
+        "red"
+      ],
       "after": "christmas__hanging_memories"
     },
     {
@@ -204,6 +324,20 @@
         "Hung with Care_s4.jpg",
         "Hung with Care_s5.jpg"
       ],
+      "tags": [
+        "ornament",
+        "baubles",
+        "christmas tree",
+        "decoration",
+        "family",
+        "grandma",
+        "memories",
+        "elegant",
+        "classic",
+        "pink",
+        "red",
+        "gold"
+      ],
       "after": "christmas__hello_2027"
     },
     {
@@ -225,6 +359,20 @@
         "I Can Explain_s3.jpg",
         "I Can Explain_s4.jpg",
         "I Can Explain_s5.jpg"
+      ],
+      "tags": [
+        "santa",
+        "letter",
+        "kids",
+        "funny",
+        "cute",
+        "drawing",
+        "crayon",
+        "doodle",
+        "snowman",
+        "reindeer",
+        "family",
+        "colorful"
       ],
       "after": "christmas__home_for_the_holidays"
     },
@@ -249,6 +397,22 @@
         "Leave the Lights On_s5.jpg",
         "Leave the Lights On_s6.jpg"
       ],
+      "tags": [
+        "string lights",
+        "sparkler",
+        "night",
+        "cozy",
+        "warm",
+        "romantic",
+        "couple",
+        "friends",
+        "family",
+        "party",
+        "minimalist",
+        "story",
+        "black",
+        "gold"
+      ],
       "after": "christmas__kraft_scrapbook"
     },
     {
@@ -270,6 +434,20 @@
         "Mistletoe Booth_s3.jpg",
         "Mistletoe Booth_s4.jpg",
         "Mistletoe Booth_s5.jpg"
+      ],
+      "tags": [
+        "photo booth",
+        "photo strip",
+        "couple",
+        "love",
+        "kiss",
+        "romantic",
+        "friends",
+        "party",
+        "theater",
+        "elegant",
+        "red",
+        "photobooth"
       ],
       "after": "christmas__merry_little_scrapbook"
     },
@@ -293,6 +471,20 @@
         "No Peeking_s4.jpg",
         "No Peeking_s5.jpg"
       ],
+      "tags": [
+        "gift",
+        "present",
+        "surprise",
+        "kids",
+        "family",
+        "torn paper",
+        "bow",
+        "ribbon",
+        "cute",
+        "green",
+        "red",
+        "wrapped"
+      ],
       "after": "christmas__north_pole_post"
     },
     {
@@ -314,6 +506,22 @@
         "Nostalgic Christmas_s3.jpg",
         "Nostalgic Christmas_s4.jpg",
         "Nostalgic Christmas_s5.jpg"
+      ],
+      "tags": [
+        "vintage",
+        "retro",
+        "scrapbook",
+        "film strip",
+        "polaroid",
+        "plaid",
+        "tartan",
+        "old fashioned",
+        "family",
+        "memories",
+        "black and white",
+        "santa",
+        "green",
+        "red"
       ],
       "after": "christmas__ornament_tree"
     },
@@ -337,6 +545,22 @@
         "Pajama Day_s4.jpg",
         "Pajama Day_s5.jpg"
       ],
+      "tags": [
+        "pajamas",
+        "matching",
+        "family",
+        "kids",
+        "cozy",
+        "home",
+        "plaid",
+        "tartan",
+        "quilt",
+        "patchwork",
+        "movie night",
+        "red",
+        "blue",
+        "green"
+      ],
       "after": "christmas__our_christmas_in_6"
     },
     {
@@ -359,6 +583,19 @@
         "Ribbon Memories_s4.jpg",
         "Ribbon Memories_s5.jpg"
       ],
+      "tags": [
+        "scrapbook",
+        "polaroid",
+        "bow",
+        "family",
+        "cozy",
+        "elegant",
+        "classic",
+        "love",
+        "gift",
+        "photo dump",
+        "red"
+      ],
       "after": "christmas__photo_tree"
     },
     {
@@ -380,6 +617,21 @@
         "Same Table_s3.jpg",
         "Same Table_s4.jpg",
         "Same Table_s5.jpg"
+      ],
+      "tags": [
+        "dinner",
+        "food",
+        "feast",
+        "family",
+        "friends",
+        "grandma",
+        "plate",
+        "garland",
+        "wine",
+        "toast",
+        "elegant",
+        "red",
+        "green"
       ],
       "after": "christmas__poinsettia_wishes"
     },
@@ -404,6 +656,21 @@
         "Snow Days_s5.jpg",
         "Snow Days_s6.jpg"
       ],
+      "tags": [
+        "winter",
+        "white",
+        "knitted",
+        "mittens",
+        "cozy",
+        "cocoa",
+        "family",
+        "couple",
+        "kids",
+        "heart",
+        "polaroid",
+        "vacation",
+        "red"
+      ],
       "after": "christmas__ribbon_wrapped"
     },
     {
@@ -426,6 +693,20 @@
         "The Christmas Special_s4.jpg",
         "The Christmas Special_s5.jpg",
         "The Christmas Special_s6.jpg"
+      ],
+      "tags": [
+        "tv",
+        "television",
+        "movie",
+        "retro",
+        "vintage",
+        "60s",
+        "funny",
+        "family",
+        "friends",
+        "black and white",
+        "cute",
+        "teal"
       ],
       "after": "christmas__sage_trio"
     },
@@ -450,6 +731,19 @@
         "The Nice List_s5.jpg",
         "The Nice List_s6.jpg"
       ],
+      "tags": [
+        "santa",
+        "letter",
+        "scroll",
+        "naughty",
+        "friends",
+        "party",
+        "family",
+        "funny",
+        "vintage",
+        "handwriting",
+        "green"
+      ],
       "after": "christmas__six_merry_moments"
     },
     {
@@ -472,6 +766,20 @@
         "The Quiet Week_s4.jpg",
         "The Quiet Week_s5.jpg",
         "The Quiet Week_s6.jpg"
+      ],
+      "tags": [
+        "minimalist",
+        "simple",
+        "calm",
+        "cozy",
+        "home",
+        "winter",
+        "stars",
+        "snowflake",
+        "couple",
+        "family",
+        "movie",
+        "white"
       ],
       "after": "christmas__teal_greetings"
     },
@@ -497,6 +805,21 @@
         "Twelve Photos_s6.jpg",
         "Twelve Photos_s7.jpg"
       ],
+      "tags": [
+        "numbers",
+        "countdown",
+        "recap",
+        "photo dump",
+        "new years eve",
+        "party",
+        "friends",
+        "family",
+        "modern",
+        "bold",
+        "fireworks",
+        "red",
+        "black"
+      ],
       "after": "christmas__under_the_mistletoe"
     },
     {
@@ -520,6 +843,22 @@
         "Winter Market_s5.jpg",
         "Winter Market_s6.jpg"
       ],
+      "tags": [
+        "ferris wheel",
+        "fair",
+        "ticket",
+        "train",
+        "city",
+        "village",
+        "snow",
+        "night",
+        "string lights",
+        "couple",
+        "friends",
+        "travel",
+        "story",
+        "blue"
+      ],
       "after": "christmas__visit_from_santa"
     },
     {
@@ -540,6 +879,20 @@
         "Year Total_s2.jpg",
         "Year Total_s3.jpg",
         "Year Total_s4.jpg"
+      ],
+      "tags": [
+        "receipt",
+        "recap",
+        "year in review",
+        "shopping",
+        "coffee",
+        "funny",
+        "friends",
+        "photo dump",
+        "checkered",
+        "polaroid",
+        "green",
+        "white"
       ],
       "after": "christmas__wrapped_with_love"
     },
@@ -568,6 +921,23 @@
         "By the Numbers_s9.jpg",
         "By the Numbers_s10.jpg"
       ],
+      "tags": [
+        "countdown",
+        "recap",
+        "year in review",
+        "highlights",
+        "photo dump",
+        "friends",
+        "travel",
+        "birthday",
+        "beach",
+        "concert",
+        "modern",
+        "bold",
+        "colorful",
+        "red",
+        "yellow"
+      ],
       "after": "christmas__wrapped_with_love"
     },
     {
@@ -589,6 +959,20 @@
         "First Light_s3.jpg",
         "First Light_s4.jpg",
         "First Light_s5.jpg"
+      ],
+      "tags": [
+        "sunrise",
+        "sun",
+        "morning",
+        "january",
+        "coffee",
+        "calm",
+        "minimalist",
+        "aesthetic",
+        "fresh start",
+        "resolutions",
+        "story",
+        "warm"
       ],
       "after": "christmas__wrapped_with_love"
     },
@@ -615,6 +999,20 @@
         "The 2026 File_s7.jpg",
         "The 2026 File_s8.jpg"
       ],
+      "tags": [
+        "recap",
+        "year in review",
+        "month",
+        "calendar",
+        "scrapbook",
+        "journal",
+        "memories",
+        "photo dump",
+        "friends",
+        "polaroid",
+        "handwriting",
+        "colorful"
+      ],
       "after": "christmas__wrapped_with_love"
     },
     {
@@ -639,6 +1037,22 @@
         "The Group Chat_s6.jpg",
         "The Group Chat_s7.jpg"
       ],
+      "tags": [
+        "friends",
+        "bestie",
+        "girls",
+        "message",
+        "text",
+        "phone",
+        "emoji",
+        "funny",
+        "pizza",
+        "night out",
+        "recap",
+        "cute",
+        "purple",
+        "pink"
+      ],
       "after": "christmas__wrapped_with_love"
     },
     {
@@ -662,6 +1076,23 @@
         "Most Likely To_s5.jpg",
         "Most Likely To_s6.jpg"
       ],
+      "tags": [
+        "yearbook",
+        "school",
+        "class",
+        "award",
+        "funny",
+        "friends",
+        "family",
+        "team",
+        "office",
+        "game",
+        "retro",
+        "red",
+        "blue",
+        "yellow",
+        "pet"
+      ],
       "after": "christmas__wrapped_with_love"
     },
     {
@@ -684,6 +1115,21 @@
         "What the Floor Saw_s4.jpg",
         "What the Floor Saw_s5.jpg",
         "What the Floor Saw_s6.jpg"
+      ],
+      "tags": [
+        "party",
+        "new years eve",
+        "confetti",
+        "balloon",
+        "dance",
+        "night out",
+        "friends",
+        "polaroid",
+        "photo dump",
+        "funny",
+        "midnight",
+        "story",
+        "brown"
       ],
       "after": "christmas__wrapped_with_love"
     },
@@ -710,6 +1156,21 @@
         "The Year End Issue_s7.jpg",
         "The Year End Issue_s8.jpg"
       ],
+      "tags": [
+        "magazine",
+        "cover",
+        "fashion",
+        "style",
+        "glam",
+        "elegant",
+        "modern",
+        "recap",
+        "party",
+        "city",
+        "january",
+        "pink",
+        "black"
+      ],
       "after": "christmas__wrapped_with_love"
     },
     {
@@ -733,6 +1194,19 @@
         "Around the Sun_s5.jpg",
         "Around the Sun_s6.jpg",
         "Around the Sun_s7.jpg"
+      ],
+      "tags": [
+        "space",
+        "galaxy",
+        "rocket",
+        "stars",
+        "retro",
+        "recap",
+        "year in review",
+        "birthday",
+        "month",
+        "orange",
+        "teal"
       ],
       "after": "christmas__wrapped_with_love"
     },
@@ -760,6 +1234,22 @@
         "The Long Way Round_s8.jpg",
         "The Long Way Round_s9.jpg"
       ],
+      "tags": [
+        "travel",
+        "trip",
+        "road trip",
+        "map",
+        "adventure",
+        "vacation",
+        "summer",
+        "nature",
+        "hiking",
+        "couple",
+        "friends",
+        "polaroid",
+        "scrapbook",
+        "recap"
+      ],
       "after": "christmas__wrapped_with_love"
     },
     {
@@ -782,6 +1272,20 @@
         "Eleven Fifty-Nine_s4.jpg",
         "Eleven Fifty-Nine_s5.jpg",
         "Eleven Fifty-Nine_s6.jpg"
+      ],
+      "tags": [
+        "countdown",
+        "clock",
+        "midnight",
+        "new years eve",
+        "party",
+        "dance",
+        "friends",
+        "night",
+        "retro",
+        "time",
+        "black",
+        "orange"
       ],
       "after": "christmas__wrapped_with_love"
     },
@@ -806,6 +1310,20 @@
         "Look Up_s5.jpg",
         "Look Up_s6.jpg"
       ],
+      "tags": [
+        "fireworks",
+        "city",
+        "skyline",
+        "rooftop",
+        "night",
+        "new years eve",
+        "party",
+        "couple",
+        "lights",
+        "2027",
+        "purple",
+        "blue"
+      ],
       "after": "christmas__wrapped_with_love"
     },
     {
@@ -826,6 +1344,20 @@
         "Note to Self_s2.jpg",
         "Note to Self_s3.jpg",
         "Note to Self_s4.jpg"
+      ],
+      "tags": [
+        "resolutions",
+        "goals",
+        "sticky note",
+        "vision board",
+        "motivation",
+        "planner",
+        "self care",
+        "fresh start",
+        "handwriting",
+        "colorful",
+        "pink",
+        "yellow"
       ],
       "after": "christmas__wrapped_with_love"
     },
@@ -849,6 +1381,21 @@
         "One Line_s4.jpg",
         "One Line_s5.jpg"
       ],
+      "tags": [
+        "couple",
+        "love",
+        "romantic",
+        "relationship",
+        "anniversary",
+        "line art",
+        "drawing",
+        "minimalist",
+        "simple",
+        "home",
+        "story",
+        "2027",
+        "blue"
+      ],
       "after": "christmas__wrapped_with_love"
     },
     {
@@ -871,6 +1418,22 @@
         "Vintage 2026_s4.jpg",
         "Vintage 2026_s5.jpg"
       ],
+      "tags": [
+        "champagne",
+        "bottle",
+        "bubbly",
+        "cheers",
+        "toast",
+        "wine",
+        "party",
+        "new years eve",
+        "friends",
+        "retro",
+        "2027",
+        "orange",
+        "green",
+        "celebrate"
+      ],
       "after": "christmas__wrapped_with_love"
     },
     {
@@ -891,6 +1454,20 @@
         "Big Balloon Energy_s2.jpg",
         "Big Balloon Energy_s3.jpg",
         "Big Balloon Energy_s4.jpg"
+      ],
+      "tags": [
+        "2027",
+        "party",
+        "new years eve",
+        "birthday",
+        "friends",
+        "girls",
+        "glam",
+        "bold",
+        "numbers",
+        "silver",
+        "red",
+        "celebrate"
       ],
       "after": "christmas__wrapped_with_love"
     },
@@ -914,6 +1491,20 @@
         "Noon Years Eve_s4.jpg",
         "Noon Years Eve_s5.jpg"
       ],
+      "tags": [
+        "kids",
+        "toddler",
+        "baby",
+        "family",
+        "party",
+        "countdown",
+        "confetti",
+        "clock",
+        "new years eve",
+        "cute",
+        "colorful",
+        "blue"
+      ],
       "after": "christmas__wrapped_with_love"
     },
     {
@@ -933,6 +1524,19 @@
         "Deep End_s1.jpg",
         "Deep End_s2.jpg",
         "Deep End_s3.jpg"
+      ],
+      "tags": [
+        "pool",
+        "swimming",
+        "water",
+        "summer",
+        "vacation",
+        "beach",
+        "travel",
+        "friends",
+        "2027",
+        "blue",
+        "red"
       ],
       "after": "christmas__wrapped_with_love"
     },
@@ -955,6 +1559,22 @@
         "Twelve Across_s3.jpg",
         "Twelve Across_s4.jpg"
       ],
+      "tags": [
+        "crossword",
+        "puzzle",
+        "game",
+        "funny",
+        "cozy",
+        "home",
+        "movie night",
+        "popcorn",
+        "pajamas",
+        "couple",
+        "new years eve",
+        "orange",
+        "pet",
+        "newspaper"
+      ],
       "after": "christmas__wrapped_with_love"
     },
     {
@@ -974,6 +1594,21 @@
         "Ins and Outs_s1.jpeg",
         "Ins and Outs_s2.jpg",
         "Ins and Outs_s3.jpg"
+      ],
+      "tags": [
+        "list",
+        "trend",
+        "resolutions",
+        "goals",
+        "bold",
+        "modern",
+        "magazine",
+        "funny",
+        "friends",
+        "girls",
+        "2027",
+        "red",
+        "pink"
       ],
       "after": "christmas__wrapped_with_love"
     }

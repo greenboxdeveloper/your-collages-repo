@@ -1,5 +1,5 @@
 {
-  "version": "6.7",
+  "version": "6.8",
   "templates": [
     {
       "id": "christmas__candy_post",
@@ -2002,7 +2002,22 @@
       "recipe": "Match Day.json",
       "preview": "Match Day.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "football",
+        "soccer",
+        "game",
+        "goal",
+        "ball",
+        "team",
+        "fans",
+        "friends",
+        "party",
+        "tv",
+        "sport",
+        "score",
+        "green"
+      ]
     },
     {
       "id": "football_fever__the_squad",
@@ -2012,7 +2027,22 @@
       "recipe": "The Squad.json",
       "preview": "The Squad.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "football",
+        "soccer",
+        "team",
+        "kids",
+        "player",
+        "trading card",
+        "captain",
+        "goal",
+        "score",
+        "match",
+        "sport",
+        "school",
+        "blue"
+      ]
     },
     {
       "id": "football_fever__first_goal",
@@ -2022,7 +2052,22 @@
       "recipe": "First Goal.json",
       "preview": "First Goal.jpeg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "football",
+        "soccer",
+        "kids",
+        "baby",
+        "family",
+        "ball",
+        "team",
+        "match",
+        "game",
+        "sport",
+        "cute",
+        "paper cut",
+        "colorful"
+      ]
     },
     {
       "id": "football_fever__full_time",
@@ -2032,7 +2077,23 @@
       "recipe": "Full Time.json",
       "preview": "Full Time.jpeg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "football",
+        "soccer",
+        "goal",
+        "match",
+        "game",
+        "score",
+        "team",
+        "trophy",
+        "winner",
+        "champion",
+        "friends",
+        "girls",
+        "sport",
+        "red"
+      ]
     },
     {
       "id": "fathers_day__fathersday_1_1",
