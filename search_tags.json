@@ -6544,18 +6544,6 @@
       ],
       "remove": []
     },
-    "match_day__football_png_24994": {
-      "_fp": "3ea215e7f66a",
-      "add": [],
-      "auto": [
-        "match",
-        "day",
-        "party",
-        "mask",
-        "blue"
-      ],
-      "remove": []
-    },
     "match_day__football_png_25013": {
       "_fp": "eb8948300721",
       "add": [],
@@ -6582,17 +6570,6 @@
       ],
       "remove": []
     },
-    "match_day__pngtree_2026_fifa_world_cup_logo_21016269": {
-      "_fp": "5824c2ac8055",
-      "add": [],
-      "auto": [
-        "match",
-        "day",
-        "green",
-        "black"
-      ],
-      "remove": []
-    },
     "match_day__trophy": {
       "_fp": "3c97578356b6",
       "add": [],
@@ -6601,18 +6578,6 @@
         "day",
         "pink",
         "yellow"
-      ],
-      "remove": []
-    },
-    "match_day__wc": {
-      "_fp": "e77e0b4efb5a",
-      "add": [],
-      "auto": [
-        "match",
-        "day",
-        "statue",
-        "orange",
-        "brown"
       ],
       "remove": []
     },
@@ -9592,54 +9557,6 @@
         "cloudy",
         "grass",
         "sunset",
-        "blue"
-      ],
-      "remove": []
-    },
-    "football_fever__fifa1": {
-      "_fp": "7f5018bfb54e",
-      "add": [],
-      "auto": [
-        "sport",
-        "ballgames",
-        "soccer",
-        "grass",
-        "green",
-        "blue"
-      ],
-      "remove": []
-    },
-    "football_fever__fifa2": {
-      "_fp": "ac7d4554fb62",
-      "add": [],
-      "auto": [
-        "football",
-        "world",
-        "cup",
-        "grass"
-      ],
-      "remove": []
-    },
-    "football_fever__fifa4": {
-      "_fp": "e5a3a32a07c1",
-      "add": [],
-      "auto": [
-        "argentina",
-        "crowd",
-        "arena",
-        "stadium",
-        "green",
-        "black"
-      ],
-      "remove": []
-    },
-    "football_fever__fifa5": {
-      "_fp": "2ffbaa3cc7b8",
-      "add": [],
-      "auto": [
-        "world",
-        "cup",
-        "crowd",
         "blue"
       ],
       "remove": []
