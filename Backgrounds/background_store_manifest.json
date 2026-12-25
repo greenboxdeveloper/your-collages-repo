@@ -1,5 +1,5 @@
 {
-  "version": "4.2",
+  "version": "4.3",
   "categories": [
     {
       "id": "bold_hearts",
@@ -2166,7 +2166,7 @@
           ]
         }
       ],
-      "storeOrder": 20
+      "storeOrder": 21
     },
     {
       "id": "large_polka_dots",
@@ -2337,6 +2337,114 @@
         }
       ],
       "storeOrder": 9
+    },
+    {
+      "id": "love_cards_pr",
+      "name": "Love Cards",
+      "remoteFolderName": "Love Cards_PR",
+      "backgrounds": [
+        {
+          "id": "love_cards_pr__besties_club_jpg",
+          "name": "Besties Club",
+          "isPremium": false,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Besties Club_F.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Love%20Cards_PR/Besties%20Club_F.jpg_store_preview.webp"
+        },
+        {
+          "id": "love_cards_pr__bouquet_jpg",
+          "name": "Bouquet",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Bouquet.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Love%20Cards_PR/Bouquet.jpg_store_preview.webp"
+        },
+        {
+          "id": "love_cards_pr__box_of_chocolates_jpg",
+          "name": "Box Of Chocolates",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Box of Chocolates.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Love%20Cards_PR/Box%20of%20Chocolates.jpg_store_preview.webp"
+        },
+        {
+          "id": "love_cards_pr__bullseye_jpg",
+          "name": "Bullseye",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Bullseye.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Love%20Cards_PR/Bullseye.jpg_store_preview.webp"
+        },
+        {
+          "id": "love_cards_pr__candy_hearts_jpg",
+          "name": "Candy Hearts",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Candy Hearts.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Love%20Cards_PR/Candy%20Hearts.jpg_store_preview.webp"
+        },
+        {
+          "id": "love_cards_pr__foil_heart_jpg",
+          "name": "Foil Heart",
+          "isPremium": false,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Foil Heart_F.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Love%20Cards_PR/Foil%20Heart_F.jpg_store_preview.webp"
+        },
+        {
+          "id": "love_cards_pr__love_stamps_jpg",
+          "name": "Love Stamps",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Love Stamps.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Love%20Cards_PR/Love%20Stamps.jpg_store_preview.webp"
+        },
+        {
+          "id": "love_cards_pr__our_song_jpg",
+          "name": "Our Song",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Our Song.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Love%20Cards_PR/Our%20Song.jpg_store_preview.webp"
+        },
+        {
+          "id": "love_cards_pr__perfect_match_jpg",
+          "name": "Perfect Match",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Perfect Match.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Love%20Cards_PR/Perfect%20Match.jpg_store_preview.webp"
+        },
+        {
+          "id": "love_cards_pr__puppy_love_jpg",
+          "name": "Puppy Love",
+          "isPremium": false,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Puppy Love_F.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Love%20Cards_PR/Puppy%20Love_F.jpg_store_preview.webp"
+        }
+      ],
+      "storeOrder": 10
     },
     {
       "id": "love_pages_pr",
@@ -2964,7 +3072,7 @@
           "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Love%20Pages_PR/Zero%20Miles%205.jpg_store_preview.webp"
         }
       ],
-      "storeOrder": 10
+      "storeOrder": 11
     },
     {
       "id": "medium_polka_dots",
@@ -3138,7 +3246,7 @@
           ]
         }
       ],
-      "storeOrder": 11
+      "storeOrder": 12
     },
     {
       "id": "mini_polka_dots",
@@ -3306,7 +3414,7 @@
           ]
         }
       ],
-      "storeOrder": 12
+      "storeOrder": 13
     },
     {
       "id": "new_year_nights_pr",
@@ -4701,7 +4809,7 @@
           "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/New%20Year%20Pages_PR/Year%20Total%204_F.jpg_store_preview.webp"
         }
       ],
-      "storeOrder": 13
+      "storeOrder": 14
     },
     {
       "id": "ocean_sand_photos",
@@ -4870,7 +4978,7 @@
           ]
         }
       ],
-      "storeOrder": 14
+      "storeOrder": 15
     },
     {
       "id": "paper_textures",
@@ -4983,7 +5091,7 @@
           ]
         }
       ],
-      "storeOrder": 15
+      "storeOrder": 16
     },
     {
       "id": "petite_hearts",
@@ -5127,7 +5235,7 @@
           ]
         }
       ],
-      "storeOrder": 16
+      "storeOrder": 17
     },
     {
       "id": "retro_geometric",
@@ -5258,7 +5366,7 @@
           ]
         }
       ],
-      "storeOrder": 17
+      "storeOrder": 18
     },
     {
       "id": "small_polka_dots",
@@ -5426,7 +5534,7 @@
           ]
         }
       ],
-      "storeOrder": 18
+      "storeOrder": 19
     },
     {
       "id": "spooky_nights_pr",
@@ -5561,7 +5669,7 @@
           ]
         }
       ],
-      "storeOrder": 21
+      "storeOrder": 22
     },
     {
       "id": "stars_stripes_patterns",
@@ -5703,7 +5811,7 @@
           ]
         }
       ],
-      "storeOrder": 19
+      "storeOrder": 20
     },
     {
       "id": "winter_nights_pr",

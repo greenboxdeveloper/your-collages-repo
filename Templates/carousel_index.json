@@ -1,5 +1,5 @@
 {
-  "version": "2.0",
+  "version": "2.1",
   "templates": [
     {
       "id": "carousel_christmas__slow_morning",
@@ -1633,7 +1633,7 @@
         "Two Lines_s5.jpg",
         "Two Lines_s6.jpg"
       ],
-      "after": "birthday__birthday_01"
+      "after": "love__bullseye"
     },
     {
       "id": "carousel_love__loves_me",
@@ -1656,7 +1656,7 @@
         "Loves Me_s5.jpg",
         "Loves Me_s6.jpg"
       ],
-      "after": "birthday__birthday_01"
+      "after": "love__bullseye"
     },
     {
       "id": "carousel_love__dear_you",
@@ -1678,7 +1678,7 @@
         "Dear You_s4.jpg",
         "Dear You_s5.jpg"
       ],
-      "after": "birthday__birthday_01"
+      "after": "love__bullseye"
     },
     {
       "id": "carousel_love__friendship_bracelet",
@@ -1700,7 +1700,7 @@
         "Friendship Bracelet_s4.jpg",
         "Friendship Bracelet_s5.jpg"
       ],
-      "after": "birthday__birthday_01"
+      "after": "love__bullseye"
     },
     {
       "id": "carousel_love__zero_miles",
@@ -1722,7 +1722,7 @@
         "Zero Miles_s4.jpg",
         "Zero Miles_s5.jpg"
       ],
-      "after": "birthday__birthday_01"
+      "after": "love__bullseye"
     },
     {
       "id": "carousel_love__red_thread",
@@ -1745,7 +1745,7 @@
         "Red Thread_s5.jpg",
         "Red Thread_s6.jpg"
       ],
-      "after": "birthday__birthday_01"
+      "after": "love__bullseye"
     },
     {
       "id": "carousel_love__i_was_never_here",
@@ -1767,7 +1767,7 @@
         "I Was Never Here_s4.jpg",
         "I Was Never Here_s5.jpg"
       ],
-      "after": "birthday__birthday_01"
+      "after": "love__bullseye"
     },
     {
       "id": "carousel_love__closer",
@@ -1788,7 +1788,7 @@
         "Closer_s3.jpg",
         "Closer_s4.jpg"
       ],
-      "after": "birthday__birthday_01"
+      "after": "love__bullseye"
     },
     {
       "id": "carousel_love__spaghetti_for_two",
@@ -1810,7 +1810,7 @@
         "Spaghetti for Two_s4.jpg",
         "Spaghetti for Two_s5.jpg"
       ],
-      "after": "birthday__birthday_01"
+      "after": "love__bullseye"
     },
     {
       "id": "carousel_love__double_feature",
@@ -1832,7 +1832,7 @@
         "Double Feature_s4.jpg",
         "Double Feature_s5.jpg"
       ],
-      "after": "birthday__birthday_01"
+      "after": "love__bullseye"
     },
     {
       "id": "carousel_love__left_at_my_place",
@@ -1855,7 +1855,7 @@
         "Left at My Place_s5.jpg",
         "Left at My Place_s6.jpg"
       ],
-      "after": "birthday__birthday_01"
+      "after": "love__bullseye"
     },
     {
       "id": "carousel_love__table_for_one",
@@ -1876,7 +1876,7 @@
         "Table for One_s3.jpg",
         "Table for One_s4.jpg"
       ],
-      "after": "birthday__birthday_01"
+      "after": "love__bullseye"
     }
   ],
   "pack_order": [

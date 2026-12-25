@@ -1,5 +1,5 @@
 {
-  "version": "6.8",
+  "version": "6.9",
   "templates": [
     {
       "id": "christmas__candy_post",
@@ -1414,6 +1414,106 @@
         "girl",
         "white"
       ]
+    },
+    {
+      "id": "love__candy_hearts",
+      "title": "Candy Hearts",
+      "category": "Love",
+      "category_folder": "Love",
+      "recipe": "Candy Hearts.json",
+      "preview": "Candy Hearts.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "love__foil_heart",
+      "title": "Foil Heart",
+      "category": "Love",
+      "category_folder": "Love",
+      "recipe": "Foil Heart_F.json",
+      "preview": "Foil Heart_F.jpg",
+      "is_premium": false,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "love__love_stamps",
+      "title": "Love Stamps",
+      "category": "Love",
+      "category_folder": "Love",
+      "recipe": "Love Stamps.json",
+      "preview": "Love Stamps.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "love__box_of_chocolates",
+      "title": "Box Of Chocolates",
+      "category": "Love",
+      "category_folder": "Love",
+      "recipe": "Box of Chocolates.json",
+      "preview": "Box of Chocolates.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "love__bouquet",
+      "title": "Bouquet",
+      "category": "Love",
+      "category_folder": "Love",
+      "recipe": "Bouquet.json",
+      "preview": "Bouquet.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "love__perfect_match",
+      "title": "Perfect Match",
+      "category": "Love",
+      "category_folder": "Love",
+      "recipe": "Perfect Match.json",
+      "preview": "Perfect Match.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "love__our_song",
+      "title": "Our Song",
+      "category": "Love",
+      "category_folder": "Love",
+      "recipe": "Our Song.json",
+      "preview": "Our Song.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "love__besties_club",
+      "title": "Besties Club",
+      "category": "Love",
+      "category_folder": "Love",
+      "recipe": "Besties Club_F.json",
+      "preview": "Besties Club_F.jpg",
+      "is_premium": false,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "love__puppy_love",
+      "title": "Puppy Love",
+      "category": "Love",
+      "category_folder": "Love",
+      "recipe": "Puppy Love_F.json",
+      "preview": "Puppy Love_F.jpg",
+      "is_premium": false,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "love__bullseye",
+      "title": "Bullseye",
+      "category": "Love",
+      "category_folder": "Love",
+      "recipe": "Bullseye.json",
+      "preview": "Bullseye.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
     },
     {
       "id": "love__font_test_6",
