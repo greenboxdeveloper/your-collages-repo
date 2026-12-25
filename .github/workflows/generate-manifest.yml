@@ -142,7 +142,8 @@ jobs:
         run: python scripts/generate_whats_new.py
 
       # Deploy AFTER generate so CDN includes new *_manifest.json (not the pre-push snapshot).
-      # Disable Cloudflare dashboard "deploy on git push" so only this step publishes.
+      # Cloudflare's own upload on every Git push was disconnected on Dec 25 2026: it put old lists online.
+      # Only this script publishes now. Do not connect Git again in the Cloudflare dashboard.
       - name: Set up Node.js
         uses: actions/setup-node@v4
         with:
