@@ -46,7 +46,7 @@
   "layout": {
     "category": "TemplateBuilder",
     "dividers": [],
-    "id": "template-builder-1BAB23E6",
+    "id": "template-builder-4F74E67F",
     "isPremium": false,
     "name": "Template builder",
     "shared_vertices": [],
@@ -61,10 +61,10 @@
         0.769363,
         0.825532
       ],
-      "id": "84915DEB-208C-56EF-A443-92F833720EA3",
+      "id": "45062654-F405-5440-A7BD-6B321505A632",
       "image_name": "polaroidframe__polaroid12_19_a",
       "is_transform_locked": true,
-      "linked_canvas_photo_id": "FB216059-57A0-556D-AFE5-419DA987F197",
+      "linked_canvas_photo_id": "AFB529E2-079F-5F93-9072-0D2F691B71E7",
       "n_position_x": 0.2638888888888889,
       "n_position_y": 0.4166666666666667,
       "offset_height": 0,
@@ -75,7 +75,7 @@
       "z_index": 110
     },
     {
-      "id": "FB216059-57A0-556D-AFE5-419DA987F197",
+      "id": "AFB529E2-079F-5F93-9072-0D2F691B71E7",
       "inner_offset_height": 0,
       "inner_offset_width": 0,
       "inner_scale": 1,
@@ -83,7 +83,7 @@
       "n_position_y": 0.4166666666666667,
       "offset_height": 0,
       "offset_width": 0,
-      "parent_frame_sticker_id": "84915DEB-208C-56EF-A443-92F833720EA3",
+      "parent_frame_sticker_id": "45062654-F405-5440-A7BD-6B321505A632",
       "placement_kind": "canvas_photo",
       "rotation_radians": -0.15707963267948966,
       "scale": 1.2433862433862435,
@@ -96,10 +96,10 @@
         0.769363,
         0.825532
       ],
-      "id": "5AE997B9-C97B-5FA4-96F0-88B9AF4C2F4A",
+      "id": "55691EDA-8DD8-5AFC-806A-AFB58A50AA38",
       "image_name": "polaroidframe__polaroid12_19_a",
       "is_transform_locked": true,
-      "linked_canvas_photo_id": "3B016016-9D78-5C20-978C-92927579CF48",
+      "linked_canvas_photo_id": "FC2D86FE-3E85-5100-AF1F-30CDB61115CC",
       "n_position_x": 0.7407407407407407,
       "n_position_y": 0.4114583333333333,
       "offset_height": 0,
@@ -110,7 +110,7 @@
       "z_index": 120
     },
     {
-      "id": "3B016016-9D78-5C20-978C-92927579CF48",
+      "id": "FC2D86FE-3E85-5100-AF1F-30CDB61115CC",
       "inner_offset_height": 0,
       "inner_offset_width": 0,
       "inner_scale": 1,
@@ -118,7 +118,7 @@
       "n_position_y": 0.4114583333333333,
       "offset_height": 0,
       "offset_width": 0,
-      "parent_frame_sticker_id": "5AE997B9-C97B-5FA4-96F0-88B9AF4C2F4A",
+      "parent_frame_sticker_id": "55691EDA-8DD8-5AFC-806A-AFB58A50AA38",
       "placement_kind": "canvas_photo",
       "rotation_radians": 0.13962634015954636,
       "scale": 1.2433862433862435,
@@ -131,10 +131,10 @@
         0.769363,
         0.825532
       ],
-      "id": "E5758ACD-31BD-5DF7-830B-4C84A0F54524",
+      "id": "2C5881C5-564A-5BBF-A33C-32311CD862AD",
       "image_name": "polaroidframe__polaroid12_19_a",
       "is_transform_locked": true,
-      "linked_canvas_photo_id": "41FA5835-2D20-595A-9857-863D6D20411A",
+      "linked_canvas_photo_id": "78E3D643-82D0-58BD-BBF7-6E7337A041DE",
       "n_position_x": 0.5046296296296297,
       "n_position_y": 0.5755208333333334,
       "offset_height": 0,
@@ -145,7 +145,7 @@
       "z_index": 130
     },
     {
-      "id": "41FA5835-2D20-595A-9857-863D6D20411A",
+      "id": "78E3D643-82D0-58BD-BBF7-6E7337A041DE",
       "inner_offset_height": 0,
       "inner_offset_width": 0,
       "inner_scale": 1,
@@ -153,7 +153,7 @@
       "n_position_y": 0.5755208333333334,
       "offset_height": 0,
       "offset_width": 0,
-      "parent_frame_sticker_id": "E5758ACD-31BD-5DF7-830B-4C84A0F54524",
+      "parent_frame_sticker_id": "2C5881C5-564A-5BBF-A33C-32311CD862AD",
       "placement_kind": "canvas_photo",
       "rotation_radians": -0.03490658503988659,
       "scale": 1.3227513227513228,
@@ -168,13 +168,13 @@
       "cornerRadius": 8,
       "fontName": "Yellowtail-Regular",
       "fontSize": 55.278,
-      "id": "09BD719B-E31C-558E-B9A4-7D3BBF74F0E2",
+      "id": "951DA2D9-787A-53FF-9D68-946E79CBBC5C",
       "layoutCanvasMinSide": 398,
       "letterSpacing": 0.0,
       "lineSpacing": 0.0,
       "nPosition": [
-        0.4689472907986644,
-        0.12549451571105708
+        0.4850346524144984,
+        0.1246291092589465
       ],
       "outlineColorHex": "#00000000",
       "outlineOpacity": 1,
@@ -183,7 +183,7 @@
       "scale": 1.0,
       "shadowColorHex": "#00000000",
       "shadowRadius": 0,
-      "text": "\u00a0won\u2019t wilt\u00a0",
+      "text": "\u00a0won\u2019t wilt.\u00a0",
       "textCase": "none",
       "textColorHex": "#C5162E",
       "textOpacity": 1,

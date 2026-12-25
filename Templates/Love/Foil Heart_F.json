@@ -46,7 +46,7 @@
   "layout": {
     "category": "TemplateBuilder",
     "dividers": [],
-    "id": "template-builder-40A885CA",
+    "id": "template-builder-C479609D",
     "isPremium": false,
     "name": "Template builder",
     "shared_vertices": [],
@@ -61,10 +61,10 @@
         0.528967,
         0.529032
       ],
-      "id": "0B965EC9-94F6-53D0-ADB3-43010B66FD6C",
+      "id": "3FDD259C-C026-5AC9-A72D-D161152639C7",
       "image_name": "polaroidframe__polaroid12_16_a",
       "is_transform_locked": true,
-      "linked_canvas_photo_id": "84F7158C-BE52-5609-8FAC-F0FFEF12A748",
+      "linked_canvas_photo_id": "46D15CFB-750A-50C9-A3F0-4D20ABB0EE9A",
       "n_position_x": 0.5,
       "n_position_y": 0.4713541666666667,
       "offset_height": 0,
@@ -75,7 +75,7 @@
       "z_index": 110
     },
     {
-      "id": "84F7158C-BE52-5609-8FAC-F0FFEF12A748",
+      "id": "46D15CFB-750A-50C9-A3F0-4D20ABB0EE9A",
       "inner_offset_height": 0,
       "inner_offset_width": 0,
       "inner_scale": 1,
@@ -83,7 +83,7 @@
       "n_position_y": 0.4713541666666667,
       "offset_height": 0,
       "offset_width": 0,
-      "parent_frame_sticker_id": "0B965EC9-94F6-53D0-ADB3-43010B66FD6C",
+      "parent_frame_sticker_id": "3FDD259C-C026-5AC9-A72D-D161152639C7",
       "placement_kind": "canvas_photo",
       "rotation_radians": 0.06981317007977318,
       "scale": 2.6455026455026456,
@@ -98,7 +98,7 @@
       "cornerRadius": 8,
       "fontName": "Caprasimo-Regular",
       "fontSize": 48.644,
-      "id": "34BBC266-7460-5BB6-B772-FA4B93291BC7",
+      "id": "72F8557C-7B92-5C06-B1BF-1E4FE8B0310E",
       "layoutCanvasMinSide": 398,
       "letterSpacing": 0.0,
       "lineSpacing": 0.0,
