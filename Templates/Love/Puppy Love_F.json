@@ -1,0 +1,152 @@
+{
+  "chrome": {
+    "background_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "background_hazy_blur_radius": 48,
+    "background_image_name": "love_cards_pr__puppy_love_jpg",
+    "border_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "border_corner_radius": 0,
+    "border_width": 0,
+    "canvas_aspect": 0.5625,
+    "canvas_ratio_preset": "9:16",
+    "editor_canvas_min_side": 400,
+    "has_background_image": true
+  },
+  "dependencies": [
+    {
+      "asset_ref": "Puppy Love_F.jpg",
+      "id": "love_cards_pr__puppy_love_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Love%20Cards_PR/Puppy%20Love_F.jpg"
+    },
+    {
+      "asset_ref": "Polaroid12.22_A.png",
+      "id": "polaroidframe__polaroid12_22_a",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/PolaroidFrame/Polaroid12.22_A.png"
+    },
+    {
+      "id": "Chango-Regular",
+      "type": "font"
+    }
+  ],
+  "editor": {
+    "divider_positions": {},
+    "shared_vertex_positions": {}
+  },
+  "layout": {
+    "category": "TemplateBuilder",
+    "dividers": [],
+    "id": "template-builder-58F0BE39",
+    "isPremium": false,
+    "name": "Template builder",
+    "shared_vertices": [],
+    "slots": [],
+    "type": "grid"
+  },
+  "stickers": [
+    {
+      "hole_n_rect": [
+        0.132956,
+        0.27606,
+        0.700141,
+        0.56701
+      ],
+      "id": "3425181D-01D9-58E9-830E-6033CE2247B8",
+      "image_name": "polaroidframe__polaroid12_22_a",
+      "is_transform_locked": true,
+      "linked_canvas_photo_id": "2D8F9FDA-BFAD-56C4-BD7E-C76F56B0D7C0",
+      "n_position_x": 0.5,
+      "n_position_y": 0.6041666666666666,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.0,
+      "scale": 2.894603174603174,
+      "z_index": 110
+    },
+    {
+      "id": "2D8F9FDA-BFAD-56C4-BD7E-C76F56B0D7C0",
+      "inner_offset_height": 0,
+      "inner_offset_width": 0,
+      "inner_scale": 1,
+      "n_position_x": 0.5,
+      "n_position_y": 0.6041666666666666,
+      "offset_height": 0,
+      "offset_width": 0,
+      "parent_frame_sticker_id": "3425181D-01D9-58E9-830E-6033CE2247B8",
+      "placement_kind": "canvas_photo",
+      "rotation_radians": 0.0,
+      "scale": 2.894603174603174,
+      "z_index": 110
+    }
+  ],
+  "text_items": [
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "Chango-Regular",
+      "fontSize": 50.856,
+      "id": "733C1040-5A69-59C3-AAFC-C22E98234DB2",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.5,
+        0.1699752604166667
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "puppy love",
+      "textCase": "none",
+      "textColorHex": "#FFFFFF",
+      "textOpacity": 1,
+      "zIndex": 120
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "Chango-Regular",
+      "fontSize": 20.637,
+      "id": "8B93081C-7FB2-5360-93D2-E7BCDBE5FA27",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.5,
+        0.8906145833333333
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "if lost, return to my bed",
+      "textCase": "none",
+      "textColorHex": "#D8262F",
+      "textOpacity": 1,
+      "zIndex": 130
+    }
+  ],
+  "version": "1"
+}

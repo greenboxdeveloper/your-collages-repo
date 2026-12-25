@@ -1,0 +1,156 @@
+{
+  "chrome": {
+    "background_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "background_hazy_blur_radius": 48,
+    "background_image_name": "love_cards_pr__perfect_match_jpg",
+    "border_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "border_corner_radius": 0,
+    "border_width": 0,
+    "canvas_aspect": 0.8,
+    "canvas_ratio_preset": "4:5",
+    "editor_canvas_min_side": 400,
+    "has_background_image": true
+  },
+  "dependencies": [
+    {
+      "asset_ref": "Perfect Match.jpg",
+      "id": "love_cards_pr__perfect_match_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Love%20Cards_PR/Perfect%20Match.jpg"
+    },
+    {
+      "asset_ref": "Polaroid12.18_A.png",
+      "id": "polaroidframe__polaroid12_18_a",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/PolaroidFrame/Polaroid12.18_A.png"
+    },
+    {
+      "id": "Yellowtail-Regular",
+      "type": "font"
+    },
+    {
+      "id": "InterTight-SemiBold",
+      "type": "font"
+    }
+  ],
+  "editor": {
+    "divider_positions": {},
+    "shared_vertex_positions": {}
+  },
+  "layout": {
+    "category": "TemplateBuilder",
+    "dividers": [],
+    "id": "template-builder-079E9FAA",
+    "isPremium": false,
+    "name": "Template builder",
+    "shared_vertices": [],
+    "slots": [],
+    "type": "grid"
+  },
+  "stickers": [
+    {
+      "hole_n_rect": [
+        0.101288,
+        0.242809,
+        0.787983,
+        0.637056
+      ],
+      "id": "39B909C6-6685-5D0E-B09D-604BFA13EDE6",
+      "image_name": "polaroidframe__polaroid12_18_a",
+      "is_transform_locked": true,
+      "linked_canvas_photo_id": "41F24F72-0DFE-5E3B-98F9-1BF785861849",
+      "n_position_x": 0.4351851851851852,
+      "n_position_y": 0.30518518518518517,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.0,
+      "scale": 2.1164021164021167,
+      "z_index": 110
+    },
+    {
+      "id": "41F24F72-0DFE-5E3B-98F9-1BF785861849",
+      "inner_offset_height": 0,
+      "inner_offset_width": 0,
+      "inner_scale": 1,
+      "n_position_x": 0.4351851851851852,
+      "n_position_y": 0.30518518518518517,
+      "offset_height": 0,
+      "offset_width": 0,
+      "parent_frame_sticker_id": "39B909C6-6685-5D0E-B09D-604BFA13EDE6",
+      "placement_kind": "canvas_photo",
+      "rotation_radians": 0.0,
+      "scale": 2.1164021164021167,
+      "z_index": 110
+    }
+  ],
+  "text_items": [
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "Yellowtail-Regular",
+      "fontSize": 42.748,
+      "id": "45ECCD24-B3A5-59D2-8551-93B2CFA840D9",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.4202824074074074,
+        0.09541111111111111
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0Perfect match\u00a0",
+      "textCase": "none",
+      "textColorHex": "#FFE3C7",
+      "textOpacity": 1,
+      "zIndex": 120
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "InterTight-SemiBold",
+      "fontSize": 12.53,
+      "id": "4C4BE711-3990-5635-9A35-AD1E902F258E",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.36851851851851847,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.4356481481481482,
+        0.8595296296296296
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "careful, we\u2019re warm",
+      "textCase": "none",
+      "textColorHex": "#FFE3C7",
+      "textOpacity": 1,
+      "zIndex": 130
+    }
+  ],
+  "version": "1"
+}

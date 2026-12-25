@@ -1,0 +1,152 @@
+{
+  "chrome": {
+    "background_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "background_hazy_blur_radius": 48,
+    "background_image_name": "love_cards_pr__bullseye_jpg",
+    "border_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "border_corner_radius": 0,
+    "border_width": 0,
+    "canvas_aspect": 1.0,
+    "canvas_ratio_preset": "1:1",
+    "editor_canvas_min_side": 400,
+    "has_background_image": true
+  },
+  "dependencies": [
+    {
+      "asset_ref": "Bullseye.jpg",
+      "id": "love_cards_pr__bullseye_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Love%20Cards_PR/Bullseye.jpg"
+    },
+    {
+      "asset_ref": "Polaroid12.20_A.png",
+      "id": "polaroidframe__polaroid12_20_a",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/PolaroidFrame/Polaroid12.20_A.png"
+    },
+    {
+      "id": "Caprasimo-Regular",
+      "type": "font"
+    }
+  ],
+  "editor": {
+    "divider_positions": {},
+    "shared_vertex_positions": {}
+  },
+  "layout": {
+    "category": "TemplateBuilder",
+    "dividers": [],
+    "id": "template-builder-F9DF82BE",
+    "isPremium": false,
+    "name": "Template builder",
+    "shared_vertices": [],
+    "slots": [],
+    "type": "grid"
+  },
+  "stickers": [
+    {
+      "hole_n_rect": [
+        0.044866,
+        0.425511,
+        0.460742,
+        0.519961
+      ],
+      "id": "22E6BE6E-0430-5E5F-84F1-375CD1803794",
+      "image_name": "polaroidframe__polaroid12_20_a",
+      "is_transform_locked": true,
+      "linked_canvas_photo_id": "F8A1836B-E209-5A25-BBF9-546E2A641686",
+      "n_position_x": 0.6611111111111111,
+      "n_position_y": 0.3824074074074074,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.0,
+      "scale": 1.8121693121693123,
+      "z_index": 110
+    },
+    {
+      "id": "F8A1836B-E209-5A25-BBF9-546E2A641686",
+      "inner_offset_height": 0,
+      "inner_offset_width": 0,
+      "inner_scale": 1,
+      "n_position_x": 0.6611111111111111,
+      "n_position_y": 0.3824074074074074,
+      "offset_height": 0,
+      "offset_width": 0,
+      "parent_frame_sticker_id": "22E6BE6E-0430-5E5F-84F1-375CD1803794",
+      "placement_kind": "canvas_photo",
+      "rotation_radians": 0.0,
+      "scale": 1.8121693121693123,
+      "z_index": 110
+    }
+  ],
+  "text_items": [
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "Caprasimo-Regular",
+      "fontSize": 29.481,
+      "id": "41F8AF35-55A0-538F-9BBA-3A70065EF199",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.2212037037037037,
+        0.07314814814814814
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "good aim,",
+      "textCase": "none",
+      "textColorHex": "#17493A",
+      "textOpacity": 1,
+      "zIndex": 120
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "Caprasimo-Regular",
+      "fontSize": 29.481,
+      "id": "432FF2AE-844A-52D2-BF6D-6C8610FB10A4",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.8526851851851852,
+        0.9231481481481482
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "cupid",
+      "textCase": "none",
+      "textColorHex": "#17493A",
+      "textOpacity": 1,
+      "zIndex": 130
+    }
+  ],
+  "version": "1"
+}

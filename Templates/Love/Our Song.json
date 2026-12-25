@@ -1,0 +1,225 @@
+{
+  "chrome": {
+    "background_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "background_hazy_blur_radius": 48,
+    "background_image_name": "love_cards_pr__our_song_jpg",
+    "border_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "border_corner_radius": 0,
+    "border_width": 0,
+    "canvas_aspect": 1.0,
+    "canvas_ratio_preset": "1:1",
+    "editor_canvas_min_side": 400,
+    "has_background_image": true
+  },
+  "dependencies": [
+    {
+      "asset_ref": "Our Song.jpg",
+      "id": "love_cards_pr__our_song_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Love%20Cards_PR/Our%20Song.jpg"
+    },
+    {
+      "asset_ref": "Polaroid12.17_A.png",
+      "id": "polaroidframe__polaroid12_17_a",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/PolaroidFrame/Polaroid12.17_A.png"
+    },
+    {
+      "asset_ref": "Polaroid12.17_B.png",
+      "id": "polaroidframe__polaroid12_17_b",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/PolaroidFrame/Polaroid12.17_B.png"
+    },
+    {
+      "id": "Yellowtail-Regular",
+      "type": "font"
+    },
+    {
+      "id": "InterTight-SemiBold",
+      "type": "font"
+    }
+  ],
+  "editor": {
+    "divider_positions": {},
+    "shared_vertex_positions": {}
+  },
+  "layout": {
+    "category": "TemplateBuilder",
+    "dividers": [],
+    "id": "template-builder-ED13FF5B",
+    "isPremium": false,
+    "name": "Template builder",
+    "shared_vertices": [],
+    "slots": [],
+    "type": "grid"
+  },
+  "stickers": [
+    {
+      "hole_n_rect": [
+        0.311808,
+        0.297952,
+        0.354244,
+        0.357542
+      ],
+      "id": "F4E6EB63-629B-59D6-8BDF-89A40BB0826E",
+      "image_name": "polaroidframe__polaroid12_17_a",
+      "is_transform_locked": true,
+      "linked_canvas_photo_id": "2435AACB-E1FD-5FEE-9CDA-2B4BA23D65D2",
+      "n_position_x": 0.6814814814814815,
+      "n_position_y": 0.362962962962963,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.0,
+      "scale": 2.026455026455027,
+      "z_index": 110
+    },
+    {
+      "id": "2435AACB-E1FD-5FEE-9CDA-2B4BA23D65D2",
+      "inner_offset_height": 0,
+      "inner_offset_width": 0,
+      "inner_scale": 1,
+      "n_position_x": 0.6814814814814815,
+      "n_position_y": 0.362962962962963,
+      "offset_height": 0,
+      "offset_width": 0,
+      "parent_frame_sticker_id": "F4E6EB63-629B-59D6-8BDF-89A40BB0826E",
+      "placement_kind": "canvas_photo",
+      "rotation_radians": 0.0,
+      "scale": 2.026455026455027,
+      "z_index": 110
+    },
+    {
+      "hole_n_rect": [
+        0.087081,
+        0.071705,
+        0.815311,
+        0.825581
+      ],
+      "id": "B04D9117-9034-51E3-A84C-F317E8FB2AAE",
+      "image_name": "polaroidframe__polaroid12_17_b",
+      "is_transform_locked": true,
+      "linked_canvas_photo_id": "63F403DF-A819-5542-A6BA-6C77498F5246",
+      "n_position_x": 0.3333333333333333,
+      "n_position_y": 0.362962962962963,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": -0.03490658503988659,
+      "scale": 1.8915343915343916,
+      "z_index": 120
+    },
+    {
+      "id": "63F403DF-A819-5542-A6BA-6C77498F5246",
+      "inner_offset_height": 0,
+      "inner_offset_width": 0,
+      "inner_scale": 1,
+      "n_position_x": 0.3333333333333333,
+      "n_position_y": 0.362962962962963,
+      "offset_height": 0,
+      "offset_width": 0,
+      "parent_frame_sticker_id": "B04D9117-9034-51E3-A84C-F317E8FB2AAE",
+      "placement_kind": "canvas_photo",
+      "rotation_radians": -0.03490658503988659,
+      "scale": 1.8915343915343916,
+      "z_index": 120
+    }
+  ],
+  "text_items": [
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "Yellowtail-Regular",
+      "fontSize": 55.278,
+      "id": "67CD253B-6709-5978-9369-1522E058F8A4",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.2554976851851852,
+        0.7291087962962963
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0Our song\u00a0",
+      "textCase": "none",
+      "textColorHex": "#7E2230",
+      "textOpacity": 1,
+      "zIndex": 130
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "InterTight-SemiBold",
+      "fontSize": 14.741,
+      "id": "52AFB7C4-7043-5DAC-A328-502DD662AB0B",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.7601388888888889,
+        0.7328240740740741
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "side A: the day we met",
+      "textCase": "none",
+      "textColorHex": "#7E2230",
+      "textOpacity": 1,
+      "zIndex": 140
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "InterTight-SemiBold",
+      "fontSize": 14.741,
+      "id": "F3E141ED-6F87-52A9-98C2-19154FA90538",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.7596759259259258,
+        0.7809722222222223
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0side B: every day after\u00a0",
+      "textCase": "none",
+      "textColorHex": "#7E2230",
+      "textOpacity": 1,
+      "zIndex": 150
+    }
+  ],
+  "version": "1"
+}
