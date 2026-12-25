@@ -1,0 +1,406 @@
+{
+  "chrome": {
+    "background_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "background_hazy_blur_radius": 48,
+    "border_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "border_corner_radius": 0,
+    "border_width": 0,
+    "canvas_aspect": 4.8,
+    "canvas_carousel_slides": 6,
+    "canvas_custom_height": 1350,
+    "canvas_custom_width": 6480,
+    "editor_canvas_min_side": 400,
+    "has_background_image": false,
+    "slide_backgrounds": [
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "love_pages_pr__red_thread_1_jpg",
+        "slide": 0
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "love_pages_pr__red_thread_2_jpg",
+        "slide": 1
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "love_pages_pr__red_thread_3_jpg",
+        "slide": 2
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "love_pages_pr__red_thread_4_jpg",
+        "slide": 3
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "love_pages_pr__red_thread_5_jpg",
+        "slide": 4
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "love_pages_pr__red_thread_6_jpg",
+        "slide": 5
+      }
+    ]
+  },
+  "dependencies": [
+    {
+      "asset_ref": "Red Thread 1.jpg",
+      "id": "love_pages_pr__red_thread_1_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Love%20Pages_PR/Red%20Thread%201.jpg"
+    },
+    {
+      "asset_ref": "Red Thread 2.jpg",
+      "id": "love_pages_pr__red_thread_2_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Love%20Pages_PR/Red%20Thread%202.jpg"
+    },
+    {
+      "asset_ref": "Red Thread 3.jpg",
+      "id": "love_pages_pr__red_thread_3_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Love%20Pages_PR/Red%20Thread%203.jpg"
+    },
+    {
+      "asset_ref": "Red Thread 4.jpg",
+      "id": "love_pages_pr__red_thread_4_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Love%20Pages_PR/Red%20Thread%204.jpg"
+    },
+    {
+      "asset_ref": "Red Thread 5.jpg",
+      "id": "love_pages_pr__red_thread_5_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Love%20Pages_PR/Red%20Thread%205.jpg"
+    },
+    {
+      "asset_ref": "Red Thread 6.jpg",
+      "id": "love_pages_pr__red_thread_6_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Love%20Pages_PR/Red%20Thread%206.jpg"
+    },
+    {
+      "asset_ref": "Polaroid12.9_A.png",
+      "id": "polaroidframe__polaroid12_9_a",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/PolaroidFrame/Polaroid12.9_A.png"
+    },
+    {
+      "asset_ref": "Polaroid12.9_B.png",
+      "id": "polaroidframe__polaroid12_9_b",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/PolaroidFrame/Polaroid12.9_B.png"
+    },
+    {
+      "asset_ref": "Polaroid12.9_C.png",
+      "id": "polaroidframe__polaroid12_9_c",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/PolaroidFrame/Polaroid12.9_C.png"
+    }
+  ],
+  "editor": {
+    "divider_positions": {},
+    "shared_vertex_positions": {}
+  },
+  "layout": {
+    "category": "TemplateBuilder",
+    "dividers": [],
+    "id": "template-builder-79CB058C",
+    "isPremium": false,
+    "name": "Template builder",
+    "shared_vertices": [],
+    "slots": [],
+    "type": "grid"
+  },
+  "stickers": [
+    {
+      "hole_n_rect": [
+        0.076602,
+        0.04189,
+        0.835655,
+        0.880773
+      ],
+      "id": "9F234635-18AE-5B3D-8AB9-AB354130EA9E",
+      "image_name": "polaroidframe__polaroid12_9_a",
+      "is_transform_locked": true,
+      "linked_canvas_photo_id": "8C2F3FE1-BBFA-564D-9E47-2955483FE5E2",
+      "n_position_x": 0.07716049382716049,
+      "n_position_y": 0.4444444444444444,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": -0.020943951023931952,
+      "scale": 2.201058201058201,
+      "z_index": 110
+    },
+    {
+      "id": "8C2F3FE1-BBFA-564D-9E47-2955483FE5E2",
+      "inner_offset_height": 0,
+      "inner_offset_width": 0,
+      "inner_scale": 1,
+      "n_position_x": 0.07716049382716049,
+      "n_position_y": 0.4444444444444444,
+      "offset_height": 0,
+      "offset_width": 0,
+      "parent_frame_sticker_id": "9F234635-18AE-5B3D-8AB9-AB354130EA9E",
+      "placement_kind": "canvas_photo",
+      "rotation_radians": -0.020943951023931952,
+      "scale": 2.201058201058201,
+      "z_index": 110
+    },
+    {
+      "hole_n_rect": [
+        0.076602,
+        0.04189,
+        0.835655,
+        0.880773
+      ],
+      "id": "32ED50EB-1BBD-56E7-AC3B-536694DAF29F",
+      "image_name": "polaroidframe__polaroid12_9_a",
+      "is_transform_locked": true,
+      "linked_canvas_photo_id": "AD85E01E-855E-549E-B9DA-8200056363E7",
+      "n_position_x": 0.23148148148148148,
+      "n_position_y": 0.37037037037037035,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.024434609527920613,
+      "scale": 1.8201058201058202,
+      "z_index": 120
+    },
+    {
+      "id": "AD85E01E-855E-549E-B9DA-8200056363E7",
+      "inner_offset_height": 0,
+      "inner_offset_width": 0,
+      "inner_scale": 1,
+      "n_position_x": 0.23148148148148148,
+      "n_position_y": 0.37037037037037035,
+      "offset_height": 0,
+      "offset_width": 0,
+      "parent_frame_sticker_id": "32ED50EB-1BBD-56E7-AC3B-536694DAF29F",
+      "placement_kind": "canvas_photo",
+      "rotation_radians": 0.024434609527920613,
+      "scale": 1.8201058201058202,
+      "z_index": 120
+    },
+    {
+      "hole_n_rect": [
+        0.106178,
+        0.061807,
+        0.772201,
+        0.824089
+      ],
+      "id": "E3E704CB-2FDC-567B-98E9-368FC3099CCA",
+      "image_name": "polaroidframe__polaroid12_9_b",
+      "is_transform_locked": true,
+      "linked_canvas_photo_id": "E9C14A71-FABD-5342-8287-1E8E36A5FBF1",
+      "n_position_x": 0.29552469135802467,
+      "n_position_y": 0.5333333333333333,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": -0.041887902047863905,
+      "scale": 1.1851851851851851,
+      "z_index": 130
+    },
+    {
+      "id": "E9C14A71-FABD-5342-8287-1E8E36A5FBF1",
+      "inner_offset_height": 0,
+      "inner_offset_width": 0,
+      "inner_scale": 1,
+      "n_position_x": 0.29552469135802467,
+      "n_position_y": 0.5333333333333333,
+      "offset_height": 0,
+      "offset_width": 0,
+      "parent_frame_sticker_id": "E3E704CB-2FDC-567B-98E9-368FC3099CCA",
+      "placement_kind": "canvas_photo",
+      "rotation_radians": -0.041887902047863905,
+      "scale": 1.1851851851851851,
+      "z_index": 130
+    },
+    {
+      "hole_n_rect": [
+        0.033578,
+        0.041009,
+        0.927961,
+        0.883281
+      ],
+      "id": "669D82FB-0D99-5E7B-9301-C88238B3C2C9",
+      "image_name": "polaroidframe__polaroid12_9_c",
+      "is_transform_locked": true,
+      "linked_canvas_photo_id": "CF002DC4-DCF1-5E39-B762-5F20408B1DB5",
+      "n_position_x": 0.5,
+      "n_position_y": 0.4,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.008726646259971648,
+      "scale": 2.074074074074074,
+      "z_index": 140
+    },
+    {
+      "id": "CF002DC4-DCF1-5E39-B762-5F20408B1DB5",
+      "inner_offset_height": 0,
+      "inner_offset_width": 0,
+      "inner_scale": 1,
+      "n_position_x": 0.5,
+      "n_position_y": 0.4,
+      "offset_height": 0,
+      "offset_width": 0,
+      "parent_frame_sticker_id": "669D82FB-0D99-5E7B-9301-C88238B3C2C9",
+      "placement_kind": "canvas_photo",
+      "rotation_radians": 0.008726646259971648,
+      "scale": 2.074074074074074,
+      "z_index": 140
+    },
+    {
+      "hole_n_rect": [
+        0.106178,
+        0.061807,
+        0.772201,
+        0.824089
+      ],
+      "id": "B833A6E7-F681-59F6-925C-D771BCD325D2",
+      "image_name": "polaroidframe__polaroid12_9_b",
+      "is_transform_locked": true,
+      "linked_canvas_photo_id": "7E006138-666E-514E-B646-DEC4F485772D",
+      "n_position_x": 0.7106481481481481,
+      "n_position_y": 0.3111111111111111,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": -0.031415926535897934,
+      "scale": 1.3544973544973546,
+      "z_index": 150
+    },
+    {
+      "id": "7E006138-666E-514E-B646-DEC4F485772D",
+      "inner_offset_height": 0,
+      "inner_offset_width": 0,
+      "inner_scale": 1,
+      "n_position_x": 0.7106481481481481,
+      "n_position_y": 0.3111111111111111,
+      "offset_height": 0,
+      "offset_width": 0,
+      "parent_frame_sticker_id": "B833A6E7-F681-59F6-925C-D771BCD325D2",
+      "placement_kind": "canvas_photo",
+      "rotation_radians": -0.031415926535897934,
+      "scale": 1.3544973544973546,
+      "z_index": 150
+    },
+    {
+      "hole_n_rect": [
+        0.106178,
+        0.061807,
+        0.772201,
+        0.824089
+      ],
+      "id": "68A94C9F-6C41-5595-B71E-B646E0106704",
+      "image_name": "polaroidframe__polaroid12_9_b",
+      "is_transform_locked": true,
+      "linked_canvas_photo_id": "B4832E9B-560B-5596-8AB3-FD77848AFFC6",
+      "n_position_x": 0.7893518518518519,
+      "n_position_y": 0.5111111111111111,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.027925268031909273,
+      "scale": 1.3544973544973546,
+      "z_index": 160
+    },
+    {
+      "id": "B4832E9B-560B-5596-8AB3-FD77848AFFC6",
+      "inner_offset_height": 0,
+      "inner_offset_width": 0,
+      "inner_scale": 1,
+      "n_position_x": 0.7893518518518519,
+      "n_position_y": 0.5111111111111111,
+      "offset_height": 0,
+      "offset_width": 0,
+      "parent_frame_sticker_id": "68A94C9F-6C41-5595-B71E-B646E0106704",
+      "placement_kind": "canvas_photo",
+      "rotation_radians": 0.027925268031909273,
+      "scale": 1.3544973544973546,
+      "z_index": 160
+    },
+    {
+      "hole_n_rect": [
+        0.076602,
+        0.04189,
+        0.835655,
+        0.880773
+      ],
+      "id": "089BD991-AFCD-5461-8175-41630795088F",
+      "image_name": "polaroidframe__polaroid12_9_a",
+      "is_transform_locked": true,
+      "linked_canvas_photo_id": "6CD062AF-BB1F-5C58-A6FD-A7A101BB426E",
+      "n_position_x": 0.9166666666666666,
+      "n_position_y": 0.3851851851851852,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": -0.013962634015954637,
+      "scale": 1.9894179894179895,
+      "z_index": 170
+    },
+    {
+      "id": "6CD062AF-BB1F-5C58-A6FD-A7A101BB426E",
+      "inner_offset_height": 0,
+      "inner_offset_width": 0,
+      "inner_scale": 1,
+      "n_position_x": 0.9166666666666666,
+      "n_position_y": 0.3851851851851852,
+      "offset_height": 0,
+      "offset_width": 0,
+      "parent_frame_sticker_id": "089BD991-AFCD-5461-8175-41630795088F",
+      "placement_kind": "canvas_photo",
+      "rotation_radians": -0.013962634015954637,
+      "scale": 1.9894179894179895,
+      "z_index": 170
+    }
+  ],
+  "text_items": [],
+  "version": "1"
+}
