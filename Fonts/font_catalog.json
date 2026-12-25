@@ -1,5 +1,5 @@
 {
-  "version": "4.1",
+  "version": "4.2",
   "categories": [
     {
       "id": "en",
@@ -107,6 +107,16 @@
           "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/bowlby-one-ofl.txt"
         },
         {
+          "id": "en__caprasimo",
+          "displayName": "Caprasimo",
+          "postScriptName": "Caprasimo-Regular",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Caprasimo_PR.ttf",
+          "remoteDirectory": "English",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/caprasimo-ofl.txt"
+        },
+        {
           "id": "en__caveat",
           "displayName": "Caveat",
           "postScriptName": "CaveatRoman-Bold",
@@ -157,6 +167,16 @@
           "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/cormorant-garamond-ofl.txt"
         },
         {
+          "id": "en__courier_prime",
+          "displayName": "Courier Prime",
+          "postScriptName": "CourierPrime-Bold",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Courier Prime_PR.ttf",
+          "remoteDirectory": "English",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/courier-prime-ofl.txt"
+        },
+        {
           "id": "en__covered_by_your_grace",
           "displayName": "Covered By Your Grace",
           "postScriptName": "CoveredByYourGrace",
@@ -205,6 +225,16 @@
           "fileName": "Flaemische Kanzleischrift_a.ttf",
           "remoteDirectory": "English",
           "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/1001fonts-flaemische-kanzleischrift-eula.txt"
+        },
+        {
+          "id": "en__gloock",
+          "displayName": "Gloock",
+          "postScriptName": "Gloock-Regular",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Gloock_PR.ttf",
+          "remoteDirectory": "English",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/gloock-ofl.txt"
         },
         {
           "id": "en__great_vibes",
@@ -397,6 +427,16 @@
           "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/playfair-display-ofl.txt"
         },
         {
+          "id": "en__reenie_beanie",
+          "displayName": "Reenie Beanie",
+          "postScriptName": "ReenieBeanie",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Reenie Beanie_PR.ttf",
+          "remoteDirectory": "English",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/reenie-beanie-ofl.txt"
+        },
+        {
           "id": "en__rhigen",
           "displayName": "Rhigen",
           "postScriptName": "Rhigen",
@@ -435,6 +475,16 @@
           "fileName": "Special Elite_PR.ttf",
           "remoteDirectory": "English",
           "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/specialelite-apache.txt"
+        },
+        {
+          "id": "en__yellowtail",
+          "displayName": "Yellowtail",
+          "postScriptName": "Yellowtail-Regular",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Yellowtail_PR.ttf",
+          "remoteDirectory": "English",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/yellowtail-apache.txt"
         }
       ]
     }

@@ -1,5 +1,5 @@
 {
-  "version": "1.9",
+  "version": "2.0",
   "templates": [
     {
       "id": "carousel_christmas__slow_morning",
@@ -1611,6 +1611,272 @@
         "pink"
       ],
       "after": "christmas__wrapped_with_love"
+    },
+    {
+      "id": "carousel_love__two_lines",
+      "title": "Two Lines",
+      "category": "Love Carousels",
+      "category_folder": "Love",
+      "recipe": "Two Lines.json",
+      "preview": "Two Lines.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true,
+      "min_app": "3.2.5",
+      "slides": 6,
+      "slide_width": 1080,
+      "slide_height": 1350,
+      "slide_previews": [
+        "Two Lines_s1.jpg",
+        "Two Lines_s2.jpg",
+        "Two Lines_s3.jpg",
+        "Two Lines_s4.jpg",
+        "Two Lines_s5.jpg",
+        "Two Lines_s6.jpg"
+      ],
+      "after": "birthday__birthday_01"
+    },
+    {
+      "id": "carousel_love__loves_me",
+      "title": "Loves Me",
+      "category": "Love Carousels",
+      "category_folder": "Love",
+      "recipe": "Loves Me_F.json",
+      "preview": "Loves Me.jpg",
+      "is_premium": false,
+      "neutral_empty_slots": true,
+      "min_app": "3.2.5",
+      "slides": 6,
+      "slide_width": 1080,
+      "slide_height": 1350,
+      "slide_previews": [
+        "Loves Me_s1.jpg",
+        "Loves Me_s2.jpg",
+        "Loves Me_s3.jpg",
+        "Loves Me_s4.jpg",
+        "Loves Me_s5.jpg",
+        "Loves Me_s6.jpg"
+      ],
+      "after": "birthday__birthday_01"
+    },
+    {
+      "id": "carousel_love__dear_you",
+      "title": "Dear You",
+      "category": "Love Carousels",
+      "category_folder": "Love",
+      "recipe": "Dear You.json",
+      "preview": "Dear You.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true,
+      "min_app": "3.2.5",
+      "slides": 5,
+      "slide_width": 1080,
+      "slide_height": 1350,
+      "slide_previews": [
+        "Dear You_s1.jpg",
+        "Dear You_s2.jpg",
+        "Dear You_s3.jpg",
+        "Dear You_s4.jpg",
+        "Dear You_s5.jpg"
+      ],
+      "after": "birthday__birthday_01"
+    },
+    {
+      "id": "carousel_love__friendship_bracelet",
+      "title": "Friendship Bracelet",
+      "category": "Love Carousels",
+      "category_folder": "Love",
+      "recipe": "Friendship Bracelet.json",
+      "preview": "Friendship Bracelet.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true,
+      "min_app": "3.2.5",
+      "slides": 5,
+      "slide_width": 1080,
+      "slide_height": 1350,
+      "slide_previews": [
+        "Friendship Bracelet_s1.jpg",
+        "Friendship Bracelet_s2.jpg",
+        "Friendship Bracelet_s3.jpg",
+        "Friendship Bracelet_s4.jpg",
+        "Friendship Bracelet_s5.jpg"
+      ],
+      "after": "birthday__birthday_01"
+    },
+    {
+      "id": "carousel_love__zero_miles",
+      "title": "Zero Miles",
+      "category": "Love Carousels",
+      "category_folder": "Love",
+      "recipe": "Zero Miles.json",
+      "preview": "Zero Miles.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true,
+      "min_app": "3.2.5",
+      "slides": 5,
+      "slide_width": 1080,
+      "slide_height": 1350,
+      "slide_previews": [
+        "Zero Miles_s1.jpg",
+        "Zero Miles_s2.jpg",
+        "Zero Miles_s3.jpg",
+        "Zero Miles_s4.jpg",
+        "Zero Miles_s5.jpg"
+      ],
+      "after": "birthday__birthday_01"
+    },
+    {
+      "id": "carousel_love__red_thread",
+      "title": "Red Thread",
+      "category": "Love Carousels",
+      "category_folder": "Love",
+      "recipe": "Red Thread.json",
+      "preview": "Red Thread.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true,
+      "min_app": "3.2.5",
+      "slides": 6,
+      "slide_width": 1080,
+      "slide_height": 1350,
+      "slide_previews": [
+        "Red Thread_s1.jpg",
+        "Red Thread_s2.jpg",
+        "Red Thread_s3.jpg",
+        "Red Thread_s4.jpg",
+        "Red Thread_s5.jpg",
+        "Red Thread_s6.jpg"
+      ],
+      "after": "birthday__birthday_01"
+    },
+    {
+      "id": "carousel_love__i_was_never_here",
+      "title": "I Was Never Here",
+      "category": "Love Carousels",
+      "category_folder": "Love",
+      "recipe": "I Was Never Here_F.json",
+      "preview": "I Was Never Here.jpg",
+      "is_premium": false,
+      "neutral_empty_slots": true,
+      "min_app": "3.2.5",
+      "slides": 5,
+      "slide_width": 1080,
+      "slide_height": 1350,
+      "slide_previews": [
+        "I Was Never Here_s1.jpg",
+        "I Was Never Here_s2.jpg",
+        "I Was Never Here_s3.jpg",
+        "I Was Never Here_s4.jpg",
+        "I Was Never Here_s5.jpg"
+      ],
+      "after": "birthday__birthday_01"
+    },
+    {
+      "id": "carousel_love__closer",
+      "title": "Closer",
+      "category": "Love Carousels",
+      "category_folder": "Love",
+      "recipe": "Closer_F.json",
+      "preview": "Closer.jpg",
+      "is_premium": false,
+      "neutral_empty_slots": true,
+      "min_app": "3.2.5",
+      "slides": 4,
+      "slide_width": 1080,
+      "slide_height": 1350,
+      "slide_previews": [
+        "Closer_s1.jpg",
+        "Closer_s2.jpg",
+        "Closer_s3.jpg",
+        "Closer_s4.jpg"
+      ],
+      "after": "birthday__birthday_01"
+    },
+    {
+      "id": "carousel_love__spaghetti_for_two",
+      "title": "Spaghetti For Two",
+      "category": "Love Carousels",
+      "category_folder": "Love",
+      "recipe": "Spaghetti for Two.json",
+      "preview": "Spaghetti for Two.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true,
+      "min_app": "3.2.5",
+      "slides": 5,
+      "slide_width": 1080,
+      "slide_height": 1350,
+      "slide_previews": [
+        "Spaghetti for Two_s1.jpg",
+        "Spaghetti for Two_s2.jpg",
+        "Spaghetti for Two_s3.jpg",
+        "Spaghetti for Two_s4.jpg",
+        "Spaghetti for Two_s5.jpg"
+      ],
+      "after": "birthday__birthday_01"
+    },
+    {
+      "id": "carousel_love__double_feature",
+      "title": "Double Feature",
+      "category": "Love Carousels",
+      "category_folder": "Love",
+      "recipe": "Double Feature.json",
+      "preview": "Double Feature.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true,
+      "min_app": "3.2.5",
+      "slides": 5,
+      "slide_width": 1080,
+      "slide_height": 1350,
+      "slide_previews": [
+        "Double Feature_s1.jpg",
+        "Double Feature_s2.jpg",
+        "Double Feature_s3.jpg",
+        "Double Feature_s4.jpg",
+        "Double Feature_s5.jpg"
+      ],
+      "after": "birthday__birthday_01"
+    },
+    {
+      "id": "carousel_love__left_at_my_place",
+      "title": "Left At My Place",
+      "category": "Love Carousels",
+      "category_folder": "Love",
+      "recipe": "Left at My Place.json",
+      "preview": "Left at My Place.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true,
+      "min_app": "3.2.5",
+      "slides": 6,
+      "slide_width": 1080,
+      "slide_height": 1350,
+      "slide_previews": [
+        "Left at My Place_s1.jpg",
+        "Left at My Place_s2.jpg",
+        "Left at My Place_s3.jpg",
+        "Left at My Place_s4.jpg",
+        "Left at My Place_s5.jpg",
+        "Left at My Place_s6.jpg"
+      ],
+      "after": "birthday__birthday_01"
+    },
+    {
+      "id": "carousel_love__table_for_one",
+      "title": "Table For One",
+      "category": "Love Carousels",
+      "category_folder": "Love",
+      "recipe": "Table for One.json",
+      "preview": "Table for One.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true,
+      "min_app": "3.2.5",
+      "slides": 4,
+      "slide_width": 1080,
+      "slide_height": 1350,
+      "slide_previews": [
+        "Table for One_s1.jpg",
+        "Table for One_s2.jpg",
+        "Table for One_s3.jpg",
+        "Table for One_s4.jpg"
+      ],
+      "after": "birthday__birthday_01"
     }
   ],
   "pack_order": [
