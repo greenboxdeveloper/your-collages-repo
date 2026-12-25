@@ -1,5 +1,5 @@
 {
-  "version": "2.1",
+  "version": "2.2",
   "templates": [
     {
       "id": "carousel_christmas__slow_morning",
@@ -1641,7 +1641,7 @@
       "category": "Love Carousels",
       "category_folder": "Love",
       "recipe": "Loves Me_F.json",
-      "preview": "Loves Me.jpg",
+      "preview": "Loves Me.jpeg",
       "is_premium": false,
       "neutral_empty_slots": true,
       "min_app": "3.2.5",
@@ -1649,7 +1649,7 @@
       "slide_width": 1080,
       "slide_height": 1350,
       "slide_previews": [
-        "Loves Me_s1.jpg",
+        "Loves Me_s1.jpeg",
         "Loves Me_s2.jpg",
         "Loves Me_s3.jpg",
         "Loves Me_s4.jpg",
@@ -1775,7 +1775,7 @@
       "category": "Love Carousels",
       "category_folder": "Love",
       "recipe": "Closer_F.json",
-      "preview": "Closer.jpg",
+      "preview": "Closer.jpeg",
       "is_premium": false,
       "neutral_empty_slots": true,
       "min_app": "3.2.5",
@@ -1783,7 +1783,7 @@
       "slide_width": 1080,
       "slide_height": 1350,
       "slide_previews": [
-        "Closer_s1.jpg",
+        "Closer_s1.jpeg",
         "Closer_s2.jpg",
         "Closer_s3.jpg",
         "Closer_s4.jpg"
@@ -1796,7 +1796,7 @@
       "category": "Love Carousels",
       "category_folder": "Love",
       "recipe": "Spaghetti for Two.json",
-      "preview": "Spaghetti for Two.jpg",
+      "preview": "Spaghetti for Two.jpeg",
       "is_premium": true,
       "neutral_empty_slots": true,
       "min_app": "3.2.5",
@@ -1804,7 +1804,7 @@
       "slide_width": 1080,
       "slide_height": 1350,
       "slide_previews": [
-        "Spaghetti for Two_s1.jpg",
+        "Spaghetti for Two_s1.jpeg",
         "Spaghetti for Two_s2.jpg",
         "Spaghetti for Two_s3.jpg",
         "Spaghetti for Two_s4.jpg",
@@ -1830,7 +1830,7 @@
         "Double Feature_s2.jpg",
         "Double Feature_s3.jpg",
         "Double Feature_s4.jpg",
-        "Double Feature_s5.jpg"
+        "Double Feature_s5.jpeg"
       ],
       "after": "love__bullseye"
     },
