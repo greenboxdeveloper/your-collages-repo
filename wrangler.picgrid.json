@@ -1,0 +1,12 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "picgrid-content",
+  "compatibility_date": "2026-05-01",
+  "workers_dev": false,
+  "routes": [
+    { "pattern": "content.picgrid.app", "custom_domain": true }
+  ],
+  "assets": {
+    "directory": "."
+  }
+}
