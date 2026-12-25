@@ -159,7 +159,9 @@ jobs:
 
       # Same files, second address: https://content.picgrid.app (Cloudflare account of picgrid.app).
       # App versions up to 3.2.5 only know the workers.dev address above, so BOTH uploads have to stay.
-      # Skipped until the two PICGRID_ secrets exist. A problem here never blocks the first address.
+      # Its key may only update the Worker "picgrid-content". The address itself is set in the Cloudflare
+      # dashboard (Domains), so wrangler.picgrid.json must not contain "routes".
+      # Skipped without the two PICGRID_ secrets. A problem here never blocks the first address.
       - name: Deploy to content.picgrid.app
         if: env.PICGRID_READY == 'true'
         continue-on-error: true
