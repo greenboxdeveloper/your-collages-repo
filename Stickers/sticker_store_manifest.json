@@ -1,5 +1,5 @@
 {
-  "version": "6.1",
+  "version": "6.2",
   "categories": [
     {
       "id": "animals",
@@ -2887,7 +2887,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 5
+      "storeOrder": 7
     },
     {
       "id": "christmas_cute",
@@ -3062,7 +3062,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 0
+      "storeOrder": 2
     },
     {
       "id": "christmas_decor_pr",
@@ -3278,7 +3278,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 1
+      "storeOrder": 3
     },
     {
       "id": "christmas_greenery",
@@ -3388,7 +3388,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 4
+      "storeOrder": 6
     },
     {
       "id": "christmas_pages_pr",
@@ -4020,7 +4020,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 2
+      "storeOrder": 4
     },
     {
       "id": "christmas_words_pr",
@@ -4185,7 +4185,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 3
+      "storeOrder": 5
     },
     {
       "id": "classic_emoji",
@@ -8333,7 +8333,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 7
+      "storeOrder": 1
     },
     {
       "id": "new_year_pages_pr",
@@ -8845,7 +8845,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 6
+      "storeOrder": 0
     },
     {
       "id": "ocean_treasures",
