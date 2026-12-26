@@ -10,6 +10,24 @@
   },
   "sections": [
     {
+      "title": "New Year Carousels",
+      "subtitle": "Your 2026 in a swipe",
+      "display_size": "small",
+      "store": "Templates",
+      "pack": "New Year Carousels",
+      "count": "all",
+      "pin_top": true
+    },
+    {
+      "title": "New Year Templates",
+      "subtitle": "Celebrate 2027",
+      "display_size": "small",
+      "store": "Templates",
+      "pack": "New Year",
+      "count": "all",
+      "pin_top": true
+    },
+    {
       "title": "Merry Christmas 🎄",
       "subtitle": "Holiday cards with your family photos",
       "display_size": "hero",
@@ -32,24 +50,6 @@
       "display_size": "small",
       "store": "Templates",
       "pack": "Christmas Carousels",
-      "count": "all",
-      "pin_top": true
-    },
-    {
-      "title": "New Year Carousels",
-      "subtitle": "Your 2026 in a swipe",
-      "display_size": "small",
-      "store": "Templates",
-      "pack": "New Year Carousels",
-      "count": "all",
-      "pin_top": true
-    },
-    {
-      "title": "New Year Templates",
-      "subtitle": "Celebrate 2027",
-      "display_size": "small",
-      "store": "Templates",
-      "pack": "New Year",
       "count": "all",
       "pin_top": true
     },
