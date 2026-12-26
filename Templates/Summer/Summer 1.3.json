@@ -41,9 +41,9 @@
     },
     {
       "asset_ref" : "Doodle_SocialMedia_14.png",
-      "id" : "doodles_socialmedia_pr__doodle_socialmedia_14",
+      "id" : "Doodle_SocialMedia_14.png",
       "type" : "sticker",
-      "url" : "https:\/\/photocollagemaker.john4shine.workers.dev\/Stickers\/Doodles_SocialMedia_PR\/Doodle_SocialMedia_14.png"
+      "url" : "https:\/\/photocollagemaker.john4shine.workers.dev\/Stickers\/Social%20Buzz_PR\/Doodle_SocialMedia_14.png"
     },
     {
       "asset_ref" : "Doodle_Arrow_08.png",
@@ -149,7 +149,7 @@
     },
     {
       "id" : "ABA31CC9-3BF8-440D-9ABF-C5DFD63A6238",
-      "image_name" : "doodles_socialmedia_pr__doodle_socialmedia_14",
+      "image_name" : "Doodle_SocialMedia_14.png",
       "offset_height" : 153.6666666666667,
       "offset_width" : 150.33333333333331,
       "placement_kind" : "sticker",

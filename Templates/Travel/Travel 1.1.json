@@ -24,15 +24,15 @@
   "dependencies" : [
     {
       "asset_ref" : "Doodle_SocialMedia_13.png",
-      "id" : "doodles_socialmedia_pr__doodle_socialmedia_13",
+      "id" : "Doodle_SocialMedia_13.png",
       "type" : "sticker",
-      "url" : "https:\/\/photocollagemaker.john4shine.workers.dev\/Stickers\/Doodles_SocialMedia_PR\/Doodle_SocialMedia_13.png"
+      "url" : "https:\/\/photocollagemaker.john4shine.workers.dev\/Stickers\/Social%20Buzz_PR\/Doodle_SocialMedia_13.png"
     },
     {
       "asset_ref" : "Doodle_SocialMedia_21.png",
-      "id" : "doodles_socialmedia_pr__doodle_socialmedia_21",
+      "id" : "Doodle_SocialMedia_21.png",
       "type" : "sticker",
-      "url" : "https:\/\/photocollagemaker.john4shine.workers.dev\/Stickers\/Doodles_SocialMedia_PR\/Doodle_SocialMedia_21.png"
+      "url" : "https:\/\/photocollagemaker.john4shine.workers.dev\/Stickers\/Social%20Buzz_PR\/Doodle_SocialMedia_21.png"
     },
     {
       "asset_ref" : "Chrisye_PR.otf",
@@ -84,7 +84,7 @@
   "stickers" : [
     {
       "id" : "4F6EB5A9-BC20-49A0-A70D-26A6CA37C49A",
-      "image_name" : "doodles_socialmedia_pr__doodle_socialmedia_13",
+      "image_name" : "Doodle_SocialMedia_13.png",
       "n_position_x" : 0.17085427135678383,
       "n_position_y" : 0.3350083752093803,
       "offset_height" : -65.99664991624788,
@@ -96,7 +96,7 @@
     },
     {
       "id" : "6046868B-4485-49DD-B025-82778AB2E6B8",
-      "image_name" : "doodles_socialmedia_pr__doodle_socialmedia_21",
+      "image_name" : "Doodle_SocialMedia_21.png",
       "n_position_x" : 0.8226549413735347,
       "n_position_y" : 1.039363484087102,
       "offset_height" : 215.7453936348408,
