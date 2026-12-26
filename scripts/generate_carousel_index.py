@@ -223,7 +223,7 @@ def collect_entries(root: Path, report: Report) -> list[dict]:
         return []
 
     for stray in sorted(root.glob("*.json")):
-        if stray.name not in (INDEX_NAME, "templates_index.json", _TEMPLATE_STORE_ORDER_FILE):
+        if stray.name not in (INDEX_NAME, "templates_index.json", "templates_index_unlocked.json", _TEMPLATE_STORE_ORDER_FILE):
             report.problem(stray, "put it in an event folder, for example Templates/Christmas/")
 
     for pack in _template_packs(root):
