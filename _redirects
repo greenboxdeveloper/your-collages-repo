@@ -1,6 +1,7 @@
 # App 3.2.5 only (Firebase ota_content_base_url ends in /u): the same files, but templates with unlocked photo frames,
 # because 3.2.5 ignores taps on locked ones. Exact addresses must stay ABOVE every rule with a *: only then the server checks
 # them first. Rules with a * are not checked in file order, so /u/* would win.
+# /u has to stay online for good, also after 3.2.5: that version saves .../u/thumbnails/... addresses in people's collages.
 /u/Templates/templates_index.json /Templates/templates_index_unlocked.json 200
 # Backgrounds that 3.2.5 requests by display name (the same five folders as below).
 /u/Backgrounds/Christmas%20Patterns/Candy%20Stripe.jpg /Backgrounds/Christmas%20Patterns_PR/Candy%20Stripe.jpg 200

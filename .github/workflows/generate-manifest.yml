@@ -141,6 +141,11 @@ jobs:
       - name: Generate What's New catalog
         run: python scripts/generate_whats_new.py
 
+      # One mark per list for app 3.2.7+, which reads app/content_state.json to see new content at once.
+      # Has to stay after all other generators and before the upload. Hand-written part: scripts/content_state_source.json.
+      - name: Generate content state
+        run: python scripts/generate_content_state.py
+
       # Deploy AFTER generate so CDN includes new *_manifest.json (not the pre-push snapshot).
       # Cloudflare's own upload on every Git push was disconnected on Dec 25 2026: it put old lists online.
       # Only this script publishes now. Do not connect Git again in the Cloudflare dashboard.
@@ -150,6 +155,7 @@ jobs:
           node-version: "20"
 
       - name: Deploy to Cloudflare
+        id: deploy
         uses: cloudflare/wrangler-action@v3
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
@@ -158,11 +164,14 @@ jobs:
           command: deploy
 
       # Same files, second address: https://content.picgrid.app (Cloudflare account of picgrid.app).
-      # App versions up to 3.2.5 only know the workers.dev address above, so BOTH uploads have to stay.
+      # App versions up to 3.2.5 only know the workers.dev address above, 3.2.7 and later load everything from here,
+      # so BOTH uploads have to stay.
       # Its key may only update the Worker "picgrid-content". The address itself is set in the Cloudflare
       # dashboard (Domains), so wrangler.picgrid.json must not contain "routes".
-      # Skipped without the two PICGRID_ secrets. A problem here never blocks the first address.
+      # Skipped without the two PICGRID_ secrets. A problem here never blocks the first address or the commit below,
+      # but the last step then shows the run as failed.
       - name: Deploy to content.picgrid.app
+        id: deploy_picgrid
         if: env.PICGRID_READY == 'true'
         continue-on-error: true
         uses: cloudflare/wrangler-action@v3
@@ -362,6 +371,7 @@ jobs:
             HomeScreen/home_config.json \
             PhotoCollageMaker/PhotoCollage/Resource/home_config.json \
             WhatsNew/whats_new.json \
+            app/content_state.json \
             PhotoCollageMaker/PhotoCollage/Resource/whats_new.json || true
           if git diff --staged --quiet; then
             echo "No manifest changes to commit."
@@ -370,3 +380,10 @@ jobs:
             git commit -m "chore: regenerate enhanced and store manifests [skip ci]"
             git push
           fi
+
+      # At the end, so that the first address, the notifications and the commit are done anyway.
+      - name: Check the upload to content.picgrid.app
+        if: ${{ !cancelled() && steps.deploy.outcome == 'success' && steps.deploy_picgrid.outcome != 'success' }}
+        run: |
+          echo "::error::content.picgrid.app still has the old content, app 3.2.7 and later load from there. Start this workflow again with 'Run workflow' on main. Not with 'Re-run jobs': that uploads the content of this older commit."
+          exit 1

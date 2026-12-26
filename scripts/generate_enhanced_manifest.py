@@ -1268,6 +1268,16 @@ def _bump_filter_version(v: str | None) -> str:
     return f"{major}.{minor}"
 
 
+def _without_preview_urls(categories: list) -> list:
+    """The preview step adds these two fields after the version is decided, so they don't count as a change."""
+    cats = copy.deepcopy(categories)
+    for cat in cats:
+        for item in cat.get("filters") or []:
+            item.pop("previewOriginalUrl", None)
+            item.pop("previewFilteredUrl", None)
+    return cats
+
+
 def generate_filter_manifest(
     filters_dir: Path,
     output_path: Path,
@@ -1372,7 +1382,7 @@ def generate_filter_manifest(
 
     old_categories = old_manifest.get("categories") if old_manifest else None
     if isinstance(old_categories, list):
-        old_categories = _canonicalize_categories_payload(old_categories)
+        old_categories = _without_preview_urls(_canonicalize_categories_payload(old_categories))
     changed = old_categories is None or old_categories != new_categories_clean
 
     if changed:
@@ -1525,6 +1535,17 @@ def _preview_urls(base_url: str, category_folder: str, filter_id: str) -> tuple[
     )
 
 
+def _save_preview_jpeg(image, path: Path) -> bool:
+    """True when the picture is new or looks different from the one that was there."""
+    buffer = BytesIO()
+    image.save(buffer, format="JPEG", quality=88, optimize=True, progressive=True)
+    data = buffer.getvalue()
+    if path.exists() and path.read_bytes() == data:
+        return False
+    path.write_bytes(data)
+    return True
+
+
 def generate_filter_previews_and_attach_to_manifest(
     repo_root: Path,
     filter_manifest_path: Path,
@@ -1607,9 +1628,7 @@ def generate_filter_previews_and_attach_to_manifest(
             out_dir.mkdir(parents=True, exist_ok=True)
             original_path = out_dir / "original.jpg"
             filtered_path = out_dir / "filtered.jpg"
-            original.save(original_path, format="JPEG", quality=88, optimize=True, progressive=True)
-            filtered.save(filtered_path, format="JPEG", quality=88, optimize=True, progressive=True)
-            wrote += 2
+            wrote += _save_preview_jpeg(original, original_path) + _save_preview_jpeg(filtered, filtered_path)
 
             o_url, f_url = _preview_urls(base_url, category_folder, filter_id)
             if item.get("previewOriginalUrl") != o_url or item.get("previewFilteredUrl") != f_url:
@@ -1621,13 +1640,15 @@ def generate_filter_previews_and_attach_to_manifest(
         cats = manifest.get("categories")
         if isinstance(cats, list):
             manifest["categories"] = _canonicalize_categories_payload(cats)
+        if wrote:  # same addresses, other pictures: apps only drop their stored previews when the version changes
+            manifest["version"] = _bump_filter_version(manifest.get("version"))
         with open(filter_manifest_path, "w", encoding="utf-8") as f:
             json.dump(manifest, f, indent=2, ensure_ascii=False)
     except Exception as e:
         print(f"[filter-previews] Failed to write manifest: {e}", file=sys.stderr)
         return 1
 
-    print(f"[filter-previews] Wrote {wrote} images; updated {updated} filter rows → {filter_manifest_path}")
+    print(f"[filter-previews] Wrote {wrote} new or changed images; updated {updated} filter rows → {filter_manifest_path}")
     return 0
 
 
