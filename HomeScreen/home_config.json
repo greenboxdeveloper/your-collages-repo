@@ -1,5 +1,5 @@
 {
-  "version": "25.6",
+  "version": "25.7",
   "sections": [
     {
       "id": "slideshow",
@@ -22,6 +22,24 @@
       "display_size": "small",
       "category": "popular_layouts",
       "count": 10
+    },
+    {
+      "id": "templates_new_year_carousels_new_year_carousels",
+      "title": "New Year Carousels",
+      "subtitle": "Your 2026 in a swipe",
+      "display_size": "small",
+      "category": "templates",
+      "sub_category": "New Year Carousels",
+      "count": "all"
+    },
+    {
+      "id": "templates_new_year_new_year_templates",
+      "title": "New Year Templates",
+      "subtitle": "Celebrate 2027",
+      "display_size": "small",
+      "category": "templates",
+      "sub_category": "New Year",
+      "count": "all"
     },
     {
       "id": "templates_tartan_classic_f_json_merry_christmas",
@@ -49,24 +67,6 @@
       "display_size": "small",
       "category": "templates",
       "sub_category": "Christmas Carousels",
-      "count": "all"
-    },
-    {
-      "id": "templates_new_year_carousels_new_year_carousels",
-      "title": "New Year Carousels",
-      "subtitle": "Your 2026 in a swipe",
-      "display_size": "small",
-      "category": "templates",
-      "sub_category": "New Year Carousels",
-      "count": "all"
-    },
-    {
-      "id": "templates_new_year_new_year_templates",
-      "title": "New Year Templates",
-      "subtitle": "Celebrate 2027",
-      "display_size": "small",
-      "category": "templates",
-      "sub_category": "New Year",
       "count": "all"
     },
     {
