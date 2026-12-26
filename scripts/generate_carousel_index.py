@@ -12,6 +12,11 @@ versions before 3.2.5 can't show slides and can't skip an entry they don't under
 ``_F`` at the end of the recipe name makes the template free (``Name_F.json``; the images can keep
 their names), otherwise it is Pro. ``Templates/store_order.json`` sets the order of both kinds.
 
+App 3.2.5 keeps a recipe it has downloaded for good; only a new file name makes it download again (3.2.7
+compares with the server by itself). So a corrected recipe goes live twice with the same content: as
+``Name.json``, for phones that still have the older list, and as ``Name.r2.json`` (next time ``.r3``). The index
+names the newest copy, and ``Name.json`` when that copy is not the same.
+
 A template with a problem is left out of the index and reported, and the rest are published, so one
 bad export never holds back other content.
 
@@ -29,6 +34,7 @@ from pathlib import Path
 from PIL import Image
 
 from generate_enhanced_manifest import (
+    RECIPE_REVISION,
     _JSON_TEMPLATE_PREVIEW_EXTS,
     _TEMPLATE_STORE_ORDER_FILE,
     _apply_template_store_order,
@@ -152,6 +158,22 @@ def _check_image(path: Path, aspect: float, what: str, report: Report) -> None:
         report.note(path, f"{size // 1000} KB is heavy for a preview")
 
 
+def _served_name(recipe: Path, report: Report) -> str:
+    """The file name the app downloads: the newest ``Name.r2.json`` copy, or ``Name.json`` itself."""
+    copies = {}
+    for path in recipe.parent.glob("*.json"):
+        match = RECIPE_REVISION.search(path.stem)
+        if match and path.stem[: match.start()] == recipe.stem:
+            copies[int(match["number"])] = path
+    if not copies:
+        return recipe.name
+    newest = copies[max(copies)]
+    if newest.read_bytes() != recipe.read_bytes():
+        report.note(recipe, f"differs from {newest.name}, so people who opened it before keep the old one (add .r{max(copies) + 1})")
+        return recipe.name
+    return newest.name
+
+
 def _make_entry(
     recipe: Path, cover: Path | None, slide_images: dict[int, Path], folder_premium: bool | None, report: Report
 ) -> dict:
@@ -263,6 +285,8 @@ def main() -> int:
     _attach_search_tags("carousels", entries)
     regular, _ = _collect_regular_templates(args.dir)
     entries, pack_order = place_among_regular(entries, regular, args.dir / _TEMPLATE_STORE_ORDER_FILE)
+    for entry in entries:  # after sorting: store_order.json knows the plain names
+        entry["recipe"] = _served_name(args.dir / entry["category_folder"] / entry["recipe"], report)
     output = args.dir / INDEX_NAME
     version = _write_versioned_manifest(
         output, "templates", entries, preserve_order=True, extra={"pack_order": pack_order}

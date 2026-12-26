@@ -3535,6 +3535,10 @@ def _slide_images(pack: Path) -> dict[str, dict[int, Path]]:
     return slides
 
 
+# A copy of a carousel recipe under a new name (``Name.r2.json``), see ``generate_carousel_index.py``.
+RECIPE_REVISION = re.compile(r"\.r(?P<number>\d+)$", re.IGNORECASE)
+
+
 def _split_template_recipes(pack: Path) -> tuple[list[Path], list[Path]]:
     """(regular recipes, all the others) in an event folder, A–Z.
 
@@ -3547,7 +3551,10 @@ def _split_template_recipes(pack: Path) -> tuple[list[Path], list[Path]]:
     recipes = [
         p
         for p in pack.iterdir()
-        if p.is_file() and p.suffix.lower() == ".json" and p.name != "templates_index.json"
+        if p.is_file()
+        and p.suffix.lower() == ".json"
+        and p.name != "templates_index.json"
+        and not RECIPE_REVISION.search(p.stem)  # never a template of its own
     ]
     recipes.sort(key=lambda p: p.name.lower())
 

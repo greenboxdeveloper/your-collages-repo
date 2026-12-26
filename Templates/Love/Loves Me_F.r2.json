@@ -1,0 +1,532 @@
+{
+  "chrome": {
+    "background_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "background_hazy_blur_radius": 48,
+    "border_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "border_corner_radius": 0,
+    "border_width": 0,
+    "canvas_aspect": 4.8,
+    "canvas_carousel_slides": 6,
+    "canvas_custom_height": 1350,
+    "canvas_custom_width": 6480,
+    "editor_canvas_min_side": 400,
+    "has_background_image": false,
+    "slide_backgrounds": [
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "love_pages_pr__loves_me_1_jpg",
+        "slide": 0
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "love_pages_pr__loves_me_2_jpg",
+        "slide": 1
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "love_pages_pr__loves_me_3_jpg",
+        "slide": 2
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "love_pages_pr__loves_me_4_jpg",
+        "slide": 3
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "love_pages_pr__loves_me_5_jpg",
+        "slide": 4
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "love_pages_pr__loves_me_6_jpg",
+        "slide": 5
+      }
+    ]
+  },
+  "dependencies": [
+    {
+      "asset_ref": "Loves Me 1_F.jpg",
+      "id": "love_pages_pr__loves_me_1_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Love%20Pages_PR/Loves%20Me%201_F.jpg"
+    },
+    {
+      "asset_ref": "Loves Me 2_F.jpg",
+      "id": "love_pages_pr__loves_me_2_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Love%20Pages_PR/Loves%20Me%202_F.jpg"
+    },
+    {
+      "asset_ref": "Loves Me 3_F.jpg",
+      "id": "love_pages_pr__loves_me_3_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Love%20Pages_PR/Loves%20Me%203_F.jpg"
+    },
+    {
+      "asset_ref": "Loves Me 4_F.jpg",
+      "id": "love_pages_pr__loves_me_4_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Love%20Pages_PR/Loves%20Me%204_F.jpg"
+    },
+    {
+      "asset_ref": "Loves Me 5_F.jpg",
+      "id": "love_pages_pr__loves_me_5_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Love%20Pages_PR/Loves%20Me%205_F.jpg"
+    },
+    {
+      "asset_ref": "Loves Me 6_F.jpg",
+      "id": "love_pages_pr__loves_me_6_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Love%20Pages_PR/Loves%20Me%206_F.jpg"
+    },
+    {
+      "id": "Caprasimo-Regular",
+      "type": "font"
+    },
+    {
+      "asset_ref": "Polaroid12.7_A.png",
+      "id": "polaroidframe__polaroid12_7_a",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/PolaroidFrame/Polaroid12.7_A.png"
+    }
+  ],
+  "editor": {
+    "divider_positions": {},
+    "shared_vertex_positions": {}
+  },
+  "layout": {
+    "category": "TemplateBuilder",
+    "dividers": [],
+    "id": "template-builder-E7CAD145",
+    "isPremium": false,
+    "name": "Template builder",
+    "shared_vertices": [],
+    "slots": [],
+    "type": "grid"
+  },
+  "stickers": [
+    {
+      "hole_n_rect": [
+        0.132124,
+        0.12129,
+        0.715026,
+        0.712258
+      ],
+      "id": "29170DCE-E469-5677-AB8B-2D44624FD99B",
+      "image_name": "polaroidframe__polaroid12_7_a",
+      "is_transform_locked": false,
+      "linked_canvas_photo_id": "65DFBEDB-18A7-58AD-987A-827FC2CBA57A",
+      "n_position_x": 0.08333333333333333,
+      "n_position_y": 0.5925925925925926,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.0,
+      "scale": 1.6931216931216932,
+      "z_index": 120
+    },
+    {
+      "id": "65DFBEDB-18A7-58AD-987A-827FC2CBA57A",
+      "inner_offset_height": 0,
+      "inner_offset_width": 0,
+      "inner_scale": 1,
+      "n_position_x": 0.08333333333333333,
+      "n_position_y": 0.5925925925925926,
+      "offset_height": 0,
+      "offset_width": 0,
+      "parent_frame_sticker_id": "29170DCE-E469-5677-AB8B-2D44624FD99B",
+      "placement_kind": "canvas_photo",
+      "rotation_radians": 0.0,
+      "scale": 1.6931216931216932,
+      "z_index": 120
+    },
+    {
+      "hole_n_rect": [
+        0.132124,
+        0.12129,
+        0.715026,
+        0.712258
+      ],
+      "id": "FC64B590-7CB4-5E55-9F4D-F97380A7AD93",
+      "image_name": "polaroidframe__polaroid12_7_a",
+      "is_transform_locked": false,
+      "linked_canvas_photo_id": "BCC4BE1C-4E9B-5863-8B28-1F39F67865B4",
+      "n_position_x": 0.25,
+      "n_position_y": 0.5925925925925926,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.0,
+      "scale": 1.6931216931216932,
+      "z_index": 140
+    },
+    {
+      "id": "BCC4BE1C-4E9B-5863-8B28-1F39F67865B4",
+      "inner_offset_height": 0,
+      "inner_offset_width": 0,
+      "inner_scale": 1,
+      "n_position_x": 0.25,
+      "n_position_y": 0.5925925925925926,
+      "offset_height": 0,
+      "offset_width": 0,
+      "parent_frame_sticker_id": "FC64B590-7CB4-5E55-9F4D-F97380A7AD93",
+      "placement_kind": "canvas_photo",
+      "rotation_radians": 0.0,
+      "scale": 1.6931216931216932,
+      "z_index": 140
+    },
+    {
+      "hole_n_rect": [
+        0.132124,
+        0.12129,
+        0.715026,
+        0.712258
+      ],
+      "id": "9F3CFDB4-C88B-5F75-B8CF-AC33CE643A81",
+      "image_name": "polaroidframe__polaroid12_7_a",
+      "is_transform_locked": false,
+      "linked_canvas_photo_id": "4DC4168A-6FBC-506D-B039-D23DB7D4F6E8",
+      "n_position_x": 0.4166666666666667,
+      "n_position_y": 0.5925925925925926,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.0,
+      "scale": 1.6931216931216932,
+      "z_index": 160
+    },
+    {
+      "id": "4DC4168A-6FBC-506D-B039-D23DB7D4F6E8",
+      "inner_offset_height": 0,
+      "inner_offset_width": 0,
+      "inner_scale": 1,
+      "n_position_x": 0.4166666666666667,
+      "n_position_y": 0.5925925925925926,
+      "offset_height": 0,
+      "offset_width": 0,
+      "parent_frame_sticker_id": "9F3CFDB4-C88B-5F75-B8CF-AC33CE643A81",
+      "placement_kind": "canvas_photo",
+      "rotation_radians": 0.0,
+      "scale": 1.6931216931216932,
+      "z_index": 160
+    },
+    {
+      "hole_n_rect": [
+        0.132124,
+        0.12129,
+        0.715026,
+        0.712258
+      ],
+      "id": "2153BA58-C389-5B03-9234-2CDA2627521D",
+      "image_name": "polaroidframe__polaroid12_7_a",
+      "is_transform_locked": false,
+      "linked_canvas_photo_id": "1E253CFE-C6C4-51CE-A701-02B9A50ABDBD",
+      "n_position_x": 0.5833333333333334,
+      "n_position_y": 0.5925925925925926,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.0,
+      "scale": 1.6931216931216932,
+      "z_index": 180
+    },
+    {
+      "id": "1E253CFE-C6C4-51CE-A701-02B9A50ABDBD",
+      "inner_offset_height": 0,
+      "inner_offset_width": 0,
+      "inner_scale": 1,
+      "n_position_x": 0.5833333333333334,
+      "n_position_y": 0.5925925925925926,
+      "offset_height": 0,
+      "offset_width": 0,
+      "parent_frame_sticker_id": "2153BA58-C389-5B03-9234-2CDA2627521D",
+      "placement_kind": "canvas_photo",
+      "rotation_radians": 0.0,
+      "scale": 1.6931216931216932,
+      "z_index": 180
+    },
+    {
+      "hole_n_rect": [
+        0.132124,
+        0.12129,
+        0.715026,
+        0.712258
+      ],
+      "id": "A01EEE47-CC74-55E5-9035-4DAACCC0D4D3",
+      "image_name": "polaroidframe__polaroid12_7_a",
+      "is_transform_locked": false,
+      "linked_canvas_photo_id": "C2167204-BA2D-5333-B866-45F20657F693",
+      "n_position_x": 0.75,
+      "n_position_y": 0.5925925925925926,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.0,
+      "scale": 1.6931216931216932,
+      "z_index": 200
+    },
+    {
+      "id": "C2167204-BA2D-5333-B866-45F20657F693",
+      "inner_offset_height": 0,
+      "inner_offset_width": 0,
+      "inner_scale": 1,
+      "n_position_x": 0.75,
+      "n_position_y": 0.5925925925925926,
+      "offset_height": 0,
+      "offset_width": 0,
+      "parent_frame_sticker_id": "A01EEE47-CC74-55E5-9035-4DAACCC0D4D3",
+      "placement_kind": "canvas_photo",
+      "rotation_radians": 0.0,
+      "scale": 1.6931216931216932,
+      "z_index": 200
+    },
+    {
+      "hole_n_rect": [
+        0.132124,
+        0.12129,
+        0.715026,
+        0.712258
+      ],
+      "id": "DE94F342-7B95-59FA-8036-16490133639E",
+      "image_name": "polaroidframe__polaroid12_7_a",
+      "is_transform_locked": false,
+      "linked_canvas_photo_id": "A8344743-70D8-5FFA-8352-7773130CFB39",
+      "n_position_x": 0.9166666666666666,
+      "n_position_y": 0.5925925925925926,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.0,
+      "scale": 1.6931216931216932,
+      "z_index": 220
+    },
+    {
+      "id": "A8344743-70D8-5FFA-8352-7773130CFB39",
+      "inner_offset_height": 0,
+      "inner_offset_width": 0,
+      "inner_scale": 1,
+      "n_position_x": 0.9166666666666666,
+      "n_position_y": 0.5925925925925926,
+      "offset_height": 0,
+      "offset_width": 0,
+      "parent_frame_sticker_id": "DE94F342-7B95-59FA-8036-16490133639E",
+      "placement_kind": "canvas_photo",
+      "rotation_radians": 0.0,
+      "scale": 1.6931216931216932,
+      "z_index": 220
+    }
+  ],
+  "text_items": [
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "Caprasimo-Regular",
+      "fontSize": 41.274,
+      "id": "C5CE3AAC-8291-53B4-A914-8BB2E25B4522",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.06049382716049383,
+        0.08600000000000001
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "loves me,",
+      "textCase": "none",
+      "textColorHex": "#FFE07A",
+      "textOpacity": 1,
+      "zIndex": 110
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "Caprasimo-Regular",
+      "fontSize": 44.812,
+      "id": "264F4998-03C8-5838-BB17-7A26888BA3F1",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.25,
+        0.08524444444444444
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "loves me not,",
+      "textCase": "none",
+      "textColorHex": "#FFE07A",
+      "textOpacity": 1,
+      "zIndex": 130
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "Caprasimo-Regular",
+      "fontSize": 58.963,
+      "id": "E6BDE95C-FA52-5AA9-B2FC-35AB37708CE2",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.4166666666666667,
+        0.08222222222222222
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "loves me,",
+      "textCase": "none",
+      "textColorHex": "#FFE07A",
+      "textOpacity": 1,
+      "zIndex": 150
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "Caprasimo-Regular",
+      "fontSize": 44.812,
+      "id": "4AB7B073-9595-5D18-AE58-7F3FB819083F",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.5833333333333334,
+        0.08524444444444444
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "loves me not,",
+      "textCase": "none",
+      "textColorHex": "#FFE07A",
+      "textOpacity": 1,
+      "zIndex": 170
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "Caprasimo-Regular",
+      "fontSize": 58.963,
+      "id": "8645B0E3-316C-50F8-BBAD-31C6862C2E4D",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.75,
+        0.08222222222222222
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "hold on,",
+      "textCase": "none",
+      "textColorHex": "#FFE07A",
+      "textOpacity": 1,
+      "zIndex": 190
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "Caprasimo-Regular",
+      "fontSize": 58.963,
+      "id": "2C67F9F7-938D-5624-AAE4-63483F151545",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.9166666666666666,
+        0.09685185185185186
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "loves me.",
+      "textCase": "none",
+      "textColorHex": "#FFE07A",
+      "textOpacity": 1,
+      "zIndex": 210
+    }
+  ],
+  "version": "1"
+}

@@ -1,0 +1,657 @@
+{
+  "chrome": {
+    "background_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "background_hazy_blur_radius": 48,
+    "border_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "border_corner_radius": 0,
+    "border_width": 0,
+    "canvas_aspect": 4.0,
+    "canvas_carousel_slides": 5,
+    "canvas_custom_height": 1350,
+    "canvas_custom_width": 5400,
+    "editor_canvas_min_side": 400,
+    "has_background_image": false,
+    "slide_backgrounds": [
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "love_pages_pr__double_feature_1_jpg",
+        "slide": 0
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "love_pages_pr__double_feature_2_jpg",
+        "slide": 1
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "love_pages_pr__double_feature_3_jpg",
+        "slide": 2
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "love_pages_pr__double_feature_4_jpg",
+        "slide": 3
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "love_pages_pr__double_feature_5_jpg",
+        "slide": 4
+      }
+    ]
+  },
+  "dependencies": [
+    {
+      "asset_ref": "Double Feature 1.jpg",
+      "id": "love_pages_pr__double_feature_1_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Love%20Pages_PR/Double%20Feature%201.jpg"
+    },
+    {
+      "asset_ref": "Double Feature 2.jpg",
+      "id": "love_pages_pr__double_feature_2_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Love%20Pages_PR/Double%20Feature%202.jpg"
+    },
+    {
+      "asset_ref": "Double Feature 3.jpg",
+      "id": "love_pages_pr__double_feature_3_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Love%20Pages_PR/Double%20Feature%203.jpg"
+    },
+    {
+      "asset_ref": "Double Feature 4.jpg",
+      "id": "love_pages_pr__double_feature_4_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Love%20Pages_PR/Double%20Feature%204.jpg"
+    },
+    {
+      "asset_ref": "Double Feature 5.jpg",
+      "id": "love_pages_pr__double_feature_5_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Love%20Pages_PR/Double%20Feature%205.jpg"
+    },
+    {
+      "id": "Yellowtail-Regular",
+      "type": "font"
+    },
+    {
+      "asset_ref": "Polaroid12.2_A.png",
+      "id": "polaroidframe__polaroid12_2_a",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/PolaroidFrame/Polaroid12.2_A.png"
+    },
+    {
+      "id": "InterTight-SemiBold",
+      "type": "font"
+    },
+    {
+      "id": "SpaceMono-Bold",
+      "type": "font"
+    }
+  ],
+  "editor": {
+    "divider_positions": {},
+    "shared_vertex_positions": {}
+  },
+  "layout": {
+    "category": "TemplateBuilder",
+    "dividers": [],
+    "id": "template-builder-3D8F7FC0",
+    "isPremium": false,
+    "name": "Template builder",
+    "shared_vertices": [],
+    "slots": [],
+    "type": "grid"
+  },
+  "stickers": [
+    {
+      "hole_n_rect": [
+        0.06,
+        0.089189,
+        0.88,
+        0.821622
+      ],
+      "id": "8BA5D2BE-5AF0-5B1A-B1F9-AD33B533FF70",
+      "image_name": "polaroidframe__polaroid12_2_a",
+      "is_transform_locked": false,
+      "linked_canvas_photo_id": "72298C10-419E-545B-8395-872DBF53CB05",
+      "n_position_x": 0.1,
+      "n_position_y": 0.5111111111111111,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.0,
+      "scale": 1.4814814814814816,
+      "z_index": 130
+    },
+    {
+      "id": "72298C10-419E-545B-8395-872DBF53CB05",
+      "inner_offset_height": 0,
+      "inner_offset_width": 0,
+      "inner_scale": 1,
+      "n_position_x": 0.1,
+      "n_position_y": 0.5111111111111111,
+      "offset_height": 0,
+      "offset_width": 0,
+      "parent_frame_sticker_id": "8BA5D2BE-5AF0-5B1A-B1F9-AD33B533FF70",
+      "placement_kind": "canvas_photo",
+      "rotation_radians": 0.0,
+      "scale": 1.4814814814814816,
+      "z_index": 130
+    },
+    {
+      "hole_n_rect": [
+        0.06,
+        0.089189,
+        0.88,
+        0.821622
+      ],
+      "id": "9212B795-488F-5A99-8679-D8E395605860",
+      "image_name": "polaroidframe__polaroid12_2_a",
+      "is_transform_locked": false,
+      "linked_canvas_photo_id": "BF188D56-7E2E-5D06-869A-CC686C9C220A",
+      "n_position_x": 0.3,
+      "n_position_y": 0.4148148148148148,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.0,
+      "scale": 1.4814814814814816,
+      "z_index": 150
+    },
+    {
+      "id": "BF188D56-7E2E-5D06-869A-CC686C9C220A",
+      "inner_offset_height": 0,
+      "inner_offset_width": 0,
+      "inner_scale": 1,
+      "n_position_x": 0.3,
+      "n_position_y": 0.4148148148148148,
+      "offset_height": 0,
+      "offset_width": 0,
+      "parent_frame_sticker_id": "9212B795-488F-5A99-8679-D8E395605860",
+      "placement_kind": "canvas_photo",
+      "rotation_radians": 0.0,
+      "scale": 1.4814814814814816,
+      "z_index": 150
+    },
+    {
+      "hole_n_rect": [
+        0.06,
+        0.089189,
+        0.88,
+        0.821622
+      ],
+      "id": "9C13ED53-5F90-5C46-AEAD-B10A951CA8CF",
+      "image_name": "polaroidframe__polaroid12_2_a",
+      "is_transform_locked": false,
+      "linked_canvas_photo_id": "3A04FA09-15B5-5D96-9C7D-DA88712CDA5C",
+      "n_position_x": 0.5,
+      "n_position_y": 0.4148148148148148,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.0,
+      "scale": 1.4814814814814816,
+      "z_index": 180
+    },
+    {
+      "id": "3A04FA09-15B5-5D96-9C7D-DA88712CDA5C",
+      "inner_offset_height": 0,
+      "inner_offset_width": 0,
+      "inner_scale": 1,
+      "n_position_x": 0.5,
+      "n_position_y": 0.4148148148148148,
+      "offset_height": 0,
+      "offset_width": 0,
+      "parent_frame_sticker_id": "9C13ED53-5F90-5C46-AEAD-B10A951CA8CF",
+      "placement_kind": "canvas_photo",
+      "rotation_radians": 0.0,
+      "scale": 1.4814814814814816,
+      "z_index": 180
+    },
+    {
+      "hole_n_rect": [
+        0.06,
+        0.089189,
+        0.88,
+        0.821622
+      ],
+      "id": "55637CF4-7939-5F0B-AD7C-09C7EFB05FA7",
+      "image_name": "polaroidframe__polaroid12_2_a",
+      "is_transform_locked": false,
+      "linked_canvas_photo_id": "8BD64350-0C1A-54CC-AC9C-D6EFDA3A7DB1",
+      "n_position_x": 0.7,
+      "n_position_y": 0.4148148148148148,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.0,
+      "scale": 1.4814814814814816,
+      "z_index": 210
+    },
+    {
+      "id": "8BD64350-0C1A-54CC-AC9C-D6EFDA3A7DB1",
+      "inner_offset_height": 0,
+      "inner_offset_width": 0,
+      "inner_scale": 1,
+      "n_position_x": 0.7,
+      "n_position_y": 0.4148148148148148,
+      "offset_height": 0,
+      "offset_width": 0,
+      "parent_frame_sticker_id": "55637CF4-7939-5F0B-AD7C-09C7EFB05FA7",
+      "placement_kind": "canvas_photo",
+      "rotation_radians": 0.0,
+      "scale": 1.4814814814814816,
+      "z_index": 210
+    },
+    {
+      "hole_n_rect": [
+        0.06,
+        0.089189,
+        0.88,
+        0.821622
+      ],
+      "id": "BA420508-834C-555D-A711-BCA1E632DA6A",
+      "image_name": "polaroidframe__polaroid12_2_a",
+      "is_transform_locked": false,
+      "linked_canvas_photo_id": "CFBE4F5D-F55F-5858-A31C-C3BA65E81105",
+      "n_position_x": 0.9,
+      "n_position_y": 0.5111111111111111,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.0,
+      "scale": 1.4814814814814816,
+      "z_index": 240
+    },
+    {
+      "id": "CFBE4F5D-F55F-5858-A31C-C3BA65E81105",
+      "inner_offset_height": 0,
+      "inner_offset_width": 0,
+      "inner_scale": 1,
+      "n_position_x": 0.9,
+      "n_position_y": 0.5111111111111111,
+      "offset_height": 0,
+      "offset_width": 0,
+      "parent_frame_sticker_id": "BA420508-834C-555D-A711-BCA1E632DA6A",
+      "placement_kind": "canvas_photo",
+      "rotation_radians": 0.0,
+      "scale": 1.4814814814814816,
+      "z_index": 240
+    }
+  ],
+  "text_items": [
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "Yellowtail-Regular",
+      "fontSize": 60.437,
+      "id": "E7B73796-C867-5EB0-A40F-5210C9C40034",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.09520531334271566,
+        0.08510764068895865
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": -5,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0Double\u00a0",
+      "textCase": "none",
+      "textColorHex": "#FFD45C",
+      "textOpacity": 1,
+      "zIndex": 110
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "Yellowtail-Regular",
+      "fontSize": 60.437,
+      "id": "75E7061D-22F5-5EA7-9822-67BCF74A2B66",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.11002839988311534,
+        0.20400434423175276
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": -5,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0Feature\u00a0",
+      "textCase": "none",
+      "textColorHex": "#FFD45C",
+      "textOpacity": 1,
+      "zIndex": 120
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "InterTight-SemiBold",
+      "fontSize": 14.741,
+      "id": "57FA7881-8D6D-5272-9E53-9C5F3D77C453",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.1,
+        0.7035185185185185
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "[dramatic music]",
+      "textCase": "none",
+      "textColorHex": "#FFE9A6",
+      "textOpacity": 1,
+      "zIndex": 140
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "InterTight-SemiBold",
+      "fontSize": 14.741,
+      "id": "159D503B-FC93-5A9D-9865-81BA787C7819",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.3,
+        0.6055555555555555
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u201cI\u2019m not lost. I\u2019m exploring.\u201d",
+      "textCase": "none",
+      "textColorHex": "#FFE9A6",
+      "textOpacity": 1,
+      "zIndex": 160
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "SpaceMono-Bold",
+      "fontSize": 10.024,
+      "id": "A3125AA8-F630-55A9-A626-FC5672DACF88",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.8844444444444444,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.30027777777777775,
+        0.09557222222222223
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "SCENE 4: NO SIGNAL",
+      "textCase": "none",
+      "textColorHex": "#C98A72",
+      "textOpacity": 1,
+      "zIndex": 170
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "InterTight-SemiBold",
+      "fontSize": 14.741,
+      "id": "83499CC5-1C04-58C1-ADFE-F88913235405",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.5,
+        0.6052777777777778
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u201cOne more. Okay, one more.\u201d",
+      "textCase": "none",
+      "textColorHex": "#FFE9A6",
+      "textOpacity": 1,
+      "zIndex": 190
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "SpaceMono-Bold",
+      "fontSize": 10.024,
+      "id": "E33DCFF6-007D-581F-865A-5EA2AF005C78",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.8844444444444444,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.5002777777777778,
+        0.09557222222222223
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "SCENE 9: PHOTO NUMBER 214",
+      "textCase": "none",
+      "textColorHex": "#C98A72",
+      "textOpacity": 1,
+      "zIndex": 200
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "InterTight-SemiBold",
+      "fontSize": 14.741,
+      "id": "33F8B54F-E06A-5DD2-8671-6C1104260B94",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.7,
+        0.6055555555555555
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u201cYou said you weren\u2019t hungry.\u201d",
+      "textCase": "none",
+      "textColorHex": "#FFE9A6",
+      "textOpacity": 1,
+      "zIndex": 220
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "SpaceMono-Bold",
+      "fontSize": 10.024,
+      "id": "7EC1F8C2-C3D8-50C0-B69E-EC4527BAE128",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.8844444444444444,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.7002777777777778,
+        0.09557222222222223
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "SCENE 12: YOUR FRIES",
+      "textCase": "none",
+      "textColorHex": "#C98A72",
+      "textOpacity": 1,
+      "zIndex": 230
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "InterTight-SemiBold",
+      "fontSize": 14.741,
+      "id": "B521D962-DD8E-53AF-ADB9-01DEB5B18BA4",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.9,
+        0.7022222222222222
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "[both step on each other\u2019s feet]",
+      "textCase": "none",
+      "textColorHex": "#FFE9A6",
+      "textOpacity": 1,
+      "zIndex": 250
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "Yellowtail-Regular",
+      "fontSize": 67.807,
+      "id": "8CBA62C3-C041-59CE-B730-AD4C7ABD7DD8",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.8915487092414545,
+        0.13122156570856225
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": -5,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0The End.\u00a0",
+      "textCase": "none",
+      "textColorHex": "#FFD45C",
+      "textOpacity": 1,
+      "zIndex": 260
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "SpaceMono-Bold",
+      "fontSize": 10.024,
+      "id": "0400A3D1-F3C7-53B9-A28E-82CEDE8F2EE8",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.9037037037037037,
+        0.2342962962962963
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "(part two is already filming)",
+      "textCase": "none",
+      "textColorHex": "#C98A72",
+      "textOpacity": 1,
+      "zIndex": 270
+    }
+  ],
+  "version": "1"
+}
