@@ -1,0 +1,50 @@
+{
+  "format": 1,
+  "lists": {
+    "templates": {
+      "path": "Templates/templates_index.json",
+      "mark": "81ac1a0ddc8adf4d"
+    },
+    "carousels": {
+      "path": "Templates/carousel_index.json",
+      "mark": "4d45374d1bd44598"
+    },
+    "stickers": {
+      "path": "Stickers/sticker_store_manifest.json",
+      "mark": "85eb757dc06f8919"
+    },
+    "backgrounds": {
+      "path": "Backgrounds/background_store_manifest.json",
+      "mark": "c886ddc7b23e2714"
+    },
+    "frames": {
+      "path": "Frames/frame_manifest.json",
+      "mark": "921717c42ae35bc7"
+    },
+    "polaroid_frames": {
+      "path": "PolaroidFrame/polaroid_frame_manifest.json",
+      "mark": "a9f9382400258dfd"
+    },
+    "shapes": {
+      "path": "Shapes/shape_store_manifest.json",
+      "mark": "dde013d830e54366"
+    },
+    "fonts": {
+      "path": "Fonts/font_catalog.json",
+      "mark": "bfeecab584fc415a"
+    },
+    "filters": {
+      "path": "Filters/filter_manifest.json",
+      "mark": "1650f4d0750d579c"
+    },
+    "png_templates": {
+      "path": "PNGTemplates/png_template_manifest.json",
+      "mark": "5a49fe5a0e9b0385"
+    },
+    "layouts": {
+      "path": "enhanced_manifest.json",
+      "mark": "9dc3e8df58b7de25"
+    }
+  },
+  "settings": "1"
+}
