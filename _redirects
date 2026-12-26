@@ -4,3 +4,13 @@
 /Backgrounds/New%20Year%20Nights/* /Backgrounds/New%20Year%20Nights_PR/:splat 302
 /Backgrounds/Spooky%20Nights/* /Backgrounds/Spooky%20Nights_PR/:splat 302
 /Backgrounds/Winter%20Nights/* /Backgrounds/Winter%20Nights_PR/:splat 302
+
+# App 3.2.5 only (Firebase ota_content_base_url ends in /u): the same files, but templates with unlocked photo frames,
+# because 3.2.5 ignores taps on locked ones. Only the first matching rule counts, so the background names from above come again.
+/u/Templates/templates_index.json /Templates/templates_index_unlocked.json 200
+/u/Backgrounds/Christmas%20Patterns/* /Backgrounds/Christmas%20Patterns_PR/:splat 200
+/u/Backgrounds/Halloween%20Patterns/* /Backgrounds/Halloween%20Patterns_PR/:splat 200
+/u/Backgrounds/New%20Year%20Nights/* /Backgrounds/New%20Year%20Nights_PR/:splat 200
+/u/Backgrounds/Spooky%20Nights/* /Backgrounds/Spooky%20Nights_PR/:splat 200
+/u/Backgrounds/Winter%20Nights/* /Backgrounds/Winter%20Nights_PR/:splat 200
+/u/* /:splat 200

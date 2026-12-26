@@ -1,0 +1,427 @@
+{
+  "chrome": {
+    "background_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "background_hazy_blur_radius": 48,
+    "background_image_name": "football_pages_pr__full_time_jpg",
+    "border_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "border_corner_radius": 0,
+    "border_width": 0,
+    "canvas_aspect": 0.8,
+    "canvas_ratio_preset": "4:5",
+    "editor_canvas_min_side": 400,
+    "has_background_image": true
+  },
+  "dependencies": [
+    {
+      "asset_ref": "Full Time.jpg",
+      "id": "football_pages_pr__full_time_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Football%20Pages_PR/Full%20Time.jpg"
+    },
+    {
+      "id": "ArchivoBlack-Regular",
+      "type": "font"
+    },
+    {
+      "id": "BarlowCondensed-SemiBold",
+      "type": "font"
+    },
+    {
+      "asset_ref": "Polaroid11.4_P.png",
+      "id": "polaroidframe__polaroid11_4_p",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/PolaroidFrame/Polaroid11.4_P.png"
+    },
+    {
+      "asset_ref": "Polaroid11.4_S.png",
+      "id": "polaroidframe__polaroid11_4_s",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/PolaroidFrame/Polaroid11.4_S.png"
+    },
+    {
+      "asset_ref": "Ball_Result.png",
+      "id": "football_pages_pr__ball_result",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Stickers/Football%20Pages_PR/Ball_Result.png"
+    },
+    {
+      "id": "Anton-Regular",
+      "type": "font"
+    },
+    {
+      "id": "SpaceMono-Bold",
+      "type": "font"
+    }
+  ],
+  "editor": {
+    "divider_positions": {},
+    "shared_vertex_positions": {}
+  },
+  "layout": {
+    "category": "TemplateBuilder",
+    "dividers": [],
+    "id": "template-builder-FF910062",
+    "isPremium": false,
+    "name": "Template builder",
+    "shared_vertices": [],
+    "slots": [],
+    "type": "grid"
+  },
+  "stickers": [
+    {
+      "hole_n_rect": [
+        0.049401,
+        0.042416,
+        0.901198,
+        0.915167
+      ],
+      "id": "04452D8F-585A-522B-9B9A-5F48C07D7B1A",
+      "image_name": "polaroidframe__polaroid11_4_p",
+      "is_transform_locked": false,
+      "linked_canvas_photo_id": "891AE660-2C2C-5C09-A1A7-3BDD67A6271F",
+      "n_position_x": 0.3388888888888889,
+      "n_position_y": 0.37851851851851853,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.0,
+      "scale": 2.0582010582010586,
+      "z_index": 130
+    },
+    {
+      "id": "891AE660-2C2C-5C09-A1A7-3BDD67A6271F",
+      "inner_offset_height": 0,
+      "inner_offset_width": 0,
+      "inner_scale": 1,
+      "n_position_x": 0.3388888888888889,
+      "n_position_y": 0.37851851851851853,
+      "offset_height": 0,
+      "offset_width": 0,
+      "parent_frame_sticker_id": "04452D8F-585A-522B-9B9A-5F48C07D7B1A",
+      "placement_kind": "canvas_photo",
+      "rotation_radians": 0.0,
+      "scale": 2.0582010582010586,
+      "z_index": 130
+    },
+    {
+      "hole_n_rect": [
+        0.087766,
+        0.081954,
+        0.824468,
+        0.836921
+      ],
+      "id": "B7DEFF59-4BB8-5939-8D6A-C16FFFCD0F56",
+      "image_name": "polaroidframe__polaroid11_4_s",
+      "is_transform_locked": false,
+      "linked_canvas_photo_id": "9A4A4B01-D927-575E-B483-F8C653A06838",
+      "n_position_x": 0.7962962962962963,
+      "n_position_y": 0.23962962962962964,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.0,
+      "scale": 1.0661375661375663,
+      "z_index": 140
+    },
+    {
+      "id": "9A4A4B01-D927-575E-B483-F8C653A06838",
+      "inner_offset_height": 0,
+      "inner_offset_width": 0,
+      "inner_scale": 1,
+      "n_position_x": 0.7962962962962963,
+      "n_position_y": 0.23962962962962964,
+      "offset_height": 0,
+      "offset_width": 0,
+      "parent_frame_sticker_id": "B7DEFF59-4BB8-5939-8D6A-C16FFFCD0F56",
+      "placement_kind": "canvas_photo",
+      "rotation_radians": 0.0,
+      "scale": 1.0661375661375663,
+      "z_index": 140
+    },
+    {
+      "hole_n_rect": [
+        0.087766,
+        0.081954,
+        0.824468,
+        0.836921
+      ],
+      "id": "77D824F0-E9EE-508F-BB5C-9EB14DEDB090",
+      "image_name": "polaroidframe__polaroid11_4_s",
+      "is_transform_locked": false,
+      "linked_canvas_photo_id": "3850E556-75C2-5EB4-9936-AEA8AA0A41BD",
+      "n_position_x": 0.7962962962962963,
+      "n_position_y": 0.5174074074074074,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.0,
+      "scale": 1.0661375661375663,
+      "z_index": 150
+    },
+    {
+      "id": "3850E556-75C2-5EB4-9936-AEA8AA0A41BD",
+      "inner_offset_height": 0,
+      "inner_offset_width": 0,
+      "inner_scale": 1,
+      "n_position_x": 0.7962962962962963,
+      "n_position_y": 0.5174074074074074,
+      "offset_height": 0,
+      "offset_width": 0,
+      "parent_frame_sticker_id": "77D824F0-E9EE-508F-BB5C-9EB14DEDB090",
+      "placement_kind": "canvas_photo",
+      "rotation_radians": 0.0,
+      "scale": 1.0661375661375663,
+      "z_index": 150
+    },
+    {
+      "id": "02E6C1CE-DCB2-5BBE-92F3-4D6116C5A18C",
+      "image_name": "football_pages_pr__ball_result",
+      "is_user_locked": true,
+      "n_position_x": 0.5111111111111111,
+      "n_position_y": 0.7481481481481481,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.0,
+      "scale": 1.2609205511580182,
+      "z_index": 180
+    }
+  ],
+  "text_items": [
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "ArchivoBlack-Regular",
+      "fontSize": 19.934,
+      "id": "A4C23FF3-F6C5-50B2-95E8-42248E4D35D1",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.20079412152365889,
+        0.06385396072228812
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "FULL TIME",
+      "textCase": "none",
+      "textColorHex": "#FFF1D9",
+      "textOpacity": 1,
+      "zIndex": 110
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "BarlowCondensed-SemiBold",
+      "fontSize": 14.695,
+      "id": "498E0C12-7B88-50BC-AF52-A5A0D60A471C",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.7370370370370369,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.8498615437867775,
+        0.06100842275297104
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "SUNDAY, 2 PM",
+      "textCase": "none",
+      "textColorHex": "#FFF1D9",
+      "textOpacity": 1,
+      "zIndex": 120
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "ArchivoBlack-Regular",
+      "fontSize": 120,
+      "id": "7659531A-4D1F-5877-9F32-872B07B31F0D",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.24259259259259258,
+        0.7573015873015874
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0967813051146384,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "4",
+      "textCase": "none",
+      "textColorHex": "#FFF1D9",
+      "textOpacity": 1,
+      "zIndex": 160
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "ArchivoBlack-Regular",
+      "fontSize": 120,
+      "id": "5B10B17F-B136-50BB-8D5C-668F43269E84",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.7574074074074074,
+        0.7560171765968867
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.1126766863481838,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "1",
+      "textCase": "none",
+      "textColorHex": "#FFF1D9",
+      "textOpacity": 1,
+      "zIndex": 170
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "Anton-Regular",
+      "fontSize": 20.158,
+      "id": "0A54D343-D3C3-5E82-9B6D-17BBF2DCBC77",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.36851851851851847,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.24305555555555555,
+        0.9009433364988921
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "RIVERSIDE",
+      "textCase": "none",
+      "textColorHex": "#FFF1D9",
+      "textOpacity": 1,
+      "zIndex": 190
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "Anton-Regular",
+      "fontSize": 20.158,
+      "id": "58DFD53E-F19A-52EC-8C3A-0863ECD2E0F6",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.36851851851851847,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.7578703703703704,
+        0.9009433364988921
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "HILLTOP",
+      "textCase": "none",
+      "textColorHex": "#FFF1D9",
+      "textOpacity": 1,
+      "zIndex": 200
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "SpaceMono-Bold",
+      "fontSize": 9.213,
+      "id": "35B67B63-C4F5-5D76-A360-71EE8B261AE5",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.24259259259259258,
+        0.9496296296296296
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "Nina 12, 31  Kate 58, 90",
+      "textCase": "none",
+      "textColorHex": "#FFF1D9",
+      "textOpacity": 1,
+      "zIndex": 210
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "SpaceMono-Bold",
+      "fontSize": 9.213,
+      "id": "89023B37-C6B7-5C41-B64D-CE53B1F5C8AF",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.7574074074074074,
+        0.9496296296296296
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "a very lucky one 77",
+      "textCase": "none",
+      "textColorHex": "#FFF1D9",
+      "textOpacity": 1,
+      "zIndex": 220
+    }
+  ],
+  "version": "1"
+}

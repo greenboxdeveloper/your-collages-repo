@@ -357,6 +357,7 @@ jobs:
             PNGTemplates/png_template_manifest.json \
             PolaroidFrame/polaroid_frame_manifest.json \
             Templates/templates_index.json \
+            Templates/templates_index_unlocked.json \
             Templates/carousel_index.json \
             HomeScreen/home_config.json \
             PhotoCollageMaker/PhotoCollage/Resource/home_config.json \

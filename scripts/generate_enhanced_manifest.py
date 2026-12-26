@@ -3738,6 +3738,31 @@ def _collect_regular_templates(templates_dir: Path) -> tuple[list[dict], list[di
     return sorted(entries, key=lambda e: e["id"]), others
 
 
+def _unlocked_recipe(recipe: Path) -> str:
+    """The newest ``Name.r2.json`` copy whose photo frames are not locked, or ``Name.json`` itself.
+
+    A copy may differ from the template only in the locks. Otherwise it is out of date (a correction was made
+    to the template alone) and the template itself is listed.
+    """
+    def without_locks(node):
+        if isinstance(node, dict):
+            return {k: without_locks(v) for k, v in node.items() if k != "is_transform_locked"}
+        return [without_locks(v) for v in node] if isinstance(node, list) else node
+
+    copies = {}
+    for path in recipe.parent.glob("*.json"):
+        match = RECIPE_REVISION.search(path.stem)
+        if match and path.stem[: match.start()] == recipe.stem:
+            copies[int(match["number"])] = path
+    if not copies:
+        return recipe.name
+    newest = copies[max(copies)]
+    if without_locks(_load_json_if_exists(newest)) != without_locks(_load_json_if_exists(recipe)):
+        print(f"::warning::{newest.name} is older than {recipe.name}: add .r{max(copies) + 1} (3.2.5 gets the locked frames until then)")
+        return recipe.name
+    return newest.name
+
+
 def generate_json_template_index(templates_dir: Path, output_path: Path) -> int:
     """Emit ``Templates/templates_index.json`` for iOS ``TemplateStoreCatalog`` / ``TemplateManifestLoader``.
 
@@ -3761,6 +3786,17 @@ def generate_json_template_index(templates_dir: Path, output_path: Path) -> int:
         output_path, "templates", entries, preserve_order=True, extra={"pack_order": pack_order}
     )
     print(f"[template-index] v{version} — {len(entries)} template(s) → {output_path}")
+
+    # App 3.2.5 ignores taps on the photo spots of a locked frame. Only that version reads this second list: its
+    # address (Firebase ``ota_content_base_url``) ends in /u, and ``_redirects`` answers /u/Templates/templates_index.json
+    # with it. Everybody else keeps the locked frames, because 3.2.4 moves an unlocked frame at every drag.
+    unlocked = [{**e, "recipe": _unlocked_recipe(templates_dir / e["category_folder"] / e["recipe"])} for e in entries]
+    unlocked_path = output_path.with_name("templates_index_unlocked.json")
+    version = _write_versioned_manifest(
+        unlocked_path, "templates", unlocked, preserve_order=True, extra={"pack_order": pack_order}
+    )
+    changed = sum(u["recipe"] != e["recipe"] for u, e in zip(unlocked, entries))
+    print(f"[template-index] v{version} — {changed} with unlocked photo frames → {unlocked_path}")
     return 0
 
 
