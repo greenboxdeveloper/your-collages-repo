@@ -1,5 +1,5 @@
 {
-  "version": "4.3",
+  "version": "4.4",
   "categories": [
     {
       "id": "bold_hearts",
@@ -1784,7 +1784,7 @@
           ]
         }
       ],
-      "storeOrder": 0
+      "storeOrder": 1
     },
     {
       "id": "floral_patterns",
@@ -3651,7 +3651,7 @@
           ]
         }
       ],
-      "storeOrder": 2
+      "storeOrder": 0
     },
     {
       "id": "new_year_pages_pr",
@@ -6078,7 +6078,7 @@
           ]
         }
       ],
-      "storeOrder": 1
+      "storeOrder": 2
     }
   ]
 }
