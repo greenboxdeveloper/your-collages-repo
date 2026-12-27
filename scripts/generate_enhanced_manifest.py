@@ -102,6 +102,43 @@ def load_classic_layouts(json_path: Path, base_url: str) -> list:
     return layouts
 
 
+def load_more_layouts(json_path: Path, existing: list) -> list:
+    """Ready-made layouts from scripts/more_layouts.json. They come after all others and are used as they are.
+
+    Apps look some layouts up by their position in the list, so new ones are only ever added at the end of that
+    file, and none is renamed or removed. One entry that an app can't read makes it reject the whole list, so a
+    mistake stops the run here instead.
+    """
+    if not json_path.exists():
+        return []
+    with open(json_path, "r", encoding="utf-8") as f:
+        more = json.load(f)["layouts"]
+    seen = {layout["id"] for layout in existing}
+    for layout in more:
+        lid = layout["id"]
+        if lid in seen:
+            raise ValueError(f"more_layouts.json: id {lid} is already taken")
+        seen.add(lid)
+        texts = [layout["name"], layout["category"]]
+        slot_ids = [slot["id"] for slot in layout["slots"]]
+        if not all(isinstance(t, str) and t for t in texts + slot_ids) or len(set(slot_ids)) != len(slot_ids):
+            raise ValueError(f"more_layouts.json: {lid}: name, category or place ids")
+        if layout["type"] not in ("grid", "organic") or not isinstance(layout["isPremium"], bool):
+            raise ValueError(f"more_layouts.json: {lid}: type or isPremium")
+        if not 1 <= len(slot_ids) <= 24:
+            raise ValueError(f"more_layouts.json: {lid}: {len(slot_ids)} places")
+        for slot in layout["slots"]:
+            x, y, w, h = slot["n_rect"]
+            if not (w > 0 and h > 0 and x >= 0 and y >= 0 and x + w <= 1.001 and y + h <= 1.001):
+                raise ValueError(f"more_layouts.json: {lid}: {slot['id']} is outside the canvas or empty")
+            if not re.fullmatch(r"M[-MLClhvcZ\d\s.]+Z", slot.get("path_data", "M0Z")):
+                raise ValueError(f"more_layouts.json: {lid}: {slot['id']} path")
+        for divider in layout.get("dividers", []):
+            if divider["type"] not in ("vertical", "horizontal") or not set(divider["affects"]) <= set(slot_ids):
+                raise ValueError(f"more_layouts.json: {lid}: {divider['id']}")
+    return more
+
+
 # -----------------------------------------------------------------------------
 # SVG parsing (svgelements – simple bbox + path_data)
 # -----------------------------------------------------------------------------
@@ -1035,6 +1072,11 @@ def main() -> int:
     _ensure_grid_dividers(layouts)
     print("Auto-generated dividers for grid layouts that had none.")
 
+    # 2c) More ready-made layouts, always at the very end (see load_more_layouts)
+    more_layouts = load_more_layouts(repo_root / "scripts" / "more_layouts.json", layouts)
+    layouts.extend(more_layouts)
+    print(f"Added {len(more_layouts)} layouts from more_layouts.json")
+
     # 3) Optional PNG thumbnails (app previews layouts via slot geometry, not CDN PNGs)
     if args.generate_thumbnails:
         thumb_dir.mkdir(parents=True, exist_ok=True)
@@ -1083,7 +1125,8 @@ def main() -> int:
 
     manifest = {"version": new_version, "layouts": layouts_clean}
     with open(output_path, "w", encoding="utf-8") as f:
-        json.dump(manifest, f, indent=2, ensure_ascii=False)
+        # No line breaks: apps load this file at every start.
+        json.dump(manifest, f, separators=(",", ":"), ensure_ascii=False)
     print(f"Wrote {output_path}")
 
     return 0
