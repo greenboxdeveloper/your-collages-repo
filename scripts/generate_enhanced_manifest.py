@@ -526,6 +526,16 @@ def parse_svg_file(
     if not slots:
         return None
 
+    # When apps up to 3.2.6 save a layout with shapes, they leave out every place without path_data, so the photo
+    # is missing in the saved picture. A plain rectangle between shapes gets its outline as path_data.
+    if any("path_data" in slot for slot in slots):
+        for slot in slots:
+            if "path_data" not in slot:
+                x, y, w, h = slot["n_rect"]
+                left, right = (f"{round(v * vbw, 3):g}" for v in (x, x + w))
+                top, bottom = (f"{round(v * vbh, 3):g}" for v in (y, y + h))
+                slot["path_data"] = f"M {left} {top} L {right} {top} L {right} {bottom} L {left} {bottom} Z"
+
     # Drag handles from <line> elements (DRAG_H_*, DRAG_V_*) → dividers with position and affects
     raw_handles = _parse_raw_svg_drag_handles(svg_path)
     dividers = _compute_dividers_from_handles(raw_handles, slots, vbw, vbh)
