@@ -3847,6 +3847,48 @@ def _unlocked_recipe(recipe: Path) -> str:
     return newest.name
 
 
+_UNLOCKED_RULES_START = "# Templates with unlocked photo frames, by their first name. Written by scripts/generate_enhanced_manifest.py:"
+_UNLOCKED_RULES_END = "# End of the templates."
+_MAX_EXACT_RULES = 2000  # Cloudflare: 2,000 exact rules, 100 with a * or a :name, 1,000 characters each
+
+
+def _write_unlocked_template_rules(redirects: Path, entries: list, unlocked: list) -> None:
+    """``/u/Templates/<folder>/Name.json`` answers with ``Name.r2.json`` too, not only the list that names it.
+
+    Home in 3.2.5 keeps the first list it loaded until the next app start, and a new phone always loads the
+    locked one first (the address with /u comes from Firebase later). It then asks /u for the first names.
+    """
+    if not redirects.is_file():
+        return
+    text = redirects.read_text(encoding="utf-8")
+    before, start, rest = text.partition(_UNLOCKED_RULES_START + "\n")
+    _, end, after = rest.partition(_UNLOCKED_RULES_END + "\n")
+    if not start or not end or any("*" in line for line in before.splitlines() if line.startswith("/")):
+        print("::warning::_redirects: the marked place for the unlocked templates is missing or below a rule with a *. "
+              "Rules not written: Home in 3.2.5 can show locked photo frames")
+        return
+    rules = []
+    for entry, other in zip(entries, unlocked):
+        if entry["recipe"] == other["recipe"]:
+            continue
+        # Left: the address as the app writes it (Swift's urlPathAllowed). Right: as the server writes its files,
+        # otherwise it answers with one more redirect.
+        source = quote(f"/Templates/{entry['category_folder']}/{entry['recipe']}", safe="/!$&'()+,;=@")
+        target = quote(f"/Templates/{other['category_folder']}/{other['recipe']}", safe="/!'()")
+        if "*" in entry["recipe"] or "*" in entry["category_folder"]:
+            print(f"::warning::_redirects: no rule for {source}, a * in a name means any text")
+            continue
+        rules.append(f"/u{source} {target} 200")
+    exact = [line for line in (before + after).splitlines() if line.startswith("/") and "*" not in line]
+    if len(exact) + len(rules) > _MAX_EXACT_RULES or any(len(rule) > 1000 for rule in rules):
+        print("::warning::_redirects: too many or too long rules for Cloudflare, unlocked templates not written")
+        return
+    new = before + start + "".join(rule + "\n" for rule in sorted(rules)) + end + after
+    if new != text:
+        redirects.write_text(new, encoding="utf-8")
+    print(f"[template-index] {len(rules)} first names answer unlocked under /u → {redirects}")
+
+
 def generate_json_template_index(templates_dir: Path, output_path: Path) -> int:
     """Emit ``Templates/templates_index.json`` for iOS ``TemplateStoreCatalog`` / ``TemplateManifestLoader``.
 
@@ -3881,6 +3923,7 @@ def generate_json_template_index(templates_dir: Path, output_path: Path) -> int:
     )
     changed = sum(u["recipe"] != e["recipe"] for u, e in zip(unlocked, entries))
     print(f"[template-index] v{version} — {changed} with unlocked photo frames → {unlocked_path}")
+    _write_unlocked_template_rules(templates_dir.parent / "_redirects", entries, unlocked)
     return 0
 
 
