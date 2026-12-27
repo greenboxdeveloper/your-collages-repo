@@ -3537,6 +3537,11 @@ def generate_polaroid_frame_manifest(
                 "items": items,
             })
 
+    # A name that fits no picture is a typing mistake: stop here, before anything is uploaded.
+    unknown = set(fixed_holes) - {item["fileName"] for cat in categories for item in cat["items"]}
+    if unknown:
+        raise SystemExit(f"::error::polaroid_frame_holes.json: no frame picture for {sorted(unknown)}")
+
     version = _write_versioned_manifest(output_path, "categories", categories)
     total_items = sum(len(c.get("items") or []) for c in categories)
     print(f"[polaroid-frame-manifest] v{version} — {len(categories)} categories, {total_items} frames → {output_path}")

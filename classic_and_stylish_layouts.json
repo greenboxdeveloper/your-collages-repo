@@ -633,7 +633,7 @@
     {
       "category": "Classic",
       "id": "classic_21",
-      "isPremium": true,
+      "isPremium": false,
       "name": "Collage 21",
       "slot_count": 5,
       "slots": [
@@ -1110,7 +1110,7 @@
     {
       "category": "Classic",
       "id": "classic_29",
-      "isPremium": true,
+      "isPremium": false,
       "name": "Collage 29",
       "slot_count": 8,
       "slots": [
@@ -1272,7 +1272,7 @@
     {
       "category": "Classic",
       "id": "classic_31",
-      "isPremium": true,
+      "isPremium": false,
       "name": "Collage 31",
       "slot_count": 16,
       "slots": [
