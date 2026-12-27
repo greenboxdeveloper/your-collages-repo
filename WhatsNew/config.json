@@ -28,5 +28,19 @@
       "6": "photo",
       "8": "party.popper"
     }
+  },
+  "3.2.7": {
+    "pick": [
+      1,
+      2,
+      3,
+      4,
+      6
+    ],
+    "icons": {
+      "1": "person.and.background.dotted",
+      "3": "wand.and.stars",
+      "6": "photo.on.rectangle.angled"
+    }
   }
 }
