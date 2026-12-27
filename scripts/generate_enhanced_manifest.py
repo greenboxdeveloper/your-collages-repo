@@ -3463,6 +3463,11 @@ def generate_polaroid_frame_manifest(
         key=lambda p: p.name.lower(),
     )
 
+    # Openings fixed by hand win over the measured ones (shadows, clips, legs): see the file's note.
+    fixed_holes: dict = json.loads(
+        (Path(__file__).parent / "polaroid_frame_holes.json").read_text(encoding="utf-8")
+    )["frames"]
+
     def _items_from_images(images: list[Path], cat_id: str, folder_premium_default: bool) -> list[dict]:
         items: list[dict] = []
         for p in images:
@@ -3475,7 +3480,7 @@ def generate_polaroid_frame_manifest(
             ext = p.suffix.lower().lstrip(".")
             file_ext = "jpg" if ext == "jpeg" else ext
             # Polaroid: transparency-only detection, ignore holes touching frame edges.
-            detected_holes = _detect_template_slots(
+            detected_holes = fixed_holes.get(clean_stem) or _detect_template_slots(
                 p, sidecar={"detectionMode": "transparency"}, ignore_edge_touching=True
             )
             entry: dict = {

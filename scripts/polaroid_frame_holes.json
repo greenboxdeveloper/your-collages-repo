@@ -1,0 +1,145 @@
+{
+  "_about": "Openings of Polaroid frames that win over the measured ones (generate_enhanced_manifest.py, generate_polaroid_frame_manifest). Key = file name without extension. Reason: the measuring leaves out the part of an opening under a dark shadow, and offers clips, rings and billboard legs as photo places. The app reads the values only when a frame is placed; saved collages keep theirs. Remove an entry when its picture changes.",
+  "frames": {
+    "Polaroid10.17_A": [
+      {
+        "x": 0.0176,
+        "y": 0.0203,
+        "width": 0.8311,
+        "height": 0.9583,
+        "areaFraction": 0.617021,
+        "source": "transparency"
+      }
+    ],
+    "Polaroid10.17_M": [
+      {
+        "x": 0.1328,
+        "y": 0.0193,
+        "width": 0.7744,
+        "height": 0.9589,
+        "areaFraction": 0.574725,
+        "source": "transparency"
+      }
+    ],
+    "Polaroid10.18_R": [
+      {
+        "x": 0.2031,
+        "y": 0.019,
+        "width": 0.5938,
+        "height": 0.9604,
+        "areaFraction": 0.400911,
+        "source": "transparency"
+      }
+    ],
+    "Polaroid10.1_L": [
+      {
+        "x": 0.098513,
+        "y": 0.154618,
+        "width": 0.802974,
+        "height": 0.706827,
+        "areaFraction": 0.540847,
+        "source": "transparency"
+      }
+    ],
+    "Polaroid10.8_L": [
+      {
+        "x": 0.042683,
+        "y": 0.083113,
+        "width": 0.914634,
+        "height": 0.699208,
+        "areaFraction": 0.627222,
+        "source": "transparency"
+      }
+    ],
+    "Polaroid10.8_P": [
+      {
+        "x": 0.0625,
+        "y": 0.075179,
+        "width": 0.875,
+        "height": 0.727924,
+        "areaFraction": 0.622946,
+        "source": "transparency"
+      }
+    ],
+    "Polaroid10.8_W": [
+      {
+        "x": 0.037234,
+        "y": 0.09292,
+        "width": 0.925532,
+        "height": 0.663717,
+        "areaFraction": 0.601921,
+        "source": "transparency"
+      }
+    ],
+    "Polaroid12.22_A": [
+      {
+        "x": 0.130277,
+        "y": 0.273438,
+        "width": 0.706876,
+        "height": 0.572266,
+        "areaFraction": 0.310907,
+        "source": "transparency"
+      }
+    ],
+    "Polaroid12.2_A": [
+      {
+        "x": 0.0566,
+        "y": 0.0842,
+        "width": 0.8877,
+        "height": 0.8331,
+        "areaFraction": 0.726768,
+        "source": "transparency"
+      }
+    ],
+    "Polaroid12.4_A": [
+      {
+        "x": 0.093458,
+        "y": 0.082927,
+        "width": 0.800623,
+        "height": 0.821951,
+        "areaFraction": 0.624451,
+        "source": "transparency"
+      }
+    ],
+    "Polaroid12.4_B": [
+      {
+        "x": 0.0611,
+        "y": 0.091892,
+        "width": 0.869654,
+        "height": 0.802703,
+        "areaFraction": 0.671569,
+        "source": "transparency"
+      }
+    ],
+    "Polaroid9.11_G": [
+      {
+        "x": 0.2041,
+        "y": 0.2344,
+        "width": 0.5928,
+        "height": 0.5928,
+        "areaFraction": 0.2709,
+        "source": "transparency"
+      }
+    ],
+    "Polaroid9.11_W": [
+      {
+        "x": 0.2041,
+        "y": 0.2344,
+        "width": 0.5928,
+        "height": 0.5928,
+        "areaFraction": 0.2709,
+        "source": "transparency"
+      }
+    ],
+    "Polaroid9.11_Y": [
+      {
+        "x": 0.2041,
+        "y": 0.2344,
+        "width": 0.5928,
+        "height": 0.5928,
+        "areaFraction": 0.2709,
+        "source": "transparency"
+      }
+    ]
+  }
+}
