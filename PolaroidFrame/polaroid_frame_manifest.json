@@ -1,5 +1,5 @@
 {
-  "version": "2.8",
+  "version": "2.9",
   "categories": [
     {
       "id": "polaroidframe",
@@ -376,11 +376,11 @@
           "fileExtension": "png",
           "precomputedHoles": [
             {
-              "x": 0.017316,
-              "y": 0.019967,
-              "width": 0.734488,
-              "height": 0.923461,
-              "areaFraction": 0.505151,
+              "x": 0.0176,
+              "y": 0.0203,
+              "width": 0.8311,
+              "height": 0.9583,
+              "areaFraction": 0.617021,
               "source": "transparency"
             }
           ]
@@ -394,11 +394,11 @@
           "fileExtension": "png",
           "precomputedHoles": [
             {
-              "x": 0.133065,
-              "y": 0.019967,
-              "width": 0.68414,
-              "height": 0.923461,
-              "areaFraction": 0.470524,
+              "x": 0.1328,
+              "y": 0.0193,
+              "width": 0.7744,
+              "height": 0.9589,
+              "areaFraction": 0.574725,
               "source": "transparency"
             }
           ]
@@ -408,23 +408,15 @@
           "name": "Polaroid10.18 R",
           "fileName": "Polaroid10.18_R",
           "isPremium": false,
-          "holeCount": 2,
+          "holeCount": 1,
           "fileExtension": "png",
           "precomputedHoles": [
             {
-              "x": 0.203704,
-              "y": 0.019967,
-              "width": 0.523663,
-              "height": 0.708819,
-              "areaFraction": 0.275073,
-              "source": "transparency"
-            },
-            {
-              "x": 0.266461,
-              "y": 0.625624,
-              "width": 0.407407,
-              "height": 0.317804,
-              "areaFraction": 0.053152,
+              "x": 0.2031,
+              "y": 0.019,
+              "width": 0.5938,
+              "height": 0.9604,
+              "areaFraction": 0.400911,
               "source": "transparency"
             }
           ]
@@ -452,17 +444,9 @@
           "name": "Polaroid10.1 L",
           "fileName": "Polaroid10.1_L",
           "isPremium": false,
-          "holeCount": 2,
+          "holeCount": 1,
           "fileExtension": "png",
           "precomputedHoles": [
-            {
-              "x": 0.184015,
-              "y": 0.016064,
-              "width": 0.083643,
-              "height": 0.106426,
-              "areaFraction": 0.005113,
-              "source": "transparency"
-            },
             {
               "x": 0.098513,
               "y": 0.154618,
@@ -834,7 +818,7 @@
           "name": "Polaroid10.8 L",
           "fileName": "Polaroid10.8_L",
           "isPremium": false,
-          "holeCount": 10,
+          "holeCount": 1,
           "fileExtension": "png",
           "precomputedHoles": [
             {
@@ -844,78 +828,6 @@
               "height": 0.699208,
               "areaFraction": 0.627222,
               "source": "transparency"
-            },
-            {
-              "x": 0.103659,
-              "y": 0.819261,
-              "width": 0.123171,
-              "height": 0.166227,
-              "areaFraction": 0.009338,
-              "source": "transparency"
-            },
-            {
-              "x": 0.118293,
-              "y": 0.816623,
-              "width": 0.226829,
-              "height": 0.084433,
-              "areaFraction": 0.008458,
-              "source": "transparency"
-            },
-            {
-              "x": 0.236585,
-              "y": 0.819261,
-              "width": 0.123171,
-              "height": 0.166227,
-              "areaFraction": 0.009335,
-              "source": "transparency"
-            },
-            {
-              "x": 0.371951,
-              "y": 0.819261,
-              "width": 0.123171,
-              "height": 0.166227,
-              "areaFraction": 0.009323,
-              "source": "transparency"
-            },
-            {
-              "x": 0.386585,
-              "y": 0.816623,
-              "width": 0.226829,
-              "height": 0.084433,
-              "areaFraction": 0.008459,
-              "source": "transparency"
-            },
-            {
-              "x": 0.504878,
-              "y": 0.819261,
-              "width": 0.123171,
-              "height": 0.166227,
-              "areaFraction": 0.009355,
-              "source": "transparency"
-            },
-            {
-              "x": 0.640244,
-              "y": 0.819261,
-              "width": 0.123171,
-              "height": 0.166227,
-              "areaFraction": 0.009336,
-              "source": "transparency"
-            },
-            {
-              "x": 0.654878,
-              "y": 0.816623,
-              "width": 0.226829,
-              "height": 0.084433,
-              "areaFraction": 0.008464,
-              "source": "transparency"
-            },
-            {
-              "x": 0.773171,
-              "y": 0.819261,
-              "width": 0.123171,
-              "height": 0.166227,
-              "areaFraction": 0.009315,
-              "source": "transparency"
             }
           ]
         },
@@ -924,7 +836,7 @@
           "name": "Polaroid10.8 P",
           "fileName": "Polaroid10.8_P",
           "isPremium": false,
-          "holeCount": 10,
+          "holeCount": 1,
           "fileExtension": "png",
           "precomputedHoles": [
             {
@@ -934,78 +846,6 @@
               "height": 0.727924,
               "areaFraction": 0.622946,
               "source": "transparency"
-            },
-            {
-              "x": 0.160714,
-              "y": 0.834129,
-              "width": 0.201786,
-              "height": 0.075179,
-              "areaFraction": 0.006572,
-              "source": "transparency"
-            },
-            {
-              "x": 0.398214,
-              "y": 0.834129,
-              "width": 0.203571,
-              "height": 0.073986,
-              "areaFraction": 0.00657,
-              "source": "transparency"
-            },
-            {
-              "x": 0.6375,
-              "y": 0.834129,
-              "width": 0.201786,
-              "height": 0.075179,
-              "areaFraction": 0.006576,
-              "source": "transparency"
-            },
-            {
-              "x": 0.151786,
-              "y": 0.841289,
-              "width": 0.105357,
-              "height": 0.140811,
-              "areaFraction": 0.006476,
-              "source": "transparency"
-            },
-            {
-              "x": 0.266071,
-              "y": 0.841289,
-              "width": 0.105357,
-              "height": 0.140811,
-              "areaFraction": 0.006403,
-              "source": "transparency"
-            },
-            {
-              "x": 0.389286,
-              "y": 0.841289,
-              "width": 0.107143,
-              "height": 0.140811,
-              "areaFraction": 0.006557,
-              "source": "transparency"
-            },
-            {
-              "x": 0.503571,
-              "y": 0.841289,
-              "width": 0.107143,
-              "height": 0.140811,
-              "areaFraction": 0.006557,
-              "source": "transparency"
-            },
-            {
-              "x": 0.628571,
-              "y": 0.841289,
-              "width": 0.105357,
-              "height": 0.140811,
-              "areaFraction": 0.006389,
-              "source": "transparency"
-            },
-            {
-              "x": 0.742857,
-              "y": 0.841289,
-              "width": 0.105357,
-              "height": 0.140811,
-              "areaFraction": 0.006487,
-              "source": "transparency"
             }
           ]
         },
@@ -1014,7 +854,7 @@
           "name": "Polaroid10.8 W",
           "fileName": "Polaroid10.8_W",
           "isPremium": false,
-          "holeCount": 10,
+          "holeCount": 1,
           "fileExtension": "png",
           "precomputedHoles": [
             {
@@ -1023,78 +863,6 @@
               "width": 0.925532,
               "height": 0.663717,
               "areaFraction": 0.601921,
-              "source": "transparency"
-            },
-            {
-              "x": 0.090426,
-              "y": 0.794985,
-              "width": 0.12766,
-              "height": 0.19174,
-              "areaFraction": 0.011131,
-              "source": "transparency"
-            },
-            {
-              "x": 0.106383,
-              "y": 0.794985,
-              "width": 0.234043,
-              "height": 0.094395,
-              "areaFraction": 0.009811,
-              "source": "transparency"
-            },
-            {
-              "x": 0.228723,
-              "y": 0.794985,
-              "width": 0.12766,
-              "height": 0.19174,
-              "areaFraction": 0.011109,
-              "source": "transparency"
-            },
-            {
-              "x": 0.367021,
-              "y": 0.794985,
-              "width": 0.12766,
-              "height": 0.19174,
-              "areaFraction": 0.011131,
-              "source": "transparency"
-            },
-            {
-              "x": 0.382979,
-              "y": 0.794985,
-              "width": 0.234043,
-              "height": 0.094395,
-              "areaFraction": 0.00983,
-              "source": "transparency"
-            },
-            {
-              "x": 0.505319,
-              "y": 0.794985,
-              "width": 0.12766,
-              "height": 0.19174,
-              "areaFraction": 0.011106,
-              "source": "transparency"
-            },
-            {
-              "x": 0.643617,
-              "y": 0.794985,
-              "width": 0.12766,
-              "height": 0.19174,
-              "areaFraction": 0.011131,
-              "source": "transparency"
-            },
-            {
-              "x": 0.659574,
-              "y": 0.794985,
-              "width": 0.234043,
-              "height": 0.094395,
-              "areaFraction": 0.009833,
-              "source": "transparency"
-            },
-            {
-              "x": 0.781915,
-              "y": 0.794985,
-              "width": 0.12766,
-              "height": 0.19174,
-              "areaFraction": 0.011104,
               "source": "transparency"
             }
           ]
@@ -1732,17 +1500,9 @@
           "name": "Polaroid12.22",
           "fileName": "Polaroid12.22_A",
           "isPremium": false,
-          "holeCount": 2,
+          "holeCount": 1,
           "fileExtension": "png",
           "precomputedHoles": [
-            {
-              "x": 0.40772,
-              "y": 0.019531,
-              "width": 0.15199,
-              "height": 0.094727,
-              "areaFraction": 0.009337,
-              "source": "transparency"
-            },
             {
               "x": 0.130277,
               "y": 0.273438,
@@ -1762,11 +1522,11 @@
           "fileExtension": "png",
           "precomputedHoles": [
             {
-              "x": 0.057617,
-              "y": 0.085631,
-              "width": 0.885742,
-              "height": 0.764877,
-              "areaFraction": 0.665177,
+              "x": 0.0566,
+              "y": 0.0842,
+              "width": 0.8877,
+              "height": 0.8331,
+              "areaFraction": 0.726768,
               "source": "transparency"
             }
           ]
@@ -1866,7 +1626,7 @@
           "name": "Polaroid12.4",
           "fileName": "Polaroid12.4_A",
           "isPremium": false,
-          "holeCount": 2,
+          "holeCount": 1,
           "fileExtension": "png",
           "precomputedHoles": [
             {
@@ -1876,14 +1636,6 @@
               "height": 0.821951,
               "areaFraction": 0.624451,
               "source": "transparency"
-            },
-            {
-              "x": 0.197819,
-              "y": 0.082927,
-              "width": 0.105919,
-              "height": 0.164634,
-              "areaFraction": 0.012942,
-              "source": "transparency"
             }
           ]
         },
@@ -1892,7 +1644,7 @@
           "name": "Polaroid12.4 B",
           "fileName": "Polaroid12.4_B",
           "isPremium": false,
-          "holeCount": 2,
+          "holeCount": 1,
           "fileExtension": "png",
           "precomputedHoles": [
             {
@@ -1901,14 +1653,6 @@
               "width": 0.869654,
               "height": 0.802703,
               "areaFraction": 0.671569,
-              "source": "transparency"
-            },
-            {
-              "x": 0.780041,
-              "y": 0.091892,
-              "width": 0.070265,
-              "height": 0.182432,
-              "areaFraction": 0.009509,
               "source": "transparency"
             }
           ]
@@ -3074,11 +2818,11 @@
           "fileExtension": "png",
           "precomputedHoles": [
             {
-              "x": 0.213867,
-              "y": 0.245117,
-              "width": 0.568359,
-              "height": 0.5625,
-              "areaFraction": 0.237885,
+              "x": 0.2041,
+              "y": 0.2344,
+              "width": 0.5928,
+              "height": 0.5928,
+              "areaFraction": 0.2709,
               "source": "transparency"
             }
           ]
@@ -3092,11 +2836,11 @@
           "fileExtension": "png",
           "precomputedHoles": [
             {
-              "x": 0.213867,
-              "y": 0.245117,
-              "width": 0.568359,
-              "height": 0.5625,
-              "areaFraction": 0.237885,
+              "x": 0.2041,
+              "y": 0.2344,
+              "width": 0.5928,
+              "height": 0.5928,
+              "areaFraction": 0.2709,
               "source": "transparency"
             }
           ]
@@ -3110,11 +2854,11 @@
           "fileExtension": "png",
           "precomputedHoles": [
             {
-              "x": 0.213867,
-              "y": 0.245117,
-              "width": 0.568359,
-              "height": 0.5625,
-              "areaFraction": 0.237885,
+              "x": 0.2041,
+              "y": 0.2344,
+              "width": 0.5928,
+              "height": 0.5928,
+              "areaFraction": 0.2709,
               "source": "transparency"
             }
           ]
