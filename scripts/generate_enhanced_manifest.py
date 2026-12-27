@@ -27,6 +27,7 @@ import os
 import random
 import re
 import sys
+from datetime import datetime, timedelta, timezone
 from concurrent.futures import ProcessPoolExecutor, as_completed
 from io import BytesIO
 from pathlib import Path
@@ -3822,29 +3823,79 @@ def _collect_regular_templates(templates_dir: Path) -> tuple[list[dict], list[di
     return sorted(entries, key=lambda e: e["id"]), others
 
 
+def _recipe_sticker_spans(text: str):
+    """(start, end, object) of every entry in the recipe's own ``stickers`` list."""
+    decoder, depth, i = json.JSONDecoder(), 0, 0
+    while i < len(text):
+        c = text[i]
+        if c == '"':
+            key, end = decoder.raw_decode(text, i)
+            value = re.compile(r"\s*:\s*\[").match(text, end)
+            if depth == 1 and key == "stickers" and value:
+                i = value.end()
+                while True:
+                    i = re.compile(r"[\s,]*").match(text, i).end()
+                    if text[i] == "]":
+                        return
+                    obj, end = decoder.raw_decode(text, i)
+                    yield i, end, obj
+                    i = end
+            i = end
+            continue
+        depth += (c in "{[") - (c in "}]")
+        i += 1
+
+
+def _with_unlocked_photo_frames(text: str) -> str:
+    """The recipe with ``is_transform_locked: false`` in every frame that holds a photo. Nothing else changes."""
+    recipe = json.loads(text)
+    spans = list(_recipe_sticker_spans(text))
+    if [sticker for _, _, sticker in spans] != (recipe.get("stickers") or []):
+        raise ValueError("its stickers can't be read")
+    photo_frames = {sticker.get("parent_frame_sticker_id") for _, _, sticker in spans} - {None}
+    new = text
+    for start, end, sticker in reversed(spans):
+        if sticker.get("id") in photo_frames and sticker.get("is_transform_locked") is True:
+            part, found = re.subn(r'("is_transform_locked"\s*:\s*)true', r"\1false", text[start:end])
+            if found != 1:
+                raise ValueError(f"{found} locks in photo frame {sticker['id']}")
+            new = new[:start] + part + new[end:]
+    for sticker in recipe.get("stickers") or []:
+        if sticker.get("id") in photo_frames and sticker.get("is_transform_locked") is True:
+            sticker["is_transform_locked"] = False
+    if json.loads(new) != recipe:
+        raise ValueError("more than the locks would change")
+    return new
+
+
 def _unlocked_recipe(recipe: Path) -> str:
-    """The newest ``Name.r2.json`` copy whose photo frames are not locked, or ``Name.json`` itself.
+    """The file 3.2.5 gets: ``Name.json``, or its newest copy ``Name.r2.json`` with unlocked photo frames.
 
-    A copy may differ from the template only in the locks. Otherwise it is out of date (a correction was made
-    to the template alone) and the template itself is listed.
+    A copy is made here when a template with locked photo frames is new or was corrected. The next one is ``.r3``,
+    because 3.2.5 never loads a file again that it has under the same name. Copies are never changed or deleted:
+    phones with an older list still ask for them.
     """
-    def without_locks(node):
-        if isinstance(node, dict):
-            return {k: without_locks(v) for k, v in node.items() if k != "is_transform_locked"}
-        return [without_locks(v) for v in node] if isinstance(node, list) else node
-
     copies = {}
     for path in recipe.parent.glob("*.json"):
         match = RECIPE_REVISION.search(path.stem)
         if match and path.stem[: match.start()] == recipe.stem:
             copies[int(match["number"])] = path
-    if not copies:
+    newest = copies.get(max(copies, default=0))
+    try:
+        text = recipe.read_bytes().decode("utf-8")
+        unlocked = _with_unlocked_photo_frames(text)
+        if newest is None and unlocked == text:
+            return recipe.name
+        if newest is not None and _load_json_if_exists(newest) == json.loads(unlocked):
+            return newest.name
+        copy = recipe.with_name(f"{recipe.stem}.r{max(copies, default=1) + 1}.json")
+        copy.write_bytes(unlocked.encode("utf-8"))
+        print(f"[template-index] new copy for 3.2.5: {recipe.parent.name}/{copy.name}")
+        return copy.name
+    except Exception as problem:  # a template that can't be unlocked must not stop the others
+        print(f"::error::No unlocked copy of {recipe.parent.name}/{recipe.name}: {problem}. "
+              "App 3.2.5 gets the template itself, a tap on its photo places may do nothing there")
         return recipe.name
-    newest = copies[max(copies)]
-    if without_locks(_load_json_if_exists(newest)) != without_locks(_load_json_if_exists(recipe)):
-        print(f"::warning::{newest.name} is older than {recipe.name}: add .r{max(copies) + 1} (3.2.5 gets the locked frames until then)")
-        return recipe.name
-    return newest.name
 
 
 _UNLOCKED_RULES_START = "# Templates with unlocked photo frames, by their first name. Written by scripts/generate_enhanced_manifest.py:"
@@ -4855,7 +4906,78 @@ def _expand_tail_slots(
     return sections
 
 
-def _build_home_config_payload(blueprint: dict, catalog: dict, *, filter_manifest_path: Path) -> dict:
+_TEMPLATE_DATES_FILE = "template_dates.json"
+_NEW_EVENT_ROW_TIME = timedelta(days=30)
+_MAX_NEW_EVENT_ROWS = 2
+
+
+def _update_template_dates(path: Path, templates: list[dict], now: datetime) -> dict[str, datetime]:
+    """When each template id was published first, for those that came after the file was made.
+
+    ``HomeScreen/template_dates.json`` holds every id ever listed (null: older than the file), so a corrected
+    template, or one that comes back, is not new.
+    """
+    known = _load_json_if_exists(path)
+    if not isinstance(known, dict):
+        if path.exists():
+            print(f"::error::{path.name} can't be read: no Home rows for new events until it is repaired")
+            return {}
+        print(f"::warning::{path.name} is missing: all templates of today count as old, no Home rows for new events")
+        known = {}
+        stamp = None
+    else:
+        stamp = now.strftime("%Y-%m-%dT%H:%M:%SZ")
+    new = {t["id"]: stamp for t in templates if t["id"] not in known}
+    if new:
+        text = json.dumps({**known, **new}, indent=0, sort_keys=True, ensure_ascii=False) + "\n"
+        path.write_text(text, encoding="utf-8")
+    dates = {}
+    for ident, value in {**known, **new}.items():
+        try:
+            dates[ident] = datetime.strptime(value, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
+        except (TypeError, ValueError):
+            continue
+    return dates
+
+
+def _new_event_entries(blueprint: dict, sections: list[dict], templates: list[dict], dates: dict, now: datetime) -> list[dict]:
+    """Blueprint entries for events with new templates that have no row of their own, the newest event first.
+
+    A row made by hand always wins, and ``"no_row": ["Halloween"]`` in the blueprint keeps an event away. A card
+    with a single template (``file``) is not a row.
+    """
+    no_row = blueprint.get("no_row") or []
+    taken = {_normalize_catalog_key(str(name)) for name in ([no_row] if isinstance(no_row, str) else no_row)}
+    taken |= {
+        _normalize_catalog_key(s.get("sub_category") or "")
+        for s in sections if s["category"] == "templates" and not s.get("item")
+    }
+    newest: dict[tuple[str, str], datetime] = {}
+    for t in templates:
+        event = (t["category_folder"], t["category"])
+        if t["id"] in dates and not taken & {_normalize_catalog_key(name) for name in event}:
+            newest[event] = max(dates[t["id"]], newest.get(event, dates[t["id"]]))
+    events = [event for event, date in newest.items() if now - date < _NEW_EVENT_ROW_TIME]
+    events.sort(key=newest.get, reverse=True)
+    for folder, _ in events[:_MAX_NEW_EVENT_ROWS]:
+        until = newest[folder, _] + _NEW_EVENT_ROW_TIME
+        print(f"[home-config] row for the new templates in {folder!r}, until the first run after {until:%Y-%m-%d}")
+    return [
+        {
+            "store": "Templates",
+            "pack": folder,
+            # The lists write "Mother'S Day"
+            "title": re.sub(r"(?<=\w['’])\w", lambda m: m[0].lower(), category) + " Templates",
+            "display_size": "small",
+            "count": "all",
+        }
+        for folder, category in events[:_MAX_NEW_EVENT_ROWS]
+    ]
+
+
+def _build_home_config_payload(
+    blueprint: dict, catalog: dict, *, filter_manifest_path: Path, template_dates: dict | None = None, now: datetime | None = None
+) -> dict:
     emitted: set[tuple[str, str]] = set()
     sections: list[dict] = []
 
@@ -4881,6 +5003,12 @@ def _build_home_config_payload(blueprint: dict, catalog: dict, *, filter_manifes
             used_ids=used_ids,
         )
         (pinned if entry.get("pin_top") else tail).extend(compiled)
+
+    # Below the seasonal rows: events that got new templates and have no row in the blueprint.
+    for entry in _new_event_entries(blueprint, pinned + tail, catalog["templates_raw"], template_dates or {}, now):
+        pinned += _compile_blueprint_section(
+            entry, catalog, emitted, filter_manifest_path=filter_manifest_path, used_ids=used_ids
+        )
 
     pin_after = str(blueprint.get("pin_top_after") or "trending_layouts")
     insert_at = len(fixed)
@@ -5030,6 +5158,7 @@ def generate_home_config(
     background_manifest_path: Path,
     font_manifest_path: Path,
     templates_index_path: Path,
+    now: datetime | None = None,
 ) -> int:
     if not blueprint_path.is_file():
         print(f"[home-config] blueprint not found: {blueprint_path}", file=sys.stderr)
@@ -5054,7 +5183,11 @@ def generate_home_config(
         templates_index_path=templates_index_path,
         frame_manifest_path=frame_manifest_path,
     )
-    payload = _build_home_config_payload(blueprint, catalog, filter_manifest_path=filter_manifest_path)
+    now = now or datetime.now(timezone.utc)
+    dates = _update_template_dates(blueprint_path.with_name(_TEMPLATE_DATES_FILE), catalog["templates_raw"], now)
+    payload = _build_home_config_payload(
+        blueprint, catalog, filter_manifest_path=filter_manifest_path, template_dates=dates, now=now
+    )
     outputs = [output_ota.resolve(), output_bundle.resolve()]
     version = _write_home_config_files(outputs, payload)
     print(f"[home-config] v{version} — {len(payload['sections'])} section(s) → {output_ota}")

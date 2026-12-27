@@ -367,9 +367,11 @@ jobs:
             PolaroidFrame/polaroid_frame_manifest.json \
             Templates/templates_index.json \
             Templates/templates_index_unlocked.json \
+            'Templates/*.r[0-9]*.json' \
             _redirects \
             Templates/carousel_index.json \
             HomeScreen/home_config.json \
+            HomeScreen/template_dates.json \
             PhotoCollageMaker/PhotoCollage/Resource/home_config.json \
             WhatsNew/whats_new.json \
             app/content_state.json \

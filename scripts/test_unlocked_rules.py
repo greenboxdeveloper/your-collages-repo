@@ -39,7 +39,8 @@ class UnlockedRulesTests(unittest.TestCase):
     def template(self, path, locked, **more):
         file = self.root / "Templates" / path
         file.parent.mkdir(parents=True, exist_ok=True)
-        file.write_text(json.dumps({"stickers": [{"id": "a", "is_transform_locked": locked}], **more}))
+        stickers = [{"id": "a", "is_transform_locked": locked}, {"id": "photo", "parent_frame_sticker_id": "a"}]
+        file.write_text(json.dumps({"stickers": stickers, **more}))
         file.with_name(file.name.split(".")[0] + ".webp").write_bytes(b"")
 
     def generate(self):
@@ -76,7 +77,7 @@ class UnlockedRulesTests(unittest.TestCase):
             self.redirects.read_text(),
         )
 
-    def test_new_copies_replace_the_line_and_outdated_ones_remove_it(self):
+    def test_new_copies_replace_the_line(self):
         self.template("Love/Us.json", True)
         self.template("Love/Us.r2.json", False)
         self.generate()
@@ -87,7 +88,9 @@ class UnlockedRulesTests(unittest.TestCase):
         self.assertNotIn(".r2.json", text)
         self.template("Love/Us.json", True, corrected=1)
         self.generate()
-        self.assertNotIn("/u/Templates/Love/", self.redirects.read_text())
+        text = self.redirects.read_text()
+        self.assertIn("/u/Templates/Love/Us.json /Templates/Love/Us.r4.json 200\n", text)
+        self.assertNotIn(".r3.json", text)
 
     def test_nothing_is_written_without_a_safe_place(self):
         self.template("Love/Us.json", True)
