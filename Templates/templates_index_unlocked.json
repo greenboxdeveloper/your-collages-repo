@@ -1,5 +1,5 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "templates": [
     {
       "id": "christmas__candy_post",
@@ -2099,7 +2099,7 @@
       "title": "Match Day",
       "category": "Football Fever",
       "category_folder": "Football Fever",
-      "recipe": "Match Day.r2.json",
+      "recipe": "Match Day.r3.json",
       "preview": "Match Day.jpg",
       "is_premium": true,
       "neutral_empty_slots": true,
