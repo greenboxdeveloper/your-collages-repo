@@ -148,6 +148,7 @@
       "textCase": "none",
       "textColorHex": "#FF3B1D",
       "textOpacity": 1,
+      "userLockedFlag": true,
       "zIndex": 110
     },
     {
@@ -316,6 +317,7 @@
       "textCase": "none",
       "textColorHex": "#BDF2F4",
       "textOpacity": 1,
+      "userLockedFlag": true,
       "zIndex": 170
     },
     {

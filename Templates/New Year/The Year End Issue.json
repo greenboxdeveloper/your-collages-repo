@@ -1631,6 +1631,7 @@
       "textCase": "none",
       "textColorHex": "#FFF4DC",
       "textOpacity": 1,
+      "userLockedFlag": true,
       "zIndex": 610
     },
     {

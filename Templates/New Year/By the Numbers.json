@@ -355,6 +355,7 @@
       "textCase": "none",
       "textColorHex": "#FFD35C",
       "textOpacity": 1,
+      "userLockedFlag": true,
       "zIndex": 120
     },
     {
@@ -439,6 +440,7 @@
       "textCase": "none",
       "textColorHex": "#F5EEDF",
       "textOpacity": 1,
+      "userLockedFlag": true,
       "zIndex": 150
     },
     {
@@ -579,6 +581,7 @@
       "textCase": "none",
       "textColorHex": "#F4452A",
       "textOpacity": 1,
+      "userLockedFlag": true,
       "zIndex": 200
     },
     {
@@ -663,6 +666,7 @@
       "textCase": "none",
       "textColorHex": "#FFD35C",
       "textOpacity": 1,
+      "userLockedFlag": true,
       "zIndex": 230
     },
     {
@@ -775,6 +779,7 @@
       "textCase": "none",
       "textColorHex": "#F4452A",
       "textOpacity": 1,
+      "userLockedFlag": true,
       "zIndex": 270
     },
     {
@@ -859,6 +864,7 @@
       "textCase": "none",
       "textColorHex": "#2036E0",
       "textOpacity": 1,
+      "userLockedFlag": true,
       "zIndex": 300
     },
     {
@@ -971,6 +977,7 @@
       "textCase": "none",
       "textColorHex": "#F5EEDF",
       "textOpacity": 1,
+      "userLockedFlag": true,
       "zIndex": 340
     },
     {
@@ -1055,6 +1062,7 @@
       "textCase": "none",
       "textColorHex": "#F4452A",
       "textOpacity": 1,
+      "userLockedFlag": true,
       "zIndex": 370
     },
     {
@@ -1167,6 +1175,7 @@
       "textCase": "none",
       "textColorHex": "#FFD35C",
       "textOpacity": 1,
+      "userLockedFlag": true,
       "zIndex": 410
     },
     {
@@ -1307,6 +1316,7 @@
       "textCase": "none",
       "textColorHex": "#FFD35C",
       "textOpacity": 1,
+      "userLockedFlag": true,
       "zIndex": 460
     },
     {
