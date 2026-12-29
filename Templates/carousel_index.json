@@ -1,5 +1,5 @@
 {
-  "version": "2.3",
+  "version": "2.4",
   "templates": [
     {
       "id": "carousel_christmas__slow_morning",
@@ -901,7 +901,7 @@
       "title": "By The Numbers",
       "category": "New Year Carousels",
       "category_folder": "New Year",
-      "recipe": "By the Numbers.json",
+      "recipe": "By the Numbers.r2.json",
       "preview": "By the Numbers.jpg",
       "is_premium": true,
       "neutral_empty_slots": true,
@@ -1138,7 +1138,7 @@
       "title": "The Year End Issue",
       "category": "New Year Carousels",
       "category_folder": "New Year",
-      "recipe": "The Year End Issue.json",
+      "recipe": "The Year End Issue.r2.json",
       "preview": "The Year End Issue.jpeg",
       "is_premium": true,
       "neutral_empty_slots": true,
@@ -1582,7 +1582,7 @@
       "title": "Ins And Outs",
       "category": "New Year Carousels",
       "category_folder": "New Year",
-      "recipe": "Ins and Outs.json",
+      "recipe": "Ins and Outs.r2.json",
       "preview": "Ins and Outs.jpeg",
       "is_premium": true,
       "neutral_empty_slots": true,
