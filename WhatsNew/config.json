@@ -42,5 +42,23 @@
       "3": "wand.and.stars",
       "6": "photo.on.rectangle.angled"
     }
+  },
+  "3.2.8": {
+    "pick": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "icons": {
+      "1": "play.square.stack",
+      "2": "film",
+      "3": "person.and.background.dotted",
+      "4": "slider.horizontal.3",
+      "5": "arrow.uturn.backward",
+      "6": "photo.stack"
+    }
   }
 }
