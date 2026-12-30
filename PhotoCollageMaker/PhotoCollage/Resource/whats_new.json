@@ -4398,6 +4398,1404 @@
           ]
         }
       }
+    },
+    "3.2.8": {
+      "locales": {
+        "ar-SA": {
+          "headline": "شاهد الكولاج ينبض بالحياة!",
+          "items": [
+            {
+              "id": "item1",
+              "icon": "play.square.stack",
+              "title": "تحريك الكولاج (Animate)",
+              "subtitle": "يمكن للكولاج الآن أن يتكوّن وحده، صورة بعد صورة. اختر أحد الأنماط الخمسة في المحرر وشاهد النتيجة. التجربة مجانية."
+            },
+            {
+              "id": "item2",
+              "icon": "film",
+              "title": "الحفظ كفيديو",
+              "subtitle": "في صفحة الحفظ، انتقل من صورة إلى فيديو لحفظ الكولاج المتحرك أو مشاركته مع Pro. يمكن أن تكون مدته 3 أو 5 أو 10 ثوانٍ. ويبقى للكاروسيل فيديو الشرائح الخاص به."
+            },
+            {
+              "id": "item3",
+              "icon": "person.and.background.dotted",
+              "title": "خارج الإطار (Step Out)",
+              "subtitle": "عندما تُخرج شخصاً أو حيواناً أليفاً من الإطار، يقف الآن عند الحافة السفلية للإطار، وتملأ الصورة الإطار حيثما توجد مساحة. ويتحرك كل شيء بسلاسة عند سحب الخطوط بين الصور. ومن الطبقات يمكنك إخفاء من يخرج أو وضعه خلف النص والملصقات. المس × للتراجع فوراً دون استهلاك محاولة مجانية."
+            },
+            {
+              "id": "item4",
+              "icon": "slider.horizontal.3",
+              "title": "تعديلاتك تبقى",
+              "subtitle": "جرّب تخطيطاً آخر، وستحتفظ كل صورة بالفلتر والضبط والقلب والتدوير. كما تُحفظ الآن إعدادات الضبط، مثل السطوع والدفء، مع الكولاج."
+            },
+            {
+              "id": "item5",
+              "icon": "arrow.uturn.backward",
+              "title": "التراجع",
+              "subtitle": "يمكنك الآن التراجع أيضاً عن استبدال صورة وعن إضافة صور إلى الأماكن الفارغة."
+            },
+            {
+              "id": "item6",
+              "icon": "photo.stack",
+              "title": "كولاجاتي",
+              "subtitle": "يبقى الكولاج المكتمل محفوظاً هناك، حتى إذا أغلقت التطبيق في صفحة الحفظ."
+            }
+          ]
+        },
+        "cs": {
+          "headline": "Podívejte se, jak vaše koláž ožívá!",
+          "items": [
+            {
+              "id": "item1",
+              "icon": "play.square.stack",
+              "title": "Animace (Animate)",
+              "subtitle": "Vaše koláž se teď může skládat sama, fotku po fotce. Vyberte v editoru jeden z pěti stylů a podívejte se na výsledek. Vyzkoušení je zdarma."
+            },
+            {
+              "id": "item2",
+              "icon": "film",
+              "title": "Uložit jako video",
+              "subtitle": "Na stránce uložení přepněte z fotky na video a uložte nebo sdílejte animovanou koláž s Pro. Může trvat 3, 5 nebo 10 sekund. Karusely mají dál vlastní video ze snímků."
+            },
+            {
+              "id": "item3",
+              "icon": "person.and.background.dotted",
+              "title": "Ven z rámečku (Step Out)",
+              "subtitle": "Když necháte člověka nebo mazlíčka vystoupit, stojí teď u spodního okraje rámečku a fotka vyplní rámeček všude, kde je místo. Při tažení čar mezi fotkami se vše hýbe plynule. Ve vrstvách můžete toho, kdo vystupuje, skrýt nebo přesunout za text a samolepky. Klepnutím na × vše hned vrátíte, aniž byste spotřebovali bezplatný pokus."
+            },
+            {
+              "id": "item4",
+              "icon": "slider.horizontal.3",
+              "title": "Vaše úpravy zůstanou",
+              "subtitle": "Zkuste jiné rozvržení a každá fotka si ponechá filtr, úpravy, převrácení i otočení. Úpravy jako jas a teplota barev se teď ukládají také s koláží."
+            },
+            {
+              "id": "item5",
+              "icon": "arrow.uturn.backward",
+              "title": "Zpět",
+              "subtitle": "Teď můžete vrátit i výměnu fotky a přidání fotek na prázdná místa."
+            },
+            {
+              "id": "item6",
+              "icon": "photo.stack",
+              "title": "Moje koláže",
+              "subtitle": "Hotová koláž tam zůstane, i když aplikaci zavřete na stránce uložení."
+            }
+          ]
+        },
+        "da": {
+          "headline": "Se din collage blive levende!",
+          "items": [
+            {
+              "id": "item1",
+              "icon": "play.square.stack",
+              "title": "Animer (Animate)",
+              "subtitle": "Din collage kan nu bygge sig selv op, billede for billede. Vælg en af fem stile i editoren, og se resultatet. Det er gratis at prøve."
+            },
+            {
+              "id": "item2",
+              "icon": "film",
+              "title": "Gem som video",
+              "subtitle": "Skift fra Foto til Video på gem-siden for at gemme eller dele din animerede collage med Pro. Den kan vare 3, 5 eller 10 sekunder. Karruseller beholder deres egen slidevideo."
+            },
+            {
+              "id": "item3",
+              "icon": "person.and.background.dotted",
+              "title": "Ud af rammen (Step Out)",
+              "subtitle": "Når du lader en person eller et kæledyr træde ud, står de nu nederst i rammen, og billedet fylder rammen overalt, hvor der er plads. Alt bevæger sig jævnt, når du trækker i linjerne mellem billederne. Under lag kan du skjule den, der træder ud, eller lægge den bag tekst og klistermærker. Tryk på × for at fortryde med det samme uden at bruge et gratis forsøg."
+            },
+            {
+              "id": "item4",
+              "icon": "slider.horizontal.3",
+              "title": "Dine redigeringer bliver",
+              "subtitle": "Prøv et andet layout, og hvert billede beholder sit filter, sine justeringer, sin spejling og sin rotation. Justeringer som lysstyrke og varme gemmes nu også med din collage."
+            },
+            {
+              "id": "item5",
+              "icon": "arrow.uturn.backward",
+              "title": "Fortryd",
+              "subtitle": "Du kan nu også fortryde, når du har udskiftet et billede eller sat billeder på tomme pladser."
+            },
+            {
+              "id": "item6",
+              "icon": "photo.stack",
+              "title": "Mine collager",
+              "subtitle": "Din færdige collage bliver liggende der, også selvom du lukker appen på gem-siden."
+            }
+          ]
+        },
+        "de-DE": {
+          "headline": "Sieh zu, wie deine Collage lebendig wird!",
+          "items": [
+            {
+              "id": "item1",
+              "icon": "play.square.stack",
+              "title": "Animieren (Animate)",
+              "subtitle": "Deine Collage kann sich jetzt Foto für Foto aufbauen. Wähle im Editor einen von fünf Stilen und sieh dir das Ergebnis gleich an. Ausprobieren ist kostenlos."
+            },
+            {
+              "id": "item2",
+              "icon": "film",
+              "title": "Als Video speichern",
+              "subtitle": "Wechsle auf der Speichern-Seite von Foto zu Video, um deine animierte Collage mit Pro zu speichern oder zu teilen. Sie dauert 3, 5 oder 10 Sekunden. Karussells behalten ihr eigenes Slide-Video."
+            },
+            {
+              "id": "item3",
+              "icon": "person.and.background.dotted",
+              "title": "Aus dem Rahmen (Step Out)",
+              "subtitle": "Wer neu aus dem Rahmen tritt, steht jetzt unten am Rahmen, und das Foto füllt ihn überall, wo Platz ist. Wenn du die Linien zwischen den Fotos ziehst, bewegt sich alles flüssig. In den Ebenen kannst du die Person oder das Tier ausblenden oder hinter Text und Sticker schieben. Mit × nimmst du es gleich wieder zurück, ohne einen kostenlosen Versuch zu verbrauchen."
+            },
+            {
+              "id": "item4",
+              "icon": "slider.horizontal.3",
+              "title": "Deine Bearbeitung bleibt",
+              "subtitle": "Probiere ein anderes Layout aus, und jedes Foto behält Filter, Anpassungen, Spiegelung und Drehung. Anpassungen wie Helligkeit und Wärme werden jetzt auch mit der Collage gespeichert."
+            },
+            {
+              "id": "item5",
+              "icon": "arrow.uturn.backward",
+              "title": "Rückgängig",
+              "subtitle": "Auch wenn du ein Foto ersetzt oder leere Plätze füllst, kannst du das jetzt rückgängig machen."
+            },
+            {
+              "id": "item6",
+              "icon": "photo.stack",
+              "title": "Meine Collagen",
+              "subtitle": "Deine fertige Collage bleibt dort erhalten, auch wenn du die App auf der Speichern-Seite schließt."
+            }
+          ]
+        },
+        "el": {
+          "headline": "Δείτε το κολάζ σας να ζωντανεύει!",
+          "items": [
+            {
+              "id": "item1",
+              "icon": "play.square.stack",
+              "title": "Κίνηση (Animate)",
+              "subtitle": "Το κολάζ σας μπορεί πλέον να χτίζεται μόνο του, φωτογραφία με φωτογραφία. Επιλέξτε ένα από τα πέντε στυλ στην επεξεργασία και δείτε το αποτέλεσμα. Η δοκιμή είναι δωρεάν."
+            },
+            {
+              "id": "item2",
+              "icon": "film",
+              "title": "Αποθήκευση ως βίντεο",
+              "subtitle": "Στη σελίδα αποθήκευσης, αλλάξτε από φωτογραφία σε βίντεο για να αποθηκεύσετε ή να κοινοποιήσετε το κινούμενο κολάζ σας με το Pro. Μπορεί να διαρκεί 3, 5 ή 10 δευτερόλεπτα. Τα καρουζέλ κρατούν το δικό τους βίντεο με διαφάνειες."
+            },
+            {
+              "id": "item3",
+              "icon": "person.and.background.dotted",
+              "title": "Εκτός πλαισίου (Step Out)",
+              "subtitle": "Όταν βγάζετε έναν άνθρωπο ή ένα κατοικίδιο έξω, στέκεται πλέον στο κάτω μέρος του πλαισίου και η φωτογραφία γεμίζει το πλαίσιο όπου υπάρχει χώρος. Όλα κινούνται ομαλά όταν σύρετε τις γραμμές ανάμεσα στις φωτογραφίες. Στα επίπεδα μπορείτε να κρύψετε όποιον βγαίνει ή να τον βάλετε πίσω από κείμενο και αυτοκόλλητα. Πατήστε × για άμεση επαναφορά, χωρίς να ξοδέψετε δωρεάν δοκιμή."
+            },
+            {
+              "id": "item4",
+              "icon": "slider.horizontal.3",
+              "title": "Οι αλλαγές σας μένουν",
+              "subtitle": "Δοκιμάστε άλλη διάταξη και κάθε φωτογραφία κρατά το φίλτρο, τις ρυθμίσεις, την αναστροφή και την περιστροφή της. Ρυθμίσεις όπως η φωτεινότητα και η θερμότητα αποθηκεύονται πλέον και με το κολάζ."
+            },
+            {
+              "id": "item5",
+              "icon": "arrow.uturn.backward",
+              "title": "Αναίρεση",
+              "subtitle": "Μπορείτε πλέον να αναιρέσετε και την αντικατάσταση μιας φωτογραφίας ή την προσθήκη φωτογραφιών σε κενές θέσεις."
+            },
+            {
+              "id": "item6",
+              "icon": "photo.stack",
+              "title": "Τα κολάζ μου",
+              "subtitle": "Το έτοιμο κολάζ σας μένει εκεί, ακόμη κι αν κλείσετε την εφαρμογή στη σελίδα αποθήκευσης."
+            }
+          ]
+        },
+        "en-AU": {
+          "headline": "Watch your collage come to life!",
+          "items": [
+            {
+              "id": "item1",
+              "icon": "play.square.stack",
+              "title": "Animate",
+              "subtitle": "Your collage can now build itself up, photo by photo. Tap Animate, pick one of five styles and watch it play. Trying it out is free."
+            },
+            {
+              "id": "item2",
+              "icon": "film",
+              "title": "Save as a video",
+              "subtitle": "On the Save page, switch from Photo to Video to save or share your animated collage with Pro. It can last 3, 5 or 10 seconds. Carousels keep their own slide video."
+            },
+            {
+              "id": "item3",
+              "icon": "person.and.background.dotted",
+              "title": "Step Out",
+              "subtitle": "In a new Step Out, the person or pet stands at the bottom of the frame, and the photo fills the frame wherever there is room. Everything moves smoothly when you drag the lines between photos. In Layers, you can hide whoever steps out or move them behind text and stickers. Tap × to take back a new Step Out without using up a free try."
+            },
+            {
+              "id": "item4",
+              "icon": "slider.horizontal.3",
+              "title": "Your edits stay",
+              "subtitle": "Try another layout, and each photo keeps its filter, Adjust settings, flip and rotation. Adjust settings such as brightness and warmth are now saved with your collage too."
+            },
+            {
+              "id": "item5",
+              "icon": "arrow.uturn.backward",
+              "title": "Undo",
+              "subtitle": "You can now undo replacing a photo or adding photos to empty places."
+            },
+            {
+              "id": "item6",
+              "icon": "photo.stack",
+              "title": "My Collages",
+              "subtitle": "Your finished collage is kept there, even if you close the app on the Save page."
+            }
+          ]
+        },
+        "en-CA": {
+          "headline": "Watch your collage come to life!",
+          "items": [
+            {
+              "id": "item1",
+              "icon": "play.square.stack",
+              "title": "Animate",
+              "subtitle": "Your collage can now build itself up, photo by photo. Tap Animate, pick one of five styles and watch it play. Trying it out is free."
+            },
+            {
+              "id": "item2",
+              "icon": "film",
+              "title": "Save as a video",
+              "subtitle": "On the Save page, switch from Photo to Video to save or share your animated collage with Pro. It can last 3, 5 or 10 seconds. Carousels keep their own slide video."
+            },
+            {
+              "id": "item3",
+              "icon": "person.and.background.dotted",
+              "title": "Step Out",
+              "subtitle": "In a new Step Out, the person or pet stands at the bottom of the frame, and the photo fills the frame wherever there is room. Everything moves smoothly when you drag the lines between photos. In Layers, you can hide whoever steps out or move them behind text and stickers. Tap × to take back a new Step Out without using up a free try."
+            },
+            {
+              "id": "item4",
+              "icon": "slider.horizontal.3",
+              "title": "Your edits stay",
+              "subtitle": "Try another layout, and each photo keeps its filter, Adjust settings, flip and rotation. Adjust settings such as brightness and warmth are now saved with your collage too."
+            },
+            {
+              "id": "item5",
+              "icon": "arrow.uturn.backward",
+              "title": "Undo",
+              "subtitle": "You can now undo replacing a photo or adding photos to empty places."
+            },
+            {
+              "id": "item6",
+              "icon": "photo.stack",
+              "title": "My Collages",
+              "subtitle": "Your finished collage is kept there, even if you close the app on the Save page."
+            }
+          ]
+        },
+        "en-GB": {
+          "headline": "Watch your collage come to life!",
+          "items": [
+            {
+              "id": "item1",
+              "icon": "play.square.stack",
+              "title": "Animate",
+              "subtitle": "Your collage can now build itself up, photo by photo. Tap Animate, pick one of five styles and watch it play. Trying it out is free."
+            },
+            {
+              "id": "item2",
+              "icon": "film",
+              "title": "Save as a video",
+              "subtitle": "On the Save page, switch from Photo to Video to save or share your animated collage with Pro. It can last 3, 5 or 10 seconds. Carousels keep their own slide video."
+            },
+            {
+              "id": "item3",
+              "icon": "person.and.background.dotted",
+              "title": "Step Out",
+              "subtitle": "In a new Step Out, the person or pet stands at the bottom of the frame, and the photo fills the frame wherever there is room. Everything moves smoothly when you drag the lines between photos. In Layers, you can hide whoever steps out or move them behind text and stickers. Tap × to take back a new Step Out without using up a free try."
+            },
+            {
+              "id": "item4",
+              "icon": "slider.horizontal.3",
+              "title": "Your edits stay",
+              "subtitle": "Try another layout, and each photo keeps its filter, Adjust settings, flip and rotation. Adjust settings such as brightness and warmth are now saved with your collage too."
+            },
+            {
+              "id": "item5",
+              "icon": "arrow.uturn.backward",
+              "title": "Undo",
+              "subtitle": "You can now undo replacing a photo or adding photos to empty places."
+            },
+            {
+              "id": "item6",
+              "icon": "photo.stack",
+              "title": "My Collages",
+              "subtitle": "Your finished collage is kept there, even if you close the app on the Save page."
+            }
+          ]
+        },
+        "en-US": {
+          "headline": "Watch your collage come to life!",
+          "items": [
+            {
+              "id": "item1",
+              "icon": "play.square.stack",
+              "title": "Animate",
+              "subtitle": "Your collage can now build itself up, photo by photo. Tap Animate, pick one of five styles and watch it play. Trying it out is free."
+            },
+            {
+              "id": "item2",
+              "icon": "film",
+              "title": "Save as a video",
+              "subtitle": "On the Save page, switch from Photo to Video to save or share your animated collage with Pro. It can last 3, 5 or 10 seconds. Carousels keep their own slide video."
+            },
+            {
+              "id": "item3",
+              "icon": "person.and.background.dotted",
+              "title": "Step Out",
+              "subtitle": "In a new Step Out, the person or pet stands at the bottom of the frame, and the photo fills the frame wherever there is room. Everything moves smoothly when you drag the lines between photos. In Layers, you can hide whoever steps out or move them behind text and stickers. Tap × to take back a new Step Out without using up a free try."
+            },
+            {
+              "id": "item4",
+              "icon": "slider.horizontal.3",
+              "title": "Your edits stay",
+              "subtitle": "Try another layout, and each photo keeps its filter, Adjust settings, flip and rotation. Adjust settings such as brightness and warmth are now saved with your collage too."
+            },
+            {
+              "id": "item5",
+              "icon": "arrow.uturn.backward",
+              "title": "Undo",
+              "subtitle": "You can now undo replacing a photo or adding photos to empty places."
+            },
+            {
+              "id": "item6",
+              "icon": "photo.stack",
+              "title": "My Collages",
+              "subtitle": "Your finished collage is kept there, even if you close the app on the Save page."
+            }
+          ]
+        },
+        "es-ES": {
+          "headline": "¡Mira cómo tu collage cobra vida!",
+          "items": [
+            {
+              "id": "item1",
+              "icon": "play.square.stack",
+              "title": "Animar (Animate)",
+              "subtitle": "Ahora tu collage puede montarse solo, foto a foto. Elige uno de los cinco estilos en el editor y mira el resultado. Probarlo es gratis."
+            },
+            {
+              "id": "item2",
+              "icon": "film",
+              "title": "Guardar como vídeo",
+              "subtitle": "En la página de guardar, cambia de Foto a Vídeo para guardar o compartir tu collage animado con Pro. Puede durar 3, 5 o 10 segundos. Los carruseles conservan su propio vídeo de diapositivas."
+            },
+            {
+              "id": "item3",
+              "icon": "person.and.background.dotted",
+              "title": "Fuera del marco (Step Out)",
+              "subtitle": "Cuando haces salir a una persona o mascota, ahora se apoya en la parte de abajo del marco, y la foto llena el marco siempre que haya espacio. Todo se mueve con suavidad al arrastrar las líneas entre las fotos. En las capas puedes ocultar a quien sale o ponerlo detrás del texto y las pegatinas. Toca × para deshacerlo al momento sin gastar un uso gratis."
+            },
+            {
+              "id": "item4",
+              "icon": "slider.horizontal.3",
+              "title": "Tus ajustes se conservan",
+              "subtitle": "Prueba otro diseño y cada foto mantiene su filtro, sus ajustes, su volteo y su giro. Los ajustes como el brillo y la calidez ahora también se guardan con tu collage."
+            },
+            {
+              "id": "item5",
+              "icon": "arrow.uturn.backward",
+              "title": "Deshacer",
+              "subtitle": "Ahora puedes deshacer el cambio de una foto por otra y la colocación de fotos en huecos vacíos."
+            },
+            {
+              "id": "item6",
+              "icon": "photo.stack",
+              "title": "Mis collages",
+              "subtitle": "Tu collage terminado se conserva ahí, aunque cierres la app en la página de guardar."
+            }
+          ]
+        },
+        "es-MX": {
+          "headline": "¡Mira cómo tu collage cobra vida!",
+          "items": [
+            {
+              "id": "item1",
+              "icon": "play.square.stack",
+              "title": "Animar (Animate)",
+              "subtitle": "Ahora tu collage puede armarse solo, foto por foto. Elige uno de los cinco estilos en el editor y mira el resultado. Probarlo es gratis."
+            },
+            {
+              "id": "item2",
+              "icon": "film",
+              "title": "Guardar como video",
+              "subtitle": "En la página de guardar, cambia de Foto a Video para guardar o compartir tu collage animado con Pro. Puede durar 3, 5 o 10 segundos. Los carruseles conservan su propio video de diapositivas."
+            },
+            {
+              "id": "item3",
+              "icon": "person.and.background.dotted",
+              "title": "Fuera del marco (Step Out)",
+              "subtitle": "Cuando haces salir a una persona o mascota, ahora se apoya en la parte de abajo del marco, y la foto llena el marco siempre que haya espacio. Todo se mueve con suavidad al arrastrar las líneas entre las fotos. En las capas puedes ocultar a quien sale o ponerlo detrás del texto y los stickers. Toca × para deshacerlo al momento sin gastar un uso gratis."
+            },
+            {
+              "id": "item4",
+              "icon": "slider.horizontal.3",
+              "title": "Tus ajustes se conservan",
+              "subtitle": "Prueba otro diseño y cada foto mantiene su filtro, sus ajustes, su volteo y su giro. Los ajustes como el brillo y la calidez ahora también se guardan con tu collage."
+            },
+            {
+              "id": "item5",
+              "icon": "arrow.uturn.backward",
+              "title": "Deshacer",
+              "subtitle": "Ahora puedes deshacer el cambio de una foto por otra y la colocación de fotos en espacios vacíos."
+            },
+            {
+              "id": "item6",
+              "icon": "photo.stack",
+              "title": "Mis collages",
+              "subtitle": "Tu collage terminado se conserva ahí, aunque cierres la app en la página de guardar."
+            }
+          ]
+        },
+        "fi": {
+          "headline": "Katso, kuinka kollaasisi herää eloon!",
+          "items": [
+            {
+              "id": "item1",
+              "icon": "play.square.stack",
+              "title": "Animointi (Animate)",
+              "subtitle": "Kollaasisi voi nyt rakentua itsestään kuva kerrallaan. Valitse editorissa yksi viidestä tyylistä ja katso tulos. Kokeileminen on ilmaista."
+            },
+            {
+              "id": "item2",
+              "icon": "film",
+              "title": "Tallenna videona",
+              "subtitle": "Vaihda tallennussivulla kuvasta videoon, niin voit tallentaa tai jakaa animoidun kollaasin Pro-versiolla. Sen kesto voi olla 3, 5 tai 10 sekuntia. Karuselleilla on edelleen oma diavideonsa."
+            },
+            {
+              "id": "item3",
+              "icon": "person.and.background.dotted",
+              "title": "Ulos kehyksestä (Step Out)",
+              "subtitle": "Kun annat ihmisen tai lemmikin astua ulos, hän seisoo nyt kehyksen alareunassa, ja kuva täyttää kehyksen kaikkialla, missä on tilaa. Kaikki liikkuu sulavasti, kun vedät kuvien välisiä viivoja. Tasoissa voit piilottaa ulos astuvan tai siirtää hänet tekstin ja tarrojen taakse. Peru heti napauttamalla ×, niin ilmaista käyttökertaa ei kulu."
+            },
+            {
+              "id": "item4",
+              "icon": "slider.horizontal.3",
+              "title": "Muokkauksesi säilyvät",
+              "subtitle": "Kokeile toista asettelua, ja jokainen kuva säilyttää suodattimensa, säätönsä, peilauksensa ja kiertonsa. Säädöt, kuten kirkkaus ja lämpö, tallentuvat nyt myös kollaasin mukana."
+            },
+            {
+              "id": "item5",
+              "icon": "arrow.uturn.backward",
+              "title": "Kumoa",
+              "subtitle": "Voit nyt kumota myös kuvan vaihtamisen ja kuvien lisäämisen tyhjiin paikkoihin."
+            },
+            {
+              "id": "item6",
+              "icon": "photo.stack",
+              "title": "Omat kollaasit",
+              "subtitle": "Valmis kollaasisi säilyy siellä, vaikka sulkisit sovelluksen tallennussivulla."
+            }
+          ]
+        },
+        "fr-CA": {
+          "headline": "Regardez votre collage prendre vie !",
+          "items": [
+            {
+              "id": "item1",
+              "icon": "play.square.stack",
+              "title": "Animer (Animate)",
+              "subtitle": "Votre collage peut maintenant se construire tout seul, photo après photo. Choisissez l’un des cinq styles dans l’éditeur et regardez le résultat. L’essai est gratuit."
+            },
+            {
+              "id": "item2",
+              "icon": "film",
+              "title": "Enregistrer en vidéo",
+              "subtitle": "Sur la page d’enregistrement, passez de Photo à Vidéo pour enregistrer ou partager votre collage animé avec Pro. Il dure 3, 5 ou 10 secondes. Les carrousels gardent leur propre vidéo de diapositives."
+            },
+            {
+              "id": "item3",
+              "icon": "person.and.background.dotted",
+              "title": "Hors du cadre (Step Out)",
+              "subtitle": "Quand vous faites sortir une personne ou un animal, le sujet se tient maintenant en bas du cadre et la photo remplit le cadre partout où il y a de la place. Tout bouge de façon fluide quand vous déplacez les lignes entre les photos. Dans les calques, vous pouvez masquer le sujet ou le placer derrière le texte et les autocollants. Touchez × pour revenir en arrière tout de suite, sans utiliser un essai gratuit."
+            },
+            {
+              "id": "item4",
+              "icon": "slider.horizontal.3",
+              "title": "Vos retouches restent",
+              "subtitle": "Essayez une autre mise en page, et chaque photo garde son filtre, ses réglages, son retournement et sa rotation. Les réglages comme la luminosité et la chaleur sont maintenant aussi enregistrés avec votre collage."
+            },
+            {
+              "id": "item5",
+              "icon": "arrow.uturn.backward",
+              "title": "Annuler",
+              "subtitle": "Vous pouvez maintenant annuler le remplacement d’une photo ou l’ajout de photos dans les emplacements vides."
+            },
+            {
+              "id": "item6",
+              "icon": "photo.stack",
+              "title": "Mes collages",
+              "subtitle": "Votre collage terminé y est conservé, même si vous fermez l’app sur la page d’enregistrement."
+            }
+          ]
+        },
+        "fr-FR": {
+          "headline": "Regardez votre collage prendre vie !",
+          "items": [
+            {
+              "id": "item1",
+              "icon": "play.square.stack",
+              "title": "Animer (Animate)",
+              "subtitle": "Votre collage peut maintenant se construire tout seul, photo après photo. Choisissez l’un des cinq styles dans l’éditeur et regardez le résultat. L’essai est gratuit."
+            },
+            {
+              "id": "item2",
+              "icon": "film",
+              "title": "Enregistrer en vidéo",
+              "subtitle": "Sur la page d’enregistrement, passez de Photo à Vidéo pour enregistrer ou partager votre collage animé avec Pro. Il dure 3, 5 ou 10 secondes. Les carrousels gardent leur propre vidéo de diapositives."
+            },
+            {
+              "id": "item3",
+              "icon": "person.and.background.dotted",
+              "title": "Hors du cadre (Step Out)",
+              "subtitle": "Quand vous faites sortir une personne ou un animal, le sujet se tient maintenant en bas du cadre et la photo remplit le cadre partout où il y a de la place. Tout bouge de façon fluide quand vous déplacez les lignes entre les photos. Dans les calques, vous pouvez masquer le sujet ou le placer derrière le texte et les autocollants. Touchez × pour revenir en arrière tout de suite, sans utiliser un essai gratuit."
+            },
+            {
+              "id": "item4",
+              "icon": "slider.horizontal.3",
+              "title": "Vos retouches restent",
+              "subtitle": "Essayez une autre mise en page, et chaque photo garde son filtre, ses réglages, son retournement et sa rotation. Les réglages comme la luminosité et la chaleur sont maintenant aussi enregistrés avec votre collage."
+            },
+            {
+              "id": "item5",
+              "icon": "arrow.uturn.backward",
+              "title": "Annuler",
+              "subtitle": "Vous pouvez maintenant annuler le remplacement d’une photo ou l’ajout de photos dans les emplacements vides."
+            },
+            {
+              "id": "item6",
+              "icon": "photo.stack",
+              "title": "Mes collages",
+              "subtitle": "Votre collage terminé y est conservé, même si vous fermez l’app sur la page d’enregistrement."
+            }
+          ]
+        },
+        "hr": {
+          "headline": "Gledajte kako vaš kolaž oživljava!",
+          "items": [
+            {
+              "id": "item1",
+              "icon": "play.square.stack",
+              "title": "Animacija (Animate)",
+              "subtitle": "Vaš se kolaž sada može sam slagati, fotografiju po fotografiju. Odaberite jedan od pet stilova u uređivaču i pogledajte rezultat. Isprobavanje je besplatno."
+            },
+            {
+              "id": "item2",
+              "icon": "film",
+              "title": "Spremi kao videozapis",
+              "subtitle": "Na stranici za spremanje prebacite s fotografije na videozapis kako biste animirani kolaž spremili ili podijelili uz Pro. Može trajati 3, 5 ili 10 sekundi. Karuseli zadržavaju vlastiti videozapis slajdova."
+            },
+            {
+              "id": "item3",
+              "icon": "person.and.background.dotted",
+              "title": "Izvan okvira (Step Out)",
+              "subtitle": "Kad osoba ili ljubimac izađe, sada stoji uz donji rub okvira, a fotografija ispunjava okvir svugdje gdje ima mjesta. Sve se pomiče glatko dok povlačite linije između fotografija. U slojevima možete sakriti onoga tko izlazi ili ga staviti iza teksta i naljepnica. Dodirnite × da to odmah vratite, bez trošenja besplatnog pokušaja."
+            },
+            {
+              "id": "item4",
+              "icon": "slider.horizontal.3",
+              "title": "Vaše izmjene ostaju",
+              "subtitle": "Isprobajte drugi raspored, a svaka fotografija zadržava filtar, prilagodbe, zrcaljenje i rotaciju. Prilagodbe poput svjetline i topline sada se spremaju i s kolažem."
+            },
+            {
+              "id": "item5",
+              "icon": "arrow.uturn.backward",
+              "title": "Poništavanje",
+              "subtitle": "Sada možete poništiti i zamjenu fotografije te dodavanje fotografija na prazna mjesta."
+            },
+            {
+              "id": "item6",
+              "icon": "photo.stack",
+              "title": "Moji kolaži",
+              "subtitle": "Gotov kolaž ostaje ondje, čak i ako zatvorite aplikaciju na stranici za spremanje."
+            }
+          ]
+        },
+        "hu": {
+          "headline": "Nézd, ahogy életre kel a kollázsod!",
+          "items": [
+            {
+              "id": "item1",
+              "icon": "play.square.stack",
+              "title": "Animálás (Animate)",
+              "subtitle": "A kollázsod mostantól magától is felépülhet, fotóról fotóra. Válassz egyet az öt stílus közül a szerkesztőben, és nézd meg az eredményt. A kipróbálás ingyenes."
+            },
+            {
+              "id": "item2",
+              "icon": "film",
+              "title": "Mentés videóként",
+              "subtitle": "A mentési oldalon válts fotóról videóra, hogy a Pro verzióval elmentsd vagy megoszd az animált kollázsodat. A hossza 3, 5 vagy 10 másodperc lehet. A karusszeleknek megmarad a saját diavideójuk."
+            },
+            {
+              "id": "item3",
+              "icon": "person.and.background.dotted",
+              "title": "Ki a keretből (Step Out)",
+              "subtitle": "Ha kiléptetsz egy embert vagy kisállatot, mostantól a keret alján áll, a fotó pedig mindenhol kitölti a keretet, ahol van hely. Minden simán mozog, amikor a fotók közötti vonalakat húzod. A rétegek között elrejtheted a kilépő alakot, vagy a szöveg és a matricák mögé teheted. Koppints a × jelre, ha rögtön visszavonnád, így nem fogy el ingyenes próba."
+            },
+            {
+              "id": "item4",
+              "icon": "slider.horizontal.3",
+              "title": "Megmaradnak a módosításaid",
+              "subtitle": "Próbálj ki másik elrendezést, és minden fotó megtartja a szűrőjét, a beállításait, a tükrözését és a forgatását. Az olyan beállítások, mint a fényerő és a melegség, mostantól a kollázzsal együtt is mentődnek."
+            },
+            {
+              "id": "item5",
+              "icon": "arrow.uturn.backward",
+              "title": "Visszavonás",
+              "subtitle": "Mostantól egy fotó cseréjét és az üres helyek kitöltését is visszavonhatod."
+            },
+            {
+              "id": "item6",
+              "icon": "photo.stack",
+              "title": "Kollázsaim",
+              "subtitle": "Az elkészült kollázsod ott marad, akkor is, ha a mentési oldalon zárod be az appot."
+            }
+          ]
+        },
+        "id": {
+          "headline": "Lihat kolase Anda menjadi hidup!",
+          "items": [
+            {
+              "id": "item1",
+              "icon": "play.square.stack",
+              "title": "Animasi (Animate)",
+              "subtitle": "Kolase Anda kini bisa tersusun sendiri, foto demi foto. Pilih salah satu dari lima gaya di editor dan lihat hasilnya. Mencobanya gratis."
+            },
+            {
+              "id": "item2",
+              "icon": "film",
+              "title": "Simpan sebagai video",
+              "subtitle": "Di halaman simpan, beralihlah dari Foto ke Video untuk menyimpan atau membagikan kolase animasi Anda dengan Pro. Durasinya bisa 3, 5, atau 10 detik. Carousel tetap memiliki video slide sendiri."
+            },
+            {
+              "id": "item3",
+              "icon": "person.and.background.dotted",
+              "title": "Keluar dari bingkai (Step Out)",
+              "subtitle": "Saat Anda mengeluarkan orang atau hewan peliharaan, kini mereka berdiri di tepi bawah bingkai, dan foto memenuhi bingkai di mana pun ada ruang. Semuanya bergerak mulus saat Anda menyeret garis di antara foto. Di lapisan, Anda bisa menyembunyikan yang keluar atau memindahkannya ke belakang teks dan stiker. Ketuk × untuk langsung mengembalikannya tanpa memakai jatah gratis."
+            },
+            {
+              "id": "item4",
+              "icon": "slider.horizontal.3",
+              "title": "Hasil edit tetap ada",
+              "subtitle": "Coba tata letak lain, dan setiap foto tetap memiliki filter, penyesuaian, pembalikan, dan putarannya. Penyesuaian seperti kecerahan dan kehangatan kini juga disimpan bersama kolase."
+            },
+            {
+              "id": "item5",
+              "icon": "arrow.uturn.backward",
+              "title": "Urungkan",
+              "subtitle": "Kini Anda juga bisa mengurungkan penggantian foto dan penambahan foto ke tempat kosong."
+            },
+            {
+              "id": "item6",
+              "icon": "photo.stack",
+              "title": "Kolase Saya",
+              "subtitle": "Kolase yang sudah selesai tetap ada di sana, meskipun Anda menutup aplikasi di halaman simpan."
+            }
+          ]
+        },
+        "it": {
+          "headline": "Guarda il tuo collage prendere vita!",
+          "items": [
+            {
+              "id": "item1",
+              "icon": "play.square.stack",
+              "title": "Anima (Animate)",
+              "subtitle": "Ora il tuo collage può comporsi da solo, foto dopo foto. Scegli uno dei cinque stili nell’editor e guarda il risultato. Provarlo è gratis."
+            },
+            {
+              "id": "item2",
+              "icon": "film",
+              "title": "Salva come video",
+              "subtitle": "Nella pagina di salvataggio, passa da Foto a Video per salvare o condividere il collage animato con Pro. Può durare 3, 5 o 10 secondi. I caroselli mantengono il loro video delle slide."
+            },
+            {
+              "id": "item3",
+              "icon": "person.and.background.dotted",
+              "title": "Fuori dalla cornice (Step Out)",
+              "subtitle": "Quando fai uscire una persona o un animale, ora il soggetto poggia sul bordo inferiore della cornice e la foto la riempie ovunque ci sia spazio. Tutto si muove in modo fluido quando trascini le linee tra le foto. Nei livelli puoi nascondere chi esce o metterlo dietro a testo e adesivi. Tocca × per tornare subito indietro senza consumare un utilizzo gratuito."
+            },
+            {
+              "id": "item4",
+              "icon": "slider.horizontal.3",
+              "title": "Le tue modifiche restano",
+              "subtitle": "Prova un altro layout e ogni foto mantiene filtro, regolazioni, riflesso e rotazione. Le regolazioni come luminosità e calore ora vengono salvate anche con il collage."
+            },
+            {
+              "id": "item5",
+              "icon": "arrow.uturn.backward",
+              "title": "Annulla",
+              "subtitle": "Ora puoi annullare la sostituzione di una foto o l’aggiunta di foto negli spazi vuoti."
+            },
+            {
+              "id": "item6",
+              "icon": "photo.stack",
+              "title": "I miei collage",
+              "subtitle": "Il collage finito resta lì, anche se chiudi l’app nella pagina di salvataggio."
+            }
+          ]
+        },
+        "ja": {
+          "headline": "コラージュが動き出します！",
+          "items": [
+            {
+              "id": "item1",
+              "icon": "play.square.stack",
+              "title": "アニメーション（Animate）",
+              "subtitle": "コラージュが写真1枚ずつ順番に組み上がるようになりました。編集画面で5つのスタイルから選んで、すぐに再生できます。お試しは無料です。"
+            },
+            {
+              "id": "item2",
+              "icon": "film",
+              "title": "動画として保存",
+              "subtitle": "保存ページで写真から動画に切り替えると、Proで動くコラージュを保存・共有できます。長さは3秒、5秒、10秒から選べます。カルーセルには、これまでどおり専用のスライド動画があります。"
+            },
+            {
+              "id": "item3",
+              "icon": "person.and.background.dotted",
+              "title": "フレームの外へ（Step Out）",
+              "subtitle": "新しく人物やペットを外に出すと、フレームの下端に立ち、余裕があるかぎり写真がフレームいっぱいに表示されます。写真の間の線をドラッグしても、なめらかに動きます。レイヤーでは、外に出た人物やペットを隠したり、テキストやステッカーの後ろに移動したりできます。×をタップすると、無料の回数を使わずにすぐ元に戻せます。"
+            },
+            {
+              "id": "item4",
+              "icon": "slider.horizontal.3",
+              "title": "編集内容を保持",
+              "subtitle": "別のレイアウトを試しても、写真ごとのフィルター、調整、反転、回転がそのまま残ります。明るさや暖かみなどの調整も、コラージュと一緒に保存されるようになりました。"
+            },
+            {
+              "id": "item5",
+              "icon": "arrow.uturn.backward",
+              "title": "取り消し",
+              "subtitle": "写真の置き換えや、空いている場所への写真の追加も取り消せるようになりました。"
+            },
+            {
+              "id": "item6",
+              "icon": "photo.stack",
+              "title": "マイコラージュ",
+              "subtitle": "保存ページでアプリを閉じても、完成したコラージュはここに残ります。"
+            }
+          ]
+        },
+        "ko": {
+          "headline": "콜라주가 살아 움직여요!",
+          "items": [
+            {
+              "id": "item1",
+              "icon": "play.square.stack",
+              "title": "애니메이션(Animate)",
+              "subtitle": "이제 콜라주가 사진 한 장씩 차례로 완성돼요. 편집 화면에서 다섯 가지 스타일 중 하나를 고르고 바로 재생해 보세요. 무료로 사용해 볼 수 있어요."
+            },
+            {
+              "id": "item2",
+              "icon": "film",
+              "title": "동영상으로 저장",
+              "subtitle": "저장 페이지에서 사진을 동영상으로 바꾸면 움직이는 콜라주를 Pro로 저장하거나 공유할 수 있어요. 길이는 3초, 5초, 10초 중에서 고를 수 있어요. 캐러셀에는 기존처럼 전용 슬라이드 동영상이 있어요."
+            },
+            {
+              "id": "item3",
+              "icon": "person.and.background.dotted",
+              "title": "프레임 밖으로(Step Out)",
+              "subtitle": "사람이나 반려동물을 새로 꺼내면 이제 프레임 아래쪽에 서고, 공간이 있는 한 사진이 프레임을 가득 채워요. 사진 사이의 선을 끌 때도 모두 부드럽게 움직여요. 레이어에서 밖으로 나온 대상을 숨기거나 텍스트와 스티커 뒤로 보낼 수 있어요. ×를 탭하면 무료 횟수를 쓰지 않고 바로 되돌릴 수 있어요."
+            },
+            {
+              "id": "item4",
+              "icon": "slider.horizontal.3",
+              "title": "편집 내용 유지",
+              "subtitle": "다른 레이아웃을 골라도 사진마다 필터, 조정, 뒤집기, 회전이 그대로 남아요. 밝기와 따뜻함 같은 조정 값도 이제 콜라주와 함께 저장돼요."
+            },
+            {
+              "id": "item5",
+              "icon": "arrow.uturn.backward",
+              "title": "실행 취소",
+              "subtitle": "이제 사진 교체와 빈자리에 사진 추가도 실행 취소할 수 있어요."
+            },
+            {
+              "id": "item6",
+              "icon": "photo.stack",
+              "title": "내 콜라주",
+              "subtitle": "저장 페이지에서 앱을 닫아도 완성한 콜라주가 여기에 남아요."
+            }
+          ]
+        },
+        "ms": {
+          "headline": "Lihat kolaj anda menjadi hidup!",
+          "items": [
+            {
+              "id": "item1",
+              "icon": "play.square.stack",
+              "title": "Animasi (Animate)",
+              "subtitle": "Kolaj anda kini boleh terbina sendiri, foto demi foto. Pilih salah satu daripada lima gaya dalam editor dan lihat hasilnya. Percuma untuk dicuba."
+            },
+            {
+              "id": "item2",
+              "icon": "film",
+              "title": "Simpan sebagai video",
+              "subtitle": "Di halaman simpan, tukar daripada Foto kepada Video untuk menyimpan atau berkongsi kolaj animasi anda dengan Pro. Tempohnya boleh 3, 5 atau 10 saat. Karusel masih mempunyai video slaidnya sendiri."
+            },
+            {
+              "id": "item3",
+              "icon": "person.and.background.dotted",
+              "title": "Keluar dari bingkai (Step Out)",
+              "subtitle": "Apabila anda mengeluarkan orang atau haiwan peliharaan, kini mereka berdiri di tepi bawah bingkai, dan foto memenuhi bingkai di mana-mana sahaja yang ada ruang. Semuanya bergerak lancar apabila anda menyeret garisan antara foto. Dalam lapisan, anda boleh menyembunyikan yang keluar atau mengalihkannya ke belakang teks dan pelekat. Ketik × untuk membuat asal serta-merta tanpa menggunakan percubaan percuma."
+            },
+            {
+              "id": "item4",
+              "icon": "slider.horizontal.3",
+              "title": "Suntingan anda kekal",
+              "subtitle": "Cuba susun atur lain, dan setiap foto mengekalkan penapis, pelarasan, pembalikan dan putarannya. Pelarasan seperti kecerahan dan kehangatan kini turut disimpan bersama kolaj."
+            },
+            {
+              "id": "item5",
+              "icon": "arrow.uturn.backward",
+              "title": "Buat asal",
+              "subtitle": "Kini anda juga boleh membuat asal penggantian foto dan penambahan foto ke ruang kosong."
+            },
+            {
+              "id": "item6",
+              "icon": "photo.stack",
+              "title": "Kolaj Saya",
+              "subtitle": "Kolaj yang siap kekal di sana, walaupun anda menutup aplikasi di halaman simpan."
+            }
+          ]
+        },
+        "nl-NL": {
+          "headline": "Zie je collage tot leven komen!",
+          "items": [
+            {
+              "id": "item1",
+              "icon": "play.square.stack",
+              "title": "Animeren (Animate)",
+              "subtitle": "Je collage kan zich nu foto voor foto opbouwen. Kies in de editor een van de vijf stijlen en bekijk het resultaat. Uitproberen is gratis."
+            },
+            {
+              "id": "item2",
+              "icon": "film",
+              "title": "Bewaren als video",
+              "subtitle": "Ga op de bewaarpagina van Foto naar Video om je bewegende collage met Pro te bewaren of te delen. Die duurt 3, 5 of 10 seconden. Carrousels houden hun eigen slidevideo."
+            },
+            {
+              "id": "item3",
+              "icon": "person.and.background.dotted",
+              "title": "Uit het kader (Step Out)",
+              "subtitle": "Laat je een persoon of huisdier uit het kader stappen, dan staat die nu onderaan in het kader en vult de foto het kader overal waar ruimte is. Alles beweegt soepel mee als je de lijnen tussen de foto's versleept. Bij de lagen kun je wie eruit stapt verbergen of achter tekst en stickers zetten. Tik op × om het meteen terug te draaien, zonder een gratis poging te gebruiken."
+            },
+            {
+              "id": "item4",
+              "icon": "slider.horizontal.3",
+              "title": "Je bewerkingen blijven",
+              "subtitle": "Probeer een andere lay-out en elke foto houdt zijn filter, aanpassingen, spiegeling en draaiing. Aanpassingen zoals helderheid en warmte worden nu ook met je collage bewaard."
+            },
+            {
+              "id": "item5",
+              "icon": "arrow.uturn.backward",
+              "title": "Ongedaan maken",
+              "subtitle": "Je kunt nu ook het vervangen van een foto en het vullen van lege plekken ongedaan maken."
+            },
+            {
+              "id": "item6",
+              "icon": "photo.stack",
+              "title": "Mijn collages",
+              "subtitle": "Je voltooide collage blijft daar staan, ook als je de app op de bewaarpagina sluit."
+            }
+          ]
+        },
+        "no": {
+          "headline": "Se kollasjen din våkne til liv!",
+          "items": [
+            {
+              "id": "item1",
+              "icon": "play.square.stack",
+              "title": "Animer (Animate)",
+              "subtitle": "Kollasjen din kan nå bygge seg opp selv, bilde for bilde. Velg en av fem stiler i redigeringen og se resultatet. Det er gratis å prøve."
+            },
+            {
+              "id": "item2",
+              "icon": "film",
+              "title": "Lagre som video",
+              "subtitle": "Bytt fra Bilde til Video på lagringssiden for å lagre eller dele den animerte kollasjen med Pro. Den kan vare i 3, 5 eller 10 sekunder. Karuseller beholder sin egen lysbildevideo."
+            },
+            {
+              "id": "item3",
+              "icon": "person.and.background.dotted",
+              "title": "Ut av rammen (Step Out)",
+              "subtitle": "Når du lar en person eller et kjæledyr tre ut, står de nå nederst i rammen, og bildet fyller rammen overalt der det er plass. Alt beveger seg jevnt når du drar i linjene mellom bildene. Under lag kan du skjule den som trer ut, eller legge den bak tekst og klistremerker. Trykk på × for å angre med én gang uten å bruke et gratisforsøk."
+            },
+            {
+              "id": "item4",
+              "icon": "slider.horizontal.3",
+              "title": "Redigeringene dine blir værende",
+              "subtitle": "Prøv et annet oppsett, så beholder hvert bilde filteret, justeringene, speilingen og rotasjonen sin. Justeringer som lysstyrke og varme lagres nå også med kollasjen."
+            },
+            {
+              "id": "item5",
+              "icon": "arrow.uturn.backward",
+              "title": "Angre",
+              "subtitle": "Nå kan du også angre når du har byttet ut et bilde eller lagt bilder på tomme plasser."
+            },
+            {
+              "id": "item6",
+              "icon": "photo.stack",
+              "title": "Mine kollasjer",
+              "subtitle": "Den ferdige kollasjen din blir liggende der, også om du lukker appen på lagringssiden."
+            }
+          ]
+        },
+        "pl": {
+          "headline": "Zobacz, jak Twój kolaż ożywa!",
+          "items": [
+            {
+              "id": "item1",
+              "icon": "play.square.stack",
+              "title": "Animacja (Animate)",
+              "subtitle": "Twój kolaż może teraz układać się sam, zdjęcie po zdjęciu. Wybierz w edytorze jeden z pięciu stylów i zobacz efekt. Wypróbowanie jest bezpłatne."
+            },
+            {
+              "id": "item2",
+              "icon": "film",
+              "title": "Zapis jako wideo",
+              "subtitle": "Na stronie zapisu przełącz ze zdjęcia na wideo, aby zapisać lub udostępnić animowany kolaż z Pro. Może trwać 3, 5 lub 10 sekund. Karuzele zachowują własne wideo ze slajdów."
+            },
+            {
+              "id": "item3",
+              "icon": "person.and.background.dotted",
+              "title": "Poza ramką (Step Out)",
+              "subtitle": "Gdy osoba lub zwierzak wychodzi z ramki, stoi teraz przy jej dolnej krawędzi, a zdjęcie wypełnia ramkę wszędzie tam, gdzie jest miejsce. Wszystko porusza się płynnie, gdy przeciągasz linie między zdjęciami. W warstwach możesz ukryć tę postać lub umieścić ją za tekstem i naklejkami. Dotknij ×, aby od razu to cofnąć bez zużywania bezpłatnej próby."
+            },
+            {
+              "id": "item4",
+              "icon": "slider.horizontal.3",
+              "title": "Twoje zmiany zostają",
+              "subtitle": "Wypróbuj inny układ, a każde zdjęcie zachowa filtr, ustawienia, odbicie i obrót. Ustawienia takie jak jasność i ciepło zapisują się teraz także razem z kolażem."
+            },
+            {
+              "id": "item5",
+              "icon": "arrow.uturn.backward",
+              "title": "Cofanie",
+              "subtitle": "Teraz możesz cofnąć także zamianę zdjęcia i dodanie zdjęć w puste miejsca."
+            },
+            {
+              "id": "item6",
+              "icon": "photo.stack",
+              "title": "Moje kolaże",
+              "subtitle": "Gotowy kolaż zostaje tam zachowany, nawet jeśli zamkniesz aplikację na stronie zapisu."
+            }
+          ]
+        },
+        "pt-BR": {
+          "headline": "Veja sua colagem ganhar vida!",
+          "items": [
+            {
+              "id": "item1",
+              "icon": "play.square.stack",
+              "title": "Animar (Animate)",
+              "subtitle": "Agora sua colagem pode se montar sozinha, foto por foto. Escolha um dos cinco estilos no editor e veja o resultado. Experimentar é grátis."
+            },
+            {
+              "id": "item2",
+              "icon": "film",
+              "title": "Salvar como vídeo",
+              "subtitle": "Na página de salvar, mude de Foto para Vídeo para salvar ou compartilhar sua colagem animada com o Pro. Ela pode durar 3, 5 ou 10 segundos. Os carrosséis mantêm o próprio vídeo de slides."
+            },
+            {
+              "id": "item3",
+              "icon": "person.and.background.dotted",
+              "title": "Fora da moldura (Step Out)",
+              "subtitle": "Quando você faz uma pessoa ou um pet sair, agora ele fica na parte de baixo da moldura, e a foto preenche a moldura onde houver espaço. Tudo se move com suavidade quando você arrasta as linhas entre as fotos. Nas camadas, dá para ocultar quem sai ou colocar atrás do texto e dos adesivos. Toque em × para voltar atrás na hora, sem gastar um uso grátis."
+            },
+            {
+              "id": "item4",
+              "icon": "slider.horizontal.3",
+              "title": "Suas edições ficam",
+              "subtitle": "Experimente outro layout e cada foto mantém o filtro, os ajustes, a inversão e a rotação. Ajustes como brilho e calor agora também são salvos com a colagem."
+            },
+            {
+              "id": "item5",
+              "icon": "arrow.uturn.backward",
+              "title": "Desfazer",
+              "subtitle": "Agora você pode desfazer a troca de uma foto ou a adição de fotos em espaços vazios."
+            },
+            {
+              "id": "item6",
+              "icon": "photo.stack",
+              "title": "Minhas colagens",
+              "subtitle": "Sua colagem pronta fica guardada lá, mesmo se você fechar o app na página de salvar."
+            }
+          ]
+        },
+        "pt-PT": {
+          "headline": "Veja a sua colagem ganhar vida!",
+          "items": [
+            {
+              "id": "item1",
+              "icon": "play.square.stack",
+              "title": "Animar (Animate)",
+              "subtitle": "A sua colagem já se pode montar sozinha, foto a foto. Escolha um dos cinco estilos no editor e veja o resultado. Experimentar é grátis."
+            },
+            {
+              "id": "item2",
+              "icon": "film",
+              "title": "Guardar como vídeo",
+              "subtitle": "Na página de guardar, mude de Foto para Vídeo para guardar ou partilhar a sua colagem animada com o Pro. Pode durar 3, 5 ou 10 segundos. Os carrosséis mantêm o seu próprio vídeo de diapositivos."
+            },
+            {
+              "id": "item3",
+              "icon": "person.and.background.dotted",
+              "title": "Fora da moldura (Step Out)",
+              "subtitle": "Quando faz sair uma pessoa ou um animal, agora fica na parte de baixo da moldura, e a foto preenche a moldura onde houver espaço. Tudo se move com suavidade quando arrasta as linhas entre as fotos. Nas camadas, pode ocultar quem sai ou colocar atrás do texto e dos autocolantes. Toque em × para voltar atrás de imediato, sem gastar uma utilização grátis."
+            },
+            {
+              "id": "item4",
+              "icon": "slider.horizontal.3",
+              "title": "As suas edições ficam",
+              "subtitle": "Experimente outro esquema e cada foto mantém o filtro, os ajustes, a inversão e a rotação. Ajustes como o brilho e o calor são agora também guardados com a colagem."
+            },
+            {
+              "id": "item5",
+              "icon": "arrow.uturn.backward",
+              "title": "Anular",
+              "subtitle": "Já pode anular a substituição de uma foto ou a adição de fotos a espaços vazios."
+            },
+            {
+              "id": "item6",
+              "icon": "photo.stack",
+              "title": "As minhas colagens",
+              "subtitle": "A sua colagem terminada fica lá guardada, mesmo que feche a aplicação na página de guardar."
+            }
+          ]
+        },
+        "ro": {
+          "headline": "Privește cum colajul tău prinde viață!",
+          "items": [
+            {
+              "id": "item1",
+              "icon": "play.square.stack",
+              "title": "Animație (Animate)",
+              "subtitle": "Colajul tău se poate construi acum singur, fotografie cu fotografie. Alege unul dintre cele cinci stiluri în editor și vezi rezultatul. Poți încerca gratuit."
+            },
+            {
+              "id": "item2",
+              "icon": "film",
+              "title": "Salvare ca videoclip",
+              "subtitle": "Pe pagina de salvare, treci de la fotografie la videoclip ca să salvezi sau să distribui colajul animat cu Pro. Poate dura 3, 5 sau 10 secunde. Caruselele își păstrează propriul videoclip cu slide-uri."
+            },
+            {
+              "id": "item3",
+              "icon": "person.and.background.dotted",
+              "title": "În afara ramei (Step Out)",
+              "subtitle": "Când scoți din ramă o persoană sau un animal, acum stă la marginea de jos a ramei, iar fotografia umple rama oriunde este loc. Totul se mișcă fluid când tragi liniile dintre fotografii. În straturi poți ascunde personajul sau îl poți muta în spatele textului și al stickerelor. Atinge × ca să revii imediat, fără să consumi o încercare gratuită."
+            },
+            {
+              "id": "item4",
+              "icon": "slider.horizontal.3",
+              "title": "Editările tale rămân",
+              "subtitle": "Încearcă alt aspect, iar fiecare fotografie își păstrează filtrul, ajustările, oglindirea și rotația. Ajustările precum luminozitatea și căldura se salvează acum și cu colajul."
+            },
+            {
+              "id": "item5",
+              "icon": "arrow.uturn.backward",
+              "title": "Anulare",
+              "subtitle": "Acum poți anula și înlocuirea unei fotografii sau adăugarea de fotografii în locurile goale."
+            },
+            {
+              "id": "item6",
+              "icon": "photo.stack",
+              "title": "Colajele mele",
+              "subtitle": "Colajul terminat rămâne acolo, chiar dacă închizi aplicația pe pagina de salvare."
+            }
+          ]
+        },
+        "ru": {
+          "headline": "Смотрите, как ваш коллаж оживает!",
+          "items": [
+            {
+              "id": "item1",
+              "icon": "play.square.stack",
+              "title": "Анимация (Animate)",
+              "subtitle": "Теперь коллаж может собираться сам, фото за фото. Выберите в редакторе один из пяти стилей и посмотрите результат. Попробовать можно бесплатно."
+            },
+            {
+              "id": "item2",
+              "icon": "film",
+              "title": "Сохранить как видео",
+              "subtitle": "На странице сохранения переключитесь с фото на видео, чтобы сохранить анимированный коллаж или поделиться им с Pro. Он может длиться 3, 5 или 10 секунд. У каруселей остаётся своё видео из слайдов."
+            },
+            {
+              "id": "item3",
+              "icon": "person.and.background.dotted",
+              "title": "Из рамки (Step Out)",
+              "subtitle": "Когда человек или питомец выходит из рамки, он теперь стоит у её нижнего края, а фото заполняет рамку везде, где есть место. Всё движется плавно, когда вы тянете линии между фото. В слоях того, кто выходит, можно скрыть или поместить за текст и стикеры. Нажмите ×, чтобы сразу всё вернуть, не тратя бесплатную попытку."
+            },
+            {
+              "id": "item4",
+              "icon": "slider.horizontal.3",
+              "title": "Ваши правки сохраняются",
+              "subtitle": "Попробуйте другой макет, и у каждого фото останутся фильтр, настройки, отражение и поворот. Настройки вроде яркости и теплоты теперь сохраняются и вместе с коллажем."
+            },
+            {
+              "id": "item5",
+              "icon": "arrow.uturn.backward",
+              "title": "Отмена",
+              "subtitle": "Теперь можно отменить и замену фото, и добавление фото на пустые места."
+            },
+            {
+              "id": "item6",
+              "icon": "photo.stack",
+              "title": "Мои коллажи",
+              "subtitle": "Готовый коллаж остаётся там, даже если закрыть приложение на странице сохранения."
+            }
+          ]
+        },
+        "sv": {
+          "headline": "Se ditt kollage få liv!",
+          "items": [
+            {
+              "id": "item1",
+              "icon": "play.square.stack",
+              "title": "Animera (Animate)",
+              "subtitle": "Ditt kollage kan nu byggas upp av sig självt, foto för foto. Välj en av fem stilar i redigeraren och se resultatet. Det är gratis att prova."
+            },
+            {
+              "id": "item2",
+              "icon": "film",
+              "title": "Spara som video",
+              "subtitle": "På sparasidan byter du från Foto till Video för att spara eller dela ditt animerade kollage med Pro. Det kan vara 3, 5 eller 10 sekunder långt. Karuseller har kvar sin egen bildvideo."
+            },
+            {
+              "id": "item3",
+              "icon": "person.and.background.dotted",
+              "title": "Ut ur ramen (Step Out)",
+              "subtitle": "När du låter en person eller ett husdjur kliva ut står de nu längst ner i ramen, och fotot fyller ramen överallt där det finns plats. Allt rör sig mjukt när du drar i linjerna mellan fotona. Bland lagren kan du dölja den som kliver ut eller lägga den bakom text och klistermärken. Tryck på × för att ångra direkt utan att använda ett gratisförsök."
+            },
+            {
+              "id": "item4",
+              "icon": "slider.horizontal.3",
+              "title": "Dina ändringar finns kvar",
+              "subtitle": "Prova en annan layout, så behåller varje foto sitt filter, sina justeringar, sin spegling och sin rotation. Justeringar som ljusstyrka och värme sparas nu också med kollaget."
+            },
+            {
+              "id": "item5",
+              "icon": "arrow.uturn.backward",
+              "title": "Ångra",
+              "subtitle": "Nu kan du också ångra när du har bytt ut ett foto eller lagt foton på tomma platser."
+            },
+            {
+              "id": "item6",
+              "icon": "photo.stack",
+              "title": "Mina kollage",
+              "subtitle": "Ditt färdiga kollage finns kvar där, även om du stänger appen på sparasidan."
+            }
+          ]
+        },
+        "th": {
+          "headline": "ดูคอลลาจของคุณมีชีวิตขึ้นมา!",
+          "items": [
+            {
+              "id": "item1",
+              "icon": "play.square.stack",
+              "title": "ภาพเคลื่อนไหว (Animate)",
+              "subtitle": "ตอนนี้คอลลาจของคุณประกอบขึ้นเองได้ทีละรูป เลือกหนึ่งในห้าสไตล์ในหน้าแก้ไขแล้วดูผลลัพธ์ได้เลย ทดลองใช้ได้ฟรี"
+            },
+            {
+              "id": "item2",
+              "icon": "film",
+              "title": "บันทึกเป็นวิดีโอ",
+              "subtitle": "ในหน้าบันทึก ให้สลับจากรูปภาพเป็นวิดีโอเพื่อบันทึกหรือแชร์คอลลาจเคลื่อนไหวด้วย Pro เลือกความยาวได้ 3, 5 หรือ 10 วินาที ส่วนแคโรเซลยังมีวิดีโอสไลด์ของตัวเอง"
+            },
+            {
+              "id": "item3",
+              "icon": "person.and.background.dotted",
+              "title": "ออกนอกกรอบ (Step Out)",
+              "subtitle": "เมื่อให้คนหรือสัตว์เลี้ยงออกมานอกกรอบครั้งใหม่ พวกเขาจะยืนอยู่ที่ขอบล่างของกรอบ และรูปจะเต็มกรอบตราบเท่าที่มีพื้นที่ ทุกอย่างเคลื่อนไหวลื่นไหลเมื่อลากเส้นระหว่างรูป ในเลเยอร์ คุณซ่อนคนหรือสัตว์เลี้ยงที่ออกมา หรือย้ายไปไว้หลังข้อความและสติกเกอร์ได้ แตะ × เพื่อย้อนกลับทันทีโดยไม่เสียสิทธิ์ใช้ฟรี"
+            },
+            {
+              "id": "item4",
+              "icon": "slider.horizontal.3",
+              "title": "การแก้ไขของคุณยังอยู่",
+              "subtitle": "ลองเลย์เอาต์อื่น แล้วแต่ละรูปจะยังคงฟิลเตอร์ การปรับแต่ง การพลิก และการหมุนไว้ การปรับแต่งอย่างความสว่างและความอบอุ่นจะบันทึกไปพร้อมกับคอลลาจด้วยแล้ว"
+            },
+            {
+              "id": "item5",
+              "icon": "arrow.uturn.backward",
+              "title": "เลิกทำ",
+              "subtitle": "ตอนนี้เลิกทำการเปลี่ยนรูปและการเพิ่มรูปลงในช่องว่างได้แล้ว"
+            },
+            {
+              "id": "item6",
+              "icon": "photo.stack",
+              "title": "คอลลาจของฉัน",
+              "subtitle": "คอลลาจที่ทำเสร็จแล้วจะยังอยู่ที่นั่น แม้คุณจะปิดแอปในหน้าบันทึก"
+            }
+          ]
+        },
+        "tr": {
+          "headline": "Kolajınızın canlanışını izleyin!",
+          "items": [
+            {
+              "id": "item1",
+              "icon": "play.square.stack",
+              "title": "Canlandırma (Animate)",
+              "subtitle": "Kolajınız artık fotoğraf fotoğraf kendi kendine oluşabiliyor. Düzenleyicide beş stilden birini seçin ve sonucu izleyin. Denemek ücretsiz."
+            },
+            {
+              "id": "item2",
+              "icon": "film",
+              "title": "Video olarak kaydedin",
+              "subtitle": "Kaydetme sayfasında Fotoğraf yerine Video seçeneğine geçerek hareketli kolajınızı Pro ile kaydedin veya paylaşın. Süresi 3, 5 veya 10 saniye olabilir. Carousel'ler kendi slayt videosunu korur."
+            },
+            {
+              "id": "item3",
+              "icon": "person.and.background.dotted",
+              "title": "Çerçevenin dışına (Step Out)",
+              "subtitle": "Bir kişiyi veya evcil hayvanı dışarı çıkardığınızda artık çerçevenin alt kenarında duruyor ve fotoğraf, yer olan her yerde çerçeveyi dolduruyor. Fotoğrafların arasındaki çizgileri sürüklerken her şey akıcı hareket ediyor. Katmanlarda dışarı çıkanı gizleyebilir veya metnin ve çıkartmaların arkasına alabilirsiniz. Ücretsiz hakkınızı kullanmadan hemen geri almak için × simgesine dokunun."
+            },
+            {
+              "id": "item4",
+              "icon": "slider.horizontal.3",
+              "title": "Düzenlemeleriniz kalıyor",
+              "subtitle": "Başka bir düzen deneyin; her fotoğraf filtresini, ayarlarını, çevrilmesini ve döndürülmesini korur. Parlaklık ve sıcaklık gibi ayarlar artık kolajla birlikte de kaydediliyor."
+            },
+            {
+              "id": "item5",
+              "icon": "arrow.uturn.backward",
+              "title": "Geri alma",
+              "subtitle": "Artık bir fotoğrafı değiştirmeyi ve boş yerlere fotoğraf eklemeyi de geri alabilirsiniz."
+            },
+            {
+              "id": "item6",
+              "icon": "photo.stack",
+              "title": "Kolajlarım",
+              "subtitle": "Uygulamayı kaydetme sayfasında kapatsanız bile tamamladığınız kolaj orada kalır."
+            }
+          ]
+        },
+        "vi": {
+          "headline": "Xem ảnh ghép của bạn trở nên sống động!",
+          "items": [
+            {
+              "id": "item1",
+              "icon": "play.square.stack",
+              "title": "Hiệu ứng động (Animate)",
+              "subtitle": "Giờ đây ảnh ghép có thể tự ghép lại, từng ảnh một. Chọn một trong năm kiểu trong trình chỉnh sửa và xem kết quả. Dùng thử miễn phí."
+            },
+            {
+              "id": "item2",
+              "icon": "film",
+              "title": "Lưu thành video",
+              "subtitle": "Ở trang lưu, chuyển từ Ảnh sang Video để lưu hoặc chia sẻ ảnh ghép động với Pro. Thời lượng có thể là 3, 5 hoặc 10 giây. Carousel vẫn có video slide riêng."
+            },
+            {
+              "id": "item3",
+              "icon": "person.and.background.dotted",
+              "title": "Ra khỏi khung (Step Out)",
+              "subtitle": "Khi bạn cho người hoặc thú cưng bước ra, giờ họ đứng ở cạnh dưới của khung, còn ảnh lấp đầy khung ở mọi nơi còn chỗ. Mọi thứ di chuyển mượt mà khi bạn kéo các đường giữa các ảnh. Trong phần lớp, bạn có thể ẩn người hoặc thú cưng bước ra, hoặc đưa ra sau văn bản và nhãn dán. Chạm vào × để hoàn lại ngay mà không mất lượt dùng miễn phí."
+            },
+            {
+              "id": "item4",
+              "icon": "slider.horizontal.3",
+              "title": "Chỉnh sửa được giữ lại",
+              "subtitle": "Thử bố cục khác, mỗi ảnh vẫn giữ bộ lọc, điều chỉnh, lật và xoay. Các điều chỉnh như độ sáng và độ ấm giờ cũng được lưu cùng ảnh ghép."
+            },
+            {
+              "id": "item5",
+              "icon": "arrow.uturn.backward",
+              "title": "Hoàn tác",
+              "subtitle": "Giờ bạn có thể hoàn tác cả việc thay ảnh và thêm ảnh vào ô trống."
+            },
+            {
+              "id": "item6",
+              "icon": "photo.stack",
+              "title": "Ảnh ghép của tôi",
+              "subtitle": "Ảnh ghép đã hoàn thành vẫn ở đó, kể cả khi bạn đóng ứng dụng ở trang lưu."
+            }
+          ]
+        },
+        "zh-Hans": {
+          "headline": "看你的拼图动起来！",
+          "items": [
+            {
+              "id": "item1",
+              "icon": "play.square.stack",
+              "title": "动画（Animate）",
+              "subtitle": "拼图现在可以一张照片接一张照片地自动拼成。在编辑器中从五种风格里选一种，马上观看效果。免费试用。"
+            },
+            {
+              "id": "item2",
+              "icon": "film",
+              "title": "存为视频",
+              "subtitle": "在保存页面从照片切换到视频，即可使用 Pro 保存或分享动态拼图。时长可选 3 秒、5 秒或 10 秒。轮播图仍有自己的轮播视频。"
+            },
+            {
+              "id": "item3",
+              "icon": "person.and.background.dotted",
+              "title": "走出相框（Step Out）",
+              "subtitle": "新走出相框的人物或宠物现在会站在相框底部，只要有空间，照片就会填满相框。拖动照片之间的线条时，画面移动流畅。在图层中，你可以隐藏走出来的人物或宠物，或将其移到文字和贴纸后面。轻点 × 可立即撤回，不占用免费次数。"
+            },
+            {
+              "id": "item4",
+              "icon": "slider.horizontal.3",
+              "title": "编辑效果会保留",
+              "subtitle": "换用其他布局时，每张照片都会保留滤镜、调整、翻转和旋转。亮度、色温等调整现在也会随拼图一起保存。"
+            },
+            {
+              "id": "item5",
+              "icon": "arrow.uturn.backward",
+              "title": "撤销",
+              "subtitle": "现在替换照片和在空位添加照片也可以撤销。"
+            },
+            {
+              "id": "item6",
+              "icon": "photo.stack",
+              "title": "我的拼图",
+              "subtitle": "即使在保存页面关闭 App，完成的拼图也会保留在这里。"
+            }
+          ]
+        },
+        "zh-Hant": {
+          "headline": "看你的拼貼動起來！",
+          "items": [
+            {
+              "id": "item1",
+              "icon": "play.square.stack",
+              "title": "動畫（Animate）",
+              "subtitle": "拼貼現在可以一張照片接一張照片地自動拼成。在編輯器中從五種風格裡選一種，馬上觀看效果。免費試用。"
+            },
+            {
+              "id": "item2",
+              "icon": "film",
+              "title": "儲存為影片",
+              "subtitle": "在儲存頁面從照片切換到影片，即可使用 Pro 儲存或分享動態拼貼。長度可選 3 秒、5 秒或 10 秒。輪播圖仍有自己的輪播影片。"
+            },
+            {
+              "id": "item3",
+              "icon": "person.and.background.dotted",
+              "title": "走出相框（Step Out）",
+              "subtitle": "新走出相框的人物或寵物現在會站在相框底部，只要有空間，照片就會填滿相框。拖曳照片之間的線條時，畫面移動流暢。在圖層中，你可以隱藏走出來的人物或寵物，或將其移到文字和貼圖後面。點一下 × 可立即收回，不占用免費次數。"
+            },
+            {
+              "id": "item4",
+              "icon": "slider.horizontal.3",
+              "title": "編輯效果會保留",
+              "subtitle": "換用其他版面時，每張照片都會保留濾鏡、調整、翻轉和旋轉。亮度、色溫等調整現在也會隨拼貼一起儲存。"
+            },
+            {
+              "id": "item5",
+              "icon": "arrow.uturn.backward",
+              "title": "還原",
+              "subtitle": "現在替換照片和在空位加入照片也可以還原。"
+            },
+            {
+              "id": "item6",
+              "icon": "photo.stack",
+              "title": "我的拼貼",
+              "subtitle": "即使在儲存頁面關閉 App，完成的拼貼也會保留在這裡。"
+            }
+          ]
+        }
+      }
     }
   }
 }
