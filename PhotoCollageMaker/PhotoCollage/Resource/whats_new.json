@@ -4408,7 +4408,7 @@
               "id": "item1",
               "icon": "play.square.stack",
               "title": "تحريك الكولاج (Animate)",
-              "subtitle": "يمكن للكولاج الآن أن يتكوّن وحده، صورة بعد صورة. اختر أحد الأنماط الخمسة في المحرر وشاهد النتيجة. التجربة مجانية."
+              "subtitle": "يمكن للكولاج الآن أن يتكوّن وحده، صورة بعد صورة. اختر في المحرر من بين 15 نمطًا، من ظهور تدريجي ناعم إلى كاميرا تبتعد عن المشهد. يمكنك تشغيل كل الأنماط مجانًا."
             },
             {
               "id": "item2",
@@ -4449,7 +4449,7 @@
               "id": "item1",
               "icon": "play.square.stack",
               "title": "Animace (Animate)",
-              "subtitle": "Vaše koláž se teď může skládat sama, fotku po fotce. Vyberte v editoru jeden z pěti stylů a podívejte se na výsledek. Vyzkoušení je zdarma."
+              "subtitle": "Vaše koláž se teď může skládat sama, fotku po fotce. V editoru si vyberte z 15 stylů, od jemného prolnutí po kameru, která se oddaluje. Všechny styly si můžete přehrát zdarma."
             },
             {
               "id": "item2",
@@ -4490,7 +4490,7 @@
               "id": "item1",
               "icon": "play.square.stack",
               "title": "Animer (Animate)",
-              "subtitle": "Din collage kan nu bygge sig selv op, billede for billede. Vælg en af fem stile i editoren, og se resultatet. Det er gratis at prøve."
+              "subtitle": "Din collage kan nu bygge sig selv op, billede for billede. Vælg mellem 15 stile i editoren, fra en blød indtoning til et kamera, der zoomer ud. Du kan afspille alle stile gratis."
             },
             {
               "id": "item2",
@@ -4531,7 +4531,7 @@
               "id": "item1",
               "icon": "play.square.stack",
               "title": "Animieren (Animate)",
-              "subtitle": "Deine Collage kann sich jetzt Foto für Foto aufbauen. Wähle im Editor einen von fünf Stilen und sieh dir das Ergebnis gleich an. Ausprobieren ist kostenlos."
+              "subtitle": "Deine Collage kann sich jetzt Foto für Foto aufbauen. Wähle im Editor aus 15 Stilen, vom sanften Einblenden bis zur Kamera, die herauszoomt. Du kannst jeden Stil kostenlos abspielen."
             },
             {
               "id": "item2",
@@ -4572,7 +4572,7 @@
               "id": "item1",
               "icon": "play.square.stack",
               "title": "Κίνηση (Animate)",
-              "subtitle": "Το κολάζ σας μπορεί πλέον να χτίζεται μόνο του, φωτογραφία με φωτογραφία. Επιλέξτε ένα από τα πέντε στυλ στην επεξεργασία και δείτε το αποτέλεσμα. Η δοκιμή είναι δωρεάν."
+              "subtitle": "Το κολάζ σας μπορεί πλέον να χτίζεται μόνο του, φωτογραφία με φωτογραφία. Επιλέξτε στην επεξεργασία ανάμεσα σε 15 στυλ, από μια απαλή εμφάνιση μέχρι μια κάμερα που απομακρύνεται. Μπορείτε να δείτε όλα τα στυλ δωρεάν."
             },
             {
               "id": "item2",
@@ -4613,7 +4613,7 @@
               "id": "item1",
               "icon": "play.square.stack",
               "title": "Animate",
-              "subtitle": "Your collage can now build itself up, photo by photo. Tap Animate, pick one of five styles and watch it play. Trying it out is free."
+              "subtitle": "Your collage can now build itself up, photo by photo. Tap Animate and pick from 15 styles, from a soft fade to a camera that zooms out. You can play every style for free."
             },
             {
               "id": "item2",
@@ -4654,7 +4654,7 @@
               "id": "item1",
               "icon": "play.square.stack",
               "title": "Animate",
-              "subtitle": "Your collage can now build itself up, photo by photo. Tap Animate, pick one of five styles and watch it play. Trying it out is free."
+              "subtitle": "Your collage can now build itself up, photo by photo. Tap Animate and pick from 15 styles, from a soft fade to a camera that zooms out. You can play every style for free."
             },
             {
               "id": "item2",
@@ -4695,7 +4695,7 @@
               "id": "item1",
               "icon": "play.square.stack",
               "title": "Animate",
-              "subtitle": "Your collage can now build itself up, photo by photo. Tap Animate, pick one of five styles and watch it play. Trying it out is free."
+              "subtitle": "Your collage can now build itself up, photo by photo. Tap Animate and pick from 15 styles, from a soft fade to a camera that zooms out. You can play every style for free."
             },
             {
               "id": "item2",
@@ -4736,7 +4736,7 @@
               "id": "item1",
               "icon": "play.square.stack",
               "title": "Animate",
-              "subtitle": "Your collage can now build itself up, photo by photo. Tap Animate, pick one of five styles and watch it play. Trying it out is free."
+              "subtitle": "Your collage can now build itself up, photo by photo. Tap Animate and pick from 15 styles, from a soft fade to a camera that zooms out. You can play every style for free."
             },
             {
               "id": "item2",
@@ -4777,7 +4777,7 @@
               "id": "item1",
               "icon": "play.square.stack",
               "title": "Animar (Animate)",
-              "subtitle": "Ahora tu collage puede montarse solo, foto a foto. Elige uno de los cinco estilos en el editor y mira el resultado. Probarlo es gratis."
+              "subtitle": "Ahora tu collage puede montarse solo, foto a foto. Elige en el editor entre 15 estilos, desde un fundido suave hasta una cámara que se aleja. Puedes reproducir todos los estilos gratis."
             },
             {
               "id": "item2",
@@ -4818,7 +4818,7 @@
               "id": "item1",
               "icon": "play.square.stack",
               "title": "Animar (Animate)",
-              "subtitle": "Ahora tu collage puede armarse solo, foto por foto. Elige uno de los cinco estilos en el editor y mira el resultado. Probarlo es gratis."
+              "subtitle": "Ahora tu collage puede armarse solo, foto por foto. Elige en el editor entre 15 estilos, desde un fundido suave hasta una cámara que se aleja. Puedes reproducir todos los estilos gratis."
             },
             {
               "id": "item2",
@@ -4859,7 +4859,7 @@
               "id": "item1",
               "icon": "play.square.stack",
               "title": "Animointi (Animate)",
-              "subtitle": "Kollaasisi voi nyt rakentua itsestään kuva kerrallaan. Valitse editorissa yksi viidestä tyylistä ja katso tulos. Kokeileminen on ilmaista."
+              "subtitle": "Kollaasisi voi nyt rakentua itsestään kuva kerrallaan. Valitse editorissa 15 tyylistä, pehmeästä häivytyksestä loittonevaan kameraan. Voit toistaa kaikki tyylit ilmaiseksi."
             },
             {
               "id": "item2",
@@ -4900,7 +4900,7 @@
               "id": "item1",
               "icon": "play.square.stack",
               "title": "Animer (Animate)",
-              "subtitle": "Votre collage peut maintenant se construire tout seul, photo après photo. Choisissez l’un des cinq styles dans l’éditeur et regardez le résultat. L’essai est gratuit."
+              "subtitle": "Votre collage peut maintenant se construire tout seul, photo après photo. Choisissez parmi 15 styles dans l’éditeur, d’un fondu tout en douceur à une caméra qui recule. Vous pouvez regarder tous les styles gratuitement."
             },
             {
               "id": "item2",
@@ -4941,7 +4941,7 @@
               "id": "item1",
               "icon": "play.square.stack",
               "title": "Animer (Animate)",
-              "subtitle": "Votre collage peut maintenant se construire tout seul, photo après photo. Choisissez l’un des cinq styles dans l’éditeur et regardez le résultat. L’essai est gratuit."
+              "subtitle": "Votre collage peut maintenant se construire tout seul, photo après photo. Choisissez parmi 15 styles dans l’éditeur, d’un fondu tout en douceur à une caméra qui recule. Vous pouvez regarder tous les styles gratuitement."
             },
             {
               "id": "item2",
@@ -4982,7 +4982,7 @@
               "id": "item1",
               "icon": "play.square.stack",
               "title": "Animacija (Animate)",
-              "subtitle": "Vaš se kolaž sada može sam slagati, fotografiju po fotografiju. Odaberite jedan od pet stilova u uređivaču i pogledajte rezultat. Isprobavanje je besplatno."
+              "subtitle": "Vaš se kolaž sada može sam slagati, fotografiju po fotografiju. U uređivaču birajte između 15 stilova, od nježnog pojavljivanja do kamere koja se udaljava. Sve stilove možete reproducirati besplatno."
             },
             {
               "id": "item2",
@@ -5023,7 +5023,7 @@
               "id": "item1",
               "icon": "play.square.stack",
               "title": "Animálás (Animate)",
-              "subtitle": "A kollázsod mostantól magától is felépülhet, fotóról fotóra. Válassz egyet az öt stílus közül a szerkesztőben, és nézd meg az eredményt. A kipróbálás ingyenes."
+              "subtitle": "A kollázsod mostantól magától is felépülhet, fotóról fotóra. Válassz a szerkesztőben 15 stílus közül, a lágy áttűnéstől a távolodó kameráig. Minden stílust ingyen lejátszhatsz."
             },
             {
               "id": "item2",
@@ -5064,7 +5064,7 @@
               "id": "item1",
               "icon": "play.square.stack",
               "title": "Animasi (Animate)",
-              "subtitle": "Kolase Anda kini bisa tersusun sendiri, foto demi foto. Pilih salah satu dari lima gaya di editor dan lihat hasilnya. Mencobanya gratis."
+              "subtitle": "Kolase Anda kini bisa tersusun sendiri, foto demi foto. Pilih di antara 15 gaya di editor, mulai dari efek pudar yang lembut hingga kamera yang menjauh. Semua gaya bisa diputar gratis."
             },
             {
               "id": "item2",
@@ -5105,7 +5105,7 @@
               "id": "item1",
               "icon": "play.square.stack",
               "title": "Anima (Animate)",
-              "subtitle": "Ora il tuo collage può comporsi da solo, foto dopo foto. Scegli uno dei cinque stili nell’editor e guarda il risultato. Provarlo è gratis."
+              "subtitle": "Ora il tuo collage può comporsi da solo, foto dopo foto. Scegli nell’editor tra 15 stili, da una dissolvenza morbida a un’inquadratura che si allontana. Puoi riprodurre tutti gli stili gratis."
             },
             {
               "id": "item2",
@@ -5146,7 +5146,7 @@
               "id": "item1",
               "icon": "play.square.stack",
               "title": "アニメーション（Animate）",
-              "subtitle": "コラージュが写真1枚ずつ順番に組み上がるようになりました。編集画面で5つのスタイルから選んで、すぐに再生できます。お試しは無料です。"
+              "subtitle": "コラージュが写真1枚ずつ順番に組み上がるようになりました。編集画面で15種類のスタイルから選べます。やわらかなフェードから、カメラが引いていく演出までそろっています。どのスタイルも無料で再生できます。"
             },
             {
               "id": "item2",
@@ -5187,7 +5187,7 @@
               "id": "item1",
               "icon": "play.square.stack",
               "title": "애니메이션(Animate)",
-              "subtitle": "이제 콜라주가 사진 한 장씩 차례로 완성돼요. 편집 화면에서 다섯 가지 스타일 중 하나를 고르고 바로 재생해 보세요. 무료로 사용해 볼 수 있어요."
+              "subtitle": "이제 콜라주가 사진 한 장씩 차례로 완성돼요. 편집 화면에서 부드러운 페이드부터 카메라가 멀어지는 효과까지 15가지 스타일 중에서 골라 보세요. 모든 스타일을 무료로 재생할 수 있어요."
             },
             {
               "id": "item2",
@@ -5228,7 +5228,7 @@
               "id": "item1",
               "icon": "play.square.stack",
               "title": "Animasi (Animate)",
-              "subtitle": "Kolaj anda kini boleh terbina sendiri, foto demi foto. Pilih salah satu daripada lima gaya dalam editor dan lihat hasilnya. Percuma untuk dicuba."
+              "subtitle": "Kolaj anda kini boleh terbina sendiri, foto demi foto. Pilih antara 15 gaya dalam editor, daripada kesan pudar yang lembut hingga kamera yang menjauh. Semua gaya boleh dimainkan secara percuma."
             },
             {
               "id": "item2",
@@ -5269,7 +5269,7 @@
               "id": "item1",
               "icon": "play.square.stack",
               "title": "Animeren (Animate)",
-              "subtitle": "Je collage kan zich nu foto voor foto opbouwen. Kies in de editor een van de vijf stijlen en bekijk het resultaat. Uitproberen is gratis."
+              "subtitle": "Je collage kan zich nu foto voor foto opbouwen. Kies in de editor uit 15 stijlen, van een zachte overgang tot een camera die uitzoomt. Je kunt elke stijl gratis afspelen."
             },
             {
               "id": "item2",
@@ -5310,7 +5310,7 @@
               "id": "item1",
               "icon": "play.square.stack",
               "title": "Animer (Animate)",
-              "subtitle": "Kollasjen din kan nå bygge seg opp selv, bilde for bilde. Velg en av fem stiler i redigeringen og se resultatet. Det er gratis å prøve."
+              "subtitle": "Kollasjen din kan nå bygge seg opp selv, bilde for bilde. Velg mellom 15 stiler i redigeringen, fra en myk inntoning til et kamera som zoomer ut. Du kan spille av alle stilene gratis."
             },
             {
               "id": "item2",
@@ -5351,7 +5351,7 @@
               "id": "item1",
               "icon": "play.square.stack",
               "title": "Animacja (Animate)",
-              "subtitle": "Twój kolaż może teraz układać się sam, zdjęcie po zdjęciu. Wybierz w edytorze jeden z pięciu stylów i zobacz efekt. Wypróbowanie jest bezpłatne."
+              "subtitle": "Twój kolaż może teraz układać się sam, zdjęcie po zdjęciu. Wybierz w edytorze spośród 15 stylów, od łagodnego pojawiania się po oddalającą się kamerę. Każdy styl odtworzysz bezpłatnie."
             },
             {
               "id": "item2",
@@ -5392,7 +5392,7 @@
               "id": "item1",
               "icon": "play.square.stack",
               "title": "Animar (Animate)",
-              "subtitle": "Agora sua colagem pode se montar sozinha, foto por foto. Escolha um dos cinco estilos no editor e veja o resultado. Experimentar é grátis."
+              "subtitle": "Agora sua colagem pode se montar sozinha, foto por foto. Escolha entre 15 estilos no editor, de uma transição suave a uma câmera que se afasta. Você pode reproduzir todos os estilos de graça."
             },
             {
               "id": "item2",
@@ -5433,7 +5433,7 @@
               "id": "item1",
               "icon": "play.square.stack",
               "title": "Animar (Animate)",
-              "subtitle": "A sua colagem já se pode montar sozinha, foto a foto. Escolha um dos cinco estilos no editor e veja o resultado. Experimentar é grátis."
+              "subtitle": "A sua colagem já se pode montar sozinha, foto a foto. Escolha entre 15 estilos no editor, de uma transição suave a uma câmara que se afasta. Pode reproduzir todos os estilos gratuitamente."
             },
             {
               "id": "item2",
@@ -5474,7 +5474,7 @@
               "id": "item1",
               "icon": "play.square.stack",
               "title": "Animație (Animate)",
-              "subtitle": "Colajul tău se poate construi acum singur, fotografie cu fotografie. Alege unul dintre cele cinci stiluri în editor și vezi rezultatul. Poți încerca gratuit."
+              "subtitle": "Colajul tău se poate construi acum singur, fotografie cu fotografie. Alege în editor dintre 15 stiluri, de la o apariție lină la o cameră care se îndepărtează. Poți reda gratuit toate stilurile."
             },
             {
               "id": "item2",
@@ -5515,7 +5515,7 @@
               "id": "item1",
               "icon": "play.square.stack",
               "title": "Анимация (Animate)",
-              "subtitle": "Теперь коллаж может собираться сам, фото за фото. Выберите в редакторе один из пяти стилей и посмотрите результат. Попробовать можно бесплатно."
+              "subtitle": "Теперь коллаж может собираться сам, фото за фото. Выберите в редакторе один из 15 стилей, от мягкого проявления до отъезжающей камеры. Все стили можно воспроизводить бесплатно."
             },
             {
               "id": "item2",
@@ -5556,7 +5556,7 @@
               "id": "item1",
               "icon": "play.square.stack",
               "title": "Animera (Animate)",
-              "subtitle": "Ditt kollage kan nu byggas upp av sig självt, foto för foto. Välj en av fem stilar i redigeraren och se resultatet. Det är gratis att prova."
+              "subtitle": "Ditt kollage kan nu byggas upp av sig självt, foto för foto. Välj mellan 15 stilar i redigeraren, från en mjuk intoning till en kamera som zoomar ut. Du kan spela upp alla stilar gratis."
             },
             {
               "id": "item2",
@@ -5597,7 +5597,7 @@
               "id": "item1",
               "icon": "play.square.stack",
               "title": "ภาพเคลื่อนไหว (Animate)",
-              "subtitle": "ตอนนี้คอลลาจของคุณประกอบขึ้นเองได้ทีละรูป เลือกหนึ่งในห้าสไตล์ในหน้าแก้ไขแล้วดูผลลัพธ์ได้เลย ทดลองใช้ได้ฟรี"
+              "subtitle": "ตอนนี้คอลลาจของคุณประกอบขึ้นเองได้ทีละรูป เลือกได้ 15 สไตล์ในหน้าแก้ไข ตั้งแต่ค่อยๆ ปรากฏอย่างนุ่มนวลไปจนถึงกล้องที่ซูมออก เล่นดูได้ฟรีทุกสไตล์"
             },
             {
               "id": "item2",
@@ -5638,7 +5638,7 @@
               "id": "item1",
               "icon": "play.square.stack",
               "title": "Canlandırma (Animate)",
-              "subtitle": "Kolajınız artık fotoğraf fotoğraf kendi kendine oluşabiliyor. Düzenleyicide beş stilden birini seçin ve sonucu izleyin. Denemek ücretsiz."
+              "subtitle": "Kolajınız artık fotoğraf fotoğraf kendi kendine oluşabiliyor. Düzenleyicide yumuşak bir belirmeden uzaklaşan kameraya kadar 15 stil arasından seçin. Tüm stilleri ücretsiz oynatabilirsiniz."
             },
             {
               "id": "item2",
@@ -5679,7 +5679,7 @@
               "id": "item1",
               "icon": "play.square.stack",
               "title": "Hiệu ứng động (Animate)",
-              "subtitle": "Giờ đây ảnh ghép có thể tự ghép lại, từng ảnh một. Chọn một trong năm kiểu trong trình chỉnh sửa và xem kết quả. Dùng thử miễn phí."
+              "subtitle": "Giờ đây ảnh ghép có thể tự ghép lại, từng ảnh một. Chọn trong 15 kiểu ở trình chỉnh sửa, từ hiện dần nhẹ nhàng đến máy quay lùi xa. Bạn có thể phát mọi kiểu miễn phí."
             },
             {
               "id": "item2",
@@ -5720,7 +5720,7 @@
               "id": "item1",
               "icon": "play.square.stack",
               "title": "动画（Animate）",
-              "subtitle": "拼图现在可以一张照片接一张照片地自动拼成。在编辑器中从五种风格里选一种，马上观看效果。免费试用。"
+              "subtitle": "拼图现在可以一张照片接一张照片地自动拼成。在编辑器中有15种风格可选，从柔和淡入到镜头拉远。所有风格都可以免费播放。"
             },
             {
               "id": "item2",
@@ -5761,7 +5761,7 @@
               "id": "item1",
               "icon": "play.square.stack",
               "title": "動畫（Animate）",
-              "subtitle": "拼貼現在可以一張照片接一張照片地自動拼成。在編輯器中從五種風格裡選一種，馬上觀看效果。免費試用。"
+              "subtitle": "拼貼現在可以一張照片接一張照片地自動拼成。在編輯器中有15種風格可選，從柔和淡入到鏡頭拉遠。所有風格都可以免費播放。"
             },
             {
               "id": "item2",
