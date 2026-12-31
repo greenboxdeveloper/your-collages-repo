@@ -1,93 +1,6 @@
 {
-  "version": "4.4",
+  "version": "4.5",
   "categories": [
-    {
-      "id": "czech",
-      "name": "Czech",
-      "remoteFolder": null,
-      "fonts": [
-        {
-          "id": "czech__alfa_slab_one",
-          "displayName": "Alfa Slab One",
-          "postScriptName": "AlfaSlabOne-Regular",
-          "isPremium": false,
-          "source": "ota",
-          "fileName": "Alfa Slab One.ttf",
-          "remoteDirectory": "Czech",
-          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/Czech/alfa-slab-one-ofl.txt"
-        },
-        {
-          "id": "czech__forum",
-          "displayName": "Forum",
-          "postScriptName": "Forum",
-          "isPremium": false,
-          "source": "ota",
-          "fileName": "Forum.ttf",
-          "remoteDirectory": "Czech",
-          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/Czech/forum-ofl.txt"
-        },
-        {
-          "id": "czech__galindo",
-          "displayName": "Galindo",
-          "postScriptName": "Galindo-Regular",
-          "isPremium": true,
-          "source": "ota",
-          "fileName": "Galindo_PR.ttf",
-          "remoteDirectory": "Czech",
-          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/Czech/galindo-ofl.txt"
-        },
-        {
-          "id": "czech__kaushan_script",
-          "displayName": "Kaushan Script",
-          "postScriptName": "KaushanScript-Regular",
-          "isPremium": true,
-          "source": "ota",
-          "fileName": "Kaushan Script_PR.ttf",
-          "remoteDirectory": "Czech",
-          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/Czech/kaushan-script-ofl.txt"
-        },
-        {
-          "id": "czech__norican",
-          "displayName": "Norican",
-          "postScriptName": "Norican-Regular",
-          "isPremium": true,
-          "source": "ota",
-          "fileName": "Norican_PR.ttf",
-          "remoteDirectory": "Czech",
-          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/Czech/norican-ofl.txt"
-        },
-        {
-          "id": "czech__playfair_display_sc",
-          "displayName": "Playfair Display Sc",
-          "postScriptName": "PlayfairDisplaySC-Bold",
-          "isPremium": true,
-          "source": "ota",
-          "fileName": "Playfair Display SC_PR.ttf",
-          "remoteDirectory": "Czech",
-          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/Czech/playfair-display-sc-ofl.txt"
-        },
-        {
-          "id": "czech__poiret_one",
-          "displayName": "Poiret One",
-          "postScriptName": "PoiretOne-Regular",
-          "isPremium": true,
-          "source": "ota",
-          "fileName": "Poiret One_PR.ttf",
-          "remoteDirectory": "Czech",
-          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/Czech/poiret-one-ofl.txt"
-        },
-        {
-          "id": "czech__sriracha",
-          "displayName": "Sriracha",
-          "postScriptName": "Sriracha-Regular",
-          "isPremium": false,
-          "source": "ota",
-          "fileName": "Sriracha.ttf",
-          "remoteDirectory": "Czech",
-          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/Czech/sriracha-ofl.txt"
-        }
-      ]
-    },
     {
       "id": "en",
       "name": "English",
@@ -576,89 +489,89 @@
       ]
     },
     {
-      "id": "es",
-      "name": "Spanish",
+      "id": "czech",
+      "name": "Czech",
       "remoteFolder": null,
       "fonts": [
         {
-          "id": "es__arizonia",
-          "displayName": "Arizonia",
-          "postScriptName": "Arizonia-Regular",
-          "isPremium": true,
-          "source": "ota",
-          "fileName": "Arizonia_PR.ttf",
-          "remoteDirectory": "Spanish",
-          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/Spanish/arizonia-ofl.txt"
-        },
-        {
-          "id": "es__elsie",
-          "displayName": "Elsie",
-          "postScriptName": "Elsie-Black",
-          "isPremium": true,
-          "source": "ota",
-          "fileName": "Elsie_PR.ttf",
-          "remoteDirectory": "Spanish",
-          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/Spanish/elsie-ofl.txt"
-        },
-        {
-          "id": "es__grand_hotel",
-          "displayName": "Grand Hotel",
-          "postScriptName": "GrandHotel-Regular",
-          "isPremium": true,
-          "source": "ota",
-          "fileName": "Grand Hotel_PR.ttf",
-          "remoteDirectory": "Spanish",
-          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/Spanish/grand-hotel-ofl.txt"
-        },
-        {
-          "id": "es__mansalva",
-          "displayName": "Mansalva",
-          "postScriptName": "Mansalva-Regular",
+          "id": "czech__alfa_slab_one",
+          "displayName": "Alfa Slab One",
+          "postScriptName": "AlfaSlabOne-Regular",
           "isPremium": false,
           "source": "ota",
-          "fileName": "Mansalva.ttf",
-          "remoteDirectory": "Spanish",
-          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/Spanish/mansalva-ofl.txt"
+          "fileName": "Alfa Slab One.ttf",
+          "remoteDirectory": "Czech",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/Czech/alfa-slab-one-ofl.txt"
         },
         {
-          "id": "es__passion_one",
-          "displayName": "Passion One",
-          "postScriptName": "PassionOne-Bold",
+          "id": "czech__forum",
+          "displayName": "Forum",
+          "postScriptName": "Forum",
           "isPremium": false,
           "source": "ota",
-          "fileName": "Passion One.ttf",
-          "remoteDirectory": "Spanish",
-          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/Spanish/passion-one-ofl.txt"
+          "fileName": "Forum.ttf",
+          "remoteDirectory": "Czech",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/Czech/forum-ofl.txt"
         },
         {
-          "id": "es__playball",
-          "displayName": "Playball",
-          "postScriptName": "Playball-Regular",
+          "id": "czech__galindo",
+          "displayName": "Galindo",
+          "postScriptName": "Galindo-Regular",
           "isPremium": true,
           "source": "ota",
-          "fileName": "Playball_PR.ttf",
-          "remoteDirectory": "Spanish",
-          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/Spanish/playball-ofl.txt"
+          "fileName": "Galindo_PR.ttf",
+          "remoteDirectory": "Czech",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/Czech/galindo-ofl.txt"
         },
         {
-          "id": "es__ribeye",
-          "displayName": "Ribeye",
-          "postScriptName": "Ribeye-Regular",
+          "id": "czech__kaushan_script",
+          "displayName": "Kaushan Script",
+          "postScriptName": "KaushanScript-Regular",
           "isPremium": true,
           "source": "ota",
-          "fileName": "Ribeye_PR.ttf",
-          "remoteDirectory": "Spanish",
-          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/Spanish/ribeye-ofl.txt"
+          "fileName": "Kaushan Script_PR.ttf",
+          "remoteDirectory": "Czech",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/Czech/kaushan-script-ofl.txt"
         },
         {
-          "id": "es__viga",
-          "displayName": "Viga",
-          "postScriptName": "Viga-Regular",
+          "id": "czech__norican",
+          "displayName": "Norican",
+          "postScriptName": "Norican-Regular",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Norican_PR.ttf",
+          "remoteDirectory": "Czech",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/Czech/norican-ofl.txt"
+        },
+        {
+          "id": "czech__playfair_display_sc",
+          "displayName": "Playfair Display Sc",
+          "postScriptName": "PlayfairDisplaySC-Bold",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Playfair Display SC_PR.ttf",
+          "remoteDirectory": "Czech",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/Czech/playfair-display-sc-ofl.txt"
+        },
+        {
+          "id": "czech__poiret_one",
+          "displayName": "Poiret One",
+          "postScriptName": "PoiretOne-Regular",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Poiret One_PR.ttf",
+          "remoteDirectory": "Czech",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/Czech/poiret-one-ofl.txt"
+        },
+        {
+          "id": "czech__sriracha",
+          "displayName": "Sriracha",
+          "postScriptName": "Sriracha-Regular",
           "isPremium": false,
           "source": "ota",
-          "fileName": "Viga.ttf",
-          "remoteDirectory": "Spanish",
-          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/Spanish/viga-ofl.txt"
+          "fileName": "Sriracha.ttf",
+          "remoteDirectory": "Czech",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/Czech/sriracha-ofl.txt"
         }
       ]
     },
@@ -920,6 +833,93 @@
           "fileName": "Varela Round.ttf",
           "remoteDirectory": "Polish",
           "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/Polish/varela-round-ofl.txt"
+        }
+      ]
+    },
+    {
+      "id": "es",
+      "name": "Spanish",
+      "remoteFolder": null,
+      "fonts": [
+        {
+          "id": "es__arizonia",
+          "displayName": "Arizonia",
+          "postScriptName": "Arizonia-Regular",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Arizonia_PR.ttf",
+          "remoteDirectory": "Spanish",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/Spanish/arizonia-ofl.txt"
+        },
+        {
+          "id": "es__elsie",
+          "displayName": "Elsie",
+          "postScriptName": "Elsie-Black",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Elsie_PR.ttf",
+          "remoteDirectory": "Spanish",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/Spanish/elsie-ofl.txt"
+        },
+        {
+          "id": "es__grand_hotel",
+          "displayName": "Grand Hotel",
+          "postScriptName": "GrandHotel-Regular",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Grand Hotel_PR.ttf",
+          "remoteDirectory": "Spanish",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/Spanish/grand-hotel-ofl.txt"
+        },
+        {
+          "id": "es__mansalva",
+          "displayName": "Mansalva",
+          "postScriptName": "Mansalva-Regular",
+          "isPremium": false,
+          "source": "ota",
+          "fileName": "Mansalva.ttf",
+          "remoteDirectory": "Spanish",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/Spanish/mansalva-ofl.txt"
+        },
+        {
+          "id": "es__passion_one",
+          "displayName": "Passion One",
+          "postScriptName": "PassionOne-Bold",
+          "isPremium": false,
+          "source": "ota",
+          "fileName": "Passion One.ttf",
+          "remoteDirectory": "Spanish",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/Spanish/passion-one-ofl.txt"
+        },
+        {
+          "id": "es__playball",
+          "displayName": "Playball",
+          "postScriptName": "Playball-Regular",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Playball_PR.ttf",
+          "remoteDirectory": "Spanish",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/Spanish/playball-ofl.txt"
+        },
+        {
+          "id": "es__ribeye",
+          "displayName": "Ribeye",
+          "postScriptName": "Ribeye-Regular",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Ribeye_PR.ttf",
+          "remoteDirectory": "Spanish",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/Spanish/ribeye-ofl.txt"
+        },
+        {
+          "id": "es__viga",
+          "displayName": "Viga",
+          "postScriptName": "Viga-Regular",
+          "isPremium": false,
+          "source": "ota",
+          "fileName": "Viga.ttf",
+          "remoteDirectory": "Spanish",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/Spanish/viga-ofl.txt"
         }
       ]
     },
