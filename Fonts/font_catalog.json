@@ -1,5 +1,5 @@
 {
-  "version": "4.2",
+  "version": "4.3",
   "categories": [
     {
       "id": "en",
@@ -485,6 +485,180 @@
           "fileName": "Yellowtail_PR.ttf",
           "remoteDirectory": "English",
           "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/yellowtail-apache.txt"
+        }
+      ]
+    },
+    {
+      "id": "ja",
+      "name": "Japanese",
+      "remoteFolder": null,
+      "fonts": [
+        {
+          "id": "ja__dela_gothic_one",
+          "displayName": "Dela Gothic One",
+          "postScriptName": "DelaGothicOne-Regular",
+          "isPremium": false,
+          "source": "ota",
+          "fileName": "Dela Gothic One.ttf",
+          "remoteDirectory": "Japanese",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/Japanese/dela-gothic-one-ofl.txt"
+        },
+        {
+          "id": "ja__hachi_maru_pop",
+          "displayName": "Hachi Maru Pop",
+          "postScriptName": "HachiMaruPop-Regular",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Hachi Maru Pop_PR.ttf",
+          "remoteDirectory": "Japanese",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/Japanese/hachi-maru-pop-ofl.txt"
+        },
+        {
+          "id": "ja__kaisei_decol",
+          "displayName": "Kaisei Decol",
+          "postScriptName": "KaiseiDecol-Bold",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Kaisei Decol_PR.ttf",
+          "remoteDirectory": "Japanese",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/Japanese/kaisei-decol-ofl.txt"
+        },
+        {
+          "id": "ja__rampart_one",
+          "displayName": "Rampart One",
+          "postScriptName": "RampartOne-Regular",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Rampart One_PR.ttf",
+          "remoteDirectory": "Japanese",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/Japanese/rampart-one-ofl.txt"
+        },
+        {
+          "id": "ja__reggae_one",
+          "displayName": "Reggae One",
+          "postScriptName": "ReggaeOne-Regular",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Reggae One_PR.ttf",
+          "remoteDirectory": "Japanese",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/Japanese/reggae-one-ofl.txt"
+        },
+        {
+          "id": "ja__yusei_magic",
+          "displayName": "Yusei Magic",
+          "postScriptName": "YuseiMagic-Regular",
+          "isPremium": false,
+          "source": "ota",
+          "fileName": "Yusei Magic.ttf",
+          "remoteDirectory": "Japanese",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/Japanese/yusei-magic-ofl.txt"
+        },
+        {
+          "id": "ja__zen_kurenaido",
+          "displayName": "Zen Kurenaido",
+          "postScriptName": "ZenKurenaido-Regular",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Zen Kurenaido_PR.ttf",
+          "remoteDirectory": "Japanese",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/Japanese/zen-kurenaido-ofl.txt"
+        },
+        {
+          "id": "ja__zen_maru_gothic",
+          "displayName": "Zen Maru Gothic",
+          "postScriptName": "ZenMaruGothic-Bold",
+          "isPremium": false,
+          "source": "ota",
+          "fileName": "Zen Maru Gothic.ttf",
+          "remoteDirectory": "Japanese",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/Japanese/zen-maru-gothic-ofl.txt"
+        }
+      ]
+    },
+    {
+      "id": "th",
+      "name": "Thai",
+      "remoteFolder": null,
+      "fonts": [
+        {
+          "id": "th__charm",
+          "displayName": "Charm",
+          "postScriptName": "Charm-Bold",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Charm_PR.ttf",
+          "remoteDirectory": "Thai",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/Thai/charm-ofl.txt"
+        },
+        {
+          "id": "th__chonburi",
+          "displayName": "Chonburi",
+          "postScriptName": "Chonburi-Regular",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Chonburi_PR.ttf",
+          "remoteDirectory": "Thai",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/Thai/chonburi-ofl.txt"
+        },
+        {
+          "id": "th__fahkwang",
+          "displayName": "Fahkwang",
+          "postScriptName": "Fahkwang-SemiBold",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Fahkwang_PR.ttf",
+          "remoteDirectory": "Thai",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/Thai/fahkwang-ofl.txt"
+        },
+        {
+          "id": "th__itim",
+          "displayName": "Itim",
+          "postScriptName": "Itim-Regular",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Itim_PR.ttf",
+          "remoteDirectory": "Thai",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/Thai/itim-ofl.txt"
+        },
+        {
+          "id": "th__kanit",
+          "displayName": "Kanit",
+          "postScriptName": "Kanit-SemiBold",
+          "isPremium": false,
+          "source": "ota",
+          "fileName": "Kanit.ttf",
+          "remoteDirectory": "Thai",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/Thai/kanit-ofl.txt"
+        },
+        {
+          "id": "th__kodchasan",
+          "displayName": "Kodchasan",
+          "postScriptName": "Kodchasan-SemiBold",
+          "isPremium": false,
+          "source": "ota",
+          "fileName": "Kodchasan.ttf",
+          "remoteDirectory": "Thai",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/Thai/kodchasan-ofl.txt"
+        },
+        {
+          "id": "th__mali",
+          "displayName": "Mali",
+          "postScriptName": "Mali-SemiBold",
+          "isPremium": false,
+          "source": "ota",
+          "fileName": "Mali.ttf",
+          "remoteDirectory": "Thai",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/Thai/mali-ofl.txt"
+        },
+        {
+          "id": "th__pattaya",
+          "displayName": "Pattaya",
+          "postScriptName": "Pattaya-Regular",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Pattaya_PR.ttf",
+          "remoteDirectory": "Thai",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/Thai/pattaya-ofl.txt"
         }
       ]
     }
