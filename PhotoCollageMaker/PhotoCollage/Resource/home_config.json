@@ -1,5 +1,5 @@
 {
-  "version": "27.5",
+  "version": "27.6",
   "sections": [
     {
       "id": "slideshow",
@@ -162,7 +162,7 @@
       "subtitle": "Customize your collage text",
       "display_size": "small",
       "category": "fonts",
-      "sub_category": "English",
+      "sub_category": "Czech",
       "count": 10
     }
   ],
