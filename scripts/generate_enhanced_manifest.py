@@ -1861,17 +1861,21 @@ def _write_versioned_manifest(
 ) -> str:
     """Writes ``{"version", payload_key, **extra}`` and bumps the version when the payload changed.
 
-    ``preserve_order`` (templates only): keep the given list order in the file (Template Store
-    "Featured" order, from ``Templates/store_order.json``) and count an order-only change as a change.
+    ``preserve_order`` (templates, fonts): keep the given list order in the file (Template Store
+    "Featured" order, from ``Templates/store_order.json``; English first in the app's font list) and
+    count an order-only change as a change.
     """
     old_manifest = _load_json_if_exists(output_path)
     old_version = str(old_manifest.get("version", "") or "") if old_manifest else None
 
     if payload_key == "categories" and isinstance(payload_value, list):
+        order = [c.get("id") for c in payload_value]
         payload_value = _canonicalize_categories_payload(payload_value)
+        if preserve_order:
+            payload_value.sort(key=lambda c: order.index(c.get("id")))
 
     old_payload = old_manifest.get(payload_key) if old_manifest else None
-    if payload_key == "categories" and isinstance(old_payload, list):
+    if payload_key == "categories" and isinstance(old_payload, list) and not preserve_order:
         old_payload = _canonicalize_categories_payload(old_payload)
     elif payload_key == "templates" and isinstance(old_payload, list) and not preserve_order:
         old_payload = _canonicalize_templates_index(old_payload)
@@ -2813,7 +2817,7 @@ def generate_font_catalog_manifest(
 
     _attach_font_license_urls(categories, fonts_dir, manifest_base_url)
 
-    version = _write_versioned_manifest(output_path, "categories", categories)
+    version = _write_versioned_manifest(output_path, "categories", categories, preserve_order=True)
     nfonts = sum(len(c.get("fonts") or []) for c in categories)
     print(f"[font-catalog] v{version} — {len(categories)} language categories, {nfonts} fonts → {output_path}")
     return 0
