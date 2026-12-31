@@ -58,6 +58,11 @@ Actions the reason is on the run's page.
 `store_order.json` orders both kinds: `top`, `packs`, then `templates` inside a pack. Everything not listed
 follows A–Z, with the carousels spread evenly among the regular templates.
 
+## Take a regular template away
+
+Add `Folder/Name` to `withdrawn` in `store_order.json`. It leaves the Store and Home, and an event without other
+templates goes with it. Never delete or rename the files: phones with an older list still ask for them.
+
 ## Notifications
 
 A new event folder notifies people when it has regular templates. A folder with only carousels doesn't,

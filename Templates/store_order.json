@@ -1,5 +1,9 @@
 {
-  "_help": "Template Store 'Featured' order. Push this file and CI rewrites templates_index.json in this order (live apps, no update). top = shown first in All; packs = pack order (unlisted packs follow A-Z); templates = order inside a pack (unlisted follow A-Z). Name a template by title, file name without .json, or 'Pack/name'. Carousels can be named here too; the ones you don't name are spread among the unlisted templates of their pack.",
+  "_help": "Template Store 'Featured' order. Push this file and CI rewrites templates_index.json in this order (live apps, no update). top = shown first in All; packs = pack order (unlisted packs follow A-Z); templates = order inside a pack (unlisted follow A-Z). Name a template by title, file name without .json, or 'Pack/name'. Carousels can be named here too; the ones you don't name are spread among the unlisted templates of their pack. withdrawn = 'Folder/Name' of regular templates that nobody is offered any more; their files must stay.",
+  "withdrawn": [
+    "Love/Font Test 6",
+    "Dreamy/Hazy Test"
+  ],
   "top": [],
   "packs": [
     "Christmas",
@@ -11,7 +15,6 @@
     "Before After",
     "Travel",
     "Summer",
-    "Dreamy",
     "Mood",
     "Holiday",
     "Football Fever",

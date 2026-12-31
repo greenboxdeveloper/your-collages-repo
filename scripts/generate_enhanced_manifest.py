@@ -3786,7 +3786,32 @@ def _apply_template_store_order(
     return ordered, pack_order
 
 
+def _withdrawn_templates(templates_dir: Path, entries: list[dict]) -> list[dict]:
+    """The entries that ``"withdrawn"`` in ``store_order.json`` takes out of the Store and off Home (``Folder/Name``).
+
+    Their files stay where they are: phones with an older list still ask for them.
+    """
+    doc = _load_json_if_exists(templates_dir / _TEMPLATE_STORE_ORDER_FILE)
+    names = (doc.get("withdrawn") or []) if isinstance(doc, dict) else []
+    by_name = {f"{e['category_folder']}/{_template_key(Path(e['recipe']).stem)}".lower(): e for e in entries}
+    found = []
+    for name in names:
+        folder, _, stem = str(name).rpartition("/")
+        if entry := by_name.get(f"{folder}/{_template_key(stem)}".lower()):
+            found.append(entry)
+        else:
+            print(f"::warning::{_TEMPLATE_STORE_ORDER_FILE}: withdrawn template {name!r} not found")
+    return found
+
+
 def _collect_regular_templates(templates_dir: Path) -> tuple[list[dict], list[dict]]:
+    """Regular templates people can choose, as index entries, and the recipes that belong to the carousel index."""
+    entries, others = _all_regular_templates(templates_dir)
+    withdrawn = _withdrawn_templates(templates_dir, entries)
+    return [e for e in entries if e not in withdrawn], others
+
+
+def _all_regular_templates(templates_dir: Path) -> tuple[list[dict], list[dict]]:
     """Regular templates as index entries, sorted by id, and the recipes that belong to the carousel index."""
     entries: list[dict] = []
     others: list[dict] = []
@@ -3974,7 +3999,11 @@ def generate_json_template_index(templates_dir: Path, output_path: Path) -> int:
     )
     changed = sum(u["recipe"] != e["recipe"] for u, e in zip(unlocked, entries))
     print(f"[template-index] v{version} — {changed} with unlocked photo frames → {unlocked_path}")
-    _write_unlocked_template_rules(templates_dir.parent / "_redirects", entries, unlocked)
+
+    # A phone with an older list still opens a withdrawn template, under /u with its unlocked copy.
+    withdrawn = _withdrawn_templates(templates_dir, _all_regular_templates(templates_dir)[0])
+    copies = [{**e, "recipe": _unlocked_recipe(templates_dir / e["category_folder"] / e["recipe"])} for e in withdrawn]
+    _write_unlocked_template_rules(templates_dir.parent / "_redirects", entries + withdrawn, unlocked + copies)
     return 0
 
 
