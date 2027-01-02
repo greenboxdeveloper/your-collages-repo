@@ -115,7 +115,7 @@
     {
       "id" : "5E53A14B-8D20-4135-A07D-0CB85C07059A",
       "image_name" : "file:\/\/\/var\/mobile\/Containers\/Data\/Application\/BAAD4E20-24C5-4340-8FB2-E38A67FC5CFC\/Documents\/MyCollageProjects\/33557F5C-8D6D-4D00-9C4A-B61F369351A9_overlays\/sticker_canvas_5E53A14B-8D20-4135-A07D-0CB85C07059A.jpg",
-      "inner_offset_height" : 19.33333333333337,
+      "inner_offset_height" : 0,
       "inner_offset_width" : 0,
       "inner_scale" : 1,
       "offset_height" : -17.420435510887696,
@@ -147,8 +147,8 @@
     {
       "id" : "FE3061C1-8355-4993-91C4-E2BB735A13CA",
       "image_name" : "file:\/\/\/var\/mobile\/Containers\/Data\/Application\/BAAD4E20-24C5-4340-8FB2-E38A67FC5CFC\/Documents\/MyCollageProjects\/33557F5C-8D6D-4D00-9C4A-B61F369351A9_overlays\/sticker_canvas_FE3061C1-8355-4993-91C4-E2BB735A13CA.jpg",
-      "inner_offset_height" : 2.162586884986105,
-      "inner_offset_width" : 1.0780808310535122,
+      "inner_offset_height" : 0,
+      "inner_offset_width" : 0,
       "inner_scale" : 1,
       "offset_height" : -32.108151443578414,
       "offset_width" : 117.27430246900504,
@@ -179,8 +179,8 @@
     {
       "id" : "5AB8BA65-743A-447A-A4FB-C12C5F2E1272",
       "image_name" : "file:\/\/\/var\/mobile\/Containers\/Data\/Application\/BAAD4E20-24C5-4340-8FB2-E38A67FC5CFC\/Documents\/MyCollageProjects\/33557F5C-8D6D-4D00-9C4A-B61F369351A9_overlays\/sticker_canvas_5AB8BA65-743A-447A-A4FB-C12C5F2E1272.jpg",
-      "inner_offset_height" : -1.6666666666666288,
-      "inner_offset_width" : -0.6666666666666572,
+      "inner_offset_height" : 0,
+      "inner_offset_width" : 0,
       "inner_scale" : 1,
       "offset_height" : -79.9802109623447,
       "offset_width" : 0,

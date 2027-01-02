@@ -34,24 +34,6 @@
       "type" : "sticker"
     },
     {
-      "asset_ref" : "Doodle_SocialMedia_29.png",
-      "id" : "doodles_socialmedia_pr__doodle_socialmedia_29",
-      "type" : "sticker",
-      "url" : "https:\/\/photocollagemaker.john4shine.workers.dev\/Stickers\/Doodles_SocialMedia_PR\/Doodle_SocialMedia_29.png"
-    },
-    {
-      "asset_ref" : "Doodle_SocialMedia_13.png",
-      "id" : "doodles_socialmedia_pr__doodle_socialmedia_13",
-      "type" : "sticker",
-      "url" : "https:\/\/photocollagemaker.john4shine.workers.dev\/Stickers\/Doodles_SocialMedia_PR\/Doodle_SocialMedia_13.png"
-    },
-    {
-      "asset_ref" : "Doodle_Science_05.png",
-      "id" : "doodles_science_pr__doodle_science_05",
-      "type" : "sticker",
-      "url" : "https:\/\/photocollagemaker.john4shine.workers.dev\/Stickers\/Doodles_Science_PR\/Doodle_Science_05.png"
-    },
-    {
       "asset_ref" : "Doodle_SocialMedia_07.png",
       "id" : "Doodle_SocialMedia_07.png",
       "type" : "sticker",
@@ -130,42 +112,6 @@
       "rotation_radians" : -0.135385955331766,
       "scale" : 2.8744255752170216,
       "z_index" : 696
-    },
-    {
-      "id" : "CEC21E4F-5955-4E29-A167-DA93401817C6",
-      "image_name" : "doodles_socialmedia_pr__doodle_socialmedia_29",
-      "n_position_x" : 0.6859296482412058,
-      "n_position_y" : 0.09262981574539375,
-      "offset_height" : -203.68509212730314,
-      "offset_width" : 74.37185929648234,
-      "placement_kind" : "sticker",
-      "rotation_radians" : 0.7304904919797396,
-      "scale" : 1.0659594650233721,
-      "z_index" : 1253
-    },
-    {
-      "id" : "A59595F1-C98B-4C54-A133-AF07D4CB5863",
-      "image_name" : "doodles_socialmedia_pr__doodle_socialmedia_13",
-      "n_position_x" : 0.18257956448911217,
-      "n_position_y" : 0.35125628140703513,
-      "offset_height" : -74.37185929648244,
-      "offset_width" : -126.96817420435514,
-      "placement_kind" : "sticker",
-      "rotation_radians" : -0.43587303721288406,
-      "scale" : 0.8174396600959621,
-      "z_index" : 941
-    },
-    {
-      "id" : "1C22667B-4CF5-4C93-966F-39B7CE9411AE",
-      "image_name" : "doodles_science_pr__doodle_science_05",
-      "n_position_x" : 0.8777219430485761,
-      "n_position_y" : 0.751926298157454,
-      "offset_height" : 125.96314907872703,
-      "offset_width" : 151.08877721943043,
-      "placement_kind" : "sticker",
-      "rotation_radians" : 0.2607913306725568,
-      "scale" : 0.6450186903243686,
-      "z_index" : 1538
     },
     {
       "id" : "B8DAF8ED-D2CE-4634-904D-580F0E40E874",

@@ -100,8 +100,8 @@
     {
       "id" : "EE5E6ADD-F556-480C-87B1-63A30F99D834",
       "image_name" : "file:\/\/\/var\/mobile\/Containers\/Data\/Application\/5255113B-37D2-460F-B500-F8043266DDFE\/Documents\/MyCollageProjects\/4B549931-3571-4E42-AE50-064F13B59693_overlays\/sticker_canvas_EE5E6ADD-F556-480C-87B1-63A30F99D834.jpg",
-      "inner_offset_height" : -2,
-      "inner_offset_width" : 0.6666666666666856,
+      "inner_offset_height" : 0,
+      "inner_offset_width" : 0,
       "inner_scale" : 1,
       "n_position_x" : 0.5,
       "n_position_y" : 0.5,

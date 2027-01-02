@@ -92,8 +92,8 @@
     },
     {
       "id" : "197E69AA-AC50-4426-B448-0B455D4C6015",
-      "inner_offset_height" : -4.529954512657255,
-      "inner_offset_width" : -0.22649772563285353,
+      "inner_offset_height" : 0,
+      "inner_offset_width" : 0,
       "inner_scale" : 1,
       "offset_height" : -26.999999999999943,
       "offset_width" : 0,
@@ -154,8 +154,8 @@
     },
     {
       "id" : "52C38539-ED72-4F71-80DF-CB865226884C",
-      "inner_offset_height" : -0.17128996033295607,
-      "inner_offset_width" : 25.89170178672125,
+      "inner_offset_height" : 0,
+      "inner_offset_width" : 0,
       "inner_scale" : 1,
       "offset_height" : 97.33333333333331,
       "offset_width" : 81.33333333333334,
