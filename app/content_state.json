@@ -7,15 +7,15 @@
     },
     "carousels": {
       "path": "Templates/carousel_index.json",
-      "mark": "4ee59bde474eeecf"
+      "mark": "dfeb19be6cd0e340"
     },
     "stickers": {
       "path": "Stickers/sticker_store_manifest.json",
-      "mark": "18161cc29dcf6dfe"
+      "mark": "c5e63554edf96906"
     },
     "backgrounds": {
       "path": "Backgrounds/background_store_manifest.json",
-      "mark": "4b2d0b9822c1c5a4"
+      "mark": "5f7fcf343df0bde8"
     },
     "frames": {
       "path": "Frames/frame_manifest.json",
@@ -23,7 +23,7 @@
     },
     "polaroid_frames": {
       "path": "PolaroidFrame/polaroid_frame_manifest.json",
-      "mark": "6ba4612f076766ce"
+      "mark": "5ddfb8fc0cfd350c"
     },
     "shapes": {
       "path": "Shapes/shape_store_manifest.json",

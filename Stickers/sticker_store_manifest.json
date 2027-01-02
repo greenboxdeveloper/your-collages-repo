@@ -1,5 +1,5 @@
 {
-  "version": "6.3",
+  "version": "6.4",
   "categories": [
     {
       "id": "animals",
@@ -1056,9 +1056,45 @@
     {
       "id": "birthday_pages_pr",
       "name": "Birthday Pages",
-      "count": 2,
+      "count": 6,
       "remoteFolderName": "Birthday Pages_PR",
       "stickers": [
+        {
+          "id": "birthday_pages_pr__bday_candle_tip",
+          "name": "Bday Candle Tip",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Bday_Candle_Tip",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Birthday%20Pages_PR/Bday_Candle_Tip_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Birthday%20Pages_PR/Bday_Candle_Tip_store_preview.webp"
+        },
+        {
+          "id": "birthday_pages_pr__bday_paper_end",
+          "name": "Bday Paper End",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Bday_Paper_End",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Birthday%20Pages_PR/Bday_Paper_End_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Birthday%20Pages_PR/Bday_Paper_End_store_preview.webp"
+        },
+        {
+          "id": "birthday_pages_pr__bday_paper_low",
+          "name": "Bday Paper Low",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Bday_Paper_Low",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Birthday%20Pages_PR/Bday_Paper_Low_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Birthday%20Pages_PR/Bday_Paper_Low_store_preview.webp"
+        },
+        {
+          "id": "birthday_pages_pr__bday_paper_top",
+          "name": "Bday Paper Top",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Bday_Paper_Top",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Birthday%20Pages_PR/Bday_Paper_Top_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Birthday%20Pages_PR/Bday_Paper_Top_store_preview.webp"
+        },
         {
           "id": "birthday_pages_pr__bday_red_ring",
           "name": "Bday Red Ring",
