@@ -1,5 +1,5 @@
 {
-  "version": "1.9",
+  "version": "2.0",
   "templates": [
     {
       "id": "christmas__candy_post",
@@ -3411,7 +3411,7 @@
       "title": "Fathersday 1.2",
       "category": "Fathers Day",
       "category_folder": "Fathers Day",
-      "recipe": "FathersDay 1.2.r2.json",
+      "recipe": "FathersDay 1.2.r3.json",
       "preview": "FathersDay 1.2.jpg",
       "is_premium": true,
       "neutral_empty_slots": true,
