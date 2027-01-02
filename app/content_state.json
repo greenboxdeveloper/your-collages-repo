@@ -3,15 +3,15 @@
   "lists": {
     "templates": {
       "path": "Templates/templates_index.json",
-      "mark": "187245246e9ee5fe"
+      "mark": "e0f24d1bd1566669"
     },
     "carousels": {
       "path": "Templates/carousel_index.json",
-      "mark": "3d52efe9d729d718"
+      "mark": "e3c8ea7d7aeaa00b"
     },
     "stickers": {
       "path": "Stickers/sticker_store_manifest.json",
-      "mark": "9034ce660822900f"
+      "mark": "26c89c9834957f07"
     },
     "backgrounds": {
       "path": "Backgrounds/background_store_manifest.json",

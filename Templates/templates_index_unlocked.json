@@ -1,5 +1,5 @@
 {
-  "version": "1.8",
+  "version": "1.9",
   "templates": [
     {
       "id": "christmas__candy_post",
@@ -2383,7 +2383,8 @@
         "valentine",
         "romantic",
         "long distance",
-        "vintage"
+        "vintage",
+        "distance"
       ]
     },
     {
@@ -2768,7 +2769,8 @@
         "glow up",
         "text",
         "simple",
-        "brown"
+        "brown",
+        "glow"
       ]
     },
     {
@@ -2792,7 +2794,8 @@
         "minimalist",
         "modern",
         "pink",
-        "white"
+        "white",
+        "glow"
       ]
     },
     {
@@ -2883,7 +2886,8 @@
         "polaroid",
         "arrow",
         "handwriting",
-        "brown"
+        "brown",
+        "skin"
       ]
     },
     {
@@ -2906,7 +2910,8 @@
         "handwriting",
         "simple",
         "minimalist",
-        "white"
+        "white",
+        "glow"
       ]
     },
     {
@@ -2929,7 +2934,8 @@
         "plant",
         "boho",
         "colorful",
-        "orange"
+        "orange",
+        "skin"
       ]
     },
     {
@@ -3489,7 +3495,8 @@
         "happy",
         "red",
         "white",
-        "blue"
+        "blue",
+        "independence"
       ]
     },
     {
@@ -3513,7 +3520,8 @@
         "plaid",
         "vintage",
         "red",
-        "blue"
+        "blue",
+        "independence"
       ]
     },
     {
@@ -3537,7 +3545,8 @@
         "party",
         "friends",
         "blue",
-        "red"
+        "red",
+        "independence"
       ]
     },
     {
@@ -3560,7 +3569,8 @@
         "family",
         "summer",
         "blue",
-        "red"
+        "red",
+        "independence"
       ]
     },
     {
@@ -3633,7 +3643,8 @@
         "night",
         "party",
         "blue",
-        "red"
+        "red",
+        "independence"
       ]
     },
     {
@@ -3656,7 +3667,8 @@
         "sky",
         "minimalist",
         "simple",
-        "blue"
+        "blue",
+        "independence"
       ]
     },
     {
@@ -3680,7 +3692,9 @@
         "stars",
         "white",
         "red",
-        "blue"
+        "blue",
+        "independence",
+        "york"
       ]
     },
     {
@@ -3704,7 +3718,9 @@
         "stars",
         "simple",
         "white",
-        "happy"
+        "happy",
+        "independence",
+        "york"
       ]
     },
     {
@@ -3727,7 +3743,8 @@
         "lake",
         "simple",
         "blue",
-        "white"
+        "white",
+        "independence"
       ]
     },
     {
@@ -3751,7 +3768,10 @@
         "sky",
         "grid",
         "red",
-        "blue"
+        "blue",
+        "independence",
+        "liberty",
+        "york"
       ]
     },
     {
@@ -3800,7 +3820,8 @@
         "couple",
         "friends",
         "text",
-        "blue"
+        "blue",
+        "independence"
       ]
     },
     {

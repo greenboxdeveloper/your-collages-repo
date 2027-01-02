@@ -1,5 +1,5 @@
 {
-  "version": "3.3",
+  "version": "3.4",
   "templates": [
     {
       "id": "carousel_christmas__slow_morning",
@@ -2265,7 +2265,8 @@
         "long distance",
         "vintage",
         "text",
-        "story"
+        "story",
+        "distance"
       ],
       "after": "love__bullseye"
     },
@@ -2334,7 +2335,8 @@
         "romantic",
         "sunset",
         "night",
-        "story"
+        "story",
+        "distance"
       ],
       "after": "love__bullseye"
     },
