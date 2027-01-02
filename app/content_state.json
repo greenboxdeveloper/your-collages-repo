@@ -7,7 +7,7 @@
     },
     "carousels": {
       "path": "Templates/carousel_index.json",
-      "mark": "1bf2ebe60d9eee7e"
+      "mark": "16ffb6a59ab5981d"
     },
     "stickers": {
       "path": "Stickers/sticker_store_manifest.json",
@@ -15,7 +15,7 @@
     },
     "backgrounds": {
       "path": "Backgrounds/background_store_manifest.json",
-      "mark": "77f730ee93d24664"
+      "mark": "c2ff3608d0cd0ec9"
     },
     "frames": {
       "path": "Frames/frame_manifest.json",

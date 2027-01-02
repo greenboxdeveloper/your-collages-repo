@@ -1,5 +1,5 @@
 {
-  "version": "28.8",
+  "version": "28.9",
   "sections": [
     {
       "id": "slideshow",
@@ -66,6 +66,15 @@
       "display_size": "small",
       "category": "templates",
       "sub_category": "Wedding Carousels",
+      "count": "all"
+    },
+    {
+      "id": "templates_photography_carousels_photography_carousels",
+      "title": "Photography Carousels",
+      "subtitle": "Show a whole shoot in one swipe",
+      "display_size": "small",
+      "category": "templates",
+      "sub_category": "Photography Carousels",
       "count": "all"
     },
     {
