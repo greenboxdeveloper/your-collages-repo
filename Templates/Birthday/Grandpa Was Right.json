@@ -1,0 +1,473 @@
+{
+  "chrome": {
+    "background_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "background_hazy_blur_radius": 48,
+    "border_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "border_corner_radius": 0,
+    "border_width": 0,
+    "canvas_aspect": 4.8,
+    "canvas_carousel_slides": 6,
+    "canvas_custom_height": 1350,
+    "canvas_custom_width": 6480,
+    "editor_canvas_min_side": 400,
+    "has_background_image": false,
+    "slide_backgrounds": [
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "birthday_pages_pr__grandpa_was_right_1_jpg",
+        "slide": 0
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "birthday_pages_pr__grandpa_was_right_2_jpg",
+        "slide": 1
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "birthday_pages_pr__grandpa_was_right_3_jpg",
+        "slide": 2
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "birthday_pages_pr__grandpa_was_right_4_jpg",
+        "slide": 3
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "birthday_pages_pr__grandpa_was_right_5_jpg",
+        "slide": 4
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "birthday_pages_pr__grandpa_was_right_6_jpg",
+        "slide": 5
+      }
+    ]
+  },
+  "dependencies": [
+    {
+      "asset_ref": "Grandpa Was Right 1.jpg",
+      "id": "birthday_pages_pr__grandpa_was_right_1_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Birthday%20Pages_PR/Grandpa%20Was%20Right%201.jpg"
+    },
+    {
+      "asset_ref": "Grandpa Was Right 2.jpg",
+      "id": "birthday_pages_pr__grandpa_was_right_2_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Birthday%20Pages_PR/Grandpa%20Was%20Right%202.jpg"
+    },
+    {
+      "asset_ref": "Grandpa Was Right 3.jpg",
+      "id": "birthday_pages_pr__grandpa_was_right_3_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Birthday%20Pages_PR/Grandpa%20Was%20Right%203.jpg"
+    },
+    {
+      "asset_ref": "Grandpa Was Right 4.jpg",
+      "id": "birthday_pages_pr__grandpa_was_right_4_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Birthday%20Pages_PR/Grandpa%20Was%20Right%204.jpg"
+    },
+    {
+      "asset_ref": "Grandpa Was Right 5.jpg",
+      "id": "birthday_pages_pr__grandpa_was_right_5_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Birthday%20Pages_PR/Grandpa%20Was%20Right%205.jpg"
+    },
+    {
+      "asset_ref": "Grandpa Was Right 6.jpg",
+      "id": "birthday_pages_pr__grandpa_was_right_6_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Birthday%20Pages_PR/Grandpa%20Was%20Right%206.jpg"
+    },
+    {
+      "id": "InstrumentSerif-Italic",
+      "type": "font"
+    }
+  ],
+  "editor": {
+    "divider_positions": {},
+    "shared_vertex_positions": {}
+  },
+  "layout": {
+    "category": "TemplateBuilder",
+    "dividers": [],
+    "id": "template-builder-5A0AEED6",
+    "isPremium": false,
+    "name": "Template builder",
+    "shared_vertices": [],
+    "slots": [
+      {
+        "id": "s0-c50000-slot_0",
+        "n_rect": [
+          0.0,
+          0.0,
+          0.1666666,
+          1.0
+        ]
+      },
+      {
+        "id": "s0-c50001-slot_0",
+        "n_rect": [
+          0.1666667,
+          0.0,
+          0.3333333,
+          1.0
+        ]
+      },
+      {
+        "id": "s0-c50002-slot_0",
+        "n_rect": [
+          0.5083334,
+          0.04,
+          0.1499998,
+          0.7481481
+        ]
+      },
+      {
+        "id": "s0-c50003-slot_0",
+        "n_rect": [
+          0.675,
+          0.3525926,
+          0.1499999,
+          0.6074074
+        ]
+      },
+      {
+        "id": "s0-c50004-slot_0",
+        "n_rect": [
+          0.8416667,
+          0.04,
+          0.1499998,
+          0.7481481
+        ]
+      }
+    ],
+    "type": "grid"
+  },
+  "stickers": [],
+  "text_items": [
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "InstrumentSerif-Italic",
+      "fontSize": 31.84,
+      "id": "CC041836-246A-53B7-A845-FB23114EF3E2",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.2948148148148148,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.12230138888888889,
+        0.6261333333333333
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "Grandpa",
+      "textCase": "none",
+      "textColorHex": "#3B2413",
+      "textOpacity": 1,
+      "zIndex": 110
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "InstrumentSerif-Italic",
+      "fontSize": 31.84,
+      "id": "FD2CB1FA-A699-51EC-9AF0-DC84D40D41B9",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.2948148148148148,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.12462407407407408,
+        0.6942814814814815
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "was right.",
+      "textCase": "none",
+      "textColorHex": "#3B2413",
+      "textOpacity": 1,
+      "zIndex": 120
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "InstrumentSerif-Italic",
+      "fontSize": 30.661,
+      "id": "509D3167-29F0-5D07-8CEF-2401A9D1037B",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.2529851851851852,
+        0.9293629629629631
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u201cEat first.",
+      "textCase": "none",
+      "textColorHex": "#FBF3DF",
+      "textOpacity": 1,
+      "zIndex": 130
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "InstrumentSerif-Italic",
+      "fontSize": 30.661,
+      "id": "0A8F89CC-5268-5098-8805-5CA38109C6BE",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.40810648148148143,
+        0.9293629629629631
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0Then talk.\u201d\u00a0",
+      "textCase": "none",
+      "textColorHex": "#FBF3DF",
+      "textOpacity": 1,
+      "zIndex": 140
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "InstrumentSerif-Italic",
+      "fontSize": 30.661,
+      "id": "CC001C37-7593-53FE-9F1C-5FB02C825A3C",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.5592018518518518,
+        0.8449185185185186
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0\u201cThe first pancake\u00a0",
+      "textCase": "none",
+      "textColorHex": "#FBF3DF",
+      "textOpacity": 1,
+      "zIndex": 150
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "InstrumentSerif-Italic",
+      "fontSize": 30.661,
+      "id": "315E7D2B-A7C7-5D2B-A27B-2424E1785846",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.5481197530864197,
+        0.9219555555555556
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0is for the pan.\u201d\u00a0",
+      "textCase": "none",
+      "textColorHex": "#FBF3DF",
+      "textOpacity": 1,
+      "zIndex": 160
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "InstrumentSerif-Italic",
+      "fontSize": 43.633,
+      "id": "0D1AF60B-C404-518F-B1FB-2C3C2F8EE611",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.2948148148148148,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.7114225308641975,
+        0.08717037037037037
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u201cCall her.",
+      "textCase": "none",
+      "textColorHex": "#FBF3DF",
+      "textOpacity": 1,
+      "zIndex": 170
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "InstrumentSerif-Italic",
+      "fontSize": 43.633,
+      "id": "B12FA610-866E-5C12-8246-D302A7B2186E",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.2948148148148148,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.7341390432098767,
+        0.19087407407407408
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0Not tomorrow.\u201d\u00a0",
+      "textCase": "none",
+      "textColorHex": "#FBF3DF",
+      "textOpacity": 1,
+      "zIndex": 180
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "InstrumentSerif-Italic",
+      "fontSize": 29.187,
+      "id": "3FA186DE-6603-5A4D-A961-371F56C32FF0",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.8755871527777778,
+        0.8461777777777777
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0He was right.\u00a0",
+      "textCase": "none",
+      "textColorHex": "#FBF3DF",
+      "textOpacity": 1,
+      "zIndex": 190
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "InstrumentSerif-Italic",
+      "fontSize": 29.187,
+      "id": "7161C298-9435-5C2E-9E2B-583DB3CFB98F",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.9131743055555556,
+        0.9232148148148147
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0Happy birthday, Grandpa.\u00a0",
+      "textCase": "none",
+      "textColorHex": "#FBF3DF",
+      "textOpacity": 1,
+      "zIndex": 200
+    }
+  ],
+  "version": "1"
+}

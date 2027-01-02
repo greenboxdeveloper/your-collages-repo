@@ -1,0 +1,342 @@
+{
+  "chrome": {
+    "background_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "background_hazy_blur_radius": 48,
+    "border_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "border_corner_radius": 0,
+    "border_width": 0,
+    "canvas_aspect": 4.8,
+    "canvas_carousel_slides": 6,
+    "canvas_custom_height": 1350,
+    "canvas_custom_width": 6480,
+    "editor_canvas_min_side": 400,
+    "has_background_image": false,
+    "slide_backgrounds": [
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "birthday_pages_pr__sung_softly_1_jpg",
+        "slide": 0
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "birthday_pages_pr__sung_softly_2_jpg",
+        "slide": 1
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "birthday_pages_pr__sung_softly_3_jpg",
+        "slide": 2
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "birthday_pages_pr__sung_softly_4_jpg",
+        "slide": 3
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "birthday_pages_pr__sung_softly_5_jpg",
+        "slide": 4
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "birthday_pages_pr__sung_softly_6_jpg",
+        "slide": 5
+      }
+    ]
+  },
+  "dependencies": [
+    {
+      "asset_ref": "Sung Softly 1_F.jpg",
+      "id": "birthday_pages_pr__sung_softly_1_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Birthday%20Pages_PR/Sung%20Softly%201_F.jpg"
+    },
+    {
+      "asset_ref": "Sung Softly 2_F.jpg",
+      "id": "birthday_pages_pr__sung_softly_2_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Birthday%20Pages_PR/Sung%20Softly%202_F.jpg"
+    },
+    {
+      "asset_ref": "Sung Softly 3_F.jpg",
+      "id": "birthday_pages_pr__sung_softly_3_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Birthday%20Pages_PR/Sung%20Softly%203_F.jpg"
+    },
+    {
+      "asset_ref": "Sung Softly 4_F.jpg",
+      "id": "birthday_pages_pr__sung_softly_4_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Birthday%20Pages_PR/Sung%20Softly%204_F.jpg"
+    },
+    {
+      "asset_ref": "Sung Softly 5_F.jpg",
+      "id": "birthday_pages_pr__sung_softly_5_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Birthday%20Pages_PR/Sung%20Softly%205_F.jpg"
+    },
+    {
+      "asset_ref": "Sung Softly 6_F.jpg",
+      "id": "birthday_pages_pr__sung_softly_6_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Birthday%20Pages_PR/Sung%20Softly%206_F.jpg"
+    },
+    {
+      "id": "PlayfairDisplayItalic-MediumItalic",
+      "type": "font"
+    }
+  ],
+  "editor": {
+    "divider_positions": {},
+    "shared_vertex_positions": {}
+  },
+  "layout": {
+    "category": "TemplateBuilder",
+    "dividers": [],
+    "id": "template-builder-E920043C",
+    "isPremium": false,
+    "name": "Template builder",
+    "shared_vertices": [],
+    "slots": [
+      {
+        "id": "s0-c50000-slot_0",
+        "n_rect": [
+          0.0,
+          0.0,
+          0.1666666,
+          1.0
+        ]
+      },
+      {
+        "id": "s0-c50001-slot_0",
+        "n_rect": [
+          0.1666667,
+          0.0,
+          0.1666666,
+          1.0
+        ]
+      },
+      {
+        "id": "s0-c50002-slot_0",
+        "n_rect": [
+          0.3333334,
+          0.0,
+          0.1666666,
+          1.0
+        ]
+      },
+      {
+        "id": "s0-c50003-slot_0",
+        "n_rect": [
+          0.5,
+          0.0,
+          0.1666666,
+          1.0
+        ]
+      },
+      {
+        "id": "s0-c50004-slot_0",
+        "n_rect": [
+          0.6666667,
+          0.0,
+          0.1666666,
+          1.0
+        ]
+      },
+      {
+        "id": "s0-c50005-slot_0",
+        "n_rect": [
+          0.8333334,
+          0.0,
+          0.1666666,
+          1.0
+        ]
+      }
+    ],
+    "type": "grid"
+  },
+  "stickers": [],
+  "text_items": [
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "PlayfairDisplayItalic-MediumItalic",
+      "fontSize": 44.222,
+      "id": "0E3184E9-07B2-5D2A-8AA8-7C4D7E938650",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.5896296296296296,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.03915702160493827,
+        0.7390740740740741
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0Happy\u00a0",
+      "textCase": "none",
+      "textColorHex": "#FFFFFF",
+      "textOpacity": 1,
+      "zIndex": 110
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "PlayfairDisplayItalic-MediumItalic",
+      "fontSize": 44.222,
+      "id": "7687333C-4AF3-577A-9B61-5273C0F0F7F9",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.5896296296296296,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.2150366512345679,
+        0.7761111111111111
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0birthday\u00a0",
+      "textCase": "none",
+      "textColorHex": "#FFFFFF",
+      "textOpacity": 1,
+      "zIndex": 120
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "PlayfairDisplayItalic-MediumItalic",
+      "fontSize": 44.222,
+      "id": "08224A62-D8E0-5E50-974B-4414A7A950F8",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.5896296296296296,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.375366512345679,
+        0.8131481481481482
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "to you,",
+      "textCase": "none",
+      "textColorHex": "#FFFFFF",
+      "textOpacity": 1,
+      "zIndex": 130
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "PlayfairDisplayItalic-MediumItalic",
+      "fontSize": 44.222,
+      "id": "D77C69A5-C83D-52E0-8523-B0CD1D72094B",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.5896296296296296,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.5286747685185185,
+        0.8501851851851852
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0dear\u00a0",
+      "textCase": "none",
+      "textColorHex": "#FFFFFF",
+      "textOpacity": 1,
+      "zIndex": 140
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "PlayfairDisplayItalic-MediumItalic",
+      "fontSize": 44.222,
+      "id": "62BFC4AE-CEFA-586C-B276-1EB420211619",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.5896296296296296,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.7986805555555555,
+        0.8872222222222222
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0Mia.\u00a0",
+      "textCase": "none",
+      "textColorHex": "#FFFFFF",
+      "textOpacity": 1,
+      "zIndex": 150
+    }
+  ],
+  "version": "1"
+}

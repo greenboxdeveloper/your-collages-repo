@@ -1,0 +1,456 @@
+{
+  "chrome": {
+    "background_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "background_hazy_blur_radius": 48,
+    "border_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "border_corner_radius": 0,
+    "border_width": 0,
+    "canvas_aspect": 4.8,
+    "canvas_carousel_slides": 6,
+    "canvas_custom_height": 1350,
+    "canvas_custom_width": 6480,
+    "editor_canvas_min_side": 400,
+    "has_background_image": false,
+    "slide_backgrounds": [
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "birthday_pages_pr__best_gift_ever_1_jpg",
+        "slide": 0
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "birthday_pages_pr__best_gift_ever_2_jpg",
+        "slide": 1
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "birthday_pages_pr__best_gift_ever_3_jpg",
+        "slide": 2
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "birthday_pages_pr__best_gift_ever_4_jpg",
+        "slide": 3
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "birthday_pages_pr__best_gift_ever_5_jpg",
+        "slide": 4
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "birthday_pages_pr__best_gift_ever_6_jpg",
+        "slide": 5
+      }
+    ]
+  },
+  "dependencies": [
+    {
+      "asset_ref": "Best Gift Ever 1.jpg",
+      "id": "birthday_pages_pr__best_gift_ever_1_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Birthday%20Pages_PR/Best%20Gift%20Ever%201.jpg"
+    },
+    {
+      "asset_ref": "Best Gift Ever 2.jpg",
+      "id": "birthday_pages_pr__best_gift_ever_2_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Birthday%20Pages_PR/Best%20Gift%20Ever%202.jpg"
+    },
+    {
+      "asset_ref": "Best Gift Ever 3.jpg",
+      "id": "birthday_pages_pr__best_gift_ever_3_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Birthday%20Pages_PR/Best%20Gift%20Ever%203.jpg"
+    },
+    {
+      "asset_ref": "Best Gift Ever 4.jpg",
+      "id": "birthday_pages_pr__best_gift_ever_4_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Birthday%20Pages_PR/Best%20Gift%20Ever%204.jpg"
+    },
+    {
+      "asset_ref": "Best Gift Ever 5.jpg",
+      "id": "birthday_pages_pr__best_gift_ever_5_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Birthday%20Pages_PR/Best%20Gift%20Ever%205.jpg"
+    },
+    {
+      "asset_ref": "Best Gift Ever 6.jpg",
+      "id": "birthday_pages_pr__best_gift_ever_6_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Birthday%20Pages_PR/Best%20Gift%20Ever%206.jpg"
+    },
+    {
+      "asset_ref": "Bday_Paper_Low.png",
+      "id": "birthday_pages_pr__bday_paper_low",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Stickers/Birthday%20Pages_PR/Bday_Paper_Low.png"
+    },
+    {
+      "asset_ref": "Bday_Paper_Top.png",
+      "id": "birthday_pages_pr__bday_paper_top",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Stickers/Birthday%20Pages_PR/Bday_Paper_Top.png"
+    },
+    {
+      "asset_ref": "Bday_Paper_End.png",
+      "id": "birthday_pages_pr__bday_paper_end",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Stickers/Birthday%20Pages_PR/Bday_Paper_End.png"
+    },
+    {
+      "id": "Caprasimo-Regular",
+      "type": "font"
+    }
+  ],
+  "editor": {
+    "divider_positions": {},
+    "shared_vertex_positions": {}
+  },
+  "layout": {
+    "category": "TemplateBuilder",
+    "dividers": [],
+    "id": "template-builder-2680FD84",
+    "isPremium": false,
+    "name": "Template builder",
+    "shared_vertices": [],
+    "slots": [
+      {
+        "id": "s0-c50000-slot_0",
+        "n_rect": [
+          0.0,
+          0.2444445,
+          0.1666666,
+          0.6296295
+        ]
+      },
+      {
+        "id": "s0-c50001-slot_0",
+        "n_rect": [
+          0.1666667,
+          0.2,
+          0.1666666,
+          0.7259259
+        ]
+      },
+      {
+        "id": "s0-c50002-slot_0",
+        "n_rect": [
+          0.3333334,
+          0.0444445,
+          0.1666666,
+          0.9555555
+        ]
+      },
+      {
+        "id": "s0-c50003-slot_0",
+        "n_rect": [
+          0.5,
+          0.0,
+          0.1666666,
+          1.0
+        ]
+      },
+      {
+        "id": "s0-c50004-slot_0",
+        "n_rect": [
+          0.6666667,
+          0.0,
+          0.1666666,
+          1.0
+        ]
+      },
+      {
+        "id": "s0-c50005-slot_0",
+        "n_rect": [
+          0.8333334,
+          0.0,
+          0.1666666,
+          1.0
+        ]
+      }
+    ],
+    "type": "grid"
+  },
+  "stickers": [
+    {
+      "id": "D5B96A7D-BC50-57EB-BFF7-A905CDD2CBF6",
+      "image_name": "birthday_pages_pr__bday_paper_low",
+      "is_user_locked": true,
+      "n_position_x": 0.24691358024691357,
+      "n_position_y": 0.762962962962963,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.0,
+      "scale": 9.481481481481481,
+      "z_index": 110
+    },
+    {
+      "id": "EA4CE7ED-6B72-5302-A0BF-B34A373908E6",
+      "image_name": "birthday_pages_pr__bday_paper_top",
+      "is_user_locked": true,
+      "n_position_x": 0.25462962962962965,
+      "n_position_y": 0.3333333333333333,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.0,
+      "scale": 9.777777777777779,
+      "z_index": 120
+    },
+    {
+      "id": "032E184A-4A2E-503D-BE99-F6029031E199",
+      "image_name": "birthday_pages_pr__bday_paper_end",
+      "is_user_locked": true,
+      "n_position_x": 0.904320987654321,
+      "n_position_y": 0.8518518518518519,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.0,
+      "scale": 3.674074074074074,
+      "z_index": 130
+    }
+  ],
+  "text_items": [
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "Caprasimo-Regular",
+      "fontSize": 56.015,
+      "id": "6A87D5C4-9C00-5ABE-A77E-2AFD53F791D5",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.8844444444444444,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.069252010392554,
+        0.09218518518518518
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "Best gift",
+      "textCase": "none",
+      "textColorHex": "#FFC3D3",
+      "textOpacity": 1,
+      "zIndex": 140
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "Caprasimo-Regular",
+      "fontSize": 56.015,
+      "id": "979902ED-1C07-5032-919D-C878D3189C18",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.8844444444444444,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.04390186451099536,
+        0.21514814814814814
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "ever:",
+      "textCase": "none",
+      "textColorHex": "#FFC3D3",
+      "textOpacity": 1,
+      "zIndex": 150
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "Caprasimo-Regular",
+      "fontSize": 31.84,
+      "id": "E76B85C6-9A7F-5D1F-ABD3-CCBC873A55CA",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.2948148148148148,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.22913953993055555,
+        0.10277037037037037
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "Not the bike.",
+      "textCase": "none",
+      "textColorHex": "#FFC3D3",
+      "textOpacity": 1,
+      "zIndex": 160
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "Caprasimo-Regular",
+      "fontSize": 31.84,
+      "id": "D54DFC11-7986-550C-A34D-3E575C8AFD04",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.2948148148148148,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.3966812065972222,
+        0.08351111111111112
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "Not the cake.",
+      "textCase": "none",
+      "textColorHex": "#FFC3D3",
+      "textOpacity": 1,
+      "zIndex": 170
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "Caprasimo-Regular",
+      "fontSize": 67.807,
+      "id": "44299C55-9EFF-5CDE-86BE-608FD298FBD7",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -1.1792592592592592,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.5475462812258873,
+        0.10566666666666667
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "You.",
+      "textCase": "none",
+      "textColorHex": "#0A7052",
+      "textOpacity": 1,
+      "zIndex": 180
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "Caprasimo-Regular",
+      "fontSize": 22.406,
+      "id": "8B456670-4EEA-52A0-B429-883B9480C72B",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.2948148148148148,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.9442240246431328,
+        0.8842814814814814
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "Happy birthday,",
+      "textCase": "none",
+      "textColorHex": "#FFC3D3",
+      "textOpacity": 1,
+      "zIndex": 190
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "Caprasimo-Regular",
+      "fontSize": 22.406,
+      "id": "DA304F74-5B70-571C-B5E6-61C8C8A63FEF",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.2948148148148148,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.9181340904706791,
+        0.9435407407407407
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "Amara.",
+      "textCase": "none",
+      "textColorHex": "#FFC3D3",
+      "textOpacity": 1,
+      "zIndex": 200
+    }
+  ],
+  "version": "1"
+}

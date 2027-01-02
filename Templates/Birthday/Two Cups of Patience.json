@@ -1,0 +1,510 @@
+{
+  "chrome": {
+    "background_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "background_hazy_blur_radius": 48,
+    "border_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "border_corner_radius": 0,
+    "border_width": 0,
+    "canvas_aspect": 4.8,
+    "canvas_carousel_slides": 6,
+    "canvas_custom_height": 1350,
+    "canvas_custom_width": 6480,
+    "editor_canvas_min_side": 400,
+    "has_background_image": false,
+    "slide_backgrounds": [
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "birthday_pages_pr__two_cups_of_patience_1_jpg",
+        "slide": 0
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "birthday_pages_pr__two_cups_of_patience_2_jpg",
+        "slide": 1
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "birthday_pages_pr__two_cups_of_patience_3_jpg",
+        "slide": 2
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "birthday_pages_pr__two_cups_of_patience_4_jpg",
+        "slide": 3
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "birthday_pages_pr__two_cups_of_patience_5_jpg",
+        "slide": 4
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "birthday_pages_pr__two_cups_of_patience_6_jpg",
+        "slide": 5
+      }
+    ]
+  },
+  "dependencies": [
+    {
+      "asset_ref": "Two Cups of Patience 1.jpg",
+      "id": "birthday_pages_pr__two_cups_of_patience_1_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Birthday%20Pages_PR/Two%20Cups%20of%20Patience%201.jpg"
+    },
+    {
+      "asset_ref": "Two Cups of Patience 2.jpg",
+      "id": "birthday_pages_pr__two_cups_of_patience_2_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Birthday%20Pages_PR/Two%20Cups%20of%20Patience%202.jpg"
+    },
+    {
+      "asset_ref": "Two Cups of Patience 3.jpg",
+      "id": "birthday_pages_pr__two_cups_of_patience_3_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Birthday%20Pages_PR/Two%20Cups%20of%20Patience%203.jpg"
+    },
+    {
+      "asset_ref": "Two Cups of Patience 4.jpg",
+      "id": "birthday_pages_pr__two_cups_of_patience_4_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Birthday%20Pages_PR/Two%20Cups%20of%20Patience%204.jpg"
+    },
+    {
+      "asset_ref": "Two Cups of Patience 5.jpg",
+      "id": "birthday_pages_pr__two_cups_of_patience_5_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Birthday%20Pages_PR/Two%20Cups%20of%20Patience%205.jpg"
+    },
+    {
+      "asset_ref": "Two Cups of Patience 6.jpg",
+      "id": "birthday_pages_pr__two_cups_of_patience_6_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Birthday%20Pages_PR/Two%20Cups%20of%20Patience%206.jpg"
+    },
+    {
+      "id": "InstrumentSerif-Regular",
+      "type": "font"
+    }
+  ],
+  "editor": {
+    "divider_positions": {},
+    "shared_vertex_positions": {}
+  },
+  "layout": {
+    "category": "TemplateBuilder",
+    "dividers": [],
+    "id": "template-builder-ACF51CAA",
+    "isPremium": false,
+    "name": "Template builder",
+    "shared_vertices": [],
+    "slots": [
+      {
+        "id": "s0-c50000-slot_0",
+        "n_rect": [
+          0.0,
+          0.2962963,
+          0.1666666,
+          0.7037036
+        ]
+      },
+      {
+        "id": "s0-c50001-slot_0",
+        "n_rect": [
+          0.1666667,
+          0.0,
+          0.1666666,
+          0.8222222
+        ]
+      },
+      {
+        "id": "s0-c50002-slot_0",
+        "n_rect": [
+          0.3333334,
+          0.0,
+          0.1666666,
+          0.8222222
+        ]
+      },
+      {
+        "id": "s0-c50003-slot_0",
+        "n_rect": [
+          0.5,
+          0.0,
+          0.1666666,
+          1.0
+        ]
+      },
+      {
+        "id": "s0-c50004-slot_0",
+        "n_rect": [
+          0.6666667,
+          0.0,
+          0.1666666,
+          0.8222222
+        ]
+      },
+      {
+        "id": "s0-c50005-slot_0",
+        "n_rect": [
+          0.8333334,
+          0.2962963,
+          0.1666666,
+          0.7037036
+        ]
+      }
+    ],
+    "type": "grid"
+  },
+  "stickers": [],
+  "text_items": [
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "InstrumentSerif-Regular",
+      "fontSize": 57.784,
+      "id": "7CC3A27B-C526-57F2-9F24-B9B0CDEC94E2",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -1.1792592592592592,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.05283287037037038,
+        0.08841481481481482
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "Two cups",
+      "textCase": "none",
+      "textColorHex": "#163A7A",
+      "textOpacity": 1,
+      "zIndex": 110
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "InstrumentSerif-Regular",
+      "fontSize": 57.784,
+      "id": "67E1A9E9-1ADC-569F-BE15-B6628F8787F5",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -1.1792592592592592,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.060376080246913585,
+        0.21137777777777778
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "of patience",
+      "textCase": "none",
+      "textColorHex": "#163A7A",
+      "textOpacity": 1,
+      "zIndex": 120
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "InstrumentSerif-Regular",
+      "fontSize": 22.996,
+      "id": "9DE9BDB5-C90D-5FDC-AED1-C5DF2CAE9DC6",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.1474074074074074,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.19742438271604937,
+        0.8796148148148148
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "One spoon,",
+      "textCase": "none",
+      "textColorHex": "#163A7A",
+      "textOpacity": 1,
+      "zIndex": 130
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "InstrumentSerif-Regular",
+      "fontSize": 22.996,
+      "id": "0F69AF0D-2B18-5DFA-B1A4-6919A0EE66CE",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.1474074074074074,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.19573919753086422,
+        0.9373925925925926
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "two cooks.",
+      "textCase": "none",
+      "textColorHex": "#163A7A",
+      "textOpacity": 1,
+      "zIndex": 140
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "InstrumentSerif-Regular",
+      "fontSize": 22.996,
+      "id": "D1AB1B3F-B1D4-5E87-A8DE-00F73595C1D2",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.1474074074074074,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.3620327160493827,
+        0.8796148148148148
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0Add a doll.\u00a0",
+      "textCase": "none",
+      "textColorHex": "#163A7A",
+      "textOpacity": 1,
+      "zIndex": 150
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "InstrumentSerif-Regular",
+      "fontSize": 22.996,
+      "id": "1563DBEC-A5A5-516A-A899-03FF59035C25",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.1474074074074074,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.3661655092592593,
+        0.9373925925925926
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "Stir anyway.",
+      "textCase": "none",
+      "textColorHex": "#163A7A",
+      "textOpacity": 1,
+      "zIndex": 160
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "InstrumentSerif-Regular",
+      "fontSize": 22.996,
+      "id": "9054A781-BDBD-517F-A344-B2C97619386B",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.1474074074074074,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.7054733024691358,
+        0.8796148148148148
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0Stop everything\u00a0",
+      "textCase": "none",
+      "textColorHex": "#163A7A",
+      "textOpacity": 1,
+      "zIndex": 170
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "InstrumentSerif-Regular",
+      "fontSize": 22.996,
+      "id": "71995780-8767-583C-9523-630779C7AA47",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.1474074074074074,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.6982199074074075,
+        0.9373925925925926
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "for new art.",
+      "textCase": "none",
+      "textColorHex": "#163A7A",
+      "textOpacity": 1,
+      "zIndex": 180
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "InstrumentSerif-Regular",
+      "fontSize": 57.784,
+      "id": "C992E528-AC64-5BBC-83DF-6827866CB7E1",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -1.1792592592592592,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.8703015432098765,
+        0.08841481481481482
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0Today\u00a0",
+      "textCase": "none",
+      "textColorHex": "#163A7A",
+      "textOpacity": 1,
+      "zIndex": 190
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "InstrumentSerif-Regular",
+      "fontSize": 57.784,
+      "id": "7705A6C0-7B9B-5D58-9BEE-1434AF0FBBA9",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -1.1792592592592592,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.9050134259259259,
+        0.21137777777777778
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0you sit down.\u00a0",
+      "textCase": "none",
+      "textColorHex": "#163A7A",
+      "textOpacity": 1,
+      "zIndex": 200
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "InstrumentSerif-Regular",
+      "fontSize": 18.279,
+      "id": "0866CF3F-1C4F-5B4A-880F-8930CEA02CE0",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.9550574845679013,
+        0.12216296296296296
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "Happy birthday, Mom.",
+      "textCase": "none",
+      "textColorHex": "#163A7A",
+      "textOpacity": 1,
+      "zIndex": 210
+    }
+  ],
+  "version": "1"
+}

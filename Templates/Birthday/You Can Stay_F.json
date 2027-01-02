@@ -1,0 +1,554 @@
+{
+  "chrome": {
+    "background_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "background_hazy_blur_radius": 48,
+    "border_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "border_corner_radius": 0,
+    "border_width": 0,
+    "canvas_aspect": 5.6,
+    "canvas_carousel_slides": 7,
+    "canvas_custom_height": 1350,
+    "canvas_custom_width": 7560,
+    "editor_canvas_min_side": 400,
+    "has_background_image": false,
+    "slide_backgrounds": [
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "birthday_pages_pr__you_can_stay_1_jpg",
+        "slide": 0
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "birthday_pages_pr__you_can_stay_2_jpg",
+        "slide": 1
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "birthday_pages_pr__you_can_stay_3_jpg",
+        "slide": 2
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "birthday_pages_pr__you_can_stay_4_jpg",
+        "slide": 3
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "birthday_pages_pr__you_can_stay_5_jpg",
+        "slide": 4
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "birthday_pages_pr__you_can_stay_6_jpg",
+        "slide": 5
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "birthday_pages_pr__you_can_stay_7_jpg",
+        "slide": 6
+      }
+    ]
+  },
+  "dependencies": [
+    {
+      "asset_ref": "You Can Stay 1_F.jpg",
+      "id": "birthday_pages_pr__you_can_stay_1_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Birthday%20Pages_PR/You%20Can%20Stay%201_F.jpg"
+    },
+    {
+      "asset_ref": "You Can Stay 2_F.jpg",
+      "id": "birthday_pages_pr__you_can_stay_2_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Birthday%20Pages_PR/You%20Can%20Stay%202_F.jpg"
+    },
+    {
+      "asset_ref": "You Can Stay 3_F.jpg",
+      "id": "birthday_pages_pr__you_can_stay_3_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Birthday%20Pages_PR/You%20Can%20Stay%203_F.jpg"
+    },
+    {
+      "asset_ref": "You Can Stay 4_F.jpg",
+      "id": "birthday_pages_pr__you_can_stay_4_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Birthday%20Pages_PR/You%20Can%20Stay%204_F.jpg"
+    },
+    {
+      "asset_ref": "You Can Stay 5_F.jpg",
+      "id": "birthday_pages_pr__you_can_stay_5_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Birthday%20Pages_PR/You%20Can%20Stay%205_F.jpg"
+    },
+    {
+      "asset_ref": "You Can Stay 6_F.jpg",
+      "id": "birthday_pages_pr__you_can_stay_6_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Birthday%20Pages_PR/You%20Can%20Stay%206_F.jpg"
+    },
+    {
+      "asset_ref": "You Can Stay 7_F.jpg",
+      "id": "birthday_pages_pr__you_can_stay_7_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Birthday%20Pages_PR/You%20Can%20Stay%207_F.jpg"
+    },
+    {
+      "id": "BebasNeue-Regular",
+      "type": "font"
+    }
+  ],
+  "editor": {
+    "divider_positions": {},
+    "shared_vertex_positions": {}
+  },
+  "layout": {
+    "category": "TemplateBuilder",
+    "dividers": [],
+    "id": "template-builder-BEB6B190",
+    "isPremium": false,
+    "name": "Template builder",
+    "shared_vertices": [],
+    "slots": [
+      {
+        "id": "s0-c50000-slot_0",
+        "n_rect": [
+          0.0,
+          0.0,
+          0.2246031,
+          0.8385185
+        ]
+      },
+      {
+        "id": "s0-c50001-slot_0",
+        "n_rect": [
+          0.2857143,
+          0.0,
+          0.2857142,
+          0.8385185
+        ]
+      },
+      {
+        "id": "s0-c50002-slot_0",
+        "n_rect": [
+          0.5714286,
+          0.0,
+          0.1428571,
+          0.4118518
+        ]
+      },
+      {
+        "id": "s0-c50003-slot_0",
+        "n_rect": [
+          0.5714286,
+          0.4266667,
+          0.1428571,
+          0.4118518
+        ]
+      },
+      {
+        "id": "s0-c50004-slot_0",
+        "n_rect": [
+          0.7142858,
+          0.3051852,
+          0.142857,
+          0.5333333
+        ]
+      },
+      {
+        "id": "s0-c50005-slot_0",
+        "n_rect": [
+          0.8571429,
+          0.0,
+          0.142857,
+          0.5185185
+        ]
+      }
+    ],
+    "type": "grid"
+  },
+  "stickers": [],
+  "text_items": [
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "BebasNeue-Regular",
+      "fontSize": 21.816,
+      "id": "37A3A13B-650D-5806-AF65-DF029BA68FBC",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.4422222222222222,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.10816468253968255,
+        0.8798518518518518
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "I was here first.",
+      "textCase": "none",
+      "textColorHex": "#26343F",
+      "textOpacity": 1,
+      "zIndex": 110
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "BebasNeue-Regular",
+      "fontSize": 57.784,
+      "id": "669054B0-291C-5315-95F2-12535E2436F4",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.2521626984126984,
+        0.13125925925925924
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "Then",
+      "textCase": "none",
+      "textColorHex": "#F3F0E9",
+      "textOpacity": 1,
+      "zIndex": 120
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "BebasNeue-Regular",
+      "fontSize": 57.784,
+      "id": "16EEC165-EFD9-5C8B-9AEB-F12062DE671E",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.24496177248677248,
+        0.26311111111111113
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0you\u00a0",
+      "textCase": "none",
+      "textColorHex": "#F3F0E9",
+      "textOpacity": 1,
+      "zIndex": 130
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "BebasNeue-Regular",
+      "fontSize": 57.784,
+      "id": "7236051A-64F4-5847-8F7A-0AE4CD3144D3",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.2560515873015873,
+        0.394962962962963
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "came.",
+      "textCase": "none",
+      "textColorHex": "#F3F0E9",
+      "textOpacity": 1,
+      "zIndex": 140
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "BebasNeue-Regular",
+      "fontSize": 21.816,
+      "id": "AC62697B-86A8-514D-B4B4-BB2998AA4939",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.4422222222222222,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.32169391534391534,
+        0.8798518518518518
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0You followed me.\u00a0",
+      "textCase": "none",
+      "textColorHex": "#26343F",
+      "textOpacity": 1,
+      "zIndex": 150
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "BebasNeue-Regular",
+      "fontSize": 21.816,
+      "id": "6023A951-68B6-5449-A139-1283C29ABF78",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.4422222222222222,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.5429033730158731,
+        0.8798518518518518
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "Everywhere.",
+      "textCase": "none",
+      "textColorHex": "#26343F",
+      "textOpacity": 1,
+      "zIndex": 160
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "BebasNeue-Regular",
+      "fontSize": 21.816,
+      "id": "9F192F57-FFA2-561A-B0B0-7BB6F6F5D3A8",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.4422222222222222,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.6402855158730159,
+        0.8798518518518518
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0You touched my things. And my nose.\u00a0",
+      "textCase": "none",
+      "textColorHex": "#26343F",
+      "textOpacity": 1,
+      "zIndex": 170
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "BebasNeue-Regular",
+      "fontSize": 63.68,
+      "id": "956A942C-3B4A-5B69-80E9-F75EA604D747",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.7549214285714286,
+        0.09718518518518518
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0You are\u00a0",
+      "textCase": "none",
+      "textColorHex": "#F3F0E9",
+      "textOpacity": 1,
+      "zIndex": 180
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "BebasNeue-Regular",
+      "fontSize": 63.68,
+      "id": "FA660DCB-3439-520E-BB9A-7E79D902A400",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.7702357142857142,
+        0.23348148148148148
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "very loud.",
+      "textCase": "none",
+      "textColorHex": "#F3F0E9",
+      "textOpacity": 1,
+      "zIndex": 190
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "BebasNeue-Regular",
+      "fontSize": 63.68,
+      "id": "B5D34CE3-D296-55AD-BD51-C567F4656E4B",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.886,
+        0.6231111111111112
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "Fine.",
+      "textCase": "none",
+      "textColorHex": "#F3F0E9",
+      "textOpacity": 1,
+      "zIndex": 200
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "BebasNeue-Regular",
+      "fontSize": 63.68,
+      "id": "B37E639C-8465-5547-AFC3-C580A39FB451",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.9226357142857143,
+        0.7594074074074074
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0You can stay.\u00a0",
+      "textCase": "none",
+      "textColorHex": "#F3F0E9",
+      "textOpacity": 1,
+      "zIndex": 210
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "BebasNeue-Regular",
+      "fontSize": 21.816,
+      "id": "5308F0CF-53D6-51D1-AD7D-E320544F22CF",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.4422222222222222,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.9066496693121693,
+        0.8798518518518518
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "Happy 4th birthday, Juno",
+      "textCase": "none",
+      "textColorHex": "#26343F",
+      "textOpacity": 1,
+      "zIndex": 220
+    }
+  ],
+  "version": "1"
+}
