@@ -29,7 +29,7 @@
       "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Birthday%20Pages_PR/Eighteen.jpg"
     },
     {
-      "id": "InstrumentSerif-Italic",
+      "id": "InstrumentSlanted-Regular",
       "type": "font"
     }
   ],
@@ -40,7 +40,7 @@
   "layout": {
     "category": "TemplateBuilder",
     "dividers": [],
-    "id": "template-builder-BAC8B0B2",
+    "id": "template-builder-2661753A",
     "isPremium": false,
     "name": "Template builder",
     "shared_vertices": [],
@@ -64,9 +64,9 @@
       "backgroundColorHex": "#00000000",
       "backgroundOpacity": 1,
       "cornerRadius": 8,
-      "fontName": "InstrumentSerif-Italic",
+      "fontName": "InstrumentSlanted-Regular",
       "fontSize": 23.585,
-      "id": "FC4FC391-E22F-5692-B559-92A3B37237DD",
+      "id": "C40C10F6-560A-5418-8E60-0778CC54DD7F",
       "layoutCanvasMinSide": 398,
       "letterSpacing": 0.0,
       "lineSpacing": 0.0,
@@ -92,9 +92,9 @@
       "backgroundColorHex": "#00000000",
       "backgroundOpacity": 1,
       "cornerRadius": 8,
-      "fontName": "InstrumentSerif-Italic",
+      "fontName": "InstrumentSlanted-Regular",
       "fontSize": 23.585,
-      "id": "A7DF9611-E3B4-520F-9A8E-25FB33332F1F",
+      "id": "F6FA13A9-03DE-5119-B14C-B166323A5A1A",
       "layoutCanvasMinSide": 398,
       "letterSpacing": 0.0,
       "lineSpacing": 0.0,

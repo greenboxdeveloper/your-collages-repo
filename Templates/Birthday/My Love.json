@@ -29,7 +29,7 @@
       "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Birthday%20Pages_PR/My%20Love.jpg"
     },
     {
-      "id": "InstrumentSerif-Italic",
+      "id": "InstrumentSlanted-Regular",
       "type": "font"
     }
   ],
@@ -64,9 +64,9 @@
       "backgroundColorHex": "#00000000",
       "backgroundOpacity": 1,
       "cornerRadius": 8,
-      "fontName": "InstrumentSerif-Italic",
+      "fontName": "InstrumentSlanted-Regular",
       "fontSize": 38.326,
-      "id": "5E39E1BB-3E96-54E6-B2A7-C0D0C3AEDD3C",
+      "id": "02AD0AF2-69FA-5438-81C6-CF10279F79C3",
       "layoutCanvasMinSide": 398,
       "letterSpacing": -0.36851851851851847,
       "lineSpacing": 0.0,
