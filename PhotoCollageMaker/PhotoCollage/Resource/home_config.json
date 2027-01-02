@@ -1,5 +1,5 @@
 {
-  "version": "27.8",
+  "version": "27.9",
   "sections": [
     {
       "id": "slideshow",
@@ -39,6 +39,15 @@
       "display_size": "small",
       "category": "templates",
       "sub_category": "New Year",
+      "count": "all"
+    },
+    {
+      "id": "templates_love_carousels_love_carousels",
+      "title": "Love Carousels",
+      "subtitle": "For partners, besties and pets",
+      "display_size": "small",
+      "category": "templates",
+      "sub_category": "Love Carousels",
       "count": "all"
     },
     {
