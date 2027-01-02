@@ -1,0 +1,403 @@
+{
+  "chrome": {
+    "background_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "background_hazy_blur_radius": 48,
+    "border_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "border_corner_radius": 0,
+    "border_width": 0,
+    "canvas_aspect": 4.0,
+    "canvas_carousel_slides": 5,
+    "canvas_custom_height": 1350,
+    "canvas_custom_width": 5400,
+    "editor_canvas_min_side": 400,
+    "has_background_image": false,
+    "slide_backgrounds": [
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "wedding_pages_pr__under_the_maples_1_jpg",
+        "slide": 0
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "wedding_pages_pr__under_the_maples_2_jpg",
+        "slide": 1
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "wedding_pages_pr__under_the_maples_3_jpg",
+        "slide": 2
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "wedding_pages_pr__under_the_maples_4_jpg",
+        "slide": 3
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "wedding_pages_pr__under_the_maples_5_jpg",
+        "slide": 4
+      }
+    ]
+  },
+  "dependencies": [
+    {
+      "asset_ref": "Under the Maples 1.jpg",
+      "id": "wedding_pages_pr__under_the_maples_1_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Wedding%20Pages_PR/Under%20the%20Maples%201.jpg"
+    },
+    {
+      "asset_ref": "Under the Maples 2.jpg",
+      "id": "wedding_pages_pr__under_the_maples_2_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Wedding%20Pages_PR/Under%20the%20Maples%202.jpg"
+    },
+    {
+      "asset_ref": "Under the Maples 3.jpg",
+      "id": "wedding_pages_pr__under_the_maples_3_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Wedding%20Pages_PR/Under%20the%20Maples%203.jpg"
+    },
+    {
+      "asset_ref": "Under the Maples 4.jpg",
+      "id": "wedding_pages_pr__under_the_maples_4_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Wedding%20Pages_PR/Under%20the%20Maples%204.jpg"
+    },
+    {
+      "asset_ref": "Under the Maples 5.jpg",
+      "id": "wedding_pages_pr__under_the_maples_5_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Wedding%20Pages_PR/Under%20the%20Maples%205.jpg"
+    },
+    {
+      "id": "CormorantUpright-Medium",
+      "type": "font"
+    },
+    {
+      "id": "TenorSans",
+      "type": "font"
+    },
+    {
+      "asset_ref": "Wed_Maple_1.png",
+      "id": "wedding_pages_pr__wed_maple_1",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Stickers/Wedding%20Pages_PR/Wed_Maple_1.png"
+    },
+    {
+      "asset_ref": "Wed_Maple_2.png",
+      "id": "wedding_pages_pr__wed_maple_2",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Stickers/Wedding%20Pages_PR/Wed_Maple_2.png"
+    },
+    {
+      "asset_ref": "Wed_Maple_3.png",
+      "id": "wedding_pages_pr__wed_maple_3",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Stickers/Wedding%20Pages_PR/Wed_Maple_3.png"
+    }
+  ],
+  "editor": {
+    "divider_positions": {},
+    "shared_vertex_positions": {}
+  },
+  "layout": {
+    "category": "TemplateBuilder",
+    "dividers": [],
+    "id": "template-builder-C2EFF6CB",
+    "isPremium": false,
+    "name": "Template builder",
+    "shared_vertices": [],
+    "slots": [
+      {
+        "id": "s0-c50000-slot_0",
+        "n_rect": [
+          0.0314815,
+          0.1940741,
+          0.137037,
+          0.6851851
+        ]
+      },
+      {
+        "id": "s0-c50001-slot_0",
+        "n_rect": [
+          0.3096297,
+          0.1296297,
+          0.2777777,
+          0.7407406
+        ]
+      },
+      {
+        "id": "s0-c50002-slot_0",
+        "n_rect": [
+          0.6122223,
+          0.0888889,
+          0.1037036,
+          0.5629628
+        ]
+      },
+      {
+        "id": "s0-c50003-slot_0",
+        "n_rect": [
+          0.7218519,
+          0.5185186,
+          0.0659258,
+          0.3925924
+        ]
+      },
+      {
+        "id": "s0-c50004-slot_0",
+        "n_rect": [
+          0.8537038,
+          0.1407408,
+          0.0925924,
+          0.511111
+        ]
+      }
+    ],
+    "type": "grid"
+  },
+  "stickers": [
+    {
+      "id": "2B847A57-D455-548D-A50B-3A48ACF9FD99",
+      "image_name": "wedding_pages_pr__wed_maple_1",
+      "is_user_locked": true,
+      "n_position_x": 0.16703703703703704,
+      "n_position_y": 0.8281481481481482,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.0,
+      "scale": 0.6755927475592748,
+      "z_index": 160
+    },
+    {
+      "id": "327C0934-6588-5B71-805C-48F41A45D26B",
+      "image_name": "wedding_pages_pr__wed_maple_2",
+      "n_position_x": 0.2659259259259259,
+      "n_position_y": 0.2962962962962963,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.0,
+      "scale": 0.5916093084234677,
+      "z_index": 170
+    },
+    {
+      "id": "8E3A7C8C-E3A0-536E-A7A2-F9BA09F33D38",
+      "image_name": "wedding_pages_pr__wed_maple_3",
+      "is_user_locked": true,
+      "n_position_x": 0.5296296296296297,
+      "n_position_y": 0.9007407407407407,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.0,
+      "scale": 0.5214814814814814,
+      "z_index": 180
+    },
+    {
+      "id": "DA15E66D-A968-50B4-9101-AB7BC4B65B08",
+      "image_name": "wedding_pages_pr__wed_maple_1",
+      "n_position_x": 0.674074074074074,
+      "n_position_y": 0.7851851851851852,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 2.0943951023931953,
+      "scale": 0.6112505811250581,
+      "z_index": 190
+    },
+    {
+      "id": "2D187279-AC53-57B2-801D-37072D474F77",
+      "image_name": "wedding_pages_pr__wed_maple_2",
+      "is_user_locked": true,
+      "n_position_x": 0.9496296296296296,
+      "n_position_y": 0.6459259259259259,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 1.0471975511965976,
+      "scale": 0.56047197640118,
+      "z_index": 200
+    }
+  ],
+  "text_items": [
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "CormorantUpright-Medium",
+      "fontSize": 37.736,
+      "id": "33E19746-47C5-59C5-A4ED-444E2358F9FC",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.5896296296296296,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.09981481481481481,
+        0.10014814814814814
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "Under the maples",
+      "textCase": "none",
+      "textColorHex": "#2B2A28",
+      "textOpacity": 1,
+      "zIndex": 110
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "CormorantUpright-Medium",
+      "fontSize": 30.661,
+      "id": "841829FB-FB90-58C8-BA5E-C5DD845666CD",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.5896296296296296,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.23961481481481478,
+        0.7606296296296295
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0He went\u00a0",
+      "textCase": "none",
+      "textColorHex": "#2B2A28",
+      "textOpacity": 1,
+      "zIndex": 120
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "CormorantUpright-Medium",
+      "fontSize": 30.661,
+      "id": "84E80B18-98E1-5FB2-8466-8DC257FDF803",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.5896296296296296,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.22583703703703703,
+        0.8347037037037036
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0first.\u00a0",
+      "textCase": "none",
+      "textColorHex": "#2B2A28",
+      "textOpacity": 1,
+      "zIndex": 130
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "CormorantUpright-Medium",
+      "fontSize": 37.736,
+      "id": "FF32E050-32A0-57DD-94AF-75EF1CEA3B84",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.5896296296296296,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.8972148148148148,
+        0.754962962962963
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0Hana & Ren\u00a0",
+      "textCase": "none",
+      "textColorHex": "#2B2A28",
+      "textOpacity": 1,
+      "zIndex": 140
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "TenorSans",
+      "fontSize": 10.024,
+      "id": "6E563C05-82BF-5E60-BE1B-AC9BC4BECF99",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 1.6037925925925927,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.9010074074074075,
+        0.8330444444444444
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "THE LAST WARM SUNDAY",
+      "textCase": "none",
+      "textColorHex": "#2B2A28",
+      "textOpacity": 1,
+      "zIndex": 150
+    }
+  ],
+  "version": "1"
+}

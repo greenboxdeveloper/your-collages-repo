@@ -1,0 +1,448 @@
+{
+  "chrome": {
+    "background_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "background_hazy_blur_radius": 48,
+    "border_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "border_corner_radius": 0,
+    "border_width": 0,
+    "canvas_aspect": 4.0,
+    "canvas_carousel_slides": 5,
+    "canvas_custom_height": 1350,
+    "canvas_custom_width": 5400,
+    "editor_canvas_min_side": 400,
+    "has_background_image": false,
+    "slide_backgrounds": [
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "wedding_pages_pr__here_for_the_sunset_1_jpg",
+        "slide": 0
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "wedding_pages_pr__here_for_the_sunset_2_jpg",
+        "slide": 1
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "wedding_pages_pr__here_for_the_sunset_3_jpg",
+        "slide": 2
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "wedding_pages_pr__here_for_the_sunset_4_jpg",
+        "slide": 3
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "wedding_pages_pr__here_for_the_sunset_5_jpg",
+        "slide": 4
+      }
+    ]
+  },
+  "dependencies": [
+    {
+      "asset_ref": "Here for the Sunset 1.jpg",
+      "id": "wedding_pages_pr__here_for_the_sunset_1_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Wedding%20Pages_PR/Here%20for%20the%20Sunset%201.jpg"
+    },
+    {
+      "asset_ref": "Here for the Sunset 2.jpg",
+      "id": "wedding_pages_pr__here_for_the_sunset_2_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Wedding%20Pages_PR/Here%20for%20the%20Sunset%202.jpg"
+    },
+    {
+      "asset_ref": "Here for the Sunset 3.jpg",
+      "id": "wedding_pages_pr__here_for_the_sunset_3_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Wedding%20Pages_PR/Here%20for%20the%20Sunset%203.jpg"
+    },
+    {
+      "asset_ref": "Here for the Sunset 4.jpg",
+      "id": "wedding_pages_pr__here_for_the_sunset_4_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Wedding%20Pages_PR/Here%20for%20the%20Sunset%204.jpg"
+    },
+    {
+      "asset_ref": "Here for the Sunset 5.jpg",
+      "id": "wedding_pages_pr__here_for_the_sunset_5_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Wedding%20Pages_PR/Here%20for%20the%20Sunset%205.jpg"
+    },
+    {
+      "id": "CormorantGaramond-SemiBold",
+      "type": "font"
+    }
+  ],
+  "editor": {
+    "divider_positions": {},
+    "shared_vertex_positions": {}
+  },
+  "layout": {
+    "category": "TemplateBuilder",
+    "dividers": [],
+    "id": "template-builder-5FCF41F2",
+    "isPremium": false,
+    "name": "Template builder",
+    "shared_vertices": [],
+    "slots": [
+      {
+        "id": "s0-c50000-slot_0",
+        "n_rect": [
+          0.0,
+          0.0,
+          0.2,
+          1.0
+        ]
+      },
+      {
+        "id": "s0-c50001-slot_0",
+        "n_rect": [
+          0.2,
+          0.0,
+          0.3999999,
+          1.0
+        ]
+      },
+      {
+        "id": "s0-c50002-slot_0",
+        "n_rect": [
+          0.6,
+          0.0,
+          0.2,
+          1.0
+        ]
+      },
+      {
+        "id": "s0-c50003-slot_0",
+        "n_rect": [
+          0.8,
+          0.0,
+          0.1999999,
+          1.0
+        ]
+      }
+    ],
+    "type": "grid"
+  },
+  "stickers": [],
+  "text_items": [
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "CormorantGaramond-SemiBold",
+      "fontSize": 34.199,
+      "id": "2948710E-7E4B-5156-97A2-3D0DF51899C5",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.5896296296296296,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.0821275925925926,
+        0.07038888888888889
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "She thinks we are",
+      "textCase": "none",
+      "textColorHex": "#1E2C36",
+      "textOpacity": 1,
+      "zIndex": 110
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "CormorantGaramond-SemiBold",
+      "fontSize": 34.199,
+      "id": "4699C8FC-F855-53C9-A811-24797A769BFC",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.5896296296296296,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.08565074074074075,
+        0.14742592592592593
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0here for the sunset.\u00a0",
+      "textCase": "none",
+      "textColorHex": "#1E2C36",
+      "textOpacity": 1,
+      "zIndex": 120
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "CormorantGaramond-SemiBold",
+      "fontSize": 30.661,
+      "id": "C7FEE06C-B159-5B90-9BAF-E601CFF2D5E6",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.5896296296296296,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.2356888888888889,
+        0.0835925925925926
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0He had\u00a0",
+      "textCase": "none",
+      "textColorHex": "#1E2C36",
+      "textOpacity": 1,
+      "zIndex": 130
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "CormorantGaramond-SemiBold",
+      "fontSize": 30.661,
+      "id": "4873CFA1-7820-5A9C-8814-8593B9295FC1",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.5896296296296296,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.2418574074074074,
+        0.15618518518518518
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "one line.",
+      "textCase": "none",
+      "textColorHex": "#1E2C36",
+      "textOpacity": 1,
+      "zIndex": 140
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "CormorantGaramond-SemiBold",
+      "fontSize": 30.661,
+      "id": "1C2FAD67-EE18-5D6D-9F4D-BC324E8C1216",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.5896296296296296,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.5772037037037038,
+        0.0835925925925926
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "He",
+      "textCase": "none",
+      "textColorHex": "#1E2C36",
+      "textOpacity": 1,
+      "zIndex": 150
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "CormorantGaramond-SemiBold",
+      "fontSize": 30.661,
+      "id": "9B85772D-E8F4-5810-AF01-E2B89068E886",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.5896296296296296,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.55672,
+        0.15618518518518518
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "forgot it.",
+      "textCase": "none",
+      "textColorHex": "#1E2C36",
+      "textOpacity": 1,
+      "zIndex": 160
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "CormorantGaramond-SemiBold",
+      "fontSize": 30.661,
+      "id": "D3EFC87D-4991-50E7-80D2-750A8F363465",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.5896296296296296,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.7568574074074075,
+        0.05692592592592592
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0She said\u00a0",
+      "textCase": "none",
+      "textColorHex": "#1E2C36",
+      "textOpacity": 1,
+      "zIndex": 170
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "CormorantGaramond-SemiBold",
+      "fontSize": 30.661,
+      "id": "85F469EF-3668-5E85-B1EF-B9AC3DF96DEF",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.5896296296296296,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.7450340740740741,
+        0.1295185185185185
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0yes anyway.\u00a0",
+      "textCase": "none",
+      "textColorHex": "#1E2C36",
+      "textOpacity": 1,
+      "zIndex": 180
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "CormorantGaramond-SemiBold",
+      "fontSize": 23.585,
+      "id": "826A658F-3054-5A2F-A767-4D331A186C05",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.2948148148148148,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.8441296296296297,
+        0.06259259259259259
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "(The sunset",
+      "textCase": "none",
+      "textColorHex": "#1E2C36",
+      "textOpacity": 1,
+      "zIndex": 190
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "CormorantGaramond-SemiBold",
+      "fontSize": 23.585,
+      "id": "14267BDB-474F-501F-ADC8-6510149F4119",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.2948148148148148,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.8487444444444445,
+        0.11888888888888889
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0was fine, too.)\u00a0",
+      "textCase": "none",
+      "textColorHex": "#1E2C36",
+      "textOpacity": 1,
+      "zIndex": 200
+    }
+  ],
+  "version": "1"
+}

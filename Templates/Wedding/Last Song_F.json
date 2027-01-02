@@ -1,0 +1,230 @@
+{
+  "chrome": {
+    "background_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "background_hazy_blur_radius": 48,
+    "border_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "border_corner_radius": 0,
+    "border_width": 0,
+    "canvas_aspect": 2.4,
+    "canvas_carousel_slides": 3,
+    "canvas_custom_height": 1350,
+    "canvas_custom_width": 3240,
+    "editor_canvas_min_side": 400,
+    "has_background_image": false,
+    "slide_backgrounds": [
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "wedding_pages_pr__last_song_1_jpg",
+        "slide": 0
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "wedding_pages_pr__last_song_2_jpg",
+        "slide": 1
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "wedding_pages_pr__last_song_3_jpg",
+        "slide": 2
+      }
+    ]
+  },
+  "dependencies": [
+    {
+      "asset_ref": "Last Song 1_F.jpg",
+      "id": "wedding_pages_pr__last_song_1_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Wedding%20Pages_PR/Last%20Song%201_F.jpg"
+    },
+    {
+      "asset_ref": "Last Song 2_F.jpg",
+      "id": "wedding_pages_pr__last_song_2_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Wedding%20Pages_PR/Last%20Song%202_F.jpg"
+    },
+    {
+      "asset_ref": "Last Song 3_F.jpg",
+      "id": "wedding_pages_pr__last_song_3_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Wedding%20Pages_PR/Last%20Song%203_F.jpg"
+    },
+    {
+      "id": "YoungSerif-Regular",
+      "type": "font"
+    }
+  ],
+  "editor": {
+    "divider_positions": {},
+    "shared_vertex_positions": {}
+  },
+  "layout": {
+    "category": "TemplateBuilder",
+    "dividers": [],
+    "id": "template-builder-43A01FE2",
+    "isPremium": false,
+    "name": "Template builder",
+    "shared_vertices": [],
+    "slots": [
+      {
+        "id": "s0-c50000-slot_0",
+        "n_rect": [
+          0.0,
+          0.0,
+          0.6666666,
+          1.0
+        ]
+      },
+      {
+        "id": "s0-c50001-slot_0",
+        "n_rect": [
+          0.6666667,
+          0.0,
+          0.3333333,
+          1.0
+        ]
+      }
+    ],
+    "type": "grid"
+  },
+  "stickers": [],
+  "text_items": [
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "YoungSerif-Regular",
+      "fontSize": 56.015,
+      "id": "E91ED32A-8F3F-5027-AC7C-EE4240105DE3",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -2.0637037037037036,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.15675617283950619,
+        0.1877037037037037
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "Last song.",
+      "textCase": "none",
+      "textColorHex": "#FFF2DC",
+      "textOpacity": 1,
+      "zIndex": 110
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "YoungSerif-Regular",
+      "fontSize": 28.302,
+      "id": "A783AE22-FD63-5614-AE2D-F216F832CA97",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.5896296296296296,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.5736617283950617,
+        0.1610074074074074
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "One more.",
+      "textCase": "none",
+      "textColorHex": "#FFF2DC",
+      "textOpacity": 1,
+      "zIndex": 120
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "YoungSerif-Regular",
+      "fontSize": 28.302,
+      "id": "E1AEBE23-F3DA-5AAF-8F8B-0BB929B854E1",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.5896296296296296,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.7257111111111111,
+        0.10174814814814816
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "Okay,",
+      "textCase": "none",
+      "textColorHex": "#120B06",
+      "textOpacity": 1,
+      "zIndex": 130
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "YoungSerif-Regular",
+      "fontSize": 28.302,
+      "id": "343DB5BD-2742-5226-97D6-A65DC57635F7",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.5896296296296296,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.7522938271604938,
+        0.17878518518518519
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "last song.",
+      "textCase": "none",
+      "textColorHex": "#120B06",
+      "textOpacity": 1,
+      "zIndex": 140
+    }
+  ],
+  "version": "1"
+}

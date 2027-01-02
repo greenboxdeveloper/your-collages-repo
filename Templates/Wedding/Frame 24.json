@@ -1,0 +1,374 @@
+{
+  "chrome": {
+    "background_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "background_hazy_blur_radius": 48,
+    "border_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "border_corner_radius": 0,
+    "border_width": 0,
+    "canvas_aspect": 3.2,
+    "canvas_carousel_slides": 4,
+    "canvas_custom_height": 1350,
+    "canvas_custom_width": 4320,
+    "editor_canvas_min_side": 400,
+    "has_background_image": false,
+    "slide_backgrounds": [
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "wedding_pages_pr__frame_24_1_jpg",
+        "slide": 0
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "wedding_pages_pr__frame_24_2_jpg",
+        "slide": 1
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "wedding_pages_pr__frame_24_3_jpg",
+        "slide": 2
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "wedding_pages_pr__frame_24_4_jpg",
+        "slide": 3
+      }
+    ]
+  },
+  "dependencies": [
+    {
+      "asset_ref": "Frame 24 1.jpg",
+      "id": "wedding_pages_pr__frame_24_1_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Wedding%20Pages_PR/Frame%2024%201.jpg"
+    },
+    {
+      "asset_ref": "Frame 24 2.jpg",
+      "id": "wedding_pages_pr__frame_24_2_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Wedding%20Pages_PR/Frame%2024%202.jpg"
+    },
+    {
+      "asset_ref": "Frame 24 3.jpg",
+      "id": "wedding_pages_pr__frame_24_3_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Wedding%20Pages_PR/Frame%2024%203.jpg"
+    },
+    {
+      "asset_ref": "Frame 24 4.jpg",
+      "id": "wedding_pages_pr__frame_24_4_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Wedding%20Pages_PR/Frame%2024%204.jpg"
+    },
+    {
+      "id": "ReenieBeanie",
+      "type": "font"
+    }
+  ],
+  "editor": {
+    "divider_positions": {},
+    "shared_vertex_positions": {}
+  },
+  "layout": {
+    "category": "TemplateBuilder",
+    "dividers": [],
+    "id": "template-builder-C1FC6097",
+    "isPremium": false,
+    "name": "Template builder",
+    "shared_vertices": [],
+    "slots": [
+      {
+        "id": "s0-c50000-slot_0",
+        "n_rect": [
+          0.0030093,
+          0.0685186,
+          0.1606481,
+          0.3429628
+        ]
+      },
+      {
+        "id": "s0-c50001-slot_0",
+        "n_rect": [
+          0.169676,
+          0.0685186,
+          0.160648,
+          0.3429628
+        ]
+      },
+      {
+        "id": "s0-c50002-slot_0",
+        "n_rect": [
+          0.3363426,
+          0.0685186,
+          0.1606481,
+          0.3429628
+        ]
+      },
+      {
+        "id": "s0-c50003-slot_0",
+        "n_rect": [
+          0.5030093,
+          0.0685186,
+          0.160648,
+          0.3429628
+        ]
+      },
+      {
+        "id": "s0-c50004-slot_0",
+        "n_rect": [
+          0.669676,
+          0.0685186,
+          0.1606479,
+          0.3429628
+        ]
+      },
+      {
+        "id": "s0-c50005-slot_0",
+        "n_rect": [
+          0.8363426,
+          0.0685186,
+          0.160648,
+          0.3429628
+        ]
+      },
+      {
+        "id": "s0-c50006-slot_0",
+        "n_rect": [
+          0.2530093,
+          0.5885186,
+          0.1606481,
+          0.3429628
+        ]
+      },
+      {
+        "id": "s0-c50007-slot_0",
+        "n_rect": [
+          0.419676,
+          0.5885186,
+          0.1606479,
+          0.3429628
+        ]
+      },
+      {
+        "id": "s0-c50008-slot_0",
+        "n_rect": [
+          0.5863426,
+          0.5885186,
+          0.160648,
+          0.3429628
+        ]
+      },
+      {
+        "id": "s0-c50009-slot_0",
+        "n_rect": [
+          0.7530093,
+          0.5885186,
+          0.160648,
+          0.3429628
+        ]
+      }
+    ],
+    "type": "grid"
+  },
+  "stickers": [],
+  "text_items": [
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "ReenieBeanie",
+      "fontSize": 85.496,
+      "id": "DDC1A6E0-A5F0-5FF4-B4B4-51E193A2A15A",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.11864583333333333,
+        0.5877777777777777
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "Frame 24",
+      "textCase": "none",
+      "textColorHex": "#FFD21F",
+      "textOpacity": 1,
+      "zIndex": 110
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "ReenieBeanie",
+      "fontSize": 34.199,
+      "id": "4FDF2577-E21A-56C9-B1BE-61CD8A796D15",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.10162037037037037,
+        0.7103703703703703
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "A year of weddings.",
+      "textCase": "none",
+      "textColorHex": "#FFD21F",
+      "textOpacity": 1,
+      "zIndex": 120
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "ReenieBeanie",
+      "fontSize": 34.199,
+      "id": "65980366-6B93-5824-B294-A0A7589EEF33",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.10272800925925925,
+        0.7814814814814814
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "Almost nobody posed.",
+      "textCase": "none",
+      "textColorHex": "#FFD21F",
+      "textOpacity": 1,
+      "zIndex": 130
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "ReenieBeanie",
+      "fontSize": 28.302,
+      "id": "0C22EA18-6236-5E88-B4CF-9B62A6231C33",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.29397222222222225,
+        0.5007407407407407
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0this one.\u00a0",
+      "textCase": "none",
+      "textColorHex": "#FFD21F",
+      "textOpacity": 1,
+      "zIndex": 140
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "ReenieBeanie",
+      "fontSize": 28.302,
+      "id": "DE3CA228-4D9A-50DD-AF22-87972378BA97",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.6162592592592592,
+        0.5007407407407407
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0print it. send it to everybody.\u00a0",
+      "textCase": "none",
+      "textColorHex": "#FFD21F",
+      "textOpacity": 1,
+      "zIndex": 150
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "ReenieBeanie",
+      "fontSize": 28.302,
+      "id": "424D5B2E-2FCB-5E74-89C2-2601C89B36E5",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.9049444444444444,
+        0.5007407407407407
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "again, please. louder.",
+      "textCase": "none",
+      "textColorHex": "#FFD21F",
+      "textOpacity": 1,
+      "zIndex": 160
+    }
+  ],
+  "version": "1"
+}

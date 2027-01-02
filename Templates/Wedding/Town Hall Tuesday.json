@@ -1,0 +1,367 @@
+{
+  "chrome": {
+    "background_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "background_hazy_blur_radius": 48,
+    "border_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "border_corner_radius": 0,
+    "border_width": 0,
+    "canvas_aspect": 3.2,
+    "canvas_carousel_slides": 4,
+    "canvas_custom_height": 1350,
+    "canvas_custom_width": 4320,
+    "editor_canvas_min_side": 400,
+    "has_background_image": false,
+    "slide_backgrounds": [
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "wedding_pages_pr__town_hall_tuesday_1_jpg",
+        "slide": 0
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "wedding_pages_pr__town_hall_tuesday_2_jpg",
+        "slide": 1
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "wedding_pages_pr__town_hall_tuesday_3_jpg",
+        "slide": 2
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "wedding_pages_pr__town_hall_tuesday_4_jpg",
+        "slide": 3
+      }
+    ]
+  },
+  "dependencies": [
+    {
+      "asset_ref": "Town Hall Tuesday 1.jpg",
+      "id": "wedding_pages_pr__town_hall_tuesday_1_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Wedding%20Pages_PR/Town%20Hall%20Tuesday%201.jpg"
+    },
+    {
+      "asset_ref": "Town Hall Tuesday 2.jpg",
+      "id": "wedding_pages_pr__town_hall_tuesday_2_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Wedding%20Pages_PR/Town%20Hall%20Tuesday%202.jpg"
+    },
+    {
+      "asset_ref": "Town Hall Tuesday 3.jpg",
+      "id": "wedding_pages_pr__town_hall_tuesday_3_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Wedding%20Pages_PR/Town%20Hall%20Tuesday%203.jpg"
+    },
+    {
+      "asset_ref": "Town Hall Tuesday 4.jpg",
+      "id": "wedding_pages_pr__town_hall_tuesday_4_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Wedding%20Pages_PR/Town%20Hall%20Tuesday%204.jpg"
+    },
+    {
+      "id": "BricolageGrotesque-ExtraBold",
+      "type": "font"
+    }
+  ],
+  "editor": {
+    "divider_positions": {},
+    "shared_vertex_positions": {}
+  },
+  "layout": {
+    "category": "TemplateBuilder",
+    "dividers": [],
+    "id": "template-builder-798B9D4C",
+    "isPremium": false,
+    "name": "Template builder",
+    "shared_vertices": [],
+    "slots": [
+      {
+        "id": "s0-c50000-slot_0",
+        "n_rect": [
+          0.0,
+          0.0,
+          0.25,
+          1.0
+        ]
+      },
+      {
+        "id": "s0-c50001-slot_0",
+        "n_rect": [
+          0.25,
+          0.0,
+          0.5,
+          1.0
+        ]
+      },
+      {
+        "id": "s0-c50002-slot_0",
+        "n_rect": [
+          0.75,
+          0.0,
+          0.25,
+          1.0
+        ]
+      }
+    ],
+    "type": "grid"
+  },
+  "stickers": [],
+  "text_items": [
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "BricolageGrotesque-ExtraBold",
+      "fontSize": 40.684,
+      "id": "198967E6-5C5F-5613-AC67-88BF61FB8F48",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -1.474074074074074,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.16465682870370374,
+        0.7692296296296297
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "Town Hall,",
+      "textCase": "none",
+      "textColorHex": "#FFD24A",
+      "textOpacity": 1,
+      "zIndex": 110
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "BricolageGrotesque-ExtraBold",
+      "fontSize": 40.684,
+      "id": "604D77CF-2BB4-544D-9B1E-A220F2468AB2",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -1.474074074074074,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.17115011574074074,
+        0.862562962962963
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "Tuesday.",
+      "textCase": "none",
+      "textColorHex": "#FFD24A",
+      "textOpacity": 1,
+      "zIndex": 120
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "BricolageGrotesque-ExtraBold",
+      "fontSize": 49.529,
+      "id": "147C9DB7-D07E-5983-A51F-53A50AC7FD4D",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -1.7688888888888887,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.30337129629629633,
+        0.459674074074074
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "Nine",
+      "textCase": "none",
+      "textColorHex": "#FFD24A",
+      "textOpacity": 1,
+      "zIndex": 130
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "BricolageGrotesque-ExtraBold",
+      "fontSize": 49.529,
+      "id": "A4664328-669C-50EC-BBE4-F3A5A83B4399",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -1.7688888888888887,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.3387921296296296,
+        0.5730074074074074
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "minutes.",
+      "textCase": "none",
+      "textColorHex": "#FFD24A",
+      "textOpacity": 1,
+      "zIndex": 140
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "BricolageGrotesque-ExtraBold",
+      "fontSize": 49.529,
+      "id": "0CBFE89E-EC57-5442-BE49-6EC7ED4AD63A",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -1.7688888888888887,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.33874351851851847,
+        0.6863407407407407
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "One pen.",
+      "textCase": "none",
+      "textColorHex": "#FFD24A",
+      "textOpacity": 1,
+      "zIndex": 150
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "BricolageGrotesque-ExtraBold",
+      "fontSize": 49.529,
+      "id": "01464769-FAF7-5FD5-A07F-38F82A6393CB",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -1.7688888888888887,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.33941435185185187,
+        0.799674074074074
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "No going",
+      "textCase": "none",
+      "textColorHex": "#FFD24A",
+      "textOpacity": 1,
+      "zIndex": 160
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "BricolageGrotesque-ExtraBold",
+      "fontSize": 49.529,
+      "id": "09BEB8E8-3948-5B25-9E8E-4179F790F7AB",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -1.7688888888888887,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.3101337962962963,
+        0.9130074074074074
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "back.",
+      "textCase": "none",
+      "textColorHex": "#FFD24A",
+      "textOpacity": 1,
+      "zIndex": 170
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "BricolageGrotesque-ExtraBold",
+      "fontSize": 22.406,
+      "id": "E5228A83-02E2-5EB6-8F54-A20BF5248DB4",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.5896296296296296,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.8169712962962963,
+        0.9369777777777778
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "Aline & Mo\u00efse",
+      "textCase": "none",
+      "textColorHex": "#FFD24A",
+      "textOpacity": 1,
+      "zIndex": 180
+    }
+  ],
+  "version": "1"
+}

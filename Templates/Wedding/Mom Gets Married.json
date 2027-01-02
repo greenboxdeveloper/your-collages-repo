@@ -1,0 +1,663 @@
+{
+  "chrome": {
+    "background_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "background_hazy_blur_radius": 48,
+    "border_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "border_corner_radius": 0,
+    "border_width": 0,
+    "canvas_aspect": 6.4,
+    "canvas_carousel_slides": 8,
+    "canvas_custom_height": 1350,
+    "canvas_custom_width": 8640,
+    "editor_canvas_min_side": 400,
+    "has_background_image": false,
+    "slide_backgrounds": [
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "wedding_pages_pr__mom_gets_married_1_jpg",
+        "slide": 0
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "wedding_pages_pr__mom_gets_married_2_jpg",
+        "slide": 1
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "wedding_pages_pr__mom_gets_married_3_jpg",
+        "slide": 2
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "wedding_pages_pr__mom_gets_married_4_jpg",
+        "slide": 3
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "wedding_pages_pr__mom_gets_married_5_jpg",
+        "slide": 4
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "wedding_pages_pr__mom_gets_married_6_jpg",
+        "slide": 5
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "wedding_pages_pr__mom_gets_married_7_jpg",
+        "slide": 6
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "wedding_pages_pr__mom_gets_married_8_jpg",
+        "slide": 7
+      }
+    ]
+  },
+  "dependencies": [
+    {
+      "asset_ref": "Mom Gets Married 1.jpg",
+      "id": "wedding_pages_pr__mom_gets_married_1_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Wedding%20Pages_PR/Mom%20Gets%20Married%201.jpg"
+    },
+    {
+      "asset_ref": "Mom Gets Married 2.jpg",
+      "id": "wedding_pages_pr__mom_gets_married_2_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Wedding%20Pages_PR/Mom%20Gets%20Married%202.jpg"
+    },
+    {
+      "asset_ref": "Mom Gets Married 3.jpg",
+      "id": "wedding_pages_pr__mom_gets_married_3_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Wedding%20Pages_PR/Mom%20Gets%20Married%203.jpg"
+    },
+    {
+      "asset_ref": "Mom Gets Married 4.jpg",
+      "id": "wedding_pages_pr__mom_gets_married_4_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Wedding%20Pages_PR/Mom%20Gets%20Married%204.jpg"
+    },
+    {
+      "asset_ref": "Mom Gets Married 5.jpg",
+      "id": "wedding_pages_pr__mom_gets_married_5_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Wedding%20Pages_PR/Mom%20Gets%20Married%205.jpg"
+    },
+    {
+      "asset_ref": "Mom Gets Married 6.jpg",
+      "id": "wedding_pages_pr__mom_gets_married_6_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Wedding%20Pages_PR/Mom%20Gets%20Married%206.jpg"
+    },
+    {
+      "asset_ref": "Mom Gets Married 7.jpg",
+      "id": "wedding_pages_pr__mom_gets_married_7_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Wedding%20Pages_PR/Mom%20Gets%20Married%207.jpg"
+    },
+    {
+      "asset_ref": "Mom Gets Married 8.jpg",
+      "id": "wedding_pages_pr__mom_gets_married_8_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Wedding%20Pages_PR/Mom%20Gets%20Married%208.jpg"
+    },
+    {
+      "id": "InstrumentSerif-Regular",
+      "type": "font"
+    }
+  ],
+  "editor": {
+    "divider_positions": {},
+    "shared_vertex_positions": {}
+  },
+  "layout": {
+    "category": "TemplateBuilder",
+    "dividers": [],
+    "id": "template-builder-1C5643F7",
+    "isPremium": false,
+    "name": "Template builder",
+    "shared_vertices": [],
+    "slots": [
+      {
+        "id": "s0-c50000-slot_0",
+        "n_rect": [
+          0.0,
+          0.0,
+          0.125,
+          1.0
+        ]
+      },
+      {
+        "id": "s0-c50001-slot_0",
+        "n_rect": [
+          0.125,
+          0.0,
+          0.125,
+          1.0
+        ]
+      },
+      {
+        "id": "s0-c50002-slot_0",
+        "n_rect": [
+          0.25,
+          0.0,
+          0.125,
+          1.0
+        ]
+      },
+      {
+        "id": "s0-c50003-slot_0",
+        "n_rect": [
+          0.375,
+          0.0,
+          0.125,
+          1.0
+        ]
+      },
+      {
+        "id": "s0-c50004-slot_0",
+        "n_rect": [
+          0.5,
+          0.0,
+          0.25,
+          1.0
+        ]
+      },
+      {
+        "id": "s0-c50005-slot_0",
+        "n_rect": [
+          0.75,
+          0.0,
+          0.125,
+          1.0
+        ]
+      },
+      {
+        "id": "s0-c50006-slot_0",
+        "n_rect": [
+          0.875,
+          0.0,
+          0.125,
+          1.0
+        ]
+      }
+    ],
+    "type": "grid"
+  },
+  "stickers": [],
+  "text_items": [
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "InstrumentSerif-Regular",
+      "fontSize": 45.991,
+      "id": "0B2AE18D-8299-5AA2-8B5C-9EE89838C3FB",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.9198222222222222,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.10251099537037038,
+        0.10145185185185186
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "Mom",
+      "textCase": "none",
+      "textColorHex": "#C3182B",
+      "textOpacity": 1,
+      "zIndex": 110
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "InstrumentSerif-Regular",
+      "fontSize": 45.991,
+      "id": "AD9C1130-D34F-5EA3-94B9-26FA5F14D8B1",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.9198222222222222,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.1066863425925926,
+        0.21007407407407405
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "gets",
+      "textCase": "none",
+      "textColorHex": "#C3182B",
+      "textOpacity": 1,
+      "zIndex": 120
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "InstrumentSerif-Regular",
+      "fontSize": 45.991,
+      "id": "039EF17A-4EB6-5F01-9AE8-E99573B8D842",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.9198222222222222,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.09239988425925927,
+        0.31869629629629626
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "married.",
+      "textCase": "none",
+      "textColorHex": "#C3182B",
+      "textOpacity": 1,
+      "zIndex": 130
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "InstrumentSerif-Regular",
+      "fontSize": 24.175,
+      "id": "362CF3D7-1E56-50C8-8B6A-7E85FBD4D8FC",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.4834962962962963,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.14192916666666666,
+        0.8756444444444443
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0I picked\u00a0",
+      "textCase": "none",
+      "textColorHex": "#C3182B",
+      "textOpacity": 1,
+      "zIndex": 140
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "InstrumentSerif-Regular",
+      "fontSize": 24.175,
+      "id": "7F136288-65E6-573B-9939-F2812AB255C8",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.4834962962962963,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.1450824652777778,
+        0.9327407407407406
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "the dress.",
+      "textCase": "none",
+      "textColorHex": "#C3182B",
+      "textOpacity": 1,
+      "zIndex": 150
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "InstrumentSerif-Regular",
+      "fontSize": 27.123,
+      "id": "729BED31-EC4D-5488-8999-83A5A0875B28",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.5424592592592593,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.2722752314814815,
+        0.7738666666666667
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0I guarded\u00a0",
+      "textCase": "none",
+      "textColorHex": "#C3182B",
+      "textOpacity": 1,
+      "zIndex": 160
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "InstrumentSerif-Regular",
+      "fontSize": 27.123,
+      "id": "9D0445DC-FEF6-5971-A2C2-7C88D8934215",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.5424592592592593,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.2726186342592593,
+        0.837925925925926
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "the rings.",
+      "textCase": "none",
+      "textColorHex": "#C3182B",
+      "textOpacity": 1,
+      "zIndex": 170
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "InstrumentSerif-Regular",
+      "fontSize": 27.123,
+      "id": "9157483F-21A5-52C4-BB50-F80CB5686444",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.5424592592592593,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.47285057870370373,
+        0.08794074074074074
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0We checked\u00a0",
+      "textCase": "none",
+      "textColorHex": "#C3182B",
+      "textOpacity": 1,
+      "zIndex": 180
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "InstrumentSerif-Regular",
+      "fontSize": 27.123,
+      "id": "3AA58385-503E-5008-B25A-90CB0059FF51",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.5424592592592593,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.48008333333333336,
+        0.152
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "it twice.",
+      "textCase": "none",
+      "textColorHex": "#C3182B",
+      "textOpacity": 1,
+      "zIndex": 190
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "InstrumentSerif-Regular",
+      "fontSize": 35.378,
+      "id": "2BE3484B-838E-57BA-90A2-388B49AE8107",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.7075555555555555,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.5310706018518518,
+        0.28088888888888885
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0I did\u00a0",
+      "textCase": "none",
+      "textColorHex": "#C3182B",
+      "textOpacity": 1,
+      "zIndex": 200
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "InstrumentSerif-Regular",
+      "fontSize": 35.378,
+      "id": "E3C970F4-6AF6-532D-83E2-9334A86BF54C",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.7075555555555555,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.5391122685185186,
+        0.3644444444444444
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "the veil.",
+      "textCase": "none",
+      "textColorHex": "#C3182B",
+      "textOpacity": 1,
+      "zIndex": 210
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "InstrumentSerif-Regular",
+      "fontSize": 27.123,
+      "id": "66C55AC3-5F97-5036-B4F1-3E15BCB7E2D4",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.5424592592592593,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.8567737268518519,
+        0.11757037037037037
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0I cried\u00a0",
+      "textCase": "none",
+      "textColorHex": "#C3182B",
+      "textOpacity": 1,
+      "zIndex": 220
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "InstrumentSerif-Regular",
+      "fontSize": 27.123,
+      "id": "BD6FE53C-DD56-56D1-89D6-DCA997CE247B",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.5424592592592593,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.860303587962963,
+        0.18162962962962964
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "first.",
+      "textCase": "none",
+      "textColorHex": "#C3182B",
+      "textOpacity": 1,
+      "zIndex": 230
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "InstrumentSerif-Regular",
+      "fontSize": 27.123,
+      "id": "7DA03E54-8B50-5898-AF0A-3712C147BA98",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.5424592592592593,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.9029746527777778,
+        0.07905185185185185
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0She only had\u00a0",
+      "textCase": "none",
+      "textColorHex": "#C3182B",
+      "textOpacity": 1,
+      "zIndex": 240
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "InstrumentSerif-Regular",
+      "fontSize": 27.123,
+      "id": "800748D6-559C-5E4F-AF39-1F7B99D31EA5",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.5424592592592593,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.8984092592592593,
+        0.1431111111111111
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "to say yes.",
+      "textCase": "none",
+      "textColorHex": "#C3182B",
+      "textOpacity": 1,
+      "zIndex": 250
+    }
+  ],
+  "version": "1"
+}

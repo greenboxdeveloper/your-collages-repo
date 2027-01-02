@@ -1,0 +1,392 @@
+{
+  "chrome": {
+    "background_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "background_hazy_blur_radius": 48,
+    "border_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "border_corner_radius": 0,
+    "border_width": 0,
+    "canvas_aspect": 4.0,
+    "canvas_carousel_slides": 5,
+    "canvas_custom_height": 1350,
+    "canvas_custom_width": 5400,
+    "editor_canvas_min_side": 400,
+    "has_background_image": false,
+    "slide_backgrounds": [
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "wedding_pages_pr__yellow_for_days_1_jpg",
+        "slide": 0
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "wedding_pages_pr__yellow_for_days_2_jpg",
+        "slide": 1
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "wedding_pages_pr__yellow_for_days_3_jpg",
+        "slide": 2
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "wedding_pages_pr__yellow_for_days_4_jpg",
+        "slide": 3
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "wedding_pages_pr__yellow_for_days_5_jpg",
+        "slide": 4
+      }
+    ]
+  },
+  "dependencies": [
+    {
+      "asset_ref": "Yellow for Days 1.jpg",
+      "id": "wedding_pages_pr__yellow_for_days_1_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Wedding%20Pages_PR/Yellow%20for%20Days%201.jpg"
+    },
+    {
+      "asset_ref": "Yellow for Days 2.jpg",
+      "id": "wedding_pages_pr__yellow_for_days_2_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Wedding%20Pages_PR/Yellow%20for%20Days%202.jpg"
+    },
+    {
+      "asset_ref": "Yellow for Days 3.jpg",
+      "id": "wedding_pages_pr__yellow_for_days_3_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Wedding%20Pages_PR/Yellow%20for%20Days%203.jpg"
+    },
+    {
+      "asset_ref": "Yellow for Days 4.jpg",
+      "id": "wedding_pages_pr__yellow_for_days_4_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Wedding%20Pages_PR/Yellow%20for%20Days%204.jpg"
+    },
+    {
+      "asset_ref": "Yellow for Days 5.jpg",
+      "id": "wedding_pages_pr__yellow_for_days_5_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Wedding%20Pages_PR/Yellow%20for%20Days%205.jpg"
+    },
+    {
+      "id": "Anton-Regular",
+      "type": "font"
+    }
+  ],
+  "editor": {
+    "divider_positions": {},
+    "shared_vertex_positions": {}
+  },
+  "layout": {
+    "category": "TemplateBuilder",
+    "dividers": [],
+    "id": "template-builder-B7677E65",
+    "isPremium": false,
+    "name": "Template builder",
+    "shared_vertices": [],
+    "slots": [
+      {
+        "id": "s0-c50000-slot_0",
+        "n_rect": [
+          0.0,
+          0.0,
+          0.4,
+          1.0
+        ]
+      },
+      {
+        "id": "s0-c50001-slot_0",
+        "n_rect": [
+          0.4,
+          0.0,
+          0.1999999,
+          1.0
+        ]
+      },
+      {
+        "id": "s0-c50002-slot_0",
+        "n_rect": [
+          0.6,
+          0.0,
+          0.2,
+          1.0
+        ]
+      },
+      {
+        "id": "s0-c50003-slot_0",
+        "n_rect": [
+          0.8,
+          0.0,
+          0.1999999,
+          1.0
+        ]
+      }
+    ],
+    "type": "grid"
+  },
+  "stickers": [],
+  "text_items": [
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "Anton-Regular",
+      "fontSize": 41.864,
+      "id": "E2F62B7B-55A6-5B01-9BD8-60AF4D5B26D1",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.2948148148148148,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.06015740740740741,
+        0.09172407407407407
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "We said a",
+      "textCase": "none",
+      "textColorHex": "#8E1230",
+      "textOpacity": 1,
+      "zIndex": 110
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "Anton-Regular",
+      "fontSize": 41.864,
+      "id": "AE28327F-5916-546A-B577-64EDB239833D",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.2948148148148148,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.08481944444444445,
+        0.2102425925925926
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "little turmeric.",
+      "textCase": "none",
+      "textColorHex": "#8E1230",
+      "textOpacity": 1,
+      "zIndex": 120
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "Anton-Regular",
+      "fontSize": 30.661,
+      "id": "7217D8E2-FEFA-5FD3-85AF-70559A0743CB",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.252837037037037,
+        0.06957777777777778
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0They heard:\u00a0",
+      "textCase": "none",
+      "textColorHex": "#8E1230",
+      "textOpacity": 1,
+      "zIndex": 130
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "Anton-Regular",
+      "fontSize": 30.661,
+      "id": "DDBD7393-B162-54DD-878D-2E8835FE49F2",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.22958148148148147,
+        0.1569851851851852
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "a lot.",
+      "textCase": "none",
+      "textColorHex": "#8E1230",
+      "textOpacity": 1,
+      "zIndex": 140
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "Anton-Regular",
+      "fontSize": 41.864,
+      "id": "F0EB4017-7804-56FA-A357-77D2B15DFDDF",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.2948148148148148,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.6617680555555556,
+        0.8146870370370372
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "Still him.",
+      "textCase": "none",
+      "textColorHex": "#8E1230",
+      "textOpacity": 1,
+      "zIndex": 150
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "Anton-Regular",
+      "fontSize": 41.864,
+      "id": "4BC21171-37DC-5701-989E-3F5707A33B54",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.2948148148148148,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.6832055555555555,
+        0.9317240740740741
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "We checked.",
+      "textCase": "none",
+      "textColorHex": "#8E1230",
+      "textOpacity": 1,
+      "zIndex": 160
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "Anton-Regular",
+      "fontSize": 30.661,
+      "id": "061FB6B1-A0F2-59DA-835B-EA32E27E5934",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.9643111111111111,
+        0.860688888888889
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0Yellow\u00a0",
+      "textCase": "none",
+      "textColorHex": "#8E1230",
+      "textOpacity": 1,
+      "zIndex": 170
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "Anton-Regular",
+      "fontSize": 30.661,
+      "id": "09BBFB92-039F-53F9-9B09-5DA5767F07FD",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.9581240740740741,
+        0.9466148148148149
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "for days.",
+      "textCase": "none",
+      "textColorHex": "#8E1230",
+      "textOpacity": 1,
+      "zIndex": 180
+    }
+  ],
+  "version": "1"
+}

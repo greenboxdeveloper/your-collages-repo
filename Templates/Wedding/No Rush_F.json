@@ -1,0 +1,483 @@
+{
+  "chrome": {
+    "background_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "background_hazy_blur_radius": 48,
+    "border_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "border_corner_radius": 0,
+    "border_width": 0,
+    "canvas_aspect": 7.2,
+    "canvas_carousel_slides": 9,
+    "canvas_custom_height": 1350,
+    "canvas_custom_width": 9720,
+    "editor_canvas_min_side": 400,
+    "has_background_image": false,
+    "slide_backgrounds": [
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "wedding_pages_pr__no_rush_1_jpg",
+        "slide": 0
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "wedding_pages_pr__no_rush_2_jpg",
+        "slide": 1
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "wedding_pages_pr__no_rush_3_jpg",
+        "slide": 2
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "wedding_pages_pr__no_rush_4_jpg",
+        "slide": 3
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "wedding_pages_pr__no_rush_5_jpg",
+        "slide": 4
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "wedding_pages_pr__no_rush_6_jpg",
+        "slide": 5
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "wedding_pages_pr__no_rush_7_jpg",
+        "slide": 6
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "wedding_pages_pr__no_rush_8_jpg",
+        "slide": 7
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "wedding_pages_pr__no_rush_9_jpg",
+        "slide": 8
+      }
+    ]
+  },
+  "dependencies": [
+    {
+      "asset_ref": "No Rush 1_F.jpg",
+      "id": "wedding_pages_pr__no_rush_1_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Wedding%20Pages_PR/No%20Rush%201_F.jpg"
+    },
+    {
+      "asset_ref": "No Rush 2_F.jpg",
+      "id": "wedding_pages_pr__no_rush_2_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Wedding%20Pages_PR/No%20Rush%202_F.jpg"
+    },
+    {
+      "asset_ref": "No Rush 3_F.jpg",
+      "id": "wedding_pages_pr__no_rush_3_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Wedding%20Pages_PR/No%20Rush%203_F.jpg"
+    },
+    {
+      "asset_ref": "No Rush 4_F.jpg",
+      "id": "wedding_pages_pr__no_rush_4_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Wedding%20Pages_PR/No%20Rush%204_F.jpg"
+    },
+    {
+      "asset_ref": "No Rush 5_F.jpg",
+      "id": "wedding_pages_pr__no_rush_5_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Wedding%20Pages_PR/No%20Rush%205_F.jpg"
+    },
+    {
+      "asset_ref": "No Rush 6_F.jpg",
+      "id": "wedding_pages_pr__no_rush_6_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Wedding%20Pages_PR/No%20Rush%206_F.jpg"
+    },
+    {
+      "asset_ref": "No Rush 7_F.jpg",
+      "id": "wedding_pages_pr__no_rush_7_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Wedding%20Pages_PR/No%20Rush%207_F.jpg"
+    },
+    {
+      "asset_ref": "No Rush 8_F.jpg",
+      "id": "wedding_pages_pr__no_rush_8_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Wedding%20Pages_PR/No%20Rush%208_F.jpg"
+    },
+    {
+      "asset_ref": "No Rush 9_F.jpg",
+      "id": "wedding_pages_pr__no_rush_9_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Wedding%20Pages_PR/No%20Rush%209_F.jpg"
+    },
+    {
+      "id": "YoungSerif-Regular",
+      "type": "font"
+    }
+  ],
+  "editor": {
+    "divider_positions": {},
+    "shared_vertex_positions": {}
+  },
+  "layout": {
+    "category": "TemplateBuilder",
+    "dividers": [],
+    "id": "template-builder-2DB68A9B",
+    "isPremium": false,
+    "name": "Template builder",
+    "shared_vertices": [],
+    "slots": [
+      {
+        "id": "s0-c50000-slot_0",
+        "n_rect": [
+          0.0,
+          0.0,
+          0.1111111,
+          1.0
+        ]
+      },
+      {
+        "id": "s0-c50001-slot_0",
+        "n_rect": [
+          0.1111112,
+          0.0,
+          0.111111,
+          1.0
+        ]
+      },
+      {
+        "id": "s0-c50002-slot_0",
+        "n_rect": [
+          0.2222223,
+          0.0,
+          0.2222221,
+          1.0
+        ]
+      },
+      {
+        "id": "s0-c50003-slot_0",
+        "n_rect": [
+          0.4444445,
+          0.0,
+          0.1111109,
+          1.0
+        ]
+      },
+      {
+        "id": "s0-c50004-slot_0",
+        "n_rect": [
+          0.5555556,
+          0.0,
+          0.1111109,
+          1.0
+        ]
+      },
+      {
+        "id": "s0-c50005-slot_0",
+        "n_rect": [
+          0.6666667,
+          0.0,
+          0.2222221,
+          1.0
+        ]
+      },
+      {
+        "id": "s0-c50006-slot_0",
+        "n_rect": [
+          0.8888889,
+          0.0,
+          0.1111111,
+          1.0
+        ]
+      }
+    ],
+    "type": "grid"
+  },
+  "stickers": [],
+  "text_items": [
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "YoungSerif-Regular",
+      "fontSize": 40.684,
+      "id": "ED97C17F-5C97-5510-A6C5-DE61CF10F7F4",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.8136888888888889,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.07526512345679012,
+        0.8600592592592592
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "No rush.",
+      "textCase": "none",
+      "textColorHex": "#FFF9EC",
+      "textOpacity": 1,
+      "zIndex": 110
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "YoungSerif-Regular",
+      "fontSize": 22.996,
+      "id": "AAF67409-B115-563F-AC68-BBC88136E4BB",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.4599111111111111,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.16780216049382715,
+        0.14628148148148148
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "He asked",
+      "textCase": "none",
+      "textColorHex": "#22303D",
+      "textOpacity": 1,
+      "zIndex": 120
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "YoungSerif-Regular",
+      "fontSize": 22.996,
+      "id": "46354E18-0955-5BA2-9B35-A52E46DA2629",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.4599111111111111,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.16567962962962962,
+        0.2063703703703704
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "in June.",
+      "textCase": "none",
+      "textColorHex": "#22303D",
+      "textOpacity": 1,
+      "zIndex": 130
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "YoungSerif-Regular",
+      "fontSize": 29.481,
+      "id": "21D30CE6-3C4F-558B-A9E8-AB39DCC08435",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.5896296296296296,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.2509722222222222,
+        0.08592592592592592
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "She said:",
+      "textCase": "none",
+      "textColorHex": "#FFF9EC",
+      "textOpacity": 1,
+      "zIndex": 140
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "YoungSerif-Regular",
+      "fontSize": 29.481,
+      "id": "19538943-3F23-577C-9C32-E86C6D77EA0F",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.5896296296296296,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.41944187242798353,
+        0.08592592592592592
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "Finally.",
+      "textCase": "none",
+      "textColorHex": "#FFF9EC",
+      "textOpacity": 1,
+      "zIndex": 150
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "YoungSerif-Regular",
+      "fontSize": 29.481,
+      "id": "8EA89452-2592-51A5-BD2D-CB449FCA7754",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.5896296296296296,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.5919855967078189,
+        0.8637037037037038
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0We had time\u00a0",
+      "textCase": "none",
+      "textColorHex": "#FFF9EC",
+      "textOpacity": 1,
+      "zIndex": 160
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "YoungSerif-Regular",
+      "fontSize": 29.481,
+      "id": "19CB45C2-A635-5542-A15F-EB8CA20E026B",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.5896296296296296,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.5871965020576132,
+        0.9407407407407408
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "to be sure.",
+      "textCase": "none",
+      "textColorHex": "#FFF9EC",
+      "textOpacity": 1,
+      "zIndex": 170
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "YoungSerif-Regular",
+      "fontSize": 22.406,
+      "id": "5447A203-9E6C-5067-9CE7-51741D0360DD",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.4481185185185185,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.9434670781893004,
+        0.08456296296296296
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0To the long way around.\u00a0",
+      "textCase": "none",
+      "textColorHex": "#22303D",
+      "textOpacity": 1,
+      "zIndex": 180
+    }
+  ],
+  "version": "1"
+}

@@ -1,0 +1,386 @@
+{
+  "chrome": {
+    "background_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "background_hazy_blur_radius": 48,
+    "border_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "border_corner_radius": 0,
+    "border_width": 0,
+    "canvas_aspect": 4.0,
+    "canvas_carousel_slides": 5,
+    "canvas_custom_height": 1350,
+    "canvas_custom_width": 5400,
+    "editor_canvas_min_side": 400,
+    "has_background_image": false,
+    "slide_backgrounds": [
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "wedding_pages_pr__hats_off_1_jpg",
+        "slide": 0
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "wedding_pages_pr__hats_off_2_jpg",
+        "slide": 1
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "wedding_pages_pr__hats_off_3_jpg",
+        "slide": 2
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "wedding_pages_pr__hats_off_4_jpg",
+        "slide": 3
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "wedding_pages_pr__hats_off_5_jpg",
+        "slide": 4
+      }
+    ]
+  },
+  "dependencies": [
+    {
+      "asset_ref": "Hats Off 1.jpg",
+      "id": "wedding_pages_pr__hats_off_1_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Wedding%20Pages_PR/Hats%20Off%201.jpg"
+    },
+    {
+      "asset_ref": "Hats Off 2.jpg",
+      "id": "wedding_pages_pr__hats_off_2_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Wedding%20Pages_PR/Hats%20Off%202.jpg"
+    },
+    {
+      "asset_ref": "Hats Off 3.jpg",
+      "id": "wedding_pages_pr__hats_off_3_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Wedding%20Pages_PR/Hats%20Off%203.jpg"
+    },
+    {
+      "asset_ref": "Hats Off 4.jpg",
+      "id": "wedding_pages_pr__hats_off_4_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Wedding%20Pages_PR/Hats%20Off%204.jpg"
+    },
+    {
+      "asset_ref": "Hats Off 5.jpg",
+      "id": "wedding_pages_pr__hats_off_5_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Wedding%20Pages_PR/Hats%20Off%205.jpg"
+    },
+    {
+      "id": "RozhaOne-Regular",
+      "type": "font"
+    },
+    {
+      "asset_ref": "Wed_Papel_1.png",
+      "id": "wedding_pages_pr__wed_papel_1",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Stickers/Wedding%20Pages_PR/Wed_Papel_1.png"
+    },
+    {
+      "asset_ref": "Wed_Papel_2.png",
+      "id": "wedding_pages_pr__wed_papel_2",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Stickers/Wedding%20Pages_PR/Wed_Papel_2.png"
+    }
+  ],
+  "editor": {
+    "divider_positions": {},
+    "shared_vertex_positions": {}
+  },
+  "layout": {
+    "category": "TemplateBuilder",
+    "dividers": [],
+    "id": "template-builder-592A8017",
+    "isPremium": false,
+    "name": "Template builder",
+    "shared_vertices": [],
+    "slots": [
+      {
+        "id": "s0-c50000-slot_0",
+        "n_rect": [
+          0.0,
+          0.1762963,
+          0.2,
+          0.6103703
+        ]
+      },
+      {
+        "id": "s0-c50001-slot_0",
+        "n_rect": [
+          0.2,
+          0.1762963,
+          0.3999999,
+          0.6103703
+        ]
+      },
+      {
+        "id": "s0-c50002-slot_0",
+        "n_rect": [
+          0.6,
+          0.1762963,
+          0.2,
+          0.8237037
+        ]
+      },
+      {
+        "id": "s0-c50003-slot_0",
+        "n_rect": [
+          0.8,
+          0.1762963,
+          0.1999999,
+          0.5955555
+        ]
+      }
+    ],
+    "type": "grid"
+  },
+  "stickers": [
+    {
+      "id": "89468F00-0503-5999-ABB9-B016E3C1DCE8",
+      "image_name": "wedding_pages_pr__wed_papel_1",
+      "is_user_locked": true,
+      "n_position_x": 0.10148148148148148,
+      "n_position_y": 0.10814814814814815,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.0,
+      "scale": 3.4962962962962965,
+      "z_index": 160
+    },
+    {
+      "id": "7078C889-4A8C-55A9-9215-3C6FFE0357E5",
+      "image_name": "wedding_pages_pr__wed_papel_2",
+      "is_user_locked": true,
+      "n_position_x": 0.3118518518518518,
+      "n_position_y": 0.10814814814814815,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.0,
+      "scale": 3.4962962962962965,
+      "z_index": 170
+    },
+    {
+      "id": "650AEE1D-14C1-5E28-9378-3F43F07A17DF",
+      "image_name": "wedding_pages_pr__wed_papel_1",
+      "is_user_locked": true,
+      "n_position_x": 0.5222222222222223,
+      "n_position_y": 0.10814814814814815,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.0,
+      "scale": 3.4962962962962965,
+      "z_index": 180
+    },
+    {
+      "id": "D8ACA82F-FFC5-573B-BE95-D32B78AF0B11",
+      "image_name": "wedding_pages_pr__wed_papel_2",
+      "is_user_locked": true,
+      "n_position_x": 0.7325925925925926,
+      "n_position_y": 0.10814814814814815,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.0,
+      "scale": 3.4962962962962965,
+      "z_index": 190
+    },
+    {
+      "id": "0C6FC3CA-B241-5DE3-A8C4-9F831709E6AB",
+      "image_name": "wedding_pages_pr__wed_papel_1",
+      "is_user_locked": true,
+      "n_position_x": 0.942962962962963,
+      "n_position_y": 0.10814814814814815,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.0,
+      "scale": 3.4962962962962965,
+      "z_index": 200
+    }
+  ],
+  "text_items": [
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "RozhaOne-Regular",
+      "fontSize": 49.529,
+      "id": "8A48D075-D940-5B5A-B377-4E5525717D21",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -1.1792592592592592,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.13060185185185186,
+        0.8574
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "Hats off.",
+      "textCase": "none",
+      "textColorHex": "#FFF6E8",
+      "textOpacity": 1,
+      "zIndex": 110
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "RozhaOne-Regular",
+      "fontSize": 30.661,
+      "id": "318F01F3-C868-5FA6-819B-705C4CD98643",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.5896296296296296,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.2998148148148148,
+        0.8903481481481482
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "He carried the hat.",
+      "textCase": "none",
+      "textColorHex": "#FFF6E8",
+      "textOpacity": 1,
+      "zIndex": 120
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "RozhaOne-Regular",
+      "fontSize": 30.661,
+      "id": "C94BEB48-2A7F-5C17-A65C-AE7089849062",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.5896296296296296,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.4998148148148148,
+        0.8903481481481482
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "She carried the rest.",
+      "textCase": "none",
+      "textColorHex": "#FFF6E8",
+      "textOpacity": 1,
+      "zIndex": 130
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "RozhaOne-Regular",
+      "fontSize": 36.557,
+      "id": "F658B01B-BC48-5D6D-B250-25EA5656559A",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.5896296296296296,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.8998148148148148,
+        0.8534777777777778
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "Luc\u00eda & Andr\u00e9s",
+      "textCase": "none",
+      "textColorHex": "#FFF6E8",
+      "textOpacity": 1,
+      "zIndex": 140
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "RozhaOne-Regular",
+      "fontSize": 14.151,
+      "id": "44401FD1-0D85-5BC9-8AE9-8C516588BABC",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.9,
+        0.9319555555555556
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "Married, and late for lunch.",
+      "textCase": "none",
+      "textColorHex": "#FFF6E8",
+      "textOpacity": 1,
+      "zIndex": 150
+    }
+  ],
+  "version": "1"
+}

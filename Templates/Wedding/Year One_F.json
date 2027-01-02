@@ -1,0 +1,514 @@
+{
+  "chrome": {
+    "background_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "background_hazy_blur_radius": 48,
+    "border_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "border_corner_radius": 0,
+    "border_width": 0,
+    "canvas_aspect": 6.4,
+    "canvas_carousel_slides": 8,
+    "canvas_custom_height": 1350,
+    "canvas_custom_width": 8640,
+    "editor_canvas_min_side": 400,
+    "has_background_image": false,
+    "slide_backgrounds": [
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "wedding_pages_pr__year_one_1_jpg",
+        "slide": 0
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "wedding_pages_pr__year_one_2_jpg",
+        "slide": 1
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "wedding_pages_pr__year_one_3_jpg",
+        "slide": 2
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "wedding_pages_pr__year_one_4_jpg",
+        "slide": 3
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "wedding_pages_pr__year_one_5_jpg",
+        "slide": 4
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "wedding_pages_pr__year_one_6_jpg",
+        "slide": 5
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "wedding_pages_pr__year_one_7_jpg",
+        "slide": 6
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "wedding_pages_pr__year_one_8_jpg",
+        "slide": 7
+      }
+    ]
+  },
+  "dependencies": [
+    {
+      "asset_ref": "Year One 1_F.jpg",
+      "id": "wedding_pages_pr__year_one_1_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Wedding%20Pages_PR/Year%20One%201_F.jpg"
+    },
+    {
+      "asset_ref": "Year One 2_F.jpg",
+      "id": "wedding_pages_pr__year_one_2_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Wedding%20Pages_PR/Year%20One%202_F.jpg"
+    },
+    {
+      "asset_ref": "Year One 3_F.jpg",
+      "id": "wedding_pages_pr__year_one_3_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Wedding%20Pages_PR/Year%20One%203_F.jpg"
+    },
+    {
+      "asset_ref": "Year One 4_F.jpg",
+      "id": "wedding_pages_pr__year_one_4_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Wedding%20Pages_PR/Year%20One%204_F.jpg"
+    },
+    {
+      "asset_ref": "Year One 5_F.jpg",
+      "id": "wedding_pages_pr__year_one_5_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Wedding%20Pages_PR/Year%20One%205_F.jpg"
+    },
+    {
+      "asset_ref": "Year One 6_F.jpg",
+      "id": "wedding_pages_pr__year_one_6_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Wedding%20Pages_PR/Year%20One%206_F.jpg"
+    },
+    {
+      "asset_ref": "Year One 7_F.jpg",
+      "id": "wedding_pages_pr__year_one_7_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Wedding%20Pages_PR/Year%20One%207_F.jpg"
+    },
+    {
+      "asset_ref": "Year One 8_F.jpg",
+      "id": "wedding_pages_pr__year_one_8_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Wedding%20Pages_PR/Year%20One%208_F.jpg"
+    },
+    {
+      "id": "BricolageGrotesque-ExtraBold",
+      "type": "font"
+    }
+  ],
+  "editor": {
+    "divider_positions": {},
+    "shared_vertex_positions": {}
+  },
+  "layout": {
+    "category": "TemplateBuilder",
+    "dividers": [],
+    "id": "template-builder-7FD074D8",
+    "isPremium": false,
+    "name": "Template builder",
+    "shared_vertices": [],
+    "slots": [
+      {
+        "id": "s0-c50000-slot_0",
+        "n_rect": [
+          0.0,
+          0.0,
+          0.25,
+          1.0
+        ]
+      },
+      {
+        "id": "s0-c50001-slot_0",
+        "n_rect": [
+          0.25,
+          0.0,
+          0.125,
+          1.0
+        ]
+      },
+      {
+        "id": "s0-c50002-slot_0",
+        "n_rect": [
+          0.375,
+          0.0,
+          0.125,
+          1.0
+        ]
+      },
+      {
+        "id": "s0-c50003-slot_0",
+        "n_rect": [
+          0.5,
+          0.0,
+          0.125,
+          1.0
+        ]
+      },
+      {
+        "id": "s0-c50004-slot_0",
+        "n_rect": [
+          0.625,
+          0.0,
+          0.125,
+          1.0
+        ]
+      },
+      {
+        "id": "s0-c50005-slot_0",
+        "n_rect": [
+          0.75,
+          0.0,
+          0.25,
+          1.0
+        ]
+      }
+    ],
+    "type": "grid"
+  },
+  "stickers": [],
+  "text_items": [
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "BricolageGrotesque-ExtraBold",
+      "fontSize": 73.704,
+      "id": "F55ECDAC-691B-56EF-A10A-C060C7261671",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -2.211111111111111,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.033058449074074084,
+        0.12407407407407407
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0Year\u00a0",
+      "textCase": "none",
+      "textColorHex": "#FFF8EA",
+      "textOpacity": 1,
+      "zIndex": 110
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "BricolageGrotesque-ExtraBold",
+      "fontSize": 73.704,
+      "id": "CB0CDE77-5647-54B0-9090-B65B3CFD525B",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -2.211111111111111,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.03107638888888889,
+        0.30925925925925923
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "one",
+      "textCase": "none",
+      "textColorHex": "#FFF8EA",
+      "textOpacity": 1,
+      "zIndex": 120
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "BricolageGrotesque-ExtraBold",
+      "fontSize": 27.123,
+      "id": "D13E97A5-0E3D-5C44-93A8-FADACF22631E",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.8136888888888888,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.2104747685185185,
+        0.0738074074074074
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "Eleven boxes.",
+      "textCase": "none",
+      "textColorHex": "#26282A",
+      "textOpacity": 1,
+      "zIndex": 130
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "BricolageGrotesque-ExtraBold",
+      "fontSize": 27.123,
+      "id": "2173FC39-120E-5A33-96E0-0ECCEA175C2B",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.8136888888888888,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.2188894675925926,
+        0.14195555555555556
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "No chairs.",
+      "textCase": "none",
+      "textColorHex": "#26282A",
+      "textOpacity": 1,
+      "zIndex": 140
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "BricolageGrotesque-ExtraBold",
+      "fontSize": 24.764,
+      "id": "B7FD0BDE-F189-5511-8AFA-EE3FA9FC462F",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.7429333333333333,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.6547412037037037,
+        0.8787259259259259
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "The plates",
+      "textCase": "none",
+      "textColorHex": "#26282A",
+      "textOpacity": 1,
+      "zIndex": 150
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "BricolageGrotesque-ExtraBold",
+      "fontSize": 24.764,
+      "id": "F41C8414-0719-5AFA-BF63-2387DBC5A879",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.7429333333333333,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.6518537037037037,
+        0.9409481481481481
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "can wait.",
+      "textCase": "none",
+      "textColorHex": "#26282A",
+      "textOpacity": 1,
+      "zIndex": 160
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "BricolageGrotesque-ExtraBold",
+      "fontSize": 30.071,
+      "id": "B847ED01-33E3-5385-B2CE-5157DACE7F84",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.9021333333333333,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.9053017939814815,
+        0.7098814814814816
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "Still",
+      "textCase": "none",
+      "textColorHex": "#FFF8EA",
+      "textOpacity": 1,
+      "zIndex": 170
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "BricolageGrotesque-ExtraBold",
+      "fontSize": 30.071,
+      "id": "BC2A60ED-423D-5BAB-B350-EC3243325B9C",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.9021333333333333,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.9212392939814814,
+        0.7854370370370369
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "no chairs.",
+      "textCase": "none",
+      "textColorHex": "#FFF8EA",
+      "textOpacity": 1,
+      "zIndex": 180
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "BricolageGrotesque-ExtraBold",
+      "fontSize": 30.071,
+      "id": "2FD4AC84-90DE-5D77-8DC0-DF4F4281D316",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.9021333333333333,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.9206519675925926,
+        0.8609925925925925
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "Best year",
+      "textCase": "none",
+      "textColorHex": "#FFF8EA",
+      "textOpacity": 1,
+      "zIndex": 190
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "BricolageGrotesque-ExtraBold",
+      "fontSize": 30.071,
+      "id": "A954302C-2D54-5C2F-90CD-788CEC29903A",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.9021333333333333,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.9114141203703704,
+        0.9365481481481481
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "so far.",
+      "textCase": "none",
+      "textColorHex": "#FFF8EA",
+      "textOpacity": 1,
+      "zIndex": 200
+    }
+  ],
+  "version": "1"
+}
