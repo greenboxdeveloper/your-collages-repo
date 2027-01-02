@@ -1,0 +1,292 @@
+{
+  "chrome": {
+    "background_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "background_hazy_blur_radius": 48,
+    "border_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "border_corner_radius": 0,
+    "border_width": 0,
+    "canvas_aspect": 3.2,
+    "canvas_carousel_slides": 4,
+    "canvas_custom_height": 1350,
+    "canvas_custom_width": 4320,
+    "editor_canvas_min_side": 400,
+    "has_background_image": false,
+    "slide_backgrounds": [
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "birthday_pages_pr__lights_off_1_jpg",
+        "slide": 0
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "birthday_pages_pr__lights_off_2_jpg",
+        "slide": 1
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "birthday_pages_pr__lights_off_3_jpg",
+        "slide": 2
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "birthday_pages_pr__lights_off_4_jpg",
+        "slide": 3
+      }
+    ]
+  },
+  "dependencies": [
+    {
+      "asset_ref": "Lights Off 1.jpg",
+      "id": "birthday_pages_pr__lights_off_1_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Birthday%20Pages_PR/Lights%20Off%201.jpg"
+    },
+    {
+      "asset_ref": "Lights Off 2.jpg",
+      "id": "birthday_pages_pr__lights_off_2_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Birthday%20Pages_PR/Lights%20Off%202.jpg"
+    },
+    {
+      "asset_ref": "Lights Off 3.jpg",
+      "id": "birthday_pages_pr__lights_off_3_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Birthday%20Pages_PR/Lights%20Off%203.jpg"
+    },
+    {
+      "asset_ref": "Lights Off 4.jpg",
+      "id": "birthday_pages_pr__lights_off_4_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Birthday%20Pages_PR/Lights%20Off%204.jpg"
+    },
+    {
+      "id": "InstrumentSlanted-Regular",
+      "type": "font"
+    }
+  ],
+  "editor": {
+    "divider_positions": {},
+    "shared_vertex_positions": {}
+  },
+  "layout": {
+    "category": "TemplateBuilder",
+    "dividers": [],
+    "id": "template-builder-51C02D96",
+    "isPremium": false,
+    "name": "Template builder",
+    "shared_vertices": [],
+    "slots": [
+      {
+        "id": "s0-c50000-slot_0",
+        "n_rect": [
+          0.0,
+          0.0,
+          0.25,
+          1.0
+        ]
+      },
+      {
+        "id": "s0-c50001-slot_0",
+        "n_rect": [
+          0.25,
+          0.0,
+          0.25,
+          1.0
+        ]
+      },
+      {
+        "id": "s0-c50002-slot_0",
+        "n_rect": [
+          0.5,
+          0.0,
+          0.25,
+          1.0
+        ]
+      },
+      {
+        "id": "s0-c50003-slot_0",
+        "n_rect": [
+          0.75,
+          0.2962963,
+          0.25,
+          0.7037036
+        ]
+      }
+    ],
+    "type": "grid"
+  },
+  "stickers": [],
+  "text_items": [
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "InstrumentSlanted-Regular",
+      "fontSize": 34.788,
+      "id": "19478B51-B278-5FE0-98DB-BD7767F4AEE8",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.0593994212962963,
+        0.06805925925925925
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0Lights off.\u00a0",
+      "textCase": "none",
+      "textColorHex": "#FBE9CF",
+      "textOpacity": 1,
+      "zIndex": 110
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "InstrumentSlanted-Regular",
+      "fontSize": 34.788,
+      "id": "3E835239-3DF4-55FC-B39A-884249C72939",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.29219791666666667,
+        0.06805925925925925
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0Quiet.\u00a0",
+      "textCase": "none",
+      "textColorHex": "#FBE9CF",
+      "textOpacity": 1,
+      "zIndex": 120
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "InstrumentSlanted-Regular",
+      "fontSize": 34.788,
+      "id": "CF8091F9-7939-53A6-A403-75FD2250CAA7",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.7078635416666667,
+        0.06805925925925925
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0Now!\u00a0",
+      "textCase": "none",
+      "textColorHex": "#FBE9CF",
+      "textOpacity": 1,
+      "zIndex": 130
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "InstrumentSlanted-Regular",
+      "fontSize": 47.76,
+      "id": "F6F5DE47-D1D7-5A8A-AC07-2F5AA5417FBF",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.5896296296296296,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.8686646990740741,
+        0.08364444444444445
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0Happy birthday,\u00a0",
+      "textCase": "none",
+      "textColorHex": "#FBE9CF",
+      "textOpacity": 1,
+      "zIndex": 140
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "InstrumentSlanted-Regular",
+      "fontSize": 47.76,
+      "id": "752D651C-C0BA-5CFF-B3E7-D1470BC6A198",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.5896296296296296,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.7971888888888888,
+        0.1917925925925926
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "Tom.",
+      "textCase": "none",
+      "textColorHex": "#FBE9CF",
+      "textOpacity": 1,
+      "zIndex": 150
+    }
+  ],
+  "version": "1"
+}
