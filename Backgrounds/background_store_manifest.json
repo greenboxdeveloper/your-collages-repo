@@ -1,6 +1,214 @@
 {
-  "version": "4.4",
+  "version": "4.5",
   "categories": [
+    {
+      "id": "birthday_pages_pr",
+      "name": "Birthday Pages",
+      "remoteFolderName": "Birthday Pages_PR",
+      "backgrounds": [
+        {
+          "id": "birthday_pages_pr__act_surprised_jpg",
+          "name": "Act Surprised",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Act Surprised.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Birthday%20Pages_PR/Act%20Surprised.jpg_store_preview.webp"
+        },
+        {
+          "id": "birthday_pages_pr__allegedly_thirty_jpg",
+          "name": "Allegedly Thirty",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Allegedly Thirty.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Birthday%20Pages_PR/Allegedly%20Thirty.jpg_store_preview.webp"
+        },
+        {
+          "id": "birthday_pages_pr__come_over_jpg",
+          "name": "Come Over",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Come Over.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Birthday%20Pages_PR/Come%20Over.jpg_store_preview.webp"
+        },
+        {
+          "id": "birthday_pages_pr__do_not_disturb_jpg",
+          "name": "Do Not Disturb",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Do Not Disturb.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Birthday%20Pages_PR/Do%20Not%20Disturb.jpg_store_preview.webp"
+        },
+        {
+          "id": "birthday_pages_pr__eighteen_jpg",
+          "name": "Eighteen",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Eighteen.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Birthday%20Pages_PR/Eighteen.jpg_store_preview.webp"
+        },
+        {
+          "id": "birthday_pages_pr__front_page_jpg",
+          "name": "Front Page",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Front Page.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Birthday%20Pages_PR/Front%20Page.jpg_store_preview.webp"
+        },
+        {
+          "id": "birthday_pages_pr__good_hands_jpg",
+          "name": "Good Hands",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Good Hands.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Birthday%20Pages_PR/Good%20Hands.jpg_store_preview.webp"
+        },
+        {
+          "id": "birthday_pages_pr__level_up_jpg",
+          "name": "Level Up",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Level Up.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Birthday%20Pages_PR/Level%20Up.jpg_store_preview.webp"
+        },
+        {
+          "id": "birthday_pages_pr__make_a_wish_jpg",
+          "name": "Make A Wish",
+          "isPremium": false,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Make a Wish_F.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Birthday%20Pages_PR/Make%20a%20Wish_F.jpg_store_preview.webp"
+        },
+        {
+          "id": "birthday_pages_pr__mama_jpg",
+          "name": "Mama",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Mama.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Birthday%20Pages_PR/Mama.jpg_store_preview.webp"
+        },
+        {
+          "id": "birthday_pages_pr__milk_first_jpg",
+          "name": "Milk First",
+          "isPremium": false,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Milk First_F.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Birthday%20Pages_PR/Milk%20First_F.jpg_store_preview.webp"
+        },
+        {
+          "id": "birthday_pages_pr__my_love_jpg",
+          "name": "My Love",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "My Love.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Birthday%20Pages_PR/My%20Love.jpg_store_preview.webp"
+        },
+        {
+          "id": "birthday_pages_pr__no_singing_please_jpg",
+          "name": "No Singing Please",
+          "isPremium": false,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "No Singing Please_F.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Birthday%20Pages_PR/No%20Singing%20Please_F.jpg_store_preview.webp"
+        },
+        {
+          "id": "birthday_pages_pr__party_upstairs_jpg",
+          "name": "Party Upstairs",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Party Upstairs.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Birthday%20Pages_PR/Party%20Upstairs.jpg_store_preview.webp"
+        },
+        {
+          "id": "birthday_pages_pr__pick_one_jpg",
+          "name": "Pick One",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Pick One.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Birthday%20Pages_PR/Pick%20One.jpg_store_preview.webp"
+        },
+        {
+          "id": "birthday_pages_pr__same_wish_jpg",
+          "name": "Same Wish",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Same Wish.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Birthday%20Pages_PR/Same%20Wish.jpg_store_preview.webp"
+        },
+        {
+          "id": "birthday_pages_pr__seven_jpg",
+          "name": "Seven",
+          "isPremium": false,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Seven_F.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Birthday%20Pages_PR/Seven_F.jpg_store_preview.webp"
+        },
+        {
+          "id": "birthday_pages_pr__sheet_cake_jpg",
+          "name": "Sheet Cake",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Sheet Cake.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Birthday%20Pages_PR/Sheet%20Cake.jpg_store_preview.webp"
+        },
+        {
+          "id": "birthday_pages_pr__thank_you_all_jpg",
+          "name": "Thank You All",
+          "isPremium": false,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Thank You All_F.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Birthday%20Pages_PR/Thank%20You%20All_F.jpg_store_preview.webp"
+        },
+        {
+          "id": "birthday_pages_pr__there_will_be_cake_jpg",
+          "name": "There Will Be Cake",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "There Will Be Cake.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Birthday%20Pages_PR/There%20Will%20Be%20Cake.jpg_store_preview.webp"
+        }
+      ],
+      "storeOrder": 3
+    },
     {
       "id": "bold_hearts",
       "name": "Bold Hearts",
@@ -144,7 +352,7 @@
           ]
         }
       ],
-      "storeOrder": 3
+      "storeOrder": 4
     },
     {
       "id": "bulk",
@@ -256,7 +464,7 @@
           ]
         }
       ],
-      "storeOrder": 4
+      "storeOrder": 5
     },
     {
       "id": "candy_doodles",
@@ -421,7 +629,7 @@
           ]
         }
       ],
-      "storeOrder": 5
+      "storeOrder": 6
     },
     {
       "id": "christmas_pages_pr",
@@ -1579,7 +1787,7 @@
           "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Christmas%20Pages_PR/Winter%20Market%206.jpg_store_preview.webp"
         }
       ],
-      "storeOrder": 6
+      "storeOrder": 7
     },
     {
       "id": "christmas_patterns_pr",
@@ -1928,7 +2136,7 @@
           ]
         }
       ],
-      "storeOrder": 7
+      "storeOrder": 8
     },
     {
       "id": "football_pages_pr",
@@ -1976,7 +2184,7 @@
           "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Football%20Pages_PR/The%20Squad.jpg_store_preview.webp"
         }
       ],
-      "storeOrder": 8
+      "storeOrder": 9
     },
     {
       "id": "halloween_patterns_pr",
@@ -2166,7 +2374,7 @@
           ]
         }
       ],
-      "storeOrder": 21
+      "storeOrder": 22
     },
     {
       "id": "large_polka_dots",
@@ -2336,7 +2544,7 @@
           ]
         }
       ],
-      "storeOrder": 9
+      "storeOrder": 10
     },
     {
       "id": "love_cards_pr",
@@ -2444,7 +2652,7 @@
           "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Love%20Cards_PR/Puppy%20Love_F.jpg_store_preview.webp"
         }
       ],
-      "storeOrder": 10
+      "storeOrder": 11
     },
     {
       "id": "love_pages_pr",
@@ -3072,7 +3280,7 @@
           "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Love%20Pages_PR/Zero%20Miles%205.jpg_store_preview.webp"
         }
       ],
-      "storeOrder": 11
+      "storeOrder": 12
     },
     {
       "id": "medium_polka_dots",
@@ -3246,7 +3454,7 @@
           ]
         }
       ],
-      "storeOrder": 12
+      "storeOrder": 13
     },
     {
       "id": "mini_polka_dots",
@@ -3414,7 +3622,7 @@
           ]
         }
       ],
-      "storeOrder": 13
+      "storeOrder": 14
     },
     {
       "id": "new_year_nights_pr",
@@ -4809,7 +5017,7 @@
           "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/New%20Year%20Pages_PR/Year%20Total%204_F.jpg_store_preview.webp"
         }
       ],
-      "storeOrder": 14
+      "storeOrder": 15
     },
     {
       "id": "ocean_sand_photos",
@@ -4978,7 +5186,7 @@
           ]
         }
       ],
-      "storeOrder": 15
+      "storeOrder": 16
     },
     {
       "id": "paper_textures",
@@ -5091,7 +5299,7 @@
           ]
         }
       ],
-      "storeOrder": 16
+      "storeOrder": 17
     },
     {
       "id": "petite_hearts",
@@ -5235,7 +5443,7 @@
           ]
         }
       ],
-      "storeOrder": 17
+      "storeOrder": 18
     },
     {
       "id": "retro_geometric",
@@ -5366,7 +5574,7 @@
           ]
         }
       ],
-      "storeOrder": 18
+      "storeOrder": 19
     },
     {
       "id": "small_polka_dots",
@@ -5534,7 +5742,7 @@
           ]
         }
       ],
-      "storeOrder": 19
+      "storeOrder": 20
     },
     {
       "id": "spooky_nights_pr",
@@ -5669,7 +5877,7 @@
           ]
         }
       ],
-      "storeOrder": 22
+      "storeOrder": 23
     },
     {
       "id": "stars_stripes_patterns",
@@ -5811,7 +6019,7 @@
           ]
         }
       ],
-      "storeOrder": 20
+      "storeOrder": 21
     },
     {
       "id": "winter_nights_pr",

@@ -1,5 +1,5 @@
 {
-  "version": "1.3",
+  "version": "1.4",
   "templates": [
     {
       "id": "christmas__candy_post",
@@ -1402,6 +1402,47 @@
       ]
     },
     {
+      "id": "birthday__act_surprised",
+      "title": "Act Surprised",
+      "category": "Birthday",
+      "category_folder": "Birthday",
+      "recipe": "Act Surprised.json",
+      "preview": "Act Surprised.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true,
+      "tags": [
+        "surprise",
+        "invitation",
+        "birthday cake",
+        "candle",
+        "green",
+        "elegant",
+        "party",
+        "story"
+      ]
+    },
+    {
+      "id": "birthday__allegedly_thirty",
+      "title": "Allegedly Thirty",
+      "category": "Birthday",
+      "category_folder": "Birthday",
+      "recipe": "Allegedly Thirty.json",
+      "preview": "Allegedly Thirty.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true,
+      "tags": [
+        "30th",
+        "30",
+        "funny",
+        "numbers",
+        "orange",
+        "modern",
+        "text",
+        "simple",
+        "yellow"
+      ]
+    },
+    {
       "id": "birthday__birthday_01",
       "title": "Birthday 01",
       "category": "Birthday",
@@ -1413,6 +1454,382 @@
       "tags": [
         "girl",
         "white"
+      ]
+    },
+    {
+      "id": "birthday__come_over",
+      "title": "Come Over",
+      "category": "Birthday",
+      "category_folder": "Birthday",
+      "recipe": "Come Over.json",
+      "preview": "Come Over.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true,
+      "tags": [
+        "invitation",
+        "party",
+        "birthday cake",
+        "red",
+        "elegant",
+        "text",
+        "card",
+        "story",
+        "simple"
+      ]
+    },
+    {
+      "id": "birthday__do_not_disturb",
+      "title": "Do Not Disturb",
+      "category": "Birthday",
+      "category_folder": "Birthday",
+      "recipe": "Do Not Disturb.json",
+      "preview": "Do Not Disturb.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true,
+      "tags": [
+        "pet",
+        "animal",
+        "funny",
+        "orange",
+        "simple",
+        "text",
+        "cute",
+        "warm"
+      ]
+    },
+    {
+      "id": "birthday__eighteen",
+      "title": "Eighteen",
+      "category": "Birthday",
+      "category_folder": "Birthday",
+      "recipe": "Eighteen.json",
+      "preview": "Eighteen.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true,
+      "tags": [
+        "18th",
+        "18",
+        "movie",
+        "night",
+        "neon",
+        "black",
+        "text",
+        "elegant"
+      ]
+    },
+    {
+      "id": "birthday__front_page",
+      "title": "Front Page",
+      "category": "Birthday",
+      "category_folder": "Birthday",
+      "recipe": "Front Page.json",
+      "preview": "Front Page.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true,
+      "tags": [
+        "newspaper",
+        "50th",
+        "50",
+        "funny",
+        "dad",
+        "vintage",
+        "black and white",
+        "text",
+        "retro"
+      ]
+    },
+    {
+      "id": "birthday__good_hands",
+      "title": "Good Hands",
+      "category": "Birthday",
+      "category_folder": "Birthday",
+      "recipe": "Good Hands.json",
+      "preview": "Good Hands.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true,
+      "tags": [
+        "grandma",
+        "90th",
+        "family",
+        "black and white",
+        "elegant",
+        "minimalist",
+        "quote",
+        "baby",
+        "simple"
+      ]
+    },
+    {
+      "id": "birthday__level_up",
+      "title": "Level Up",
+      "category": "Birthday",
+      "category_folder": "Birthday",
+      "recipe": "Level Up.json",
+      "preview": "Level Up.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true,
+      "tags": [
+        "18th",
+        "18",
+        "game",
+        "neon",
+        "blue",
+        "retro",
+        "text",
+        "story"
+      ]
+    },
+    {
+      "id": "birthday__make_a_wish",
+      "title": "Make A Wish",
+      "category": "Birthday",
+      "category_folder": "Birthday",
+      "recipe": "Make a Wish_F.json",
+      "preview": "Make a Wish_F.jpg",
+      "is_premium": false,
+      "neutral_empty_slots": true,
+      "tags": [
+        "wish",
+        "candle",
+        "kids",
+        "girl",
+        "cute",
+        "birthday cake",
+        "4th",
+        "black",
+        "green",
+        "grid"
+      ]
+    },
+    {
+      "id": "birthday__mama",
+      "title": "Mama",
+      "category": "Birthday",
+      "category_folder": "Birthday",
+      "recipe": "Mama.json",
+      "preview": "Mama.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true,
+      "tags": [
+        "mom",
+        "mother",
+        "baby",
+        "beach",
+        "ocean",
+        "elegant",
+        "minimalist",
+        "white",
+        "simple",
+        "calm"
+      ]
+    },
+    {
+      "id": "birthday__milk_first",
+      "title": "Milk First",
+      "category": "Birthday",
+      "category_folder": "Birthday",
+      "recipe": "Milk First_F.json",
+      "preview": "Milk First_F.jpg",
+      "is_premium": false,
+      "neutral_empty_slots": true,
+      "tags": [
+        "baby",
+        "1st",
+        "first",
+        "purple",
+        "balloon",
+        "kids",
+        "cute",
+        "grid",
+        "family"
+      ]
+    },
+    {
+      "id": "birthday__my_love",
+      "title": "My Love",
+      "category": "Birthday",
+      "category_folder": "Birthday",
+      "recipe": "My Love.json",
+      "preview": "My Love.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true,
+      "tags": [
+        "couple",
+        "love",
+        "romantic",
+        "boyfriend",
+        "girlfriend",
+        "husband",
+        "wife",
+        "sunset",
+        "elegant",
+        "simple"
+      ]
+    },
+    {
+      "id": "birthday__no_singing_please",
+      "title": "No Singing Please",
+      "category": "Birthday",
+      "category_folder": "Birthday",
+      "recipe": "No Singing Please_F.json",
+      "preview": "No Singing Please_F.jpg",
+      "is_premium": false,
+      "neutral_empty_slots": true,
+      "tags": [
+        "funny",
+        "blue",
+        "text",
+        "modern",
+        "simple",
+        "bold",
+        "story",
+        "card",
+        "quote"
+      ]
+    },
+    {
+      "id": "birthday__party_upstairs",
+      "title": "Party Upstairs",
+      "category": "Birthday",
+      "category_folder": "Birthday",
+      "recipe": "Party Upstairs.json",
+      "preview": "Party Upstairs.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true,
+      "tags": [
+        "invitation",
+        "party",
+        "friends",
+        "night",
+        "30th",
+        "blue",
+        "story",
+        "celebrate",
+        "cozy"
+      ]
+    },
+    {
+      "id": "birthday__pick_one",
+      "title": "Pick One",
+      "category": "Birthday",
+      "category_folder": "Birthday",
+      "recipe": "Pick One.json",
+      "preview": "Pick One.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true,
+      "tags": [
+        "contact sheet",
+        "photo booth",
+        "black and white",
+        "grid",
+        "funny",
+        "red",
+        "selfie",
+        "film strip"
+      ]
+    },
+    {
+      "id": "birthday__same_wish",
+      "title": "Same Wish",
+      "category": "Birthday",
+      "category_folder": "Birthday",
+      "recipe": "Same Wish.json",
+      "preview": "Same Wish.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true,
+      "tags": [
+        "then and now",
+        "kids",
+        "black and white",
+        "funny",
+        "candle",
+        "birthday cake",
+        "memories",
+        "black",
+        "story"
+      ]
+    },
+    {
+      "id": "birthday__seven",
+      "title": "Seven",
+      "category": "Birthday",
+      "category_folder": "Birthday",
+      "recipe": "Seven_F.json",
+      "preview": "Seven_F.jpg",
+      "is_premium": false,
+      "neutral_empty_slots": true,
+      "tags": [
+        "7th",
+        "7",
+        "kids",
+        "girl",
+        "yellow",
+        "black and white",
+        "numbers",
+        "bold",
+        "cute"
+      ]
+    },
+    {
+      "id": "birthday__sheet_cake",
+      "title": "Sheet Cake",
+      "category": "Birthday",
+      "category_folder": "Birthday",
+      "recipe": "Sheet Cake.json",
+      "preview": "Sheet Cake.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true,
+      "tags": [
+        "birthday cake",
+        "family",
+        "kids",
+        "pink",
+        "green",
+        "cute",
+        "handwriting",
+        "party"
+      ]
+    },
+    {
+      "id": "birthday__thank_you_all",
+      "title": "Thank You All",
+      "category": "Birthday",
+      "category_folder": "Birthday",
+      "recipe": "Thank You All_F.json",
+      "preview": "Thank You All_F.jpg",
+      "is_premium": false,
+      "neutral_empty_slots": true,
+      "tags": [
+        "thank you",
+        "card",
+        "party",
+        "kids",
+        "family",
+        "blue",
+        "friends",
+        "grid",
+        "greetings"
+      ]
+    },
+    {
+      "id": "birthday__there_will_be_cake",
+      "title": "There Will Be Cake",
+      "category": "Birthday",
+      "category_folder": "Birthday",
+      "recipe": "There Will Be Cake.json",
+      "preview": "There Will Be Cake.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true,
+      "tags": [
+        "invitation",
+        "party",
+        "kids",
+        "2nd",
+        "birthday cake",
+        "brown",
+        "retro",
+        "toddler",
+        "vintage"
       ]
     },
     {

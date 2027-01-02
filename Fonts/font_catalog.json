@@ -1,5 +1,5 @@
 {
-  "version": "4.5",
+  "version": "4.6",
   "categories": [
     {
       "id": "en",
@@ -105,6 +105,16 @@
           "fileName": "Bowlby One_PR.ttf",
           "remoteDirectory": "English",
           "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/bowlby-one-ofl.txt"
+        },
+        {
+          "id": "en__bricolage_grotesque",
+          "displayName": "Bricolage Grotesque",
+          "postScriptName": "BricolageGrotesque-ExtraBold",
+          "isPremium": false,
+          "source": "ota",
+          "fileName": "Bricolage Grotesque.ttf",
+          "remoteDirectory": "English",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/bricolage-grotesque-ofl.txt"
         },
         {
           "id": "en__caprasimo",
@@ -387,6 +397,16 @@
           "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/mountains-of-christmas-apache.txt"
         },
         {
+          "id": "en__nothing_you_could_do",
+          "displayName": "Nothing You Could Do",
+          "postScriptName": "NothingYouCouldDo",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Nothing You Could Do_PR.ttf",
+          "remoteDirectory": "English",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/nothing-you-could-do-ofl.txt"
+        },
+        {
           "id": "en__pacifico",
           "displayName": "Pacifico",
           "postScriptName": "Pacifico-Regular",
@@ -457,6 +477,16 @@
           "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/shrikhand-ofl.txt"
         },
         {
+          "id": "en__six_caps",
+          "displayName": "Six Caps",
+          "postScriptName": "SixCaps",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Six Caps_PR.ttf",
+          "remoteDirectory": "English",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/six-caps-ofl.txt"
+        },
+        {
           "id": "en__space_mono",
           "displayName": "Space Mono",
           "postScriptName": "SpaceMono-Bold",
@@ -477,6 +507,16 @@
           "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/specialelite-apache.txt"
         },
         {
+          "id": "en__vt323",
+          "displayName": "Vt323",
+          "postScriptName": "VT323-Regular",
+          "isPremium": false,
+          "source": "ota",
+          "fileName": "VT323.ttf",
+          "remoteDirectory": "English",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/vt323-ofl.txt"
+        },
+        {
           "id": "en__yellowtail",
           "displayName": "Yellowtail",
           "postScriptName": "Yellowtail-Regular",
@@ -485,6 +525,16 @@
           "fileName": "Yellowtail_PR.ttf",
           "remoteDirectory": "English",
           "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/yellowtail-apache.txt"
+        },
+        {
+          "id": "en__young_serif",
+          "displayName": "Young Serif",
+          "postScriptName": "YoungSerif-Regular",
+          "isPremium": false,
+          "source": "ota",
+          "fileName": "Young Serif.ttf",
+          "remoteDirectory": "English",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/young-serif-ofl.txt"
         }
       ]
     },
