@@ -1,5 +1,5 @@
 {
-  "version": "4.6",
+  "version": "4.7",
   "categories": [
     {
       "id": "en",
@@ -177,6 +177,16 @@
           "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/cormorant-garamond-ofl.txt"
         },
         {
+          "id": "en__cormorant_upright",
+          "displayName": "Cormorant Upright",
+          "postScriptName": "CormorantUpright-Medium",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Cormorant Upright_PR.ttf",
+          "remoteDirectory": "English",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/cormorant-garamond-ofl.txt"
+        },
+        {
           "id": "en__courier_prime",
           "displayName": "Courier Prime",
           "postScriptName": "CourierPrime-Bold",
@@ -267,6 +277,25 @@
           "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/homemadeapple-apache.txt"
         },
         {
+          "id": "en__im_fell_double_pica_italic",
+          "displayName": "Im Fell Double Pica Italic",
+          "postScriptName": "IM_FELL_Double_Pica_Italic",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "IM Fell Double Pica Italic_PR.ttf",
+          "remoteDirectory": "English"
+        },
+        {
+          "id": "en__imperial_script",
+          "displayName": "Imperial Script",
+          "postScriptName": "ImperialScript-Regular",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Imperial Script_PR.ttf",
+          "remoteDirectory": "English",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/dancing-script-ofl.txt"
+        },
+        {
           "id": "en__instrument_serif",
           "displayName": "Instrument Serif",
           "postScriptName": "InstrumentSerif-Regular",
@@ -295,6 +324,16 @@
           "fileName": "Inter Tight_PR.ttf",
           "remoteDirectory": "English",
           "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/inter-tight-ofl.txt"
+        },
+        {
+          "id": "en__italiana",
+          "displayName": "Italiana",
+          "postScriptName": "Italiana-Regular",
+          "isPremium": false,
+          "source": "ota",
+          "fileName": "Italiana.ttf",
+          "remoteDirectory": "English",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/License%20MBANTUL%20Font.txt"
         },
         {
           "id": "en__jastyka",
@@ -467,6 +506,16 @@
           "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/1001fonts-rhigen-eula.txt"
         },
         {
+          "id": "en__rozha_one",
+          "displayName": "Rozha One",
+          "postScriptName": "RozhaOne-Regular",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Rozha One_PR.ttf",
+          "remoteDirectory": "English",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/bowlby-one-ofl.txt"
+        },
+        {
           "id": "en__shrikhand",
           "displayName": "Shrikhand",
           "postScriptName": "Shrikhand-Regular",
@@ -505,6 +554,16 @@
           "fileName": "Special Elite_PR.ttf",
           "remoteDirectory": "English",
           "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/specialelite-apache.txt"
+        },
+        {
+          "id": "en__tenor_sans",
+          "displayName": "Tenor Sans",
+          "postScriptName": "TenorSans",
+          "isPremium": false,
+          "source": "ota",
+          "fileName": "Tenor Sans.ttf",
+          "remoteDirectory": "English",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/josefin-sans-ofl.txt"
         },
         {
           "id": "en__vt323",

@@ -1,5 +1,5 @@
 {
-  "version": "2.6",
+  "version": "2.7",
   "templates": [
     {
       "id": "carousel_christmas__slow_morning",
@@ -2428,6 +2428,7 @@
     "Football Fever",
     "Fathers Day",
     "4th July",
-    "Halloween"
+    "Halloween",
+    "Wedding"
   ]
 }

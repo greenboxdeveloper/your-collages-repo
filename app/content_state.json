@@ -3,11 +3,11 @@
   "lists": {
     "templates": {
       "path": "Templates/templates_index.json",
-      "mark": "82ae09f477c0619d"
+      "mark": "35118a6bd325b04c"
     },
     "carousels": {
       "path": "Templates/carousel_index.json",
-      "mark": "dfeb19be6cd0e340"
+      "mark": "6ffb44a88eb5d2c7"
     },
     "stickers": {
       "path": "Stickers/sticker_store_manifest.json",
@@ -15,7 +15,7 @@
     },
     "backgrounds": {
       "path": "Backgrounds/background_store_manifest.json",
-      "mark": "5f7fcf343df0bde8"
+      "mark": "d04cae33428db9c7"
     },
     "frames": {
       "path": "Frames/frame_manifest.json",
@@ -31,7 +31,7 @@
     },
     "fonts": {
       "path": "Fonts/font_catalog.json",
-      "mark": "9bd14432f0a3d4e7"
+      "mark": "9c57cb12e4f3ebaf"
     },
     "filters": {
       "path": "Filters/filter_manifest.json",

@@ -1,5 +1,5 @@
 {
-  "version": "4.6",
+  "version": "4.7",
   "categories": [
     {
       "id": "birthday_pages_pr",
@@ -3264,7 +3264,7 @@
           ]
         }
       ],
-      "storeOrder": 22
+      "storeOrder": 23
     },
     {
       "id": "large_polka_dots",
@@ -6767,7 +6767,7 @@
           ]
         }
       ],
-      "storeOrder": 23
+      "storeOrder": 24
     },
     {
       "id": "stars_stripes_patterns",
@@ -6907,6 +6907,214 @@
             "blue",
             "red"
           ]
+        }
+      ],
+      "storeOrder": 22
+    },
+    {
+      "id": "wedding_pages_pr",
+      "name": "Wedding Pages",
+      "remoteFolderName": "Wedding Pages_PR",
+      "backgrounds": [
+        {
+          "id": "wedding_pages_pr__any_minute_jpg",
+          "name": "Any Minute",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Any Minute.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Wedding%20Pages_PR/Any%20Minute.jpg_store_preview.webp"
+        },
+        {
+          "id": "wedding_pages_pr__brick_by_brick_jpg",
+          "name": "Brick By Brick",
+          "isPremium": false,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Brick by Brick_F.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Wedding%20Pages_PR/Brick%20by%20Brick_F.jpg_store_preview.webp"
+        },
+        {
+          "id": "wedding_pages_pr__cut_here_jpg",
+          "name": "Cut Here",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Cut Here.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Wedding%20Pages_PR/Cut%20Here.jpg_store_preview.webp"
+        },
+        {
+          "id": "wedding_pages_pr__end_credits_jpg",
+          "name": "End Credits",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "End Credits.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Wedding%20Pages_PR/End%20Credits.jpg_store_preview.webp"
+        },
+        {
+          "id": "wedding_pages_pr__front_row_jpg",
+          "name": "Front Row",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Front Row.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Wedding%20Pages_PR/Front%20Row.jpg_store_preview.webp"
+        },
+        {
+          "id": "wedding_pages_pr__handle_with_care_jpg",
+          "name": "Handle With Care",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Handle With Care.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Wedding%20Pages_PR/Handle%20With%20Care.jpg_store_preview.webp"
+        },
+        {
+          "id": "wedding_pages_pr__henna_night_jpg",
+          "name": "Henna Night",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Henna Night.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Wedding%20Pages_PR/Henna%20Night.jpg_store_preview.webp"
+        },
+        {
+          "id": "wedding_pages_pr__more_confetti_jpg",
+          "name": "More Confetti",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "More Confetti.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Wedding%20Pages_PR/More%20Confetti.jpg_store_preview.webp"
+        },
+        {
+          "id": "wedding_pages_pr__not_crying_jpg",
+          "name": "Not Crying",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Not Crying.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Wedding%20Pages_PR/Not%20Crying.jpg_store_preview.webp"
+        },
+        {
+          "id": "wedding_pages_pr__one_for_us_jpg",
+          "name": "One For Us",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "One for Us.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Wedding%20Pages_PR/One%20for%20Us.jpg_store_preview.webp"
+        },
+        {
+          "id": "wedding_pages_pr__one_yes_jpg",
+          "name": "One Yes",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "One Yes.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Wedding%20Pages_PR/One%20Yes.jpg_store_preview.webp"
+        },
+        {
+          "id": "wedding_pages_pr__room_service_jpg",
+          "name": "Room Service",
+          "isPremium": false,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Room Service_F.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Wedding%20Pages_PR/Room%20Service_F.jpg_store_preview.webp"
+        },
+        {
+          "id": "wedding_pages_pr__save_the_date_jpg",
+          "name": "Save The Date",
+          "isPremium": false,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Save the Date_F.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Wedding%20Pages_PR/Save%20the%20Date_F.jpg_store_preview.webp"
+        },
+        {
+          "id": "wedding_pages_pr__thank_you_jpg",
+          "name": "Thank You",
+          "isPremium": false,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Thank You_F.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Wedding%20Pages_PR/Thank%20You_F.jpg_store_preview.webp"
+        },
+        {
+          "id": "wedding_pages_pr__the_invitation_jpg",
+          "name": "The Invitation",
+          "isPremium": false,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "The Invitation_F.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Wedding%20Pages_PR/The%20Invitation_F.jpg_store_preview.webp"
+        },
+        {
+          "id": "wedding_pages_pr__they_know_everything_jpg",
+          "name": "They Know Everything",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "They Know Everything.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Wedding%20Pages_PR/They%20Know%20Everything.jpg_store_preview.webp"
+        },
+        {
+          "id": "wedding_pages_pr__three_said_yes_jpg",
+          "name": "Three Said Yes",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Three Said Yes.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Wedding%20Pages_PR/Three%20Said%20Yes.jpg_store_preview.webp"
+        },
+        {
+          "id": "wedding_pages_pr__totally_calm_jpg",
+          "name": "Totally Calm",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Totally Calm.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Wedding%20Pages_PR/Totally%20Calm.jpg_store_preview.webp"
+        },
+        {
+          "id": "wedding_pages_pr__two_in_blue_jpg",
+          "name": "Two In Blue",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Two in Blue.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Wedding%20Pages_PR/Two%20in%20Blue.jpg_store_preview.webp"
+        },
+        {
+          "id": "wedding_pages_pr__we_said_yes_jpg",
+          "name": "We Said Yes",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "We Said Yes.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Wedding%20Pages_PR/We%20Said%20Yes.jpg_store_preview.webp"
         }
       ],
       "storeOrder": 21

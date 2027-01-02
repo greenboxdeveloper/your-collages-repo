@@ -1,5 +1,5 @@
 {
-  "version": "1.4",
+  "version": "1.5",
   "templates": [
     {
       "id": "christmas__candy_post",
@@ -3051,6 +3051,444 @@
       "tags": [
         "orange"
       ]
+    },
+    {
+      "id": "wedding__any_minute",
+      "title": "Any Minute",
+      "category": "Wedding",
+      "category_folder": "Wedding",
+      "recipe": "Any Minute.json",
+      "preview": "Any Minute.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true,
+      "tags": [
+        "indian wedding",
+        "shaadi",
+        "bride",
+        "marriage",
+        "red",
+        "portrait",
+        "story",
+        "wedding day",
+        "elegant",
+        "countdown"
+      ]
+    },
+    {
+      "id": "wedding__brick_by_brick",
+      "title": "Brick By Brick",
+      "category": "Wedding",
+      "category_folder": "Wedding",
+      "recipe": "Brick by Brick_F.json",
+      "preview": "Brick by Brick_F.jpg",
+      "is_premium": false,
+      "neutral_empty_slots": true,
+      "tags": [
+        "indonesian wedding",
+        "traditional wedding",
+        "couple",
+        "marriage",
+        "bride",
+        "groom",
+        "story",
+        "orange",
+        "bold",
+        "java"
+      ]
+    },
+    {
+      "id": "wedding__cut_here",
+      "title": "Cut Here",
+      "category": "Wedding",
+      "category_folder": "Wedding",
+      "recipe": "Cut Here.json",
+      "preview": "Cut Here.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true,
+      "tags": [
+        "cake",
+        "cake cutting",
+        "reception",
+        "marriage",
+        "black and white",
+        "minimal",
+        "couple",
+        "simple",
+        "funny"
+      ]
+    },
+    {
+      "id": "wedding__end_credits",
+      "title": "End Credits",
+      "category": "Wedding",
+      "category_folder": "Wedding",
+      "recipe": "End Credits.json",
+      "preview": "End Credits.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true,
+      "tags": [
+        "movie",
+        "film",
+        "church",
+        "funny",
+        "marriage",
+        "black and white",
+        "story",
+        "family",
+        "groom"
+      ]
+    },
+    {
+      "id": "wedding__front_row",
+      "title": "Front Row",
+      "category": "Wedding",
+      "category_folder": "Wedding",
+      "recipe": "Front Row.json",
+      "preview": "Front Row.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true,
+      "tags": [
+        "indian wedding",
+        "shaadi",
+        "friends",
+        "party",
+        "guests",
+        "marriage",
+        "grid",
+        "purple",
+        "colorful",
+        "haldi"
+      ]
+    },
+    {
+      "id": "wedding__handle_with_care",
+      "title": "Handle With Care",
+      "category": "Wedding",
+      "category_folder": "Wedding",
+      "recipe": "Handle With Care.json",
+      "preview": "Handle With Care.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true,
+      "tags": [
+        "groom",
+        "groomsmen",
+        "friends",
+        "funny",
+        "bachelor party",
+        "marriage",
+        "box",
+        "label",
+        "brown",
+        "best man"
+      ]
+    },
+    {
+      "id": "wedding__henna_night",
+      "title": "Henna Night",
+      "category": "Wedding",
+      "category_folder": "Wedding",
+      "recipe": "Henna Night.json",
+      "preview": "Henna Night.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true,
+      "tags": [
+        "henna",
+        "mehndi",
+        "invitation",
+        "indian wedding",
+        "shaadi",
+        "sangeet",
+        "party",
+        "green",
+        "gold",
+        "marriage",
+        "card",
+        "story"
+      ]
+    },
+    {
+      "id": "wedding__more_confetti",
+      "title": "More Confetti",
+      "category": "Wedding",
+      "category_folder": "Wedding",
+      "recipe": "More Confetti.json",
+      "preview": "More Confetti.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true,
+      "tags": [
+        "congratulations",
+        "wish",
+        "kiss",
+        "couple",
+        "just married",
+        "black and white",
+        "marriage",
+        "blue",
+        "card",
+        "guests"
+      ]
+    },
+    {
+      "id": "wedding__not_crying",
+      "title": "Not Crying",
+      "category": "Wedding",
+      "category_folder": "Wedding",
+      "recipe": "Not Crying.json",
+      "preview": "Not Crying.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true,
+      "tags": [
+        "groom",
+        "vows",
+        "funny",
+        "movie",
+        "marriage",
+        "bride",
+        "black",
+        "subtitle",
+        "emotional"
+      ]
+    },
+    {
+      "id": "wedding__one_for_us",
+      "title": "One For Us",
+      "category": "Wedding",
+      "category_folder": "Wedding",
+      "recipe": "One for Us.json",
+      "preview": "One for Us.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true,
+      "tags": [
+        "indian wedding",
+        "shaadi",
+        "couple",
+        "bride",
+        "groom",
+        "marriage",
+        "funny",
+        "grid",
+        "mother",
+        "night"
+      ]
+    },
+    {
+      "id": "wedding__one_yes",
+      "title": "One Yes",
+      "category": "Wedding",
+      "category_folder": "Wedding",
+      "recipe": "One Yes.json",
+      "preview": "One Yes.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true,
+      "tags": [
+        "indian wedding",
+        "shaadi",
+        "bride",
+        "groom",
+        "marriage",
+        "black and white",
+        "elegant",
+        "story",
+        "couple",
+        "night"
+      ]
+    },
+    {
+      "id": "wedding__room_service",
+      "title": "Room Service",
+      "category": "Wedding",
+      "category_folder": "Wedding",
+      "recipe": "Room Service_F.json",
+      "preview": "Room Service_F.jpg",
+      "is_premium": false,
+      "neutral_empty_slots": true,
+      "tags": [
+        "honeymoon",
+        "breakfast",
+        "couple",
+        "just married",
+        "newlyweds",
+        "grid",
+        "orange",
+        "travel",
+        "cozy"
+      ]
+    },
+    {
+      "id": "wedding__save_the_date",
+      "title": "Save The Date",
+      "category": "Wedding",
+      "category_folder": "Wedding",
+      "recipe": "Save the Date_F.json",
+      "preview": "Save the Date_F.jpg",
+      "is_premium": false,
+      "neutral_empty_slots": true,
+      "tags": [
+        "invitation",
+        "invite",
+        "date",
+        "bride",
+        "groom",
+        "marriage",
+        "engagement",
+        "elegant",
+        "story",
+        "simple",
+        "card"
+      ]
+    },
+    {
+      "id": "wedding__thank_you",
+      "title": "Thank You",
+      "category": "Wedding",
+      "category_folder": "Wedding",
+      "recipe": "Thank You_F.json",
+      "preview": "Thank You_F.jpg",
+      "is_premium": false,
+      "neutral_empty_slots": true,
+      "tags": [
+        "thank you card",
+        "thanks",
+        "guests",
+        "dance",
+        "dancing",
+        "marriage",
+        "card",
+        "grid",
+        "green",
+        "party",
+        "reception"
+      ]
+    },
+    {
+      "id": "wedding__the_invitation",
+      "title": "The Invitation",
+      "category": "Wedding",
+      "category_folder": "Wedding",
+      "recipe": "The Invitation_F.json",
+      "preview": "The Invitation_F.jpg",
+      "is_premium": false,
+      "neutral_empty_slots": true,
+      "tags": [
+        "invitation",
+        "invite",
+        "card",
+        "marriage",
+        "elegant",
+        "classic",
+        "formal",
+        "minimal",
+        "bride",
+        "groom",
+        "engagement"
+      ]
+    },
+    {
+      "id": "wedding__they_know_everything",
+      "title": "They Know Everything",
+      "category": "Wedding",
+      "category_folder": "Wedding",
+      "recipe": "They Know Everything.json",
+      "preview": "They Know Everything.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true,
+      "tags": [
+        "bridesmaids",
+        "friends",
+        "bride",
+        "first look",
+        "marriage",
+        "funny",
+        "story",
+        "pink",
+        "best friends"
+      ]
+    },
+    {
+      "id": "wedding__three_said_yes",
+      "title": "Three Said Yes",
+      "category": "Wedding",
+      "category_folder": "Wedding",
+      "recipe": "Three Said Yes.json",
+      "preview": "Three Said Yes.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true,
+      "tags": [
+        "family",
+        "baby",
+        "bride",
+        "groom",
+        "marriage",
+        "kids",
+        "daughter",
+        "purple",
+        "simple"
+      ]
+    },
+    {
+      "id": "wedding__totally_calm",
+      "title": "Totally Calm",
+      "category": "Wedding",
+      "category_folder": "Wedding",
+      "recipe": "Totally Calm.json",
+      "preview": "Totally Calm.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true,
+      "tags": [
+        "groom",
+        "funny",
+        "getting ready",
+        "marriage",
+        "wedding day",
+        "story",
+        "quote",
+        "suit",
+        "simple"
+      ]
+    },
+    {
+      "id": "wedding__two_in_blue",
+      "title": "Two In Blue",
+      "category": "Wedding",
+      "category_folder": "Wedding",
+      "recipe": "Two in Blue.json",
+      "preview": "Two in Blue.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true,
+      "tags": [
+        "nigerian wedding",
+        "traditional wedding",
+        "nigeria",
+        "couple",
+        "marriage",
+        "blue",
+        "grid",
+        "bride",
+        "groom"
+      ]
+    },
+    {
+      "id": "wedding__we_said_yes",
+      "title": "We Said Yes",
+      "category": "Wedding",
+      "category_folder": "Wedding",
+      "recipe": "We Said Yes.json",
+      "preview": "We Said Yes.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true,
+      "tags": [
+        "engagement",
+        "proposal",
+        "ring",
+        "engaged",
+        "announcement",
+        "she said yes",
+        "couple",
+        "polaroid",
+        "blue",
+        "story",
+        "fiance"
+      ]
     }
   ],
   "pack_order": [
@@ -3068,6 +3506,7 @@
     "Football Fever",
     "Fathers Day",
     "4th July",
-    "Halloween"
+    "Halloween",
+    "Wedding"
   ]
 }
