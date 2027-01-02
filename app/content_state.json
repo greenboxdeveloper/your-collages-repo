@@ -7,15 +7,15 @@
     },
     "carousels": {
       "path": "Templates/carousel_index.json",
-      "mark": "6ffb44a88eb5d2c7"
+      "mark": "f492242f8b16bc8c"
     },
     "stickers": {
       "path": "Stickers/sticker_store_manifest.json",
-      "mark": "c5e63554edf96906"
+      "mark": "9034ce660822900f"
     },
     "backgrounds": {
       "path": "Backgrounds/background_store_manifest.json",
-      "mark": "d04cae33428db9c7"
+      "mark": "46aa5c36da80de1e"
     },
     "frames": {
       "path": "Frames/frame_manifest.json",

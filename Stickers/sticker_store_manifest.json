@@ -1,5 +1,5 @@
 {
-  "version": "6.4",
+  "version": "6.5",
   "categories": [
     {
       "id": "animals",
@@ -5733,7 +5733,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 47
+      "storeOrder": 48
     },
     {
       "id": "halloween_decor_pr",
@@ -5943,7 +5943,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 48
+      "storeOrder": 49
     },
     {
       "id": "halloween_party_pr",
@@ -6222,7 +6222,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 49
+      "storeOrder": 50
     },
     {
       "id": "halloween_props_pr",
@@ -6488,7 +6488,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 50
+      "storeOrder": 51
     },
     {
       "id": "hand_drawn_arrows",
@@ -6949,7 +6949,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 46
+      "storeOrder": 47
     },
     {
       "id": "kawaii_snacks_pr",
@@ -10256,7 +10256,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 51
+      "storeOrder": 52
     },
     {
       "id": "stars_stripes",
@@ -10560,7 +10560,7 @@
       ],
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
-      "storeOrder": 45
+      "storeOrder": 46
     },
     {
       "id": "tiger_roar_pr",
@@ -10762,6 +10762,62 @@
       "bannerImageUrl": null,
       "promoHeaderUrl": null,
       "storeOrder": 44
+    },
+    {
+      "id": "wedding_pages_pr",
+      "name": "Wedding Pages",
+      "count": 5,
+      "remoteFolderName": "Wedding Pages_PR",
+      "stickers": [
+        {
+          "id": "wedding_pages_pr__wed_maple_1",
+          "name": "Wed Maple 1",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Wed_Maple_1",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Wedding%20Pages_PR/Wed_Maple_1_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Wedding%20Pages_PR/Wed_Maple_1_store_preview.webp"
+        },
+        {
+          "id": "wedding_pages_pr__wed_maple_2",
+          "name": "Wed Maple 2",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Wed_Maple_2",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Wedding%20Pages_PR/Wed_Maple_2_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Wedding%20Pages_PR/Wed_Maple_2_store_preview.webp"
+        },
+        {
+          "id": "wedding_pages_pr__wed_maple_3",
+          "name": "Wed Maple 3",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Wed_Maple_3",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Wedding%20Pages_PR/Wed_Maple_3_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Wedding%20Pages_PR/Wed_Maple_3_store_preview.webp"
+        },
+        {
+          "id": "wedding_pages_pr__wed_papel_1",
+          "name": "Wed Papel 1",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Wed_Papel_1",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Wedding%20Pages_PR/Wed_Papel_1_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Wedding%20Pages_PR/Wed_Papel_1_store_preview.webp"
+        },
+        {
+          "id": "wedding_pages_pr__wed_papel_2",
+          "name": "Wed Papel 2",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Wed_Papel_2",
+          "previewWebpUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Wedding%20Pages_PR/Wed_Papel_2_preview.webp",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Stickers/Wedding%20Pages_PR/Wed_Papel_2_store_preview.webp"
+        }
+      ],
+      "bannerImageUrl": null,
+      "promoHeaderUrl": null,
+      "storeOrder": 45
     }
   ]
 }
