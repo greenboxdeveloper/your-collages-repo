@@ -1,5 +1,5 @@
 {
-  "version": "4.7",
+  "version": "4.8",
   "categories": [
     {
       "id": "en",
@@ -314,6 +314,16 @@
           "fileName": "Instrument Serif Italic_PR.ttf",
           "remoteDirectory": "English",
           "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/instrument-serif-ofl.txt"
+        },
+        {
+          "id": "en__instrument_slanted",
+          "displayName": "Instrument Slanted",
+          "postScriptName": "InstrumentSlanted-Regular",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Instrument Slanted_PR.ttf",
+          "remoteDirectory": "English",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/instrument-slanted-ofl.txt"
         },
         {
           "id": "en__inter_tight",
