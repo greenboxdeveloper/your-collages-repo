@@ -28,6 +28,15 @@
       "pin_top": true
     },
     {
+      "display_size": "small",
+      "store": "Templates",
+      "count": "all",
+      "pin_top": true,
+      "title": "Love Carousels",
+      "subtitle": "For partners, besties and pets",
+      "pack": "Love Carousels"
+    },
+    {
       "title": "Merry Christmas 🎄",
       "subtitle": "Holiday cards with your family photos",
       "display_size": "hero",
