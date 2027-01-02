@@ -1,5 +1,5 @@
 {
-  "version": "1.6",
+  "version": "1.7",
   "templates": [
     {
       "id": "christmas__candy_post",
@@ -4079,6 +4079,206 @@
       ]
     },
     {
+      "id": "photography__about_me",
+      "title": "About Me",
+      "category": "Photography",
+      "category_folder": "Photography",
+      "recipe": "About Me.json",
+      "preview": "About Me.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "photography__actual_size",
+      "title": "Actual Size",
+      "category": "Photography",
+      "category_folder": "Photography",
+      "recipe": "Actual Size.json",
+      "preview": "Actual Size.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "photography__contact",
+      "title": "Contact",
+      "category": "Photography",
+      "category_folder": "Photography",
+      "recipe": "Contact.json",
+      "preview": "Contact.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "photography__corner",
+      "title": "Corner",
+      "category": "Photography",
+      "category_folder": "Photography",
+      "recipe": "Corner_F.json",
+      "preview": "Corner_F.jpg",
+      "is_premium": false,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "photography__courses",
+      "title": "Courses",
+      "category": "Photography",
+      "category_folder": "Photography",
+      "recipe": "Courses.json",
+      "preview": "Courses.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "photography__facade",
+      "title": "Facade",
+      "category": "Photography",
+      "category_folder": "Photography",
+      "recipe": "Facade.json",
+      "preview": "Facade.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "photography__full_frame",
+      "title": "Full Frame",
+      "category": "Photography",
+      "category_folder": "Photography",
+      "recipe": "Full Frame_F.json",
+      "preview": "Full Frame_F.jpg",
+      "is_premium": false,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "photography__how_it_looked",
+      "title": "How It Looked",
+      "category": "Photography",
+      "category_folder": "Photography",
+      "recipe": "How It Looked.json",
+      "preview": "How It Looked.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "photography__kind_words",
+      "title": "Kind Words",
+      "category": "Photography",
+      "category_folder": "Photography",
+      "recipe": "Kind Words.json",
+      "preview": "Kind Words.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "photography__landscape_in_a_square",
+      "title": "Landscape In A Square",
+      "category": "Photography",
+      "category_folder": "Photography",
+      "recipe": "Landscape in a Square_F.json",
+      "preview": "Landscape in a Square_F.jpg",
+      "is_premium": false,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "photography__one_of_twenty_five",
+      "title": "One Of Twenty Five",
+      "category": "Photography",
+      "category_folder": "Photography",
+      "recipe": "One of Twenty Five.json",
+      "preview": "One of Twenty Five.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "photography__opening_friday",
+      "title": "Opening Friday",
+      "category": "Photography",
+      "category_folder": "Photography",
+      "recipe": "Opening Friday.json",
+      "preview": "Opening Friday.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "photography__pair",
+      "title": "Pair",
+      "category": "Photography",
+      "category_folder": "Photography",
+      "recipe": "Pair_F.json",
+      "preview": "Pair_F.jpg",
+      "is_premium": false,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "photography__price_list",
+      "title": "Price List",
+      "category": "Photography",
+      "category_folder": "Photography",
+      "recipe": "Price List.json",
+      "preview": "Price List.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "photography__sitting_fee",
+      "title": "Sitting Fee",
+      "category": "Photography",
+      "category_folder": "Photography",
+      "recipe": "Sitting Fee.json",
+      "preview": "Sitting Fee.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "photography__still_free",
+      "title": "Still Free",
+      "category": "Photography",
+      "category_folder": "Photography",
+      "recipe": "Still Free.json",
+      "preview": "Still Free.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "photography__three_sizes",
+      "title": "Three Sizes",
+      "category": "Photography",
+      "category_folder": "Photography",
+      "recipe": "Three Sizes.json",
+      "preview": "Three Sizes.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "photography__triptych",
+      "title": "Triptych",
+      "category": "Photography",
+      "category_folder": "Photography",
+      "recipe": "Triptych_F.json",
+      "preview": "Triptych_F.jpg",
+      "is_premium": false,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "photography__two_versions",
+      "title": "Two Versions",
+      "category": "Photography",
+      "category_folder": "Photography",
+      "recipe": "Two Versions.json",
+      "preview": "Two Versions.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
+      "id": "photography__your_photos_are_ready",
+      "title": "Your Photos Are Ready",
+      "category": "Photography",
+      "category_folder": "Photography",
+      "recipe": "Your Photos Are Ready.json",
+      "preview": "Your Photos Are Ready.jpg",
+      "is_premium": true,
+      "neutral_empty_slots": true
+    },
+    {
       "id": "wedding__any_minute",
       "title": "Any Minute",
       "category": "Wedding",
@@ -4533,6 +4733,7 @@
     "Fathers Day",
     "4th July",
     "Halloween",
+    "Photography",
     "Wedding"
   ]
 }

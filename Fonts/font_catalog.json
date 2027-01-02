@@ -1,5 +1,5 @@
 {
-  "version": "4.8",
+  "version": "4.9",
   "categories": [
     {
       "id": "en",
@@ -227,6 +227,16 @@
           "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/dm-serif-display-ofl.txt"
         },
         {
+          "id": "en__eb_garamond",
+          "displayName": "Eb Garamond",
+          "postScriptName": "EBGaramond-Regular",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "EB Garamond_PR.ttf",
+          "remoteDirectory": "English",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/cormorant-garamond-ofl.txt"
+        },
+        {
           "id": "en__embolism_spark",
           "displayName": "Embolism Spark",
           "postScriptName": "EmbolismSparkRegular",
@@ -265,6 +275,16 @@
           "fileName": "Great Vibes.ttf",
           "remoteDirectory": "English",
           "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/great-vibes-ofl.txt"
+        },
+        {
+          "id": "en__hanken_grotesk",
+          "displayName": "Hanken Grotesk",
+          "postScriptName": "HankenGrotesk-Regular",
+          "isPremium": false,
+          "source": "ota",
+          "fileName": "Hanken Grotesk.ttf",
+          "remoteDirectory": "English",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/bricolage-grotesque-ofl.txt"
         },
         {
           "id": "en__homemade_apple",
@@ -366,6 +386,16 @@
           "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/josefin-sans-ofl.txt"
         },
         {
+          "id": "en__jost",
+          "displayName": "Jost",
+          "postScriptName": "Jost-Regular",
+          "isPremium": false,
+          "source": "ota",
+          "fileName": "Jost.ttf",
+          "remoteDirectory": "English",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/1001fonts-jastyka-eula.txt"
+        },
+        {
           "id": "en__klandestin",
           "displayName": "Klandestin",
           "postScriptName": "Klandestin-Regular",
@@ -394,6 +424,16 @@
           "fileName": "Libre Barcode 128 Text_PR.ttf",
           "remoteDirectory": "English",
           "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/librebarcode128text-ofl.txt"
+        },
+        {
+          "id": "en__libre_caslon_display",
+          "displayName": "Libre Caslon Display",
+          "postScriptName": "LibreCaslonDisplay-Regular",
+          "isPremium": true,
+          "source": "ota",
+          "fileName": "Libre Caslon Display_PR.ttf",
+          "remoteDirectory": "English",
+          "licenseUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Fonts/English/dm-serif-display-ofl.txt"
         },
         {
           "id": "en__manbow_clear",

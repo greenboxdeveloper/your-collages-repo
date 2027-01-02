@@ -1,5 +1,5 @@
 {
-  "version": "3.0",
+  "version": "3.1",
   "templates": [
     {
       "id": "carousel_christmas__slow_morning",
@@ -3288,6 +3288,7 @@
     "Fathers Day",
     "4th July",
     "Halloween",
+    "Photography",
     "Wedding"
   ]
 }

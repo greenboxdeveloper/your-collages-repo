@@ -1,5 +1,5 @@
 {
-  "version": "4.8",
+  "version": "4.9",
   "categories": [
     {
       "id": "birthday_pages_pr",
@@ -3264,7 +3264,7 @@
           ]
         }
       ],
-      "storeOrder": 23
+      "storeOrder": 24
     },
     {
       "id": "large_polka_dots",
@@ -6336,6 +6336,214 @@
       "storeOrder": 18
     },
     {
+      "id": "photography_pages_pr",
+      "name": "Photography Pages",
+      "remoteFolderName": "Photography Pages_PR",
+      "backgrounds": [
+        {
+          "id": "photography_pages_pr__about_me_jpg",
+          "name": "About Me",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "About Me.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Photography%20Pages_PR/About%20Me.jpg_store_preview.webp"
+        },
+        {
+          "id": "photography_pages_pr__actual_size_jpg",
+          "name": "Actual Size",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Actual Size.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Photography%20Pages_PR/Actual%20Size.jpg_store_preview.webp"
+        },
+        {
+          "id": "photography_pages_pr__contact_jpg",
+          "name": "Contact",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Contact.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Photography%20Pages_PR/Contact.jpg_store_preview.webp"
+        },
+        {
+          "id": "photography_pages_pr__corner_jpg",
+          "name": "Corner",
+          "isPremium": false,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Corner_F.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Photography%20Pages_PR/Corner_F.jpg_store_preview.webp"
+        },
+        {
+          "id": "photography_pages_pr__courses_jpg",
+          "name": "Courses",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Courses.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Photography%20Pages_PR/Courses.jpg_store_preview.webp"
+        },
+        {
+          "id": "photography_pages_pr__facade_jpg",
+          "name": "Facade",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Facade.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Photography%20Pages_PR/Facade.jpg_store_preview.webp"
+        },
+        {
+          "id": "photography_pages_pr__full_frame_jpg",
+          "name": "Full Frame",
+          "isPremium": false,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Full Frame_F.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Photography%20Pages_PR/Full%20Frame_F.jpg_store_preview.webp"
+        },
+        {
+          "id": "photography_pages_pr__how_it_looked_jpg",
+          "name": "How It Looked",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "How It Looked.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Photography%20Pages_PR/How%20It%20Looked.jpg_store_preview.webp"
+        },
+        {
+          "id": "photography_pages_pr__kind_words_jpg",
+          "name": "Kind Words",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Kind Words.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Photography%20Pages_PR/Kind%20Words.jpg_store_preview.webp"
+        },
+        {
+          "id": "photography_pages_pr__landscape_in_a_square_jpg",
+          "name": "Landscape In A Square",
+          "isPremium": false,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Landscape in a Square_F.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Photography%20Pages_PR/Landscape%20in%20a%20Square_F.jpg_store_preview.webp"
+        },
+        {
+          "id": "photography_pages_pr__one_of_twenty_five_jpg",
+          "name": "One Of Twenty Five",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "One of Twenty Five.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Photography%20Pages_PR/One%20of%20Twenty%20Five.jpg_store_preview.webp"
+        },
+        {
+          "id": "photography_pages_pr__opening_friday_jpg",
+          "name": "Opening Friday",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Opening Friday.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Photography%20Pages_PR/Opening%20Friday.jpg_store_preview.webp"
+        },
+        {
+          "id": "photography_pages_pr__pair_jpg",
+          "name": "Pair",
+          "isPremium": false,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Pair_F.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Photography%20Pages_PR/Pair_F.jpg_store_preview.webp"
+        },
+        {
+          "id": "photography_pages_pr__price_list_jpg",
+          "name": "Price List",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Price List.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Photography%20Pages_PR/Price%20List.jpg_store_preview.webp"
+        },
+        {
+          "id": "photography_pages_pr__sitting_fee_jpg",
+          "name": "Sitting Fee",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Sitting Fee.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Photography%20Pages_PR/Sitting%20Fee.jpg_store_preview.webp"
+        },
+        {
+          "id": "photography_pages_pr__still_free_jpg",
+          "name": "Still Free",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Still Free.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Photography%20Pages_PR/Still%20Free.jpg_store_preview.webp"
+        },
+        {
+          "id": "photography_pages_pr__three_sizes_jpg",
+          "name": "Three Sizes",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Three Sizes.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Photography%20Pages_PR/Three%20Sizes.jpg_store_preview.webp"
+        },
+        {
+          "id": "photography_pages_pr__triptych_jpg",
+          "name": "Triptych",
+          "isPremium": false,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Triptych_F.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Photography%20Pages_PR/Triptych_F.jpg_store_preview.webp"
+        },
+        {
+          "id": "photography_pages_pr__two_versions_jpg",
+          "name": "Two Versions",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Two Versions.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Photography%20Pages_PR/Two%20Versions.jpg_store_preview.webp"
+        },
+        {
+          "id": "photography_pages_pr__your_photos_are_ready_jpg",
+          "name": "Your Photos Are Ready",
+          "isPremium": true,
+          "kind": "image",
+          "source": "ota",
+          "colorHex": null,
+          "fileName": "Your Photos Are Ready.jpg",
+          "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Photography%20Pages_PR/Your%20Photos%20Are%20Ready.jpg_store_preview.webp"
+        }
+      ],
+      "storeOrder": 19
+    },
+    {
       "id": "retro_geometric",
       "name": "Retro Geometric",
       "remoteFolderName": "Retro Geometric",
@@ -6464,7 +6672,7 @@
           ]
         }
       ],
-      "storeOrder": 19
+      "storeOrder": 20
     },
     {
       "id": "small_polka_dots",
@@ -6632,7 +6840,7 @@
           ]
         }
       ],
-      "storeOrder": 20
+      "storeOrder": 21
     },
     {
       "id": "spooky_nights_pr",
@@ -6767,7 +6975,7 @@
           ]
         }
       ],
-      "storeOrder": 24
+      "storeOrder": 25
     },
     {
       "id": "stars_stripes_patterns",
@@ -6909,7 +7117,7 @@
           ]
         }
       ],
-      "storeOrder": 22
+      "storeOrder": 23
     },
     {
       "id": "wedding_pages_pr",
@@ -8207,7 +8415,7 @@
           "storeThumbUrl": "https://raw.githubusercontent.com/greenboxdeveloper/your-collages-repo/main/Backgrounds/Wedding%20Pages_PR/Yes%20at%20Three%209.jpg_store_preview.webp"
         }
       ],
-      "storeOrder": 21
+      "storeOrder": 22
     },
     {
       "id": "winter_nights_pr",
