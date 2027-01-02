@@ -50,6 +50,9 @@
     }
   ],
   "editor" : {
+    "place_looks" : {
+      "EE5E6ADD-F556-480C-87B1-63A30F99D834" : { "filter_id" : "ci_noir", "intensity" : 1 }
+    },
     "divider_positions" : {
 
     },

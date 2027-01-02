@@ -79,6 +79,9 @@
     }
   ],
   "editor": {
+    "place_looks": {
+      "0": { "filter_id": "ci_noir", "intensity": 1 }
+    },
     "divider_positions": {},
     "shared_vertex_positions": {}
   },

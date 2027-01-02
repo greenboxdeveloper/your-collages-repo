@@ -161,6 +161,11 @@
     }
   ],
   "editor": {
+    "place_looks": {
+      "C61DB67B-37CD-469B-9905-38BD70874884": { "filter_id": "ci_noir", "intensity": 1 },
+      "D1C84FBF-ED92-48BA-89D7-2C629EDD5A71": { "filter_id": "ci_noir", "intensity": 1 },
+      "D381D7B7-6572-4C52-AD5B-744FF788976E": { "filter_id": "ci_noir", "intensity": 1 }
+    },
     "divider_positions": {},
     "shared_vertex_positions": {}
   },
