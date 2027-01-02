@@ -1,5 +1,5 @@
 {
-  "version": "2.8",
+  "version": "2.9",
   "templates": [
     {
       "id": "carousel_christmas__slow_morning",
@@ -1100,7 +1100,7 @@
       "title": "What The Floor Saw",
       "category": "New Year Carousels",
       "category_folder": "New Year",
-      "recipe": "What the Floor Saw.r2.json",
+      "recipe": "What the Floor Saw.r3.json",
       "preview": "What the Floor Saw.jpg",
       "is_premium": true,
       "neutral_empty_slots": true,
@@ -1793,7 +1793,7 @@
       "title": "Grandpa Was Right",
       "category": "Birthday Carousels",
       "category_folder": "Birthday",
-      "recipe": "Grandpa Was Right.json",
+      "recipe": "Grandpa Was Right.r2.json",
       "preview": "Grandpa Was Right.jpg",
       "is_premium": true,
       "neutral_empty_slots": true,
@@ -1829,7 +1829,7 @@
       "title": "Lights Off",
       "category": "Birthday Carousels",
       "category_folder": "Birthday",
-      "recipe": "Lights Off.json",
+      "recipe": "Lights Off.r2.json",
       "preview": "Lights Off.jpg",
       "is_premium": true,
       "neutral_empty_slots": true,
