@@ -3,11 +3,11 @@
   "lists": {
     "templates": {
       "path": "Templates/templates_index.json",
-      "mark": "35118a6bd325b04c"
+      "mark": "82d31e7b2d923979"
     },
     "carousels": {
       "path": "Templates/carousel_index.json",
-      "mark": "98c4f6beeda35f3e"
+      "mark": "b3cb7ab6292ce520"
     },
     "stickers": {
       "path": "Stickers/sticker_store_manifest.json",

@@ -1,5 +1,5 @@
 {
-  "version": "1.5",
+  "version": "1.6",
   "templates": [
     {
       "id": "christmas__candy_post",
@@ -11,14 +11,19 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "merry",
-        "christmas",
-        "happy",
-        "new",
-        "year",
-        "precious",
-        "moments",
-        "red"
+        "merry christmas",
+        "stamp",
+        "mail",
+        "card",
+        "greetings",
+        "candy cane",
+        "striped",
+        "family",
+        "kids",
+        "friends",
+        "happy new year",
+        "red",
+        "white"
       ]
     },
     {
@@ -31,8 +36,17 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "party",
-        "green"
+        "photo strip",
+        "family",
+        "baby",
+        "kids",
+        "snow",
+        "snowflake",
+        "christmas tree",
+        "night",
+        "cozy",
+        "green",
+        "white"
       ]
     },
     {
@@ -45,8 +59,17 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
+        "polaroid",
+        "ornament",
+        "baubles",
+        "christmas tree",
+        "family",
+        "kids",
+        "gift",
+        "scrapbook",
         "love",
-        "parkers"
+        "cozy",
+        "brown"
       ]
     },
     {
@@ -59,14 +82,16 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "season",
-        "frozen",
-        "water",
+        "cocoa",
         "snowman",
-        "party",
-        "plant",
+        "snowflake",
+        "winter",
+        "season",
+        "polaroid",
         "christmas tree",
-        "tree",
+        "family",
+        "cute",
+        "colorful",
         "blue"
       ]
     },
@@ -80,9 +105,18 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "explain",
+        "letter",
+        "funny",
+        "gingerbread",
+        "cookie",
+        "candy cane",
+        "striped",
+        "polaroid",
+        "family",
+        "kids",
+        "cute",
         "red",
-        "orange"
+        "white"
       ]
     },
     {
@@ -95,9 +129,15 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "love",
-        "christmas",
+        "film strip",
         "calendar",
+        "month",
+        "memories",
+        "recap",
+        "story",
+        "family",
+        "love",
+        "label",
         "red"
       ]
     },
@@ -111,18 +151,18 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "merry",
-        "christmas",
-        "sending",
-        "warm",
-        "lots",
-        "love",
-        "parker",
-        "family",
-        "party",
-        "plant",
+        "merry christmas",
+        "card",
+        "greetings",
+        "polaroid",
+        "candy cane",
+        "ornament",
+        "garland",
         "christmas tree",
-        "tree",
+        "couple",
+        "family",
+        "love",
+        "warm",
         "green"
       ]
     },
@@ -136,11 +176,17 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "parker",
-        "merry",
-        "peace",
+        "merry christmas",
+        "greetings",
+        "polaroid",
+        "snowflake",
         "love",
         "joy",
+        "peace",
+        "kids",
+        "pajamas",
+        "elegant",
+        "gold",
         "red"
       ]
     },
@@ -154,11 +200,18 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "season",
-        "greetings",
-        "parker",
         "family",
-        "jeans"
+        "kids",
+        "frame",
+        "garland",
+        "flowers",
+        "poinsettia",
+        "card",
+        "greetings",
+        "season",
+        "classic",
+        "cute",
+        "green"
       ]
     },
     {
@@ -171,9 +224,15 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "parker",
+        "ornament",
         "family",
         "frame",
+        "card",
+        "sparkle",
+        "glitter",
+        "night",
+        "elegant",
+        "gold",
         "blue"
       ]
     },
@@ -187,11 +246,19 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "season",
+        "present",
+        "bow",
+        "ribbon",
+        "card",
         "greetings",
-        "parker",
+        "season",
         "family",
-        "orange"
+        "kids",
+        "grid",
+        "elegant",
+        "minimalist",
+        "gold",
+        "white"
       ]
     },
     {
@@ -204,12 +271,17 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "merry",
-        "christmas",
-        "happy",
-        "new",
-        "year",
-        "orange"
+        "merry christmas",
+        "polaroid",
+        "scrapbook",
+        "family",
+        "friends",
+        "kids",
+        "happy new year",
+        "vintage",
+        "handwriting",
+        "cozy",
+        "brown"
       ]
     },
     {
@@ -222,11 +294,16 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "happy",
-        "new",
-        "year",
-        "parkers",
-        "black",
+        "happy new year",
+        "new years eve",
+        "couple",
+        "card",
+        "frame",
+        "toast",
+        "party",
+        "elegant",
+        "glam",
+        "gold",
         "blue"
       ]
     },
@@ -240,13 +317,17 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "merry",
-        "christmas",
-        "year",
-        "parker",
+        "merry christmas",
+        "happy new year",
         "family",
-        "white",
-        "orange"
+        "friends",
+        "card",
+        "greetings",
+        "photo dump",
+        "elegant",
+        "gold",
+        "red",
+        "white"
       ]
     },
     {
@@ -259,11 +340,19 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "december",
-        "parkers",
+        "film strip",
         "calendar",
+        "december",
+        "plaid",
+        "tartan",
+        "gift",
+        "family",
+        "kids",
+        "couple",
+        "cozy",
         "red",
-        "orange"
+        "green",
+        "happy holidays"
       ]
     },
     {
@@ -276,9 +365,17 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "parkers",
-        "grass",
-        "orange"
+        "family",
+        "kids",
+        "christmas tree",
+        "card",
+        "text",
+        "simple",
+        "minimalist",
+        "modern",
+        "white",
+        "red",
+        "green"
       ]
     },
     {
@@ -291,15 +388,17 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "best",
-        "night",
-        "ever",
-        "christmas",
-        "party",
-        "plant",
+        "polaroid",
+        "stamp",
+        "torn paper",
         "christmas tree",
-        "tree",
-        "orange"
+        "kids",
+        "family",
+        "memories",
+        "night",
+        "handwriting",
+        "vintage",
+        "brown"
       ]
     },
     {
@@ -312,12 +411,16 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "party",
+        "family",
         "christmas tree",
-        "plant",
-        "tree",
-        "christmas",
         "gift",
+        "card",
+        "greetings",
+        "frame",
+        "sparkle",
+        "elegant",
+        "classic",
+        "gold",
         "red"
       ]
     },
@@ -331,11 +434,17 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "christmas",
-        "happy",
-        "new",
-        "year",
-        "teal",
+        "merry christmas",
+        "polaroid",
+        "family",
+        "kids",
+        "gift",
+        "star",
+        "happy new year",
+        "memories",
+        "cozy",
+        "simple",
+        "green",
         "white"
       ]
     },
@@ -349,14 +458,16 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "santas",
-        "unfavorites",
-        "party",
-        "christmas",
-        "plant",
+        "santa",
+        "film strip",
+        "family",
+        "kids",
         "christmas tree",
-        "tree",
-        "orange"
+        "cocoa",
+        "star",
+        "funny",
+        "green",
+        "red"
       ]
     },
     {
@@ -369,13 +480,17 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
+        "santa",
+        "postcard",
+        "mail",
+        "letter",
+        "stamp",
         "greetings",
-        "noel",
+        "wish",
         "grandma",
         "grandpa",
-        "wish",
-        "love",
-        "parkers",
+        "kids",
+        "vintage",
         "white"
       ]
     },
@@ -389,9 +504,16 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "christmas",
-        "parker",
+        "merry christmas",
+        "baubles",
+        "christmas tree",
         "family",
+        "card",
+        "snow",
+        "cute",
+        "simple",
+        "minimalist",
+        "green",
         "white"
       ]
     },
@@ -405,10 +527,16 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "merry",
-        "christmas",
-        "parker",
+        "merry christmas",
+        "baubles",
+        "polaroid",
+        "candy cane",
         "family",
+        "friends",
+        "kids",
+        "card",
+        "grid",
+        "gold",
         "red"
       ]
     },
@@ -422,12 +550,15 @@
       "is_premium": false,
       "neutral_empty_slots": true,
       "tags": [
-        "tree",
-        "table",
-        "party",
-        "plant",
+        "grid",
         "christmas tree",
-        "orange",
+        "family",
+        "gift",
+        "sparkler",
+        "cocoa",
+        "memories",
+        "recap",
+        "photo dump",
         "red"
       ]
     },
@@ -441,11 +572,17 @@
       "is_premium": false,
       "neutral_empty_slots": true,
       "tags": [
-        "christmas",
-        "parker",
+        "merry christmas",
+        "candy cane",
+        "striped",
+        "couple",
         "family",
-        "party",
-        "orange"
+        "kids",
+        "cocoa",
+        "card",
+        "cute",
+        "red",
+        "white"
       ]
     },
     {
@@ -458,13 +595,16 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "merry",
-        "christmas",
-        "joyful",
-        "new",
-        "year",
-        "parker",
+        "merry christmas",
+        "christmas tree",
+        "polaroid",
         "family",
+        "star",
+        "joy",
+        "happy new year",
+        "card",
+        "memories",
+        "gold",
         "red"
       ]
     },
@@ -478,15 +618,19 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "christmas",
-        "happy",
-        "new",
-        "year",
-        "party",
-        "plant",
+        "merry christmas",
+        "polaroid",
+        "cute",
+        "kids",
+        "family",
+        "friends",
         "christmas tree",
-        "tree",
-        "orange"
+        "snowflake",
+        "happy new year",
+        "colorful",
+        "red",
+        "green",
+        "white"
       ]
     },
     {
@@ -499,12 +643,17 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
+        "merry christmas",
+        "flowers",
+        "polaroid",
+        "snowflake",
+        "family",
+        "card",
+        "greetings",
         "wish",
-        "merry",
-        "christmas",
-        "jew",
-        "year",
-        "parkers",
+        "happy new year",
+        "elegant",
+        "gold",
         "red"
       ]
     },
@@ -518,12 +667,17 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "merry",
+        "merry christmas",
+        "friends",
+        "family",
+        "kids",
+        "polaroid",
         "cheers",
-        "season",
-        "filled",
         "joy",
-        "jeans",
+        "season",
+        "invitation",
+        "vintage",
+        "sparkle",
         "red"
       ]
     },
@@ -537,17 +691,19 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "merry",
-        "christmas",
-        "happy",
-        "new",
-        "year",
-        "wishing",
-        "full",
-        "love",
-        "parker",
+        "merry christmas",
+        "gift",
+        "present",
+        "bow",
+        "couple",
         "family",
-        "orange"
+        "kids",
+        "grid",
+        "card",
+        "wish",
+        "happy new year",
+        "red",
+        "white"
       ]
     },
     {
@@ -560,11 +716,16 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "merry",
-        "christmas",
-        "parker",
+        "merry christmas",
+        "polaroid",
+        "couple",
         "family",
-        "party",
+        "pajamas",
+        "garland",
+        "poinsettia",
+        "flowers",
+        "card",
+        "elegant",
         "green"
       ]
     },
@@ -578,8 +739,16 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
+        "couple",
+        "family",
         "love",
-        "parkers",
+        "frame",
+        "star",
+        "sparkle",
+        "glitter",
+        "card",
+        "elegant",
+        "gold",
         "blue"
       ]
     },
@@ -593,13 +762,16 @@
       "is_premium": false,
       "neutral_empty_slots": true,
       "tags": [
-        "christmas",
-        "parker",
+        "merry christmas",
+        "grid",
         "family",
-        "party",
-        "plant",
+        "couple",
+        "friends",
         "christmas tree",
-        "tree",
+        "garland",
+        "snow",
+        "memories",
+        "card",
         "white"
       ]
     },
@@ -613,14 +785,18 @@
       "is_premium": false,
       "neutral_empty_slots": true,
       "tags": [
-        "pry",
-        "merry",
-        "christmas",
-        "parker",
+        "merry christmas",
+        "plaid",
         "family",
+        "kids",
+        "pajamas",
+        "matching",
+        "bow",
         "frame",
-        "cord",
-        "red"
+        "card",
+        "greetings",
+        "red",
+        "green"
       ]
     },
     {
@@ -633,17 +809,17 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
+        "merry christmas",
+        "card",
+        "letter",
+        "polaroid",
+        "family",
         "wish",
-        "merry",
-        "christmas",
-        "wishing",
         "warm",
-        "moments",
         "cozy",
-        "days",
-        "together",
-        "parkers",
-        "handwriting",
+        "text",
+        "sparkle",
+        "elegant",
         "white"
       ]
     },
@@ -657,15 +833,18 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "happy",
-        "holidays",
+        "christmas tree",
+        "grid",
+        "family",
+        "couple",
+        "star",
+        "home",
         "magic",
         "season",
-        "light",
-        "corner",
-        "home",
+        "card",
+        "gold",
         "white",
-        "orange"
+        "happy holidays"
       ]
     },
     {
@@ -678,8 +857,16 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
+        "couple",
+        "love",
+        "kiss",
+        "romantic",
         "first",
-        "christmas",
+        "string lights",
+        "polaroid",
+        "boyfriend",
+        "girlfriend",
+        "cute",
         "pink"
       ]
     },
@@ -693,10 +880,17 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
+        "couple",
+        "love",
+        "bow",
+        "frame",
+        "flowers",
+        "poinsettia",
+        "card",
         "joy",
-        "world",
-        "pink",
-        "orange"
+        "classic",
+        "elegant",
+        "pink"
       ]
     },
     {
@@ -709,14 +903,16 @@
       "is_premium": false,
       "neutral_empty_slots": true,
       "tags": [
-        "merry",
-        "parker",
-        "family",
-        "christmas",
-        "party",
-        "plant",
+        "merry christmas",
+        "reindeer",
         "christmas tree",
-        "tree",
+        "kids",
+        "baby",
+        "family",
+        "polaroid",
+        "garland",
+        "snow",
+        "cute",
         "white"
       ]
     },
@@ -730,13 +926,18 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "party",
         "gift",
-        "plant",
-        "christmas tree",
-        "tree",
-        "christmas",
-        "red"
+        "present",
+        "bow",
+        "ribbon",
+        "gingham",
+        "family",
+        "kids",
+        "couple",
+        "cozy",
+        "grid",
+        "red",
+        "white"
       ]
     },
     {
@@ -749,10 +950,15 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "new",
-        "year",
-        "eve",
+        "ticket",
         "party",
+        "new years eve",
+        "invitation",
+        "polaroid",
+        "friends",
+        "toast",
+        "retro",
+        "night out",
         "red"
       ]
     },
@@ -766,7 +972,16 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "thank",
+        "grid",
+        "recap",
+        "year in review",
+        "highlights",
+        "photo dump",
+        "memories",
+        "sparkler",
+        "friends",
+        "party",
+        "thank you",
         "brown"
       ]
     },
@@ -780,7 +995,15 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "happy",
+        "happy new year",
+        "party",
+        "party hat",
+        "friends",
+        "polaroid",
+        "celebrate",
+        "modern",
+        "text",
+        "simple",
         "red"
       ]
     },
@@ -794,7 +1017,15 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "white",
+        "party",
+        "champagne",
+        "toast",
+        "confetti",
+        "polaroid",
+        "friends",
+        "girls",
+        "cute",
+        "colorful",
         "purple"
       ]
     },
@@ -808,8 +1039,15 @@
       "is_premium": false,
       "neutral_empty_slots": true,
       "tags": [
-        "new",
-        "year",
+        "champagne",
+        "toast",
+        "party",
+        "friends",
+        "polaroid",
+        "night",
+        "sparkle",
+        "bold",
+        "simple",
         "white"
       ]
     },
@@ -823,9 +1061,16 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "new",
-        "year",
-        "orange"
+        "polaroid",
+        "memories",
+        "scrapbook",
+        "sticky note",
+        "friends",
+        "balloon",
+        "recap",
+        "photo dump",
+        "handwriting",
+        "brown"
       ]
     },
     {
@@ -839,8 +1084,14 @@
       "neutral_empty_slots": true,
       "tags": [
         "clock",
-        "dial",
-        "timepiece",
+        "midnight",
+        "new years eve",
+        "film strip",
+        "balloon",
+        "champagne",
+        "numbers",
+        "elegant",
+        "gold",
         "red"
       ]
     },
@@ -854,9 +1105,15 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "new",
-        "twenty",
-        "seven",
+        "magazine",
+        "torn paper",
+        "polaroid",
+        "balloon",
+        "friends",
+        "party",
+        "bold",
+        "colorful",
+        "retro",
         "red"
       ]
     },
@@ -870,10 +1127,16 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "kind",
-        "brave",
-        "count",
+        "letter",
+        "journal",
         "handwriting",
+        "fireworks",
+        "resolutions",
+        "quote",
+        "doodle",
+        "heart",
+        "star",
+        "simple",
         "white"
       ]
     },
@@ -887,7 +1150,16 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "happy"
+        "disco ball",
+        "happy new year",
+        "party",
+        "friends",
+        "sparkler",
+        "polaroid",
+        "glitter",
+        "glam",
+        "night out",
+        "silver"
       ]
     },
     {
@@ -900,10 +1172,15 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
+        "year in review",
         "best",
+        "journal",
+        "polaroid",
+        "handwriting",
+        "photo dump",
+        "memories",
+        "friends",
         "trip",
-        "new",
-        "home",
         "white"
       ]
     },
@@ -917,7 +1194,16 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "happy",
+        "happy new year",
+        "party",
+        "friends",
+        "polaroid",
+        "frame",
+        "star",
+        "confetti",
+        "glam",
+        "elegant",
+        "gold",
         "green"
       ]
     },
@@ -931,12 +1217,15 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "happy",
-        "new",
-        "year",
-        "fire",
-        "blue",
-        "black"
+        "happy new year",
+        "sparkler",
+        "polaroid",
+        "new years eve",
+        "night",
+        "star",
+        "party",
+        "gold",
+        "blue"
       ]
     },
     {
@@ -949,9 +1238,16 @@
       "is_premium": false,
       "neutral_empty_slots": true,
       "tags": [
-        "happy",
-        "new",
-        "year",
+        "happy new year",
+        "friends",
+        "bestie",
+        "party hat",
+        "party",
+        "photo strip",
+        "minimalist",
+        "simple",
+        "resolutions",
+        "gold",
         "white"
       ]
     },
@@ -965,9 +1261,16 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "new",
-        "year",
-        "black",
+        "champagne",
+        "toast",
+        "friends",
+        "party",
+        "polaroid",
+        "star",
+        "night",
+        "glam",
+        "elegant",
+        "sparkle",
         "blue"
       ]
     },
@@ -981,10 +1284,17 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "new",
-        "chapter",
-        "begins",
-        "black"
+        "champagne",
+        "toast",
+        "cheers",
+        "fireworks",
+        "polaroid",
+        "friends",
+        "party",
+        "fresh start",
+        "night",
+        "gold",
+        "blue"
       ]
     },
     {
@@ -997,9 +1307,15 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "happy",
-        "new",
-        "year",
+        "happy new year",
+        "family",
+        "friends",
+        "party",
+        "frame",
+        "champagne",
+        "glam",
+        "elegant",
+        "gold",
         "brown"
       ]
     },
@@ -1013,11 +1329,16 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "new",
-        "month",
         "calendar",
-        "orange",
-        "white"
+        "month",
+        "scrapbook",
+        "torn paper",
+        "polaroid",
+        "memories",
+        "fresh start",
+        "journal",
+        "sparkler",
+        "brown"
       ]
     },
     {
@@ -1030,14 +1351,17 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "new",
-        "year",
-        "eve",
-        "crew",
         "balloon",
-        "suit",
-        "pink",
-        "white"
+        "confetti",
+        "party hat",
+        "friends",
+        "invitation",
+        "polaroid",
+        "new years eve",
+        "celebrate",
+        "cute",
+        "gold",
+        "pink"
       ]
     },
     {
@@ -1050,7 +1374,16 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "black",
+        "clock",
+        "couple",
+        "love",
+        "confetti",
+        "new years eve",
+        "romantic",
+        "frame",
+        "night",
+        "elegant",
+        "gold",
         "blue"
       ]
     },
@@ -1064,11 +1397,17 @@
       "is_premium": false,
       "neutral_empty_slots": true,
       "tags": [
-        "happy",
-        "fire",
+        "happy new year",
+        "sparkler",
+        "confetti",
         "fireworks",
-        "black",
-        "blue"
+        "polaroid",
+        "new years eve",
+        "night",
+        "star",
+        "gold",
+        "blue",
+        "dark"
       ]
     },
     {
@@ -1081,12 +1420,16 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "year",
-        "first",
-        "snow",
+        "memories",
+        "recap",
+        "year in review",
+        "scrapbook",
+        "torn paper",
+        "polaroid",
+        "friends",
         "summer",
-        "nights",
-        "orange"
+        "snow",
+        "brown"
       ]
     },
     {
@@ -1099,7 +1442,16 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "list",
+        "bow",
+        "sparkler",
+        "photo dump",
+        "friends",
+        "party",
+        "minimalist",
+        "modern",
+        "aesthetic",
+        "simple",
+        "black",
         "white"
       ]
     },
@@ -1113,7 +1465,15 @@
       "is_premium": false,
       "neutral_empty_slots": true,
       "tags": [
-        "black",
+        "party",
+        "invitation",
+        "friends",
+        "balloon",
+        "new years eve",
+        "polaroid",
+        "sparkle",
+        "night",
+        "gold",
         "blue"
       ]
     },
@@ -1127,11 +1487,15 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "auld",
-        "syne",
-        "class",
-        "curtain",
-        "sofa",
+        "music",
+        "playlist",
+        "phone",
+        "friends",
+        "bestie",
+        "girls",
+        "modern",
+        "star",
+        "purple",
         "white"
       ]
     },
@@ -1145,6 +1509,15 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
+        "polaroid",
+        "friends",
+        "party",
+        "new years eve",
+        "memories",
+        "recap",
+        "night out",
+        "star",
+        "simple",
         "white"
       ]
     },
@@ -1158,9 +1531,15 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "wight",
-        "blue",
-        "black"
+        "fireworks",
+        "friends",
+        "confetti",
+        "dance",
+        "night out",
+        "new years eve",
+        "polaroid",
+        "pink",
+        "blue"
       ]
     },
     {
@@ -1173,11 +1552,16 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "nye",
-        "fire",
+        "party hat",
         "fireworks",
-        "pink",
-        "white"
+        "sparkler",
+        "confetti",
+        "polaroid",
+        "new years eve",
+        "friends",
+        "celebrate",
+        "cute",
+        "pink"
       ]
     },
     {
@@ -1190,9 +1574,15 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "new",
-        "year",
-        "black",
+        "photobooth",
+        "photo strip",
+        "film strip",
+        "fireworks",
+        "sparkler",
+        "friends",
+        "party",
+        "new years eve",
+        "night",
         "blue"
       ]
     },
@@ -1206,8 +1596,17 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "pink",
-        "white"
+        "champagne",
+        "toast",
+        "cheers",
+        "friends",
+        "bestie",
+        "party",
+        "party hat",
+        "polaroid",
+        "confetti",
+        "cute",
+        "pink"
       ]
     },
     {
@@ -1220,11 +1619,15 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
+        "mail",
+        "stamp",
         "greetings",
-        "happy",
-        "new",
-        "year",
-        "see",
+        "polaroid",
+        "friends",
+        "memories",
+        "star",
+        "vintage",
+        "handwriting",
         "white"
       ]
     },
@@ -1238,12 +1641,17 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "happy",
+        "happy new year",
+        "magazine",
+        "torn paper",
+        "scrapbook",
+        "polaroid",
+        "friends",
         "cheers",
-        "fresh",
-        "start",
-        "orange",
-        "white"
+        "fresh start",
+        "retro",
+        "colorful",
+        "brown"
       ]
     },
     {
@@ -1256,17 +1664,16 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "travel",
-        "somewhere",
-        "new",
-        "read",
-        "books",
-        "sunsets",
-        "call",
-        "mom",
-        "weekly",
-        "say",
-        "present",
+        "list",
+        "goals",
+        "planner",
+        "journal",
+        "polaroid",
+        "confetti",
+        "fresh start",
+        "text",
+        "simple",
+        "minimalist",
         "white"
       ]
     },
@@ -1280,9 +1687,18 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "last",
-        "frames",
-        "brown"
+        "film strip",
+        "camera",
+        "analog",
+        "recap",
+        "memories",
+        "friends",
+        "party",
+        "star",
+        "night",
+        "gold",
+        "brown",
+        "dark"
       ]
     },
     {
@@ -1295,10 +1711,16 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "year",
-        "shine",
-        "new",
-        "eve"
+        "new years eve",
+        "party",
+        "confetti",
+        "friends",
+        "polaroid",
+        "sparkle",
+        "glam",
+        "numbers",
+        "elegant",
+        "modern"
       ]
     },
     {
@@ -1311,11 +1733,17 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "happy",
-        "new",
-        "year",
-        "blue",
-        "black"
+        "happy new year",
+        "fireworks",
+        "friends",
+        "bestie",
+        "party hat",
+        "confetti",
+        "polaroid",
+        "party",
+        "star",
+        "gold",
+        "blue"
       ]
     },
     {
@@ -1328,10 +1756,16 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
+        "year in review",
         "month",
-        "jan",
-        "mar",
-        "jun",
+        "calendar",
+        "grid",
+        "highlights",
+        "photo dump",
+        "memories",
+        "friends",
+        "sparkler",
+        "simple",
         "white"
       ]
     },
@@ -1345,9 +1779,16 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "happy",
-        "new",
-        "year",
+        "champagne",
+        "cheers",
+        "couple",
+        "love",
+        "date night",
+        "romantic",
+        "party",
+        "polaroid",
+        "elegant",
+        "gold",
         "red"
       ]
     },
@@ -1361,8 +1802,16 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "new",
-        "year",
+        "champagne",
+        "cheers",
+        "toast",
+        "friends",
+        "bestie",
+        "party",
+        "party hat",
+        "polaroid",
+        "elegant",
+        "gold",
         "green"
       ]
     },
@@ -1376,12 +1825,17 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
+        "recap",
         "winter",
         "spring",
-        "new",
-        "yea",
         "summer",
         "autumn",
+        "grid",
+        "balloon",
+        "friends",
+        "star",
+        "photo dump",
+        "memories",
         "red"
       ]
     },
@@ -1395,10 +1849,18 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "valentine",
-        "day",
-        "pink",
-        "red"
+        "love",
+        "heart",
+        "couple",
+        "romantic",
+        "boyfriend",
+        "girlfriend",
+        "kiss",
+        "card",
+        "retro",
+        "vintage",
+        "red",
+        "pink"
       ]
     },
     {
@@ -1418,7 +1880,8 @@
         "green",
         "elegant",
         "party",
-        "story"
+        "story",
+        "happy birthday"
       ]
     },
     {
@@ -1439,7 +1902,8 @@
         "modern",
         "text",
         "simple",
-        "yellow"
+        "yellow",
+        "happy birthday"
       ]
     },
     {
@@ -1452,6 +1916,7 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
+        "happy birthday",
         "girl",
         "white"
       ]
@@ -1474,7 +1939,8 @@
         "text",
         "card",
         "story",
-        "simple"
+        "simple",
+        "happy birthday"
       ]
     },
     {
@@ -1494,7 +1960,8 @@
         "simple",
         "text",
         "cute",
-        "warm"
+        "warm",
+        "happy birthday"
       ]
     },
     {
@@ -1514,7 +1981,8 @@
         "neon",
         "black",
         "text",
-        "elegant"
+        "elegant",
+        "happy birthday"
       ]
     },
     {
@@ -1535,7 +2003,8 @@
         "vintage",
         "black and white",
         "text",
-        "retro"
+        "retro",
+        "happy birthday"
       ]
     },
     {
@@ -1556,7 +2025,8 @@
         "minimalist",
         "quote",
         "baby",
-        "simple"
+        "simple",
+        "happy birthday"
       ]
     },
     {
@@ -1576,7 +2046,8 @@
         "blue",
         "retro",
         "text",
-        "story"
+        "story",
+        "happy birthday"
       ]
     },
     {
@@ -1598,7 +2069,8 @@
         "4th",
         "black",
         "green",
-        "grid"
+        "grid",
+        "happy birthday"
       ]
     },
     {
@@ -1620,7 +2092,8 @@
         "minimalist",
         "white",
         "simple",
-        "calm"
+        "calm",
+        "happy birthday"
       ]
     },
     {
@@ -1641,7 +2114,8 @@
         "kids",
         "cute",
         "grid",
-        "family"
+        "family",
+        "happy birthday"
       ]
     },
     {
@@ -1663,7 +2137,8 @@
         "wife",
         "sunset",
         "elegant",
-        "simple"
+        "simple",
+        "happy birthday"
       ]
     },
     {
@@ -1684,7 +2159,8 @@
         "bold",
         "story",
         "card",
-        "quote"
+        "quote",
+        "happy birthday"
       ]
     },
     {
@@ -1705,7 +2181,8 @@
         "blue",
         "story",
         "celebrate",
-        "cozy"
+        "cozy",
+        "happy birthday"
       ]
     },
     {
@@ -1725,7 +2202,8 @@
         "funny",
         "red",
         "selfie",
-        "film strip"
+        "film strip",
+        "happy birthday"
       ]
     },
     {
@@ -1746,7 +2224,8 @@
         "birthday cake",
         "memories",
         "black",
-        "story"
+        "story",
+        "happy birthday"
       ]
     },
     {
@@ -1767,7 +2246,8 @@
         "black and white",
         "numbers",
         "bold",
-        "cute"
+        "cute",
+        "happy birthday"
       ]
     },
     {
@@ -1787,7 +2267,8 @@
         "green",
         "cute",
         "handwriting",
-        "party"
+        "party",
+        "happy birthday"
       ]
     },
     {
@@ -1808,7 +2289,8 @@
         "blue",
         "friends",
         "grid",
-        "greetings"
+        "greetings",
+        "happy birthday"
       ]
     },
     {
@@ -1829,7 +2311,8 @@
         "brown",
         "retro",
         "toddler",
-        "vintage"
+        "vintage",
+        "happy birthday"
       ]
     },
     {
@@ -1840,7 +2323,20 @@
       "recipe": "Candy Hearts.r2.json",
       "preview": "Candy Hearts.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "heart",
+        "candy",
+        "valentine",
+        "couple",
+        "text",
+        "message",
+        "cute",
+        "funny",
+        "boyfriend",
+        "girlfriend",
+        "pink"
+      ]
     },
     {
       "id": "love__foil_heart",
@@ -1850,7 +2346,21 @@
       "recipe": "Foil Heart_F.r2.json",
       "preview": "Foil Heart_F.jpg",
       "is_premium": false,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "heart",
+        "balloon",
+        "sky",
+        "couple",
+        "valentine",
+        "romantic",
+        "anniversary",
+        "boyfriend",
+        "girlfriend",
+        "simple",
+        "red",
+        "blue"
+      ]
     },
     {
       "id": "love__love_stamps",
@@ -1860,7 +2370,21 @@
       "recipe": "Love Stamps.r2.json",
       "preview": "Love Stamps.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "letter",
+        "mail",
+        "stamp",
+        "envelope",
+        "postcard",
+        "couple",
+        "kiss",
+        "hug",
+        "valentine",
+        "romantic",
+        "long distance",
+        "vintage"
+      ]
     },
     {
       "id": "love__box_of_chocolates",
@@ -1870,7 +2394,20 @@
       "recipe": "Box of Chocolates.r2.json",
       "preview": "Box of Chocolates.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "heart",
+        "chocolate",
+        "candy",
+        "gift",
+        "box",
+        "valentine",
+        "couple",
+        "romantic",
+        "cute",
+        "pink",
+        "red"
+      ]
     },
     {
       "id": "love__bouquet",
@@ -1880,7 +2417,20 @@
       "recipe": "Bouquet.r2.json",
       "preview": "Bouquet.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "flowers",
+        "tulip",
+        "gift",
+        "polaroid",
+        "couple",
+        "valentine",
+        "romantic",
+        "spring",
+        "mom",
+        "elegant",
+        "pink"
+      ]
     },
     {
       "id": "love__perfect_match",
@@ -1890,7 +2440,20 @@
       "recipe": "Perfect Match.r2.json",
       "preview": "Perfect Match.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "fire",
+        "flame",
+        "couple",
+        "valentine",
+        "retro",
+        "funny",
+        "boyfriend",
+        "girlfriend",
+        "anniversary",
+        "pink",
+        "red"
+      ]
     },
     {
       "id": "love__our_song",
@@ -1900,7 +2463,21 @@
       "recipe": "Our Song.r2.json",
       "preview": "Our Song.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "music",
+        "vinyl record",
+        "playlist",
+        "retro",
+        "70s",
+        "vintage",
+        "dance",
+        "couple",
+        "romantic",
+        "anniversary",
+        "orange",
+        "yellow"
+      ]
     },
     {
       "id": "love__besties_club",
@@ -1910,7 +2487,20 @@
       "recipe": "Besties Club_F.r2.json",
       "preview": "Besties Club_F.jpg",
       "is_premium": false,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "friends",
+        "bestie",
+        "best friends",
+        "girls",
+        "sister",
+        "card",
+        "funny",
+        "cute",
+        "retro",
+        "pink",
+        "blue"
+      ]
     },
     {
       "id": "love__puppy_love",
@@ -1920,7 +2510,18 @@
       "recipe": "Puppy Love_F.r2.json",
       "preview": "Puppy Love_F.jpg",
       "is_premium": false,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "pet",
+        "animal",
+        "paw",
+        "family",
+        "cute",
+        "funny",
+        "simple",
+        "label",
+        "blue"
+      ]
     },
     {
       "id": "love__bullseye",
@@ -1930,7 +2531,21 @@
       "recipe": "Bullseye.r2.json",
       "preview": "Bullseye.jpg",
       "is_premium": true,
-      "neutral_empty_slots": true
+      "neutral_empty_slots": true,
+      "tags": [
+        "heart",
+        "arrow",
+        "cupid",
+        "valentine",
+        "couple",
+        "funny",
+        "retro",
+        "boyfriend",
+        "girlfriend",
+        "game",
+        "green",
+        "red"
+      ]
     },
     {
       "id": "polaroids__pol1",
@@ -1942,10 +2557,16 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "sky",
-        "cloudy",
-        "jeans",
-        "black"
+        "friends",
+        "bestie",
+        "sunset",
+        "heart",
+        "memories",
+        "photo dump",
+        "travel",
+        "simple",
+        "black",
+        "white"
       ]
     },
     {
@@ -1958,9 +2579,16 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
+        "friends",
+        "family",
+        "love",
+        "quote",
+        "travel",
+        "trip",
         "favorite",
-        "place",
-        "jeans"
+        "memories",
+        "torn paper",
+        "white"
       ]
     },
     {
@@ -1973,7 +2601,16 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "camera"
+        "camera",
+        "photographer",
+        "portrait",
+        "photo strip",
+        "torn paper",
+        "black and white",
+        "vintage",
+        "minimalist",
+        "black",
+        "dark"
       ]
     },
     {
@@ -1986,6 +2623,15 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
+        "sunset",
+        "heart",
+        "love",
+        "hands",
+        "beach",
+        "sand",
+        "summer",
+        "romantic",
+        "torn paper",
         "orange"
       ]
     },
@@ -1999,14 +2645,17 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "that",
-        "dream",
-        "bicycle",
+        "travel",
+        "trip",
+        "vacation",
+        "airplane",
         "sky",
-        "cloudy",
-        "rocks",
-        "water",
-        "ocean"
+        "bicycle",
+        "ocean",
+        "adventure",
+        "photo dump",
+        "torn paper",
+        "teal"
       ]
     },
     {
@@ -2019,8 +2668,17 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "jeans",
-        "black"
+        "party",
+        "friends",
+        "night out",
+        "cocktail",
+        "drinks",
+        "cheers",
+        "dance",
+        "photo strip",
+        "night",
+        "black",
+        "dark"
       ]
     },
     {
@@ -2033,18 +2691,17 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "lose",
-        "yourself",
-        "sky",
-        "only",
-        "find",
-        "pieces",
-        "forgot",
-        "cisted",
+        "travel",
+        "airplane",
         "sunset",
-        "cloudy",
+        "sky",
+        "adventure",
+        "quote",
         "handwriting",
-        "grass"
+        "torn paper",
+        "calm",
+        "black",
+        "cloudy"
       ]
     },
     {
@@ -2057,13 +2714,15 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "best",
-        "happiest",
-        "moment",
-        "dessert",
-        "baked goods",
-        "cake",
+        "happy birthday",
         "birthday cake",
+        "candle",
+        "balloon",
+        "gift",
+        "party",
+        "kids",
+        "wish",
+        "cute",
         "black"
       ]
     },
@@ -2077,13 +2736,16 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "acceptance",
-        "fertile",
-        "ground",
-        "where",
-        "change",
-        "takes",
-        "root"
+        "friends",
+        "team",
+        "hands",
+        "family",
+        "quote",
+        "kind",
+        "handwriting",
+        "simple",
+        "minimalist",
+        "white"
       ]
     },
     {
@@ -2096,8 +2758,16 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "before",
-        "after",
+        "before and after",
+        "comparison",
+        "transformation",
+        "makeover",
+        "selfie",
+        "portrait",
+        "hair",
+        "glow up",
+        "text",
+        "simple",
         "brown"
       ]
     },
@@ -2111,11 +2781,17 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "best",
+        "before and after",
+        "comparison",
         "transformation",
-        "before",
-        "after",
-        "follow",
+        "makeover",
+        "glow up",
+        "hair",
+        "portrait",
+        "text",
+        "minimalist",
+        "modern",
+        "pink",
         "white"
       ]
     },
@@ -2129,8 +2805,15 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "before",
-        "after",
+        "before and after",
+        "comparison",
+        "transformation",
+        "mood",
+        "funny",
+        "portrait",
+        "text",
+        "bold",
+        "simple",
         "black"
       ]
     },
@@ -2144,9 +2827,17 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "before",
-        "after",
-        "orange"
+        "before and after",
+        "comparison",
+        "transformation",
+        "makeover",
+        "fitness",
+        "man",
+        "hair",
+        "portrait",
+        "diagonal",
+        "text",
+        "blue"
       ]
     },
     {
@@ -2159,10 +2850,17 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "after",
-        "before",
-        "white",
-        "black"
+        "before and after",
+        "comparison",
+        "transformation",
+        "hair",
+        "haircut",
+        "portrait",
+        "black and white",
+        "grid",
+        "minimalist",
+        "modern",
+        "elegant"
       ]
     },
     {
@@ -2175,10 +2873,17 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "before",
-        "after",
+        "before and after",
+        "comparison",
+        "transformation",
+        "makeup",
+        "skin care",
+        "hair",
+        "portrait",
+        "polaroid",
+        "arrow",
         "handwriting",
-        "orange"
+        "brown"
       ]
     },
     {
@@ -2191,8 +2896,16 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "before",
-        "after",
+        "before and after",
+        "comparison",
+        "transformation",
+        "hair",
+        "glow up",
+        "portrait",
+        "arrow",
+        "handwriting",
+        "simple",
+        "minimalist",
         "white"
       ]
     },
@@ -2206,9 +2919,16 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "after",
-        "before",
-        "white",
+        "before and after",
+        "comparison",
+        "transformation",
+        "makeup",
+        "skin care",
+        "beauty",
+        "portrait",
+        "plant",
+        "boho",
+        "colorful",
         "orange"
       ]
     },
@@ -2222,7 +2942,15 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "after",
+        "before and after",
+        "comparison",
+        "transformation",
+        "hair",
+        "fashion",
+        "portrait",
+        "plant",
+        "leaves",
+        "boho",
         "green",
         "white"
       ]
@@ -2237,8 +2965,15 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "before",
-        "after",
+        "before and after",
+        "comparison",
+        "transformation",
+        "makeup",
+        "beauty",
+        "portrait",
+        "arrow",
+        "modern",
+        "cute",
         "purple",
         "pink"
       ]
@@ -2253,11 +2988,15 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "diary",
-        "hill",
-        "jeans",
+        "road trip",
+        "trip",
+        "vacation",
+        "adventure",
+        "desert",
+        "couple",
+        "love",
+        "journal",
         "sky",
-        "rocks",
         "teal",
         "orange"
       ]
@@ -2272,16 +3011,19 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "around",
-        "world",
-        "boat",
-        "watercraft",
         "kayak",
-        "sky",
-        "water",
+        "boat",
         "lake",
-        "cloudy",
-        "teal"
+        "water",
+        "nature",
+        "mountain",
+        "adventure",
+        "trip",
+        "vacation",
+        "stamp",
+        "green",
+        "sky",
+        "cloudy"
       ]
     },
     {
@@ -2294,15 +3036,15 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "like",
-        "cold",
-        "water",
-        "frozen",
         "snow",
-        "hill",
+        "winter",
+        "cold",
+        "mountain",
+        "trip",
+        "vacation",
+        "portrait",
+        "photo strip",
         "sky",
-        "cloudy",
-        "fence",
         "blue"
       ]
     },
@@ -2316,10 +3058,18 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
+        "hiking",
+        "mountain",
+        "nature",
         "explore",
+        "adventure",
+        "trip",
+        "vacation",
+        "quote",
+        "pet",
+        "black",
         "sky",
-        "cloudy",
-        "hill"
+        "cloudy"
       ]
     },
     {
@@ -2332,17 +3082,16 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "follow",
-        "likes",
+        "beach",
         "sun",
         "sand",
-        "beach",
-        "swimsuit",
-        "rocks",
-        "water",
         "ocean",
-        "white",
-        "orange"
+        "sunglasses",
+        "swimsuit",
+        "vacation",
+        "portrait",
+        "rocks",
+        "white"
       ]
     },
     {
@@ -2355,17 +3104,17 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "best",
-        "ever",
-        "plant",
+        "beach",
         "palm tree",
-        "tree",
-        "sky",
-        "cloudy",
-        "swimsuit",
-        "water",
         "ocean",
-        "beach"
+        "water",
+        "pool",
+        "swimsuit",
+        "vacation",
+        "polaroid",
+        "best",
+        "black",
+        "blue"
       ]
     },
     {
@@ -2378,9 +3127,15 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "water",
+        "beach",
         "ocean",
-        "orange",
+        "water",
+        "friends",
+        "girls",
+        "swimsuit",
+        "vacation",
+        "hello",
+        "torn paper",
         "blue"
       ]
     },
@@ -2394,9 +3149,15 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
+        "beach",
         "ocean",
-        "hood",
-        "white",
+        "sand",
+        "hat",
+        "flowers",
+        "sunflower",
+        "polaroid",
+        "vacation",
+        "cute",
         "teal"
       ]
     },
@@ -2410,12 +3171,16 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "plant",
+        "beach",
         "palm tree",
-        "tree",
-        "sky",
-        "headgear",
-        "sunhat",
+        "ocean",
+        "shell",
+        "starfish",
+        "turtle",
+        "swimsuit",
+        "vacation",
+        "torn paper",
+        "hello",
         "blue"
       ]
     },
@@ -2429,6 +3194,15 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
+        "beach",
+        "flowers",
+        "hat",
+        "portrait",
+        "boho",
+        "retro",
+        "70s",
+        "hello",
+        "cute",
         "orange"
       ]
     },
@@ -2442,8 +3216,18 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "iso",
-        "black"
+        "film strip",
+        "photo strip",
+        "portrait",
+        "fashion",
+        "makeup",
+        "glam",
+        "analog",
+        "aesthetic",
+        "elegant",
+        "night",
+        "black",
+        "dark"
       ]
     },
     {
@@ -2456,7 +3240,16 @@
       "is_premium": false,
       "neutral_empty_slots": true,
       "tags": [
-        "season"
+        "season",
+        "party",
+        "cocktail",
+        "drinks",
+        "champagne",
+        "palm tree",
+        "vacation",
+        "friends",
+        "polaroid",
+        "white"
       ]
     },
     {
@@ -2469,13 +3262,18 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "snapshots",
-        "last",
         "flight",
+        "airplane",
         "sky",
         "cloudy",
+        "vacation",
+        "trip",
+        "sunset",
+        "polaroid",
+        "handwriting",
+        "simple",
         "pink",
-        "blue"
+        "purple"
       ]
     },
     {
@@ -2589,9 +3387,16 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "father",
-        "day",
-        "orange",
+        "dad",
+        "daughter",
+        "son",
+        "kids",
+        "baby",
+        "family",
+        "love",
+        "heart",
+        "polaroid",
+        "cute",
         "white"
       ]
     },
@@ -2605,11 +3410,17 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
+        "dad",
+        "daughter",
+        "kids",
+        "family",
+        "love",
+        "heart",
         "super",
         "cool",
-        "dad",
-        "pink",
-        "white"
+        "funny",
+        "cute",
+        "pink"
       ]
     },
     {
@@ -2623,9 +3434,15 @@
       "neutral_empty_slots": true,
       "tags": [
         "dad",
-        "dial",
-        "timepiece",
+        "son",
+        "family",
+        "love",
+        "heart",
+        "hands",
         "watch",
+        "text",
+        "simple",
+        "minimalist",
         "blue"
       ]
     },
@@ -2639,13 +3456,16 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "father",
-        "day",
-        "nut",
-        "sky",
-        "cloudy",
-        "grass",
+        "dad",
+        "son",
+        "kids",
+        "family",
+        "love",
         "sunset",
+        "nature",
+        "sky",
+        "photo strip",
+        "memories",
         "blue"
       ]
     },
@@ -2659,8 +3479,15 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "july",
+        "4th of july",
+        "independence day",
+        "usa",
+        "american flag",
+        "stars",
+        "polaroid",
+        "portrait",
         "happy",
+        "red",
         "white",
         "blue"
       ]
@@ -2675,12 +3502,18 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "declaration",
-        "macons",
-        "state",
+        "4th of july",
+        "independence day",
         "usa",
+        "american flag",
+        "stars",
+        "polaroid",
+        "scrapbook",
+        "torn paper",
+        "plaid",
+        "vintage",
         "red",
-        "white"
+        "blue"
       ]
     },
     {
@@ -2693,11 +3526,18 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
+        "4th of july",
+        "independence day",
         "usa",
-        "july",
-        "fire",
+        "american flag",
         "fireworks",
-        "blue"
+        "sparkler",
+        "stars",
+        "polaroid",
+        "party",
+        "friends",
+        "blue",
+        "red"
       ]
     },
     {
@@ -2710,8 +3550,17 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "flag",
-        "blue"
+        "4th of july",
+        "independence day",
+        "usa",
+        "american flag",
+        "garland",
+        "polaroid",
+        "kids",
+        "family",
+        "summer",
+        "blue",
+        "red"
       ]
     },
     {
@@ -2724,12 +3573,19 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "dom",
-        "freer",
-        "happy",
-        "free",
-        "independence",
-        "day"
+        "4th of july",
+        "independence day",
+        "usa",
+        "american flag",
+        "freedom",
+        "pet",
+        "animal",
+        "stars",
+        "text",
+        "red",
+        "white",
+        "blue",
+        "happy"
       ]
     },
     {
@@ -2742,10 +3598,17 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "independence",
-        "day",
-        "fire",
+        "4th of july",
+        "independence day",
+        "usa",
+        "american flag",
         "fireworks",
+        "sparkler",
+        "airplane",
+        "sky",
+        "photo strip",
+        "stars",
+        "red",
         "blue"
       ]
     },
@@ -2759,11 +3622,18 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
+        "4th of july",
+        "independence day",
         "usa",
-        "fire",
+        "american flag",
         "fireworks",
-        "flag",
-        "blue"
+        "sparkler",
+        "horse",
+        "grid",
+        "night",
+        "party",
+        "blue",
+        "red"
       ]
     },
     {
@@ -2776,10 +3646,16 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
+        "4th of july",
+        "independence day",
+        "usa",
+        "american flag",
+        "rocket",
+        "fireworks",
+        "grid",
         "sky",
-        "flag",
-        "cloudy",
-        "grass",
+        "minimalist",
+        "simple",
         "blue"
       ]
     },
@@ -2793,8 +3669,18 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "flag",
-        "white"
+        "4th of july",
+        "independence day",
+        "usa",
+        "american flag",
+        "eagle",
+        "grid",
+        "city",
+        "new york",
+        "stars",
+        "white",
+        "red",
+        "blue"
       ]
     },
     {
@@ -2807,9 +3693,18 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "julys",
-        "flag",
-        "white"
+        "4th of july",
+        "independence day",
+        "usa",
+        "american flag",
+        "grid",
+        "city",
+        "new york",
+        "text",
+        "stars",
+        "simple",
+        "white",
+        "happy"
       ]
     },
     {
@@ -2822,9 +3717,17 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "flag",
-        "white",
-        "blue"
+        "4th of july",
+        "independence day",
+        "usa",
+        "american flag",
+        "freedom",
+        "circle",
+        "stars",
+        "lake",
+        "simple",
+        "blue",
+        "white"
       ]
     },
     {
@@ -2837,10 +3740,18 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "flag",
+        "4th of july",
+        "independence day",
+        "usa",
+        "american flag",
+        "heart",
+        "new york",
+        "statue of liberty",
+        "beach",
         "sky",
-        "blue",
-        "red"
+        "grid",
+        "red",
+        "blue"
       ]
     },
     {
@@ -2853,14 +3764,19 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "independence",
-        "day",
-        "animal",
-        "mammal",
-        "ungulates",
+        "4th of july",
+        "independence day",
+        "usa",
+        "american flag",
+        "star",
         "horse",
+        "animal",
+        "beach",
+        "text",
+        "red",
+        "white",
         "blue",
-        "red"
+        "happy"
       ]
     },
     {
@@ -2873,10 +3789,17 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "long",
-        "live",
+        "4th of july",
+        "independence day",
         "usa",
-        "flag",
+        "american flag",
+        "rocket",
+        "fireworks",
+        "garland",
+        "polaroid",
+        "couple",
+        "friends",
+        "text",
         "blue"
       ]
     },
@@ -2890,6 +3813,15 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
+        "ghost",
+        "bat",
+        "costume",
+        "friends",
+        "family",
+        "kids",
+        "polaroid",
+        "spooky",
+        "cute",
         "purple",
         "black"
       ]
@@ -2904,8 +3836,17 @@
       "is_premium": false,
       "neutral_empty_slots": true,
       "tags": [
+        "trick or treat",
+        "ghost",
+        "pumpkin",
+        "skeleton",
+        "costume",
+        "kids",
+        "family",
+        "polaroid",
+        "spooky",
         "black",
-        "white"
+        "orange"
       ]
     },
     {
@@ -2918,8 +3859,16 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "before",
-        "after",
+        "makeup",
+        "witch",
+        "bat",
+        "spider",
+        "spiderweb",
+        "skull",
+        "photo strip",
+        "party",
+        "spooky",
+        "scary",
         "purple"
       ]
     },
@@ -2933,6 +3882,15 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
+        "costume",
+        "kids",
+        "friends",
+        "pet",
+        "polaroid",
+        "plaid",
+        "checkered",
+        "spooky",
+        "cute",
         "purple"
       ]
     },
@@ -2946,6 +3904,16 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
+        "costume",
+        "baby",
+        "kids",
+        "family",
+        "bat",
+        "spider",
+        "spiderweb",
+        "film strip",
+        "spooky",
+        "orange",
         "black"
       ]
     },
@@ -2959,10 +3927,17 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "happy",
-        "halloween",
+        "happy halloween",
+        "moon",
+        "bat",
+        "spider",
+        "skeleton",
+        "costume",
+        "kids",
+        "spooky",
+        "scary",
         "blue",
-        "black"
+        "dark"
       ]
     },
     {
@@ -2975,8 +3950,16 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "grass",
-        "white",
+        "witch",
+        "magic",
+        "potion",
+        "spiderweb",
+        "costume",
+        "kids",
+        "polaroid",
+        "pumpkin",
+        "spooky",
+        "cute",
         "yellow"
       ]
     },
@@ -2990,8 +3973,14 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "purr",
-        "grass",
+        "animal",
+        "ghost",
+        "witch",
+        "pumpkin",
+        "polaroid",
+        "funny",
+        "cute",
+        "spooky",
         "purple"
       ]
     },
@@ -3005,7 +3994,16 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
-        "grass",
+        "autumn",
+        "fall",
+        "leaves",
+        "garland",
+        "costume",
+        "kids",
+        "pet",
+        "polaroid",
+        "plaid",
+        "cute",
         "orange",
         "brown"
       ]
@@ -3020,8 +4018,17 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
+        "makeup",
+        "skull",
         "pumpkin",
-        "vegetable",
+        "candle",
+        "moon",
+        "costume",
+        "polaroid",
+        "portrait",
+        "party",
+        "scary",
+        "orange",
         "brown"
       ]
     },
@@ -3035,8 +4042,18 @@
       "is_premium": true,
       "neutral_empty_slots": true,
       "tags": [
+        "makeup",
+        "moon",
+        "spider",
+        "costume",
+        "photo strip",
+        "film strip",
+        "party",
+        "night",
+        "scary",
+        "purple",
         "black",
-        "purple"
+        "dark"
       ]
     },
     {
@@ -3049,6 +4066,15 @@
       "is_premium": false,
       "neutral_empty_slots": true,
       "tags": [
+        "pumpkin",
+        "candy",
+        "skeleton",
+        "costume",
+        "kids",
+        "friends",
+        "polaroid",
+        "spooky",
+        "cute",
         "orange"
       ]
     },

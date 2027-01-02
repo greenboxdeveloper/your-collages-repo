@@ -1,5 +1,5 @@
 {
-  "version": "2.9",
+  "version": "3.0",
   "templates": [
     {
       "id": "carousel_christmas__slow_morning",
@@ -1643,7 +1643,8 @@
         "cute",
         "birthday cake",
         "party",
-        "blue"
+        "blue",
+        "happy birthday"
       ],
       "after": "birthday__act_surprised"
     },
@@ -1679,7 +1680,8 @@
         "pink",
         "party",
         "colorful",
-        "surprise"
+        "surprise",
+        "happy birthday"
       ],
       "after": "birthday__allegedly_thirty"
     },
@@ -1715,7 +1717,8 @@
         "red",
         "modern",
         "magazine",
-        "story"
+        "story",
+        "happy birthday"
       ],
       "after": "birthday__birthday_01"
     },
@@ -1749,7 +1752,8 @@
         "black and white",
         "minimalist",
         "family",
-        "kids"
+        "kids",
+        "happy birthday"
       ],
       "after": "birthday__do_not_disturb"
     },
@@ -1784,7 +1788,8 @@
         "story",
         "5th",
         "blue",
-        "simple"
+        "simple",
+        "happy birthday"
       ],
       "after": "birthday__eighteen"
     },
@@ -1820,7 +1825,8 @@
         "yellow",
         "memories",
         "cozy",
-        "elegant"
+        "elegant",
+        "happy birthday"
       ],
       "after": "birthday__good_hands"
     },
@@ -1854,7 +1860,8 @@
         "gold",
         "elegant",
         "story",
-        "couple"
+        "couple",
+        "happy birthday"
       ],
       "after": "birthday__level_up"
     },
@@ -1888,7 +1895,8 @@
         "elegant",
         "warm",
         "food",
-        "wine"
+        "wine",
+        "happy birthday"
       ],
       "after": "birthday__make_a_wish"
     },
@@ -1926,7 +1934,8 @@
         "black",
         "orange",
         "photo dump",
-        "recap"
+        "recap",
+        "happy birthday"
       ],
       "after": "birthday__milk_first"
     },
@@ -1962,7 +1971,8 @@
         "story",
         "32nd",
         "elegant",
-        "photo dump"
+        "photo dump",
+        "happy birthday"
       ],
       "after": "birthday__my_love"
     },
@@ -1997,7 +2007,8 @@
         "black",
         "red",
         "31",
-        "elegant"
+        "elegant",
+        "happy birthday"
       ],
       "after": "birthday__party_upstairs"
     },
@@ -2033,7 +2044,8 @@
         "vintage",
         "blue",
         "gold",
-        "family"
+        "family",
+        "happy birthday"
       ],
       "after": "birthday__pick_one"
     },
@@ -2070,7 +2082,8 @@
         "family",
         "simple",
         "story",
-        "text"
+        "text",
+        "happy birthday"
       ],
       "after": "birthday__same_wish"
     },
@@ -2106,7 +2119,8 @@
         "yellow",
         "story",
         "cozy",
-        "food"
+        "food",
+        "happy birthday"
       ],
       "after": "birthday__sheet_cake"
     },
@@ -2142,7 +2156,8 @@
         "red",
         "4th",
         "toddler",
-        "memories"
+        "memories",
+        "happy birthday"
       ],
       "after": "birthday__thank_you_all"
     },
@@ -2167,6 +2182,19 @@
         "Two Lines_s5.jpg",
         "Two Lines_s6.jpg"
       ],
+      "tags": [
+        "map",
+        "train",
+        "city",
+        "couple",
+        "relationship",
+        "love story",
+        "anniversary",
+        "story",
+        "numbers",
+        "modern",
+        "colorful"
+      ],
       "after": "love__bullseye"
     },
     {
@@ -2190,6 +2218,19 @@
         "Loves Me_s5.jpg",
         "Loves Me_s6.jpg"
       ],
+      "tags": [
+        "daisy",
+        "flowers",
+        "couple",
+        "valentine",
+        "romantic",
+        "spring",
+        "cute",
+        "drawing",
+        "story",
+        "blue",
+        "yellow"
+      ],
       "after": "love__bullseye"
     },
     {
@@ -2211,6 +2252,20 @@
         "Dear You_s3.jpg",
         "Dear You_s4.jpg",
         "Dear You_s5.jpg"
+      ],
+      "tags": [
+        "letter",
+        "mail",
+        "envelope",
+        "stamp",
+        "typewriter",
+        "couple",
+        "valentine",
+        "romantic",
+        "long distance",
+        "vintage",
+        "text",
+        "story"
       ],
       "after": "love__bullseye"
     },
@@ -2234,6 +2289,18 @@
         "Friendship Bracelet_s4.jpg",
         "Friendship Bracelet_s5.jpg"
       ],
+      "tags": [
+        "friends",
+        "bestie",
+        "best friends",
+        "girls",
+        "sister",
+        "beads",
+        "letter",
+        "cute",
+        "colorful",
+        "photo dump"
+      ],
       "after": "love__bullseye"
     },
     {
@@ -2255,6 +2322,19 @@
         "Zero Miles_s3.jpg",
         "Zero Miles_s4.jpg",
         "Zero Miles_s5.jpg"
+      ],
+      "tags": [
+        "long distance",
+        "airport",
+        "airplane",
+        "travel",
+        "trip",
+        "couple",
+        "relationship",
+        "romantic",
+        "sunset",
+        "night",
+        "story"
       ],
       "after": "love__bullseye"
     },
@@ -2279,6 +2359,19 @@
         "Red Thread_s5.jpg",
         "Red Thread_s6.jpg"
       ],
+      "tags": [
+        "couple",
+        "romantic",
+        "relationship",
+        "anniversary",
+        "minimalist",
+        "simple",
+        "elegant",
+        "calm",
+        "beach",
+        "story",
+        "white"
+      ],
       "after": "love__bullseye"
     },
     {
@@ -2301,6 +2394,18 @@
         "I Was Never Here_s4.jpg",
         "I Was Never Here_s5.jpg"
       ],
+      "tags": [
+        "pet",
+        "animal",
+        "paw",
+        "funny",
+        "cute",
+        "home",
+        "checkered",
+        "photo dump",
+        "story",
+        "green"
+      ],
       "after": "love__bullseye"
     },
     {
@@ -2321,6 +2426,19 @@
         "Closer_s2.jpg",
         "Closer_s3.jpg",
         "Closer_s4.jpg"
+      ],
+      "tags": [
+        "coffee",
+        "cafe",
+        "date",
+        "couple",
+        "relationship",
+        "romantic",
+        "cozy",
+        "minimalist",
+        "morning",
+        "story",
+        "brown"
       ],
       "after": "love__bullseye"
     },
@@ -2344,6 +2462,20 @@
         "Spaghetti for Two_s4.jpg",
         "Spaghetti for Two_s5.jpg"
       ],
+      "tags": [
+        "food",
+        "pasta",
+        "dinner",
+        "cooking",
+        "kitchen",
+        "recipe",
+        "date night",
+        "couple",
+        "gingham",
+        "cozy",
+        "story",
+        "red"
+      ],
       "after": "love__bullseye"
     },
     {
@@ -2365,6 +2497,19 @@
         "Double Feature_s3.jpg",
         "Double Feature_s4.jpg",
         "Double Feature_s5.jpeg"
+      ],
+      "tags": [
+        "movie",
+        "film",
+        "popcorn",
+        "ticket",
+        "theater",
+        "movie night",
+        "date night",
+        "couple",
+        "retro",
+        "story",
+        "red"
       ],
       "after": "love__bullseye"
     },
@@ -2389,6 +2534,18 @@
         "Left at My Place_s5.jpg",
         "Left at My Place_s6.jpg"
       ],
+      "tags": [
+        "home",
+        "moving",
+        "couple",
+        "relationship",
+        "boyfriend",
+        "girlfriend",
+        "funny",
+        "cute",
+        "cozy",
+        "story"
+      ],
       "after": "love__bullseye"
     },
     {
@@ -2409,6 +2566,19 @@
         "Table for One_s2.jpg",
         "Table for One_s3.jpg",
         "Table for One_s4.jpg"
+      ],
+      "tags": [
+        "self love",
+        "self care",
+        "dinner",
+        "food",
+        "wine",
+        "restaurant",
+        "candle",
+        "single",
+        "elegant",
+        "story",
+        "green"
       ],
       "after": "love__bullseye"
     },
