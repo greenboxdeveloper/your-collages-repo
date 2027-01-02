@@ -1,0 +1,138 @@
+{
+  "chrome": {
+    "background_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "background_hazy_blur_radius": 48,
+    "background_image_name": "birthday_pages_pr__milk_first_jpg",
+    "border_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "border_corner_radius": 0.0,
+    "border_width": 40.741,
+    "canvas_aspect": 0.8,
+    "canvas_ratio_preset": "4:5",
+    "editor_canvas_min_side": 400,
+    "has_background_image": true
+  },
+  "dependencies": [
+    {
+      "asset_ref": "Milk First_F.jpg",
+      "id": "birthday_pages_pr__milk_first_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Birthday%20Pages_PR/Milk%20First_F.jpg"
+    },
+    {
+      "id": "YoungSerif-Regular",
+      "type": "font"
+    }
+  ],
+  "editor": {
+    "divider_positions": {},
+    "shared_vertex_positions": {}
+  },
+  "layout": {
+    "category": "Classic",
+    "dividers": [],
+    "id": "classic_17",
+    "isPremium": false,
+    "name": "Collage 17",
+    "shared_vertices": [],
+    "slots": [
+      {
+        "id": "slot_0",
+        "n_rect": [
+          0,
+          0,
+          0.5,
+          1
+        ]
+      },
+      {
+        "id": "slot_1",
+        "n_rect": [
+          0.5,
+          0,
+          0.5,
+          0.5
+        ]
+      },
+      {
+        "id": "slot_2",
+        "n_rect": [
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ]
+      }
+    ],
+    "type": "grid"
+  },
+  "stickers": [],
+  "text_items": [
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "YoungSerif-Regular",
+      "fontSize": 28.007,
+      "id": "60219172-B952-5DC7-8838-AE3673B2BBF6",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.7370370370370369,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.35276851851851854,
+        0.06382222222222222
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0Milk\u00a0",
+      "textCase": "none",
+      "textColorHex": "#54409E",
+      "textOpacity": 1,
+      "zIndex": 110
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "YoungSerif-Regular",
+      "fontSize": 28.007,
+      "id": "3E1BFD92-067B-5803-9582-5A74BA7A6B0B",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.7370370370370369,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.3667388888888889,
+        0.11567407407407407
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "first.",
+      "textCase": "none",
+      "textColorHex": "#54409E",
+      "textOpacity": 1,
+      "zIndex": 120
+    }
+  ],
+  "version": "1"
+}

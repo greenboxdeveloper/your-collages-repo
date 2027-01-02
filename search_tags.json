@@ -1923,6 +1923,256 @@
     }
   },
   "carousels": {
+    "carousel_birthday__all_aboard": {
+      "add": [
+        "train",
+        "kids",
+        "toddler",
+        "3rd",
+        "friends",
+        "colorful",
+        "cute",
+        "birthday cake",
+        "party",
+        "blue"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_birthday__best_gift_ever": {
+      "add": [
+        "gift",
+        "present",
+        "friends",
+        "best",
+        "bestie",
+        "torn paper",
+        "green",
+        "pink",
+        "party",
+        "colorful",
+        "surprise"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_birthday__dad_user_manual": {
+      "add": [
+        "dad",
+        "father",
+        "daughter",
+        "son",
+        "funny",
+        "kids",
+        "family",
+        "red",
+        "modern",
+        "magazine",
+        "story"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_birthday__every_month_bigger": {
+      "add": [
+        "baby",
+        "1st",
+        "first",
+        "month",
+        "numbers",
+        "black and white",
+        "minimalist",
+        "family",
+        "kids"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_birthday__good_boy": {
+      "add": [
+        "pet",
+        "animal",
+        "beach",
+        "ocean",
+        "funny",
+        "cute",
+        "story",
+        "5th",
+        "blue",
+        "simple"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_birthday__grandpa_was_right": {
+      "add": [
+        "grandpa",
+        "family",
+        "quote",
+        "story",
+        "recipe",
+        "warm",
+        "green",
+        "yellow",
+        "memories",
+        "cozy",
+        "elegant"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_birthday__lights_off": {
+      "add": [
+        "surprise",
+        "candle",
+        "sparkler",
+        "night",
+        "birthday cake",
+        "party",
+        "black",
+        "gold",
+        "elegant",
+        "story",
+        "couple"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_birthday__long_table": {
+      "add": [
+        "dinner",
+        "party",
+        "friends",
+        "family",
+        "string lights",
+        "toast",
+        "night",
+        "elegant",
+        "warm",
+        "food",
+        "wine"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_birthday__nobody_went_home": {
+      "add": [
+        "party",
+        "friends",
+        "night out",
+        "dance",
+        "21st",
+        "disco ball",
+        "neon",
+        "black",
+        "orange",
+        "photo dump",
+        "recap"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_birthday__not_getting_up": {
+      "add": [
+        "morning",
+        "party hat",
+        "funny",
+        "minimalist",
+        "white",
+        "simple",
+        "calm",
+        "story",
+        "32nd",
+        "elegant",
+        "photo dump"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_birthday__not_sharing": {
+      "add": [
+        "birthday cake",
+        "candle",
+        "selfie",
+        "funny",
+        "modern",
+        "magazine",
+        "black",
+        "red",
+        "31",
+        "elegant"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_birthday__one_long_candle": {
+      "add": [
+        "candle",
+        "grandpa",
+        "dad",
+        "75th",
+        "memories",
+        "story",
+        "polaroid",
+        "vintage",
+        "blue",
+        "gold",
+        "family"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_birthday__sung_softly": {
+      "add": [
+        "music",
+        "kids",
+        "daughter",
+        "dad",
+        "morning",
+        "8th",
+        "candle",
+        "cozy",
+        "family",
+        "simple",
+        "story",
+        "text"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_birthday__two_cups_of_patience": {
+      "add": [
+        "mom",
+        "mother",
+        "kitchen",
+        "recipe",
+        "daughter",
+        "kids",
+        "family",
+        "yellow",
+        "story",
+        "cozy",
+        "food"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_birthday__you_can_stay": {
+      "add": [
+        "sister",
+        "brother",
+        "kids",
+        "family",
+        "story",
+        "funny",
+        "red",
+        "4th",
+        "toddler",
+        "memories"
+      ],
+      "auto": [],
+      "remove": []
+    },
     "carousel_christmas__24_to_1": {
       "add": [
         "countdown",
@@ -9759,6 +10009,35 @@
       ],
       "remove": []
     },
+    "birthday__act_surprised": {
+      "add": [
+        "surprise",
+        "invitation",
+        "birthday cake",
+        "candle",
+        "green",
+        "elegant",
+        "party",
+        "story"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "birthday__allegedly_thirty": {
+      "add": [
+        "30th",
+        "30",
+        "funny",
+        "numbers",
+        "orange",
+        "modern",
+        "text",
+        "simple",
+        "yellow"
+      ],
+      "auto": [],
+      "remove": []
+    },
     "birthday__birthday_01": {
       "_fp": "7445842b5940",
       "add": [],
@@ -9766,6 +10045,274 @@
         "girl",
         "white"
       ],
+      "remove": []
+    },
+    "birthday__come_over": {
+      "add": [
+        "invitation",
+        "party",
+        "birthday cake",
+        "red",
+        "elegant",
+        "text",
+        "card",
+        "story",
+        "simple"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "birthday__do_not_disturb": {
+      "add": [
+        "pet",
+        "animal",
+        "funny",
+        "orange",
+        "simple",
+        "text",
+        "cute",
+        "warm"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "birthday__eighteen": {
+      "add": [
+        "18th",
+        "18",
+        "movie",
+        "night",
+        "neon",
+        "black",
+        "text",
+        "elegant"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "birthday__front_page": {
+      "add": [
+        "newspaper",
+        "50th",
+        "50",
+        "funny",
+        "dad",
+        "vintage",
+        "black and white",
+        "text",
+        "retro"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "birthday__good_hands": {
+      "add": [
+        "grandma",
+        "90th",
+        "family",
+        "black and white",
+        "elegant",
+        "minimalist",
+        "quote",
+        "baby",
+        "simple"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "birthday__level_up": {
+      "add": [
+        "18th",
+        "18",
+        "game",
+        "neon",
+        "blue",
+        "retro",
+        "text",
+        "story"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "birthday__make_a_wish": {
+      "add": [
+        "wish",
+        "candle",
+        "kids",
+        "girl",
+        "cute",
+        "birthday cake",
+        "4th",
+        "black",
+        "green",
+        "grid"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "birthday__mama": {
+      "add": [
+        "mom",
+        "mother",
+        "baby",
+        "beach",
+        "ocean",
+        "elegant",
+        "minimalist",
+        "white",
+        "simple",
+        "calm"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "birthday__milk_first": {
+      "add": [
+        "baby",
+        "1st",
+        "first",
+        "purple",
+        "balloon",
+        "kids",
+        "cute",
+        "grid",
+        "family"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "birthday__my_love": {
+      "add": [
+        "couple",
+        "love",
+        "romantic",
+        "boyfriend",
+        "girlfriend",
+        "husband",
+        "wife",
+        "sunset",
+        "elegant",
+        "simple"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "birthday__no_singing_please": {
+      "add": [
+        "funny",
+        "blue",
+        "text",
+        "modern",
+        "simple",
+        "bold",
+        "story",
+        "card",
+        "quote"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "birthday__party_upstairs": {
+      "add": [
+        "invitation",
+        "party",
+        "friends",
+        "night",
+        "30th",
+        "blue",
+        "story",
+        "celebrate",
+        "cozy"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "birthday__pick_one": {
+      "add": [
+        "contact sheet",
+        "photo booth",
+        "black and white",
+        "grid",
+        "funny",
+        "red",
+        "selfie",
+        "film strip"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "birthday__same_wish": {
+      "add": [
+        "then and now",
+        "kids",
+        "black and white",
+        "funny",
+        "candle",
+        "birthday cake",
+        "memories",
+        "black",
+        "story"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "birthday__seven": {
+      "add": [
+        "7th",
+        "7",
+        "kids",
+        "girl",
+        "yellow",
+        "black and white",
+        "numbers",
+        "bold",
+        "cute"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "birthday__sheet_cake": {
+      "add": [
+        "birthday cake",
+        "family",
+        "kids",
+        "pink",
+        "green",
+        "cute",
+        "handwriting",
+        "party"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "birthday__thank_you_all": {
+      "add": [
+        "thank you",
+        "card",
+        "party",
+        "kids",
+        "family",
+        "blue",
+        "friends",
+        "grid",
+        "greetings"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "birthday__there_will_be_cake": {
+      "add": [
+        "invitation",
+        "party",
+        "kids",
+        "2nd",
+        "birthday cake",
+        "brown",
+        "retro",
+        "toddler",
+        "vintage"
+      ],
+      "auto": [],
       "remove": []
     },
     "christmas__candy_post": {

@@ -1,10 +1,28 @@
 {
  "ar": {
+  "18": [],
+  "18th": [],
+  "1st": [],
   "2027": [],
+  "21st": [],
+  "2nd": [],
+  "30": [],
+  "30th": [],
+  "31": [],
+  "32nd": [],
+  "3rd": [],
   "4th": "الرابع",
   "4th july": "4 يوليو",
+  "50": [],
+  "50th": [],
+  "5th": [],
   "60s": [],
+  "7": [],
   "70s": [],
+  "75th": [],
+  "7th": [],
+  "8th": [],
+  "90th": [],
   "acceptance": "القبول",
   "across": [],
   "admit": "قبول",
@@ -106,6 +124,9 @@
    "فيونكة"
   ],
   "bowling": "لعبة البولينج",
+  "boyfriend": [
+   "حبيب"
+  ],
   "brave": "الشجاعين",
   "breakfast": [
    "وجبة الإفطار",
@@ -113,6 +134,9 @@
   ],
   "brew": "البيرة",
   "bright": "ملونة",
+  "brother": [
+   "أخ"
+  ],
   "brown": "اللون البني",
   "bubbles": "الفقاعات",
   "bubbly": "فقاعات",
@@ -228,6 +252,7 @@
    "الألعاب النارية",
    "الفوانيس"
   ],
+  "contact sheet": [],
   "cookie": [
    "بسكويت"
   ],
@@ -283,6 +308,9 @@
    "رقص"
   ],
   "dartboard": "لوحة الدارت",
+  "daughter": [
+   "ابنة"
+  ],
   "day": "اليوم",
   "days": "الأيام",
   "dear": "عزيزي",
@@ -442,6 +470,9 @@
   "gingerbread": "البسكويت القلوي",
   "gingham": "قماش جيندمينغ",
   "girl": "فتاة",
+  "girlfriend": [
+   "حبيبة"
+  ],
   "girls": [
    "فتيات"
   ],
@@ -523,11 +554,17 @@
   "hotdog": "هوت دوغ",
   "hour": "ساعة",
   "hung": [],
+  "husband": [
+   "زوج"
+  ],
   "ice cream": "الآيس كريم",
   "independence": "الاستقلال",
   "independence day badges": "شارات يوم الاستقلال",
   "ins": [],
   "insect": "حشرة",
+  "invitation": [
+   "دعوة"
+  ],
   "iso": "iso",
   "issue": [],
   "ivy": "البلوط",
@@ -685,6 +722,11 @@
   ],
   "morning brew": "قهوة الصباح",
   "most": [],
+  "mother": [
+   "أمي",
+   "أم",
+   "ماما"
+  ],
   "motivation": [
    "التحفيز"
   ],
@@ -700,6 +742,7 @@
    "الطبيعة"
   ],
   "naughty": [],
+  "neon": [],
   "new year": [
    "رأس السنة الجديدة",
    "رأس السنة"
@@ -777,6 +820,7 @@
    "حفلة",
    "حفل"
   ],
+  "party hat": [],
   "patch": "شريط ملصق",
   "patchwork": [
    "قطع من القماش",
@@ -872,6 +916,9 @@
    "كومبيوتر بطانية",
    "بطانية"
   ],
+  "quote": [
+   "اقتباس"
+  ],
   "ransom": "الرهن",
   "read": "قراءة",
   "recap": [
@@ -959,6 +1006,7 @@
   "see": "رؤية",
   "self": [],
   "self care": [],
+  "selfie": [],
   "sending": "الإرسال",
   "seven": "سبعة",
   "shellfish": "المأكولات البحرية",
@@ -975,6 +1023,9 @@
   ],
   "simple": [
    "بسيط"
+  ],
+  "sister": [
+   "أخت"
   ],
   "six": "ستة",
   "sky": "السماء",
@@ -1003,6 +1054,9 @@
   "soda": "الصودا",
   "sofa": "أريكة",
   "somewhere": "مكان ما",
+  "son": [
+   "ابن"
+  ],
   "song": [
    "أغنية"
   ],
@@ -1099,12 +1153,16 @@
   ],
   "textures": "ملمسات",
   "thank": "شكر",
+  "thank you": [
+   "شكرا"
+  ],
   "that": "ذلك",
   "the": "ال",
   "theater": [
    "المسرح",
    "مسرح"
   ],
+  "then and now": [],
   "ticket": [
    "تذكرة"
   ],
@@ -1188,6 +1246,9 @@
    "ملونة بالأبيض",
    "أبيض"
   ],
+  "wife": [
+   "زوجة"
+  ],
   "wight": "الوزن",
   "wine": "النبيذ",
   "winner": [
@@ -1218,11 +1279,29 @@
   "yourself": "نفسك"
  },
  "da": {
+  "18": [],
+  "18th": [],
+  "1st": [],
   "2027": [],
+  "21st": [],
+  "2nd": [],
+  "30": [],
+  "30th": [],
+  "31": [],
+  "32nd": [],
+  "3rd": [],
   "4th": "4",
   "4th july": "4 juli",
+  "50": [],
+  "50th": [],
+  "5th": [],
   "60s": [],
+  "7": [],
   "70s": [],
+  "75th": [],
+  "7th": [],
+  "8th": [],
+  "90th": [],
   "acceptance": "accept",
   "across": [],
   "admit": "at indrømme",
@@ -1310,12 +1389,18 @@
    "sløjfe"
   ],
   "bowling": "bowling",
+  "boyfriend": [
+   "kæreste"
+  ],
   "brave": "modige",
   "breakfast": [
    "morgenmad"
   ],
   "brew": "bryg",
   "bright": "lyse",
+  "brother": [
+   "bror"
+  ],
   "brown": "brunt",
   "bubbles": "bobler",
   "bubbly": "bobler",
@@ -1414,6 +1499,7 @@
   "confetti": [
    "konfetti"
   ],
+  "contact sheet": [],
   "cookie": [
    "kage",
    "kiks"
@@ -1466,6 +1552,9 @@
    "danse"
   ],
   "dartboard": "darttræ",
+  "daughter": [
+   "datter"
+  ],
   "day": "dag",
   "days": "dage",
   "dear": "kære",
@@ -1607,6 +1696,9 @@
   "gingerbread": "julekage",
   "gingham": "gingham",
   "girl": "pige",
+  "girlfriend": [
+   "kæreste"
+  ],
   "girls": [
    "piger"
   ],
@@ -1669,11 +1761,17 @@
   "hotdog": "hotdog",
   "hour": "time",
   "hung": [],
+  "husband": [
+   "mand"
+  ],
   "ice cream": "is",
   "independence": "uafhængighed",
   "independence day badges": "uafhængighedsdag mærker",
   "ins": [],
   "insect": "insekt",
+  "invitation": [
+   "invitation"
+  ],
   "iso": "iso",
   "issue": [],
   "ivy": "ivær",
@@ -1816,6 +1914,7 @@
   "morning": "morgen",
   "morning brew": "morgenbryg",
   "most": [],
+  "mother": "mor",
   "motivation": [
    "motivation"
   ],
@@ -1831,6 +1930,7 @@
    "natur"
   ],
   "naughty": [],
+  "neon": [],
   "new year": [
    "nytår",
    "nytårsaften"
@@ -1897,6 +1997,7 @@
   "parker": "parker",
   "parkers": "parkører",
   "party": "fest",
+  "party hat": [],
   "patch": "lapp",
   "patchwork": [
    "patchwork"
@@ -1974,6 +2075,9 @@
   "quilt": [
    "quilt",
    "dyne"
+  ],
+  "quote": [
+   "citat"
   ],
   "ransom": "løsesum",
   "read": "læst",
@@ -2053,6 +2157,7 @@
   "see": "se",
   "self": [],
   "self care": [],
+  "selfie": [],
   "sending": "at sende",
   "seven": "syv",
   "shellfish": "skaldyr",
@@ -2067,6 +2172,9 @@
   "simple": [
    "simpelt",
    "enkel"
+  ],
+  "sister": [
+   "søster"
   ],
   "six": "seks",
   "sky": "himmel",
@@ -2091,6 +2199,9 @@
   "soda": "sodavand",
   "sofa": "sofa",
   "somewhere": "sted",
+  "son": [
+   "søn"
+  ],
   "song": [
    "sang"
   ],
@@ -2174,11 +2285,15 @@
   ],
   "textures": "teksturer",
   "thank": "tak",
+  "thank you": [
+   "tak"
+  ],
   "that": "det",
   "the": "den",
   "theater": [
    "teater"
   ],
+  "then and now": [],
   "ticket": "billet",
   "tiger roar": "tigerbrøl",
   "time": [],
@@ -2247,6 +2362,9 @@
   "what": [],
   "where": "hvor",
   "white": "hvidt",
+  "wife": [
+   "kone"
+  ],
   "wight": "vægt",
   "wine": "vin",
   "winner": [
@@ -2272,11 +2390,29 @@
   "yourself": "dig selv"
  },
  "de": {
+  "18": [],
+  "18th": [],
+  "1st": [],
   "2027": [],
+  "21st": [],
+  "2nd": [],
+  "30": [],
+  "30th": [],
+  "31": [],
+  "32nd": [],
+  "3rd": [],
   "4th": "4",
   "4th july": "dem 4 juli",
+  "50": [],
+  "50th": [],
+  "5th": [],
   "60s": [],
+  "7": [],
   "70s": [],
+  "75th": [],
+  "7th": [],
+  "8th": [],
+  "90th": [],
   "acceptance": "akzeptanz",
   "across": [],
   "admit": "zulassen",
@@ -2365,12 +2501,18 @@
    "schleife"
   ],
   "bowling": "bowling",
+  "boyfriend": [
+   "freund"
+  ],
   "brave": "mutigen",
   "breakfast": [
    "frühstück"
   ],
   "brew": "bier",
   "bright": "hellen",
+  "brother": [
+   "bruder"
+  ],
   "brown": "braun",
   "bubbles": "blasen",
   "bubbly": "schaum",
@@ -2468,6 +2610,7 @@
   "confetti": [
    "konfetti"
   ],
+  "contact sheet": [],
   "cookie": [
    "kekse",
    "cookie"
@@ -2520,6 +2663,9 @@
    "tanzen"
   ],
   "dartboard": "dartscheibe",
+  "daughter": [
+   "tochter"
+  ],
   "day": "tag",
   "days": "tagen",
   "dear": "liebling",
@@ -2659,6 +2805,9 @@
   "gingerbread": "lebkuchen",
   "gingham": "eine gingham",
   "girl": "einem mädchen",
+  "girlfriend": [
+   "freundin"
+  ],
   "girls": [
    "mädchen"
   ],
@@ -2720,11 +2869,18 @@
   "hotdog": "hotdog",
   "hour": "einer stunde",
   "hung": [],
+  "husband": [
+   "ehemann",
+   "mann"
+  ],
   "ice cream": "eis",
   "independence": "unabhängigkeit",
   "independence day badges": "unabhängigkeitstag abzeichen",
   "ins": [],
   "insect": "insekt",
+  "invitation": [
+   "einladung"
+  ],
   "iso": "iso",
   "issue": [],
   "ivy": "efeu",
@@ -2869,6 +3025,7 @@
   "morning": "morgen",
   "morning brew": "morgentee",
   "most": [],
+  "mother": "mama",
   "motivation": [
    "motivation"
   ],
@@ -2885,6 +3042,7 @@
    "natur"
   ],
   "naughty": [],
+  "neon": [],
   "new year": [
    "neujahr",
    "silvester"
@@ -2950,6 +3108,7 @@
   "parker": "parker",
   "parkers": "parkern",
   "party": "party",
+  "party hat": [],
   "patch": "patch",
   "patchwork": [
    "patchwork",
@@ -3030,6 +3189,10 @@
   "quilt": [
    "decke"
   ],
+  "quote": [
+   "zitat",
+   "spruch"
+  ],
   "ransom": "lösegeld",
   "read": "gelesen",
   "recap": [
@@ -3109,6 +3272,7 @@
   "see": "sehen",
   "self": [],
   "self care": [],
+  "selfie": [],
   "sending": "versenden",
   "seven": "sieben",
   "shellfish": "meeresfrüchten",
@@ -3121,6 +3285,9 @@
   "silver": "silber",
   "simple": [
    "einfach"
+  ],
+  "sister": [
+   "schwester"
   ],
   "six": "sechs",
   "sky": "himmel",
@@ -3147,6 +3314,9 @@
   "soda": "limonade",
   "sofa": "sofa",
   "somewhere": "irgendwo",
+  "son": [
+   "sohn"
+  ],
   "song": [
    "lied"
   ],
@@ -3231,11 +3401,16 @@
   ],
   "textures": "texturen",
   "thank": "dank",
+  "thank you": [
+   "danke",
+   "dankeschön"
+  ],
   "that": "dem",
   "the": "dem",
   "theater": [
    "theater"
   ],
+  "then and now": [],
   "ticket": "ticket",
   "tiger roar": "tigerbrüllen",
   "time": [],
@@ -3303,6 +3478,10 @@
   "what": [],
   "where": "wo",
   "white": "weiß",
+  "wife": [
+   "ehefrau",
+   "frau"
+  ],
   "wight": "gewicht",
   "wine": "wein",
   "winner": [
@@ -3328,11 +3507,29 @@
   "yourself": "dir selbst"
  },
  "es": {
+  "18": [],
+  "18th": [],
+  "1st": [],
   "2027": [],
+  "21st": [],
+  "2nd": [],
+  "30": [],
+  "30th": [],
+  "31": [],
+  "32nd": [],
+  "3rd": [],
   "4th": "el cuarto",
   "4th july": "el 4 de julio",
+  "50": [],
+  "50th": [],
+  "5th": [],
   "60s": [],
+  "7": [],
   "70s": [],
+  "75th": [],
+  "7th": [],
+  "8th": [],
+  "90th": [],
   "acceptance": "aceptación",
   "across": [],
   "admit": "admitir",
@@ -3421,12 +3618,18 @@
    "moño"
   ],
   "bowling": "bolos",
+  "boyfriend": [
+   "novio"
+  ],
   "brave": "valiente",
   "breakfast": [
    "desayuno"
   ],
   "brew": "cerveza",
   "bright": "colores brillantes",
+  "brother": [
+   "hermano"
+  ],
   "brown": "marrón",
   "bubbles": "burbujas",
   "bubbly": "burbujas",
@@ -3525,6 +3728,7 @@
   "confetti": [
    "confeti"
   ],
+  "contact sheet": [],
   "cookie": [
    "galleta"
   ],
@@ -3576,6 +3780,9 @@
    "baile"
   ],
   "dartboard": "tablero de dardos",
+  "daughter": [
+   "hija"
+  ],
   "day": "el día",
   "days": "días",
   "dear": "querido",
@@ -3717,6 +3924,9 @@
   "gingerbread": "galletas de jengibre",
   "gingham": "cuadros a cuadros",
   "girl": "una chica",
+  "girlfriend": [
+   "novia"
+  ],
   "girls": [
    "chicas"
   ],
@@ -3779,11 +3989,18 @@
   "hotdog": "hot dog",
   "hour": "hora",
   "hung": [],
+  "husband": [
+   "marido",
+   "esposo"
+  ],
   "ice cream": "helado",
   "independence": "independencia",
   "independence day badges": "insignias del día de la independencia",
   "ins": [],
   "insect": "insecto",
+  "invitation": [
+   "invitación"
+  ],
   "iso": "iso",
   "issue": [],
   "ivy": "helecho",
@@ -3922,6 +4139,7 @@
   "morning": "la mañana",
   "morning brew": "la bebida matutina",
   "most": [],
+  "mother": "mamá",
   "motivation": [
    "motivación"
   ],
@@ -3937,6 +4155,7 @@
    "naturaleza"
   ],
   "naughty": [],
+  "neon": [],
   "new year": [
    "el año nuevo",
    "nochevieja",
@@ -4004,6 +4223,7 @@
   "parker": "parker",
   "parkers": "parkers",
   "party": "fiesta",
+  "party hat": [],
   "patch": "parche",
   "patchwork": [
    "patchwork"
@@ -4081,6 +4301,10 @@
   "quilt": [
    "una colagería manta",
    "alfombra de acolchado"
+  ],
+  "quote": [
+   "frase",
+   "cita"
   ],
   "ransom": "rescate",
   "read": "leído",
@@ -4161,6 +4385,7 @@
   "see": "ver",
   "self": [],
   "self care": [],
+  "selfie": [],
   "sending": "envío",
   "seven": "siete",
   "shellfish": "mariscos",
@@ -4174,6 +4399,9 @@
   "simple": [
    "simple",
    "sencillo"
+  ],
+  "sister": [
+   "hermana"
   ],
   "six": "seis",
   "sky": "cielo",
@@ -4199,6 +4427,9 @@
   "soda": "refresco",
   "sofa": "sofá",
   "somewhere": "algún lugar",
+  "son": [
+   "hijo"
+  ],
   "song": [
    "canción"
   ],
@@ -4283,11 +4514,15 @@
   ],
   "textures": "texturas",
   "thank": "gracias",
+  "thank you": [
+   "gracias"
+  ],
   "that": "eso",
   "the": "el",
   "theater": [
    "teatro"
   ],
+  "then and now": [],
   "ticket": "billete",
   "tiger roar": "el rugido de tigre",
   "time": [],
@@ -4356,6 +4591,10 @@
   "what": [],
   "where": "dónde",
   "white": "blanco",
+  "wife": [
+   "esposa",
+   "mujer"
+  ],
   "wight": "peso",
   "wine": "vino",
   "winner": [
@@ -4381,11 +4620,29 @@
   "yourself": "contigo mismo"
  },
  "fi": {
+  "18": [],
+  "18th": [],
+  "1st": [],
   "2027": [],
+  "21st": [],
+  "2nd": [],
+  "30": [],
+  "30th": [],
+  "31": [],
+  "32nd": [],
+  "3rd": [],
   "4th": "jossa on 4",
   "4th july": "4 heinäkuuta",
+  "50": [],
+  "50th": [],
+  "5th": [],
   "60s": [],
+  "7": [],
   "70s": [],
+  "75th": [],
+  "7th": [],
+  "8th": [],
+  "90th": [],
   "acceptance": "hyväksynnällä",
   "across": [],
   "admit": "jossa on myöntäminen",
@@ -4479,6 +4736,9 @@
    "rusetti"
   ],
   "bowling": "bolliinnista",
+  "boyfriend": [
+   "poikaystävä"
+  ],
   "brave": "rohkeiden",
   "breakfast": [
    "aamiaisella",
@@ -4486,6 +4746,9 @@
   ],
   "brew": "oluen",
   "bright": "kirkkailla",
+  "brother": [
+   "veli"
+  ],
   "brown": "ruskealla",
   "bubbles": "kuplien",
   "bubbly": "kuplivaa sisältäen",
@@ -4591,6 +4854,7 @@
    "confettilla",
    "konfetit"
   ],
+  "contact sheet": [],
   "cookie": [
    "keksi",
    "pikkuleipä"
@@ -4642,6 +4906,9 @@
    "tanssia"
   ],
   "dartboard": "jossa on keilapöytä",
+  "daughter": [
+   "tytär"
+  ],
   "day": "päivästä",
   "days": "päivistä",
   "dear": "rakkaan",
@@ -4790,6 +5057,9 @@
   "gingerbread": "piparkakkua sisältävänä",
   "gingham": "ginghamillä",
   "girl": "tytön",
+  "girlfriend": [
+   "tyttöystävä"
+  ],
   "girls": [
    "tytöistä",
    "tytöt"
@@ -4853,11 +5123,17 @@
   "hotdog": "hotdogilla",
   "hour": "tunnin",
   "hung": [],
+  "husband": [
+   "aviomies"
+  ],
   "ice cream": "jäätelön",
   "independence": "itsenäisyydestä",
   "independence day badges": "itsenäisyyspäivän merkkipäälly",
   "ins": [],
   "insect": "hyönteisen",
+  "invitation": [
+   "kutsu"
+  ],
   "iso": "iso n",
   "issue": [],
   "ivy": "sammaleella",
@@ -5003,6 +5279,7 @@
   "morning": "aamun",
   "morning brew": "aamupennun",
   "most": [],
+  "mother": "äidin",
   "motivation": [
    "vaikutin"
   ],
@@ -5021,6 +5298,7 @@
    "luonto"
   ],
   "naughty": [],
+  "neon": [],
   "new year": [
    "uudenvuodesta",
    "uudenvuodenaatto",
@@ -5092,6 +5370,7 @@
   "parker": "parkerin",
   "parkers": "parkkeeraajien",
   "party": "juhlista",
+  "party hat": [],
   "patch": "jossa on lappu",
   "patchwork": [
    "tilkkutäkki"
@@ -5175,6 +5454,10 @@
    "peiton kanssa",
    "tikkipeitto"
   ],
+  "quote": [
+   "lainaus",
+   "sitaatti"
+  ],
   "ransom": "pantion",
   "read": "jossa on luettu",
   "recap": [
@@ -5256,6 +5539,7 @@
   "see": "näkyvillä",
   "self": [],
   "self care": [],
+  "selfie": [],
   "sending": "lähetyksestä",
   "seven": "seitsemän",
   "shellfish": "äyriäisistä",
@@ -5270,6 +5554,9 @@
   "simple": [
    "yksinkertaisella",
    "yksinkertainen"
+  ],
+  "sister": [
+   "sisko"
   ],
   "six": "kuudella",
   "sky": "taivaalla",
@@ -5296,6 +5583,9 @@
   "soda": "sokerimaidolla",
   "sofa": "sohvan",
   "somewhere": "jossain",
+  "son": [
+   "poika"
+  ],
   "song": [
    "kappaleella",
    "laulu"
@@ -5384,12 +5674,16 @@
   ],
   "textures": "tekstuurien",
   "thank": "kiitoksen",
+  "thank you": [
+   "kiitos"
+  ],
   "that": "sen",
   "the": "jossa on",
   "theater": [
    "teatterista",
    "teatteri"
   ],
+  "then and now": [],
   "ticket": "lipun",
   "tiger roar": "tiikerin karjauksen",
   "time": [],
@@ -5462,6 +5756,9 @@
   "what": [],
   "where": "jossa on missä",
   "white": "valkoisella",
+  "wife": [
+   "vaimo"
+  ],
   "wight": "painolla",
   "wine": "viinin",
   "winner": [
@@ -5487,11 +5784,29 @@
   "yourself": "itsestäsi"
  },
  "fr": {
+  "18": [],
+  "18th": [],
+  "1st": [],
   "2027": [],
+  "21st": [],
+  "2nd": [],
+  "30": [],
+  "30th": [],
+  "31": [],
+  "32nd": [],
+  "3rd": [],
   "4th": "le 4e",
   "4th july": "le 4 juillet",
+  "50": [],
+  "50th": [],
+  "5th": [],
   "60s": [],
+  "7": [],
   "70s": [],
+  "75th": [],
+  "7th": [],
+  "8th": [],
+  "90th": [],
   "acceptance": "l'acceptation",
   "across": [],
   "admit": "l'admission",
@@ -5581,6 +5896,10 @@
    "noeud"
   ],
   "bowling": "du bowling",
+  "boyfriend": [
+   "petit ami",
+   "copain"
+  ],
   "brave": "des courageux",
   "breakfast": [
    "le petit déjeuner",
@@ -5588,6 +5907,9 @@
   ],
   "brew": "de la bière",
   "bright": "des couleurs vives",
+  "brother": [
+   "frère"
+  ],
   "brown": "du brun",
   "bubbles": "des bulles",
   "bubbly": "des bulles",
@@ -5686,6 +6008,7 @@
    "des confettis",
    "confettis"
   ],
+  "contact sheet": [],
   "cookie": [
    "biscuit",
    "cookie"
@@ -5733,6 +6056,9 @@
    "danse"
   ],
   "dartboard": "plateau à flèches",
+  "daughter": [
+   "fille"
+  ],
   "day": "la journée",
   "days": "des jours",
   "dear": "des proches",
@@ -5875,6 +6201,10 @@
   "gingerbread": "pain d'épice",
   "gingham": "du gingham",
   "girl": "une fille",
+  "girlfriend": [
+   "petite amie",
+   "copine"
+  ],
   "girls": [
    "des filles",
    "filles"
@@ -5938,11 +6268,17 @@
   "hotdog": "hot dog",
   "hour": "une heure",
   "hung": [],
+  "husband": [
+   "mari"
+  ],
   "ice cream": "de la glace",
   "independence": "l'indépendance",
   "independence day badges": "belles insignes de la journée de l",
   "ins": [],
   "insect": "des insectes",
+  "invitation": [
+   "invitation"
+  ],
   "iso": "iso",
   "issue": [],
   "ivy": "de l'ivy",
@@ -6082,6 +6418,7 @@
   "morning": "le matin",
   "morning brew": "une boisson du matin",
   "most": [],
+  "mother": "maman",
   "motivation": [
    "motivation"
   ],
@@ -6098,6 +6435,7 @@
    "nature"
   ],
   "naughty": [],
+  "neon": [],
   "new year": [
    "le nouvel an",
    "réveillon",
@@ -6168,6 +6506,7 @@
   "parker": "parker",
   "parkers": "des parkeurs",
   "party": "une fête",
+  "party hat": [],
   "patch": "une patch",
   "patchwork": [
    "carreaux",
@@ -6247,6 +6586,9 @@
   "quilt": [
    "couverture",
    "couette"
+  ],
+  "quote": [
+   "citation"
   ],
   "ransom": "rançon",
   "read": "lu",
@@ -6329,6 +6671,7 @@
   "see": "voir",
   "self": [],
   "self care": [],
+  "selfie": [],
   "sending": "l'envoi",
   "seven": "sept",
   "shellfish": "des coquillages",
@@ -6342,6 +6685,10 @@
   "silver": "de l'argent",
   "simple": [
    "simple"
+  ],
+  "sister": [
+   "sœur",
+   "soeur"
   ],
   "six": "six",
   "sky": "le ciel",
@@ -6368,6 +6715,9 @@
   "soda": "de la soda",
   "sofa": "canapé",
   "somewhere": "quelque part",
+  "son": [
+   "fils"
+  ],
   "song": [
    "chanson"
   ],
@@ -6451,12 +6801,16 @@
   ],
   "textures": "des textures",
   "thank": "merci",
+  "thank you": [
+   "merci"
+  ],
   "that": "ça",
   "the": "le",
   "theater": [
    "du théâtre",
    "théâtre"
   ],
+  "then and now": [],
   "ticket": "billet",
   "tiger roar": "le rugissement d'un tigre",
   "time": [],
@@ -6527,6 +6881,10 @@
   "what": [],
   "where": "où",
   "white": "du blanc",
+  "wife": [
+   "femme",
+   "épouse"
+  ],
   "wight": "du poids",
   "wine": "du vin",
   "winner": [
@@ -6552,11 +6910,29 @@
   "yourself": "toi même"
  },
  "he": {
+  "18": [],
+  "18th": [],
+  "1st": [],
   "2027": [],
+  "21st": [],
+  "2nd": [],
+  "30": [],
+  "30th": [],
+  "31": [],
+  "32nd": [],
+  "3rd": [],
   "4th": "ה 4",
   "4th july": "ה 4 ביולי",
+  "50": [],
+  "50th": [],
+  "5th": [],
   "60s": [],
+  "7": [],
   "70s": [],
+  "75th": [],
+  "7th": [],
+  "8th": [],
+  "90th": [],
   "acceptance": "קבלה",
   "across": [],
   "admit": "אישור",
@@ -6657,6 +7033,10 @@
    "פפיון"
   ],
   "bowling": "בולווינג",
+  "boyfriend": [
+   "חבר",
+   "בן זוג"
+  ],
   "brave": "אמיץ",
   "breakfast": [
    "ארוחת בוקר",
@@ -6664,6 +7044,9 @@
   ],
   "brew": "בירה",
   "bright": "בהיר",
+  "brother": [
+   "אח"
+  ],
   "brown": "חום",
   "bubbles": "בועות",
   "bubbly": "בועות",
@@ -6781,6 +7164,7 @@
    "קונפיטון",
    "קוֹנְפֵטִי"
   ],
+  "contact sheet": [],
   "cookie": [
    "עוגיות",
    "בִּיסְקְוִיט"
@@ -6833,6 +7217,9 @@
    "רָקַד"
   ],
   "dartboard": "לוח דארט",
+  "daughter": [
+   "בת"
+  ],
   "day": "יום",
   "days": "ימים",
   "dear": "יקר",
@@ -6991,6 +7378,10 @@
   "gingerbread": "ג'ינג'ר",
   "gingham": "גימדין",
   "girl": "ילדה",
+  "girlfriend": [
+   "חברה",
+   "בת זוג"
+  ],
   "girls": [
    "בנות"
   ],
@@ -7070,11 +7461,17 @@
   "hotdog": "חטיף חם",
   "hour": "שעה",
   "hung": [],
+  "husband": [
+   "בעל"
+  ],
   "ice cream": "גלידה",
   "independence": "עצמאות",
   "independence day badges": "מדליוני יום העצמאות",
   "ins": [],
   "insect": "חרק",
+  "invitation": [
+   "הזמנה"
+  ],
   "iso": "איסו",
   "issue": [],
   "ivy": "עשבי תיחום",
@@ -7229,6 +7626,9 @@
   ],
   "morning brew": "תה בוקר",
   "most": [],
+  "mother": [
+   "אמא"
+  ],
   "motivation": [
    "מוטיבציה",
    "מוֹטִיבַצְיָה"
@@ -7248,6 +7648,7 @@
    "טֶבַע"
   ],
   "naughty": [],
+  "neon": [],
   "new year": [
    "שנת החדשה",
    "סילבסטר",
@@ -7325,6 +7726,7 @@
   "party": [
    "מסיבה"
   ],
+  "party hat": [],
   "patch": "פצעון",
   "patchwork": [
    "חתיכות",
@@ -7424,6 +7826,9 @@
    "שמיכה",
    "קְוִילְט"
   ],
+  "quote": [
+   "ציטוט"
+  ],
   "ransom": "פיצוי חטוף",
   "read": "קריאה",
   "recap": [
@@ -7510,6 +7915,7 @@
   "see": "לראות",
   "self": [],
   "self care": [],
+  "selfie": [],
   "sending": "שליחה",
   "seven": "שבעה",
   "shellfish": "פירות ים",
@@ -7526,6 +7932,9 @@
   "simple": [
    "פשוט",
    "פָּשׁוּט"
+  ],
+  "sister": [
+   "אחות"
   ],
   "six": "שישה",
   "sky": "שמיים",
@@ -7552,6 +7961,9 @@
   "soda": "משקה קל",
   "sofa": "ספה",
   "somewhere": "מקום כלשהו",
+  "son": [
+   "בן"
+  ],
   "song": [
    "שיר",
    "שִׁיר"
@@ -7651,11 +8063,15 @@
   ],
   "textures": "מרקמים",
   "thank": "תודה",
+  "thank you": [
+   "תודה"
+  ],
   "that": "זה",
   "the": "ה",
   "theater": [
    "תיאטרון"
   ],
+  "then and now": [],
   "ticket": [
    "כרטיס"
   ],
@@ -7740,6 +8156,10 @@
   "white": [
    "לבן"
   ],
+  "wife": [
+   "אישה",
+   "אשתי"
+  ],
   "wight": "משקל",
   "wine": "יין",
   "winner": [
@@ -7769,7 +8189,17 @@
   "yourself": "עצמך"
  },
  "hi": {
+  "18": [],
+  "18th": [],
+  "1st": [],
   "2027": [],
+  "21st": [],
+  "2nd": [],
+  "30": [],
+  "30th": [],
+  "31": [],
+  "32nd": [],
+  "3rd": [],
   "4th": [
    "चौथा",
    "4वां"
@@ -7777,8 +8207,16 @@
   "4th july": [
    "4 जुलाई"
   ],
+  "50": [],
+  "50th": [],
+  "5th": [],
   "60s": [],
+  "7": [],
   "70s": [],
+  "75th": [],
+  "7th": [],
+  "8th": [],
+  "90th": [],
   "acceptance": [],
   "across": [],
   "admit": [],
@@ -7955,6 +8393,9 @@
   "bowling": [
    "बॉलिंग"
   ],
+  "boyfriend": [
+   "बॉयफ्रेंड"
+  ],
   "brave": [
    "बहादुर"
   ],
@@ -7967,6 +8408,9 @@
   ],
   "bright": [
    "चमकदार"
+  ],
+  "brother": [
+   "भाई"
   ],
   "brown": [
    "भूरा"
@@ -8079,7 +8523,9 @@
   "christmas greenery": [],
   "christmas patterns": [],
   "christmas props": [],
-  "christmas tree": [],
+  "christmas tree": [
+   "क्रिसमस ट्री"
+  ],
   "christmas words": [],
   "cisted": [],
   "city": [
@@ -8130,6 +8576,7 @@
   "confetti": [
    "कॉन्फेटे"
   ],
+  "contact sheet": [],
   "cookie": [
    "कुकी"
   ],
@@ -8218,6 +8665,9 @@
   ],
   "dartboard": [
    "डार्टबोर्ड"
+  ],
+  "daughter": [
+   "बेटी"
   ],
   "day": [
    "दिन"
@@ -8523,6 +8973,9 @@
    "लड़की",
    "गर्ल"
   ],
+  "girlfriend": [
+   "गर्लफ्रेंड"
+  ],
   "girls": [
    "लड़की",
    "गर्ल"
@@ -8671,6 +9124,9 @@
    "घंटा"
   ],
   "hung": [],
+  "husband": [
+   "पति"
+  ],
   "ice cream": [
    "आइसक्रीम"
   ],
@@ -8684,6 +9140,10 @@
   "insect": [
    "कीड़ा",
    "कीट"
+  ],
+  "invitation": [
+   "निमंत्रण",
+   "आमंत्रण"
   ],
   "iso": [],
   "issue": [],
@@ -8969,6 +9429,11 @@
   ],
   "morning brew": [],
   "most": [],
+  "mother": [
+   "माँ",
+   "मम्मी",
+   "माता"
+  ],
   "motivation": [
    "प्रेरणा"
   ],
@@ -8988,6 +9453,7 @@
    "प्रकृति"
   ],
   "naughty": [],
+  "neon": [],
   "new year": [
    "नया साल"
   ],
@@ -9105,6 +9571,7 @@
   "party": [
    "पार्टी"
   ],
+  "party hat": [],
   "patch": [
    "पैच"
   ],
@@ -9249,6 +9716,9 @@
    "किल्ट",
    "क्विलट"
   ],
+  "quote": [
+   "उद्धरण"
+  ],
   "ransom": [],
   "read": [
    "पढ़ें",
@@ -9385,6 +9855,7 @@
   "see": [],
   "self": [],
   "self care": [],
+  "selfie": [],
   "sending": [],
   "seven": [
    "सात"
@@ -9410,6 +9881,9 @@
   ],
   "simple": [
    "सरल"
+  ],
+  "sister": [
+   "बहन"
   ],
   "six": [
    "छह"
@@ -9455,6 +9929,9 @@
    "सोफा"
   ],
   "somewhere": [],
+  "son": [
+   "बेटा"
+  ],
   "song": [
    "गीत"
   ],
@@ -9632,11 +10109,16 @@
    "धन्यवाद",
    "थैंक यू"
   ],
+  "thank you": [
+   "धन्यवाद",
+   "शुक्रिया"
+  ],
   "that": [],
   "the": [],
   "theater": [
    "थिएटर"
   ],
+  "then and now": [],
   "ticket": [
    "टिकट"
   ],
@@ -9779,6 +10261,9 @@
    "सफेद",
    "सफ़ेद"
   ],
+  "wife": [
+   "पत्नी"
+  ],
   "wight": [],
   "wine": [
    "वाइन",
@@ -9829,11 +10314,29 @@
   "yourself": []
  },
  "id": {
+  "18": [],
+  "18th": [],
+  "1st": [],
   "2027": [],
+  "21st": [],
+  "2nd": [],
+  "30": [],
+  "30th": [],
+  "31": [],
+  "32nd": [],
+  "3rd": [],
   "4th": "yang ke 4",
   "4th july": "4 juli",
+  "50": [],
+  "50th": [],
+  "5th": [],
   "60s": [],
+  "7": [],
   "70s": [],
+  "75th": [],
+  "7th": [],
+  "8th": [],
+  "90th": [],
   "acceptance": "penerimaan",
   "across": [],
   "admit": "mengakui",
@@ -9922,12 +10425,19 @@
    "pita"
   ],
   "bowling": "bowling",
+  "boyfriend": [
+   "pacar"
+  ],
   "brave": "pemberani",
   "breakfast": [
    "sarapan"
   ],
   "brew": "bir",
   "bright": "terang",
+  "brother": [
+   "abang",
+   "adik laki laki"
+  ],
   "brown": "warna coklat",
   "bubbles": "gelembung",
   "bubbly": "gelembung",
@@ -10024,6 +10534,7 @@
    "confetti",
    "konfeti"
   ],
+  "contact sheet": [],
   "cookie": [
    "biskuit",
    "kue kering"
@@ -10075,6 +10586,9 @@
    "menari"
   ],
   "dartboard": "papan dart",
+  "daughter": [
+   "anak perempuan"
+  ],
   "day": "hari",
   "days": "hari hari",
   "dear": "yang tercinta",
@@ -10217,6 +10731,9 @@
   "gingerbread": "biskuit kayu manis",
   "gingham": "gingham",
   "girl": "seorang gadis",
+  "girlfriend": [
+   "pacar"
+  ],
   "girls": [
    "gadis gadis"
   ],
@@ -10279,11 +10796,17 @@
   "hotdog": "hotdog",
   "hour": "jam",
   "hung": [],
+  "husband": [
+   "suami"
+  ],
   "ice cream": "es krim",
   "independence": "kemerdekaan",
   "independence day badges": "lencana hari kemerdekaan",
   "ins": [],
   "insect": "serangga",
+  "invitation": [
+   "undangan"
+  ],
   "iso": "iso",
   "issue": [],
   "ivy": "ivy",
@@ -10423,6 +10946,7 @@
   "morning": "pagi hari",
   "morning brew": "secangkir kopi pagi",
   "most": [],
+  "mother": "ibu",
   "motivation": [
    "motivasi"
   ],
@@ -10438,6 +10962,7 @@
    "alam"
   ],
   "naughty": [],
+  "neon": [],
   "new year": [
    "tahun baru"
   ],
@@ -10506,6 +11031,7 @@
   "parker": "parker",
   "parkers": "parkers",
   "party": "pesta",
+  "party hat": [],
   "patch": "patch",
   "patchwork": [
    "potongan kain",
@@ -10582,6 +11108,9 @@
   "quiet": [],
   "quilt": [
    "selimut"
+  ],
+  "quote": [
+   "kutipan"
   ],
   "ransom": "tebusan",
   "read": "baca",
@@ -10661,6 +11190,7 @@
   "see": "lihat",
   "self": [],
   "self care": [],
+  "selfie": [],
   "sending": "pengiriman",
   "seven": "tujuh",
   "shellfish": "kerang kerang",
@@ -10674,6 +11204,10 @@
   "silver": "perak",
   "simple": [
    "sederhana"
+  ],
+  "sister": [
+   "kakak",
+   "adik perempuan"
   ],
   "six": "enam",
   "sky": "langit",
@@ -10700,6 +11234,9 @@
   "soda": "soda",
   "sofa": "sofa",
   "somewhere": "suatu tempat",
+  "son": [
+   "anak laki laki"
+  ],
   "song": [
    "lagu"
   ],
@@ -10782,11 +11319,15 @@
   ],
   "textures": "tekstur",
   "thank": "terima kasih",
+  "thank you": [
+   "terima kasih"
+  ],
   "that": "itu",
   "the": "yang",
   "theater": [
    "teater"
   ],
+  "then and now": [],
   "ticket": "tiket",
   "tiger roar": "teriakan harimau",
   "time": [],
@@ -10855,6 +11396,9 @@
   "what": [],
   "where": "di mana",
   "white": "warna putih",
+  "wife": [
+   "istri"
+  ],
   "wight": "berat",
   "wine": "anggur",
   "winner": [
@@ -10880,11 +11424,29 @@
   "yourself": "dirimu sendiri"
  },
  "it": {
+  "18": [],
+  "18th": [],
+  "1st": [],
   "2027": [],
+  "21st": [],
+  "2nd": [],
+  "30": [],
+  "30th": [],
+  "31": [],
+  "32nd": [],
+  "3rd": [],
   "4th": "il 4",
   "4th july": "il 4 luglio",
+  "50": [],
+  "50th": [],
+  "5th": [],
   "60s": [],
+  "7": [],
   "70s": [],
+  "75th": [],
+  "7th": [],
+  "8th": [],
+  "90th": [],
   "acceptance": "accettazione",
   "across": [],
   "admit": "ammettere",
@@ -10973,12 +11535,18 @@
    "fiocco"
   ],
   "bowling": "il bowling",
+  "boyfriend": [
+   "fidanzato"
+  ],
   "brave": "coraggiosi",
   "breakfast": [
    "colazione"
   ],
   "brew": "birra",
   "bright": "colori vivaci",
+  "brother": [
+   "fratello"
+  ],
   "brown": "il marrone",
   "bubbles": "bolle",
   "bubbly": "bolle",
@@ -11078,6 +11646,7 @@
    "confettine",
    "coriandoli"
   ],
+  "contact sheet": [],
   "cookie": [
    "biscotto"
   ],
@@ -11125,6 +11694,9 @@
    "ballare"
   ],
   "dartboard": "tabellone da dardos",
+  "daughter": [
+   "figlia"
+  ],
   "day": "il giorno",
   "days": "giorni",
   "dear": "caro",
@@ -11266,6 +11838,9 @@
   "gingerbread": "biscotti di zenzero",
   "gingham": "gingham",
   "girl": "una ragazza",
+  "girlfriend": [
+   "fidanzata"
+  ],
   "girls": [
    "ragazze"
   ],
@@ -11329,11 +11904,17 @@
   "hotdog": "hot dog",
   "hour": "un'ora",
   "hung": [],
+  "husband": [
+   "marito"
+  ],
   "ice cream": "gelato",
   "independence": "l'indipendenza",
   "independence day badges": "distintivi del giorno dell'indipendenza",
   "ins": [],
   "insect": "insetti",
+  "invitation": [
+   "invito"
+  ],
   "iso": "iso",
   "issue": [],
   "ivy": "edera",
@@ -11477,6 +12058,7 @@
   "morning": "la mattina",
   "morning brew": "la birra del mattino",
   "most": [],
+  "mother": "la mamma",
   "motivation": [
    "motivazione",
    "motivo"
@@ -11494,6 +12076,7 @@
    "natura"
   ],
   "naughty": [],
+  "neon": [],
   "new year": [
    "il nuovo anno",
    "capodanno",
@@ -11560,6 +12143,7 @@
   "parker": "parker",
   "parkers": "i parcheggiatori",
   "party": "una festa",
+  "party hat": [],
   "patch": "una patch",
   "patchwork": [
    "patchwork"
@@ -11636,6 +12220,10 @@
   "quiet": [],
   "quilt": [
    "trapunta"
+  ],
+  "quote": [
+   "citazione",
+   "frase"
   ],
   "ransom": "riscatto",
   "read": "letto",
@@ -11720,6 +12308,7 @@
   "see": "vedere",
   "self": [],
   "self care": [],
+  "selfie": [],
   "sending": "l'invio",
   "seven": "sette",
   "shellfish": "frutti di mare",
@@ -11733,6 +12322,9 @@
   "silver": "argento",
   "simple": [
    "semplice"
+  ],
+  "sister": [
+   "sorella"
   ],
   "six": "sei",
   "sky": "il cielo",
@@ -11757,6 +12349,9 @@
   "soda": "bibite gassate",
   "sofa": "divano",
   "somewhere": "da qualche parte",
+  "son": [
+   "figlio"
+  ],
   "song": [
    "una canzone",
    "canzone"
@@ -11841,11 +12436,15 @@
   ],
   "textures": "texture",
   "thank": "grazie",
+  "thank you": [
+   "grazie"
+  ],
   "that": "quello",
   "the": "il",
   "theater": [
    "teatro"
   ],
+  "then and now": [],
   "ticket": "biglietto",
   "tiger roar": "il ruggito del tigre",
   "time": [],
@@ -11915,6 +12514,9 @@
   "what": [],
   "where": "dove",
   "white": "bianco",
+  "wife": [
+   "moglie"
+  ],
   "wight": "peso",
   "wine": "vino",
   "winner": [
@@ -11940,11 +12542,29 @@
   "yourself": "te stesso"
  },
  "ja": {
+  "18": [],
+  "18th": [],
+  "1st": [],
   "2027": [],
+  "21st": [],
+  "2nd": [],
+  "30": [],
+  "30th": [],
+  "31": [],
+  "32nd": [],
+  "3rd": [],
   "4th": "4番目",
   "4th july": "7月4日",
+  "50": [],
+  "50th": [],
+  "5th": [],
   "60s": [],
+  "7": [],
   "70s": [],
+  "75th": [],
+  "7th": [],
+  "8th": [],
+  "90th": [],
   "acceptance": "受け入れ",
   "across": [],
   "admit": "a を認める",
@@ -12031,12 +12651,20 @@
    "リボン"
   ],
   "bowling": "ボウリング",
+  "boyfriend": [
+   "彼氏"
+  ],
   "brave": "勇敢な",
   "breakfast": [
    "朝食"
   ],
   "brew": "醸造する",
   "bright": "ブライト",
+  "brother": [
+   "兄弟",
+   "兄",
+   "弟"
+  ],
   "brown": "茶色",
   "bubbles": "泡",
   "bubbly": "元気な",
@@ -12134,6 +12762,7 @@
   "confetti": [
    "紙吹雪"
   ],
+  "contact sheet": [],
   "cookie": [
    "クッキー"
   ],
@@ -12182,6 +12811,9 @@
    "踊る"
   ],
   "dartboard": "ダーツの標的板",
+  "daughter": [
+   "娘"
+  ],
   "day": "日",
   "days": "毎日",
   "dear": "親愛なる",
@@ -12327,6 +12959,9 @@
   "gingerbread": "ジンジャーブレッド",
   "gingham": "ギンガム",
   "girl": "女の子",
+  "girlfriend": [
+   "彼女"
+  ],
   "girls": [
    "女の子たち"
   ],
@@ -12389,11 +13024,19 @@
   "hotdog": "ホットドッグ",
   "hour": "時間",
   "hung": [],
+  "husband": [
+   "夫",
+   "旦那"
+  ],
   "ice cream": "アイスクリーム",
   "independence": "独立",
   "independence day badges": "独立記念日バッジ",
   "ins": [],
   "insect": "昆虫",
+  "invitation": [
+   "招待状",
+   "招待"
+  ],
   "iso": "イソ",
   "issue": [],
   "ivy": "ツタ",
@@ -12535,6 +13178,7 @@
   "morning": "朝",
   "morning brew": "朝のコーヒー",
   "most": [],
+  "mother": "お母さん",
   "motivation": [
    "やる気"
   ],
@@ -12550,6 +13194,7 @@
    "ネーチャー"
   ],
   "naughty": [],
+  "neon": [],
   "new year": [
    "ニューイヤー",
    "大晦日",
@@ -12617,6 +13262,7 @@
   "parker": "パーカー",
   "parkers": "パークラーズ",
   "party": "パーティ",
+  "party hat": [],
   "patch": "パッチ",
   "patchwork": [
    "パッチワーク"
@@ -12690,6 +13336,10 @@
   "quiet": [],
   "quilt": [
    "キルト"
+  ],
+  "quote": [
+   "名言",
+   "引用"
   ],
   "ransom": "身代金",
   "read": "リード",
@@ -12766,6 +13416,7 @@
   "see": "見てみる",
   "self": [],
   "self care": [],
+  "selfie": [],
   "sending": "センディング",
   "seven": "七",
   "shellfish": "貝",
@@ -12778,6 +13429,11 @@
   "silver": "銀色",
   "simple": [
    "単純な"
+  ],
+  "sister": [
+   "姉妹",
+   "姉",
+   "妹"
   ],
   "six": "六",
   "sky": "空",
@@ -12801,6 +13457,9 @@
   "soda": "ソーダ",
   "sofa": "ソファ",
   "somewhere": "どこかで",
+  "son": [
+   "息子"
+  ],
   "song": [
    "歌"
   ],
@@ -12886,11 +13545,16 @@
   ],
   "textures": "テクスチャ",
   "thank": "ありがとう",
+  "thank you": [
+   "ありがとう",
+   "感謝"
+  ],
   "that": "それ",
   "the": "その",
   "theater": [
    "劇場"
   ],
+  "then and now": [],
   "ticket": "乗車券",
   "tiger roar": "虎の咆哮",
   "time": [],
@@ -12960,6 +13624,10 @@
   "what": [],
   "where": "どこに",
   "white": "白",
+  "wife": [
+   "妻",
+   "奥さん"
+  ],
   "wight": "ワイト島",
   "wine": "ワイン",
   "winner": [
@@ -12985,11 +13653,29 @@
   "yourself": "あなた自身"
  },
  "ko": {
+  "18": [],
+  "18th": [],
+  "1st": [],
   "2027": [],
+  "21st": [],
+  "2nd": [],
+  "30": [],
+  "30th": [],
+  "31": [],
+  "32nd": [],
+  "3rd": [],
   "4th": "4번째와 함께한",
   "4th july": "7월 4일과 함께한",
+  "50": [],
+  "50th": [],
+  "5th": [],
   "60s": [],
+  "7": [],
   "70s": [],
+  "75th": [],
+  "7th": [],
+  "8th": [],
+  "90th": [],
   "acceptance": "수용과 함께한",
   "across": [],
   "admit": "인정하는",
@@ -13081,12 +13767,20 @@
    "리본"
   ],
   "bowling": "볼링이",
+  "boyfriend": [
+   "남자친구"
+  ],
   "brave": "용감한 사람과 함께한",
   "breakfast": [
    "아침식사"
   ],
   "brew": "브루와 함께한",
   "bright": "밝은 색상의",
+  "brother": [
+   "형제",
+   "오빠",
+   "남동생"
+  ],
   "brown": "갈색이",
   "bubbles": "블루버와 함께한",
   "bubbly": "거품이 많은",
@@ -13192,6 +13886,7 @@
    "콘파티에이즈가 들어간",
    "색종이 조각"
   ],
+  "contact sheet": [],
   "cookie": [
    "쿠키가 들어간",
    "쿠키"
@@ -13243,6 +13938,9 @@
    "댄스"
   ],
   "dartboard": "다트보드가",
+  "daughter": [
+   "딸"
+  ],
   "day": "하루와 함께한",
   "days": "날짜가",
   "dear": "사랑하는 사람과 함께한",
@@ -13390,6 +14088,9 @@
   "gingerbread": "진저브레드와 함께한",
   "gingham": "긴덤이",
   "girl": "소녀와 함께한",
+  "girlfriend": [
+   "여자친구"
+  ],
   "girls": [
    "여자아이들과의",
    "여자아이들"
@@ -13453,11 +14154,18 @@
   "hotdog": "핫도그가",
   "hour": "시간이",
   "hung": [],
+  "husband": [
+   "남편"
+  ],
   "ice cream": "아이스크림이",
   "independence": "독립을 담은",
   "independence day badges": "독립기념일 배지가",
   "ins": [],
   "insect": "곤충이",
+  "invitation": [
+   "초대장",
+   "초대"
+  ],
   "iso": "iso와 함께한",
   "issue": [],
   "ivy": "덩굴이",
@@ -13604,6 +14312,7 @@
   "morning": "아침과 함께한",
   "morning brew": "아침 커피와 함께한",
   "most": [],
+  "mother": "엄마와 함께한",
   "motivation": [
    "동기 부여가 담긴",
    "동기 부여"
@@ -13623,6 +14332,7 @@
    "자연"
   ],
   "naughty": [],
+  "neon": [],
   "new year": [
    "새해와 함께한",
    "새해",
@@ -13694,6 +14404,7 @@
   "parker": "패커와 함께한",
   "parkers": "파커들과의",
   "party": "파티와 함께한",
+  "party hat": [],
   "patch": "패치가",
   "patchwork": [
    "패치워크가",
@@ -13778,6 +14489,10 @@
   "quilt": [
    "퀼트가",
    "퀼트"
+  ],
+  "quote": [
+   "명언",
+   "인용구"
   ],
   "ransom": "인질과 함께한",
   "read": "읽은 내용이 포함된",
@@ -13864,6 +14579,7 @@
   "see": "보이는",
   "self": [],
   "self care": [],
+  "selfie": [],
   "sending": "보내는 것과 함께한",
   "seven": "7개의",
   "shellfish": "조개류가",
@@ -13878,6 +14594,11 @@
   "simple": [
    "간단한",
    "단순한"
+  ],
+  "sister": [
+   "자매",
+   "언니",
+   "여동생"
   ],
   "six": "여섯 개의",
   "sky": "하늘이",
@@ -13904,6 +14625,9 @@
   "soda": "소다와 함께한",
   "sofa": "소파가",
   "somewhere": "어딘가와 함께한",
+  "son": [
+   "아들"
+  ],
   "song": [
    "노래가 포함된",
    "노래"
@@ -13992,12 +14716,17 @@
   ],
   "textures": "텍스처가",
   "thank": "감사하는 내용이 담긴",
+  "thank you": [
+   "감사",
+   "고마워"
+  ],
   "that": "그것과 함께한",
   "the": "와 함께한",
   "theater": [
    "극장의",
    "극장"
   ],
+  "then and now": [],
   "ticket": "티켓이",
   "tiger roar": "호랑이 울음소리가 담긴",
   "time": [],
@@ -14070,6 +14799,10 @@
   "what": [],
   "where": "어디에",
   "white": "흰색이",
+  "wife": [
+   "아내",
+   "와이프"
+  ],
   "wight": "무게가",
   "wine": "와인과 함께한",
   "winner": [
@@ -14095,11 +14828,29 @@
   "yourself": "당신과 함께한"
  },
  "ms": {
+  "18": [],
+  "18th": [],
+  "1st": [],
   "2027": [],
+  "21st": [],
+  "2nd": [],
+  "30": [],
+  "30th": [],
+  "31": [],
+  "32nd": [],
+  "3rd": [],
   "4th": "yang ke 4",
   "4th july": "4 julai",
+  "50": [],
+  "50th": [],
+  "5th": [],
   "60s": [],
+  "7": [],
   "70s": [],
+  "75th": [],
+  "7th": [],
+  "8th": [],
+  "90th": [],
   "acceptance": "penerimaan",
   "across": [],
   "admit": "pengakuan",
@@ -14188,12 +14939,19 @@
    "reben"
   ],
   "bowling": "boling",
+  "boyfriend": [
+   "teman lelaki"
+  ],
   "brave": "berani",
   "breakfast": [
    "sarapan"
   ],
   "brew": "bir",
   "bright": "terang",
+  "brother": [
+   "abang",
+   "adik lelaki"
+  ],
   "brown": "warna coklat",
   "bubbles": "gelembung",
   "bubbly": "berbuih",
@@ -14294,6 +15052,7 @@
    "confetti",
    "konfeti"
   ],
+  "contact sheet": [],
   "cookie": [
    "biskut",
    "biskut manis"
@@ -14344,6 +15103,9 @@
    "tari menari"
   ],
   "dartboard": "papan dart",
+  "daughter": [
+   "anak perempuan"
+  ],
   "day": "hari",
   "days": "hari hari",
   "dear": "yang tersayang",
@@ -14487,6 +15249,9 @@
   "gingerbread": "biskut kayu manis",
   "gingham": "gingham",
   "girl": "seorang gadis",
+  "girlfriend": [
+   "teman wanita"
+  ],
   "girls": [
    "gadis gadis",
    "gadis"
@@ -14551,11 +15316,18 @@
   "hotdog": "hotdog",
   "hour": "jam",
   "hung": [],
+  "husband": [
+   "suami"
+  ],
   "ice cream": "aiskrim",
   "independence": "kemerdekaan",
   "independence day badges": "lencana hari kemerdekaan",
   "ins": [],
   "insect": "serangga",
+  "invitation": [
+   "jemputan",
+   "undangan"
+  ],
   "iso": "iso",
   "issue": [],
   "ivy": "ivy",
@@ -14696,6 +15468,7 @@
   "morning": "pagi",
   "morning brew": "secawan kopi pagi",
   "most": [],
+  "mother": "ibu",
   "motivation": [
    "motivasi",
    "dorongan"
@@ -14712,6 +15485,7 @@
    "alam"
   ],
   "naughty": [],
+  "neon": [],
   "new year": [
    "tahun baru"
   ],
@@ -14777,6 +15551,7 @@
   "parker": "parker",
   "parkers": "parkers",
   "party": "parti",
+  "party hat": [],
   "patch": "tampalan",
   "patchwork": [
    "patchwork",
@@ -14856,6 +15631,9 @@
    "selimut",
    "kuilt"
   ],
+  "quote": [
+   "petikan"
+  ],
   "ransom": "tebusan",
   "read": "baca",
   "recap": [
@@ -14933,6 +15711,7 @@
   "see": "lihat",
   "self": [],
   "self care": [],
+  "selfie": [],
   "sending": "penghantaran",
   "seven": "tujuh",
   "shellfish": "kerang kerang",
@@ -14946,6 +15725,10 @@
   "simple": [
    "ringkas",
    "mudah"
+  ],
+  "sister": [
+   "kakak",
+   "adik perempuan"
   ],
   "six": "enam",
   "sky": "langit",
@@ -14971,6 +15754,9 @@
   "soda": "soda",
   "sofa": "sofa",
   "somewhere": "suatu tempat",
+  "son": [
+   "anak lelaki"
+  ],
   "song": [
    "lagu"
   ],
@@ -15056,11 +15842,15 @@
   ],
   "textures": "tekstur",
   "thank": "terima kasih",
+  "thank you": [
+   "terima kasih"
+  ],
   "that": "itu",
   "the": "yang",
   "theater": [
    "teater"
   ],
+  "then and now": [],
   "ticket": "tiket",
   "tiger roar": "deruman harimau",
   "time": [],
@@ -15131,6 +15921,9 @@
   "what": [],
   "where": "di mana",
   "white": "warna putih",
+  "wife": [
+   "isteri"
+  ],
   "wight": "berat",
   "wine": "wain",
   "winner": [
@@ -15155,11 +15948,29 @@
   "yourself": "diri anda"
  },
  "nb": {
+  "18": [],
+  "18th": [],
+  "1st": [],
   "2027": [],
+  "21st": [],
+  "2nd": [],
+  "30": [],
+  "30th": [],
+  "31": [],
+  "32nd": [],
+  "3rd": [],
   "4th": "4",
   "4th july": "4 juli",
+  "50": [],
+  "50th": [],
+  "5th": [],
   "60s": [],
+  "7": [],
   "70s": [],
+  "75th": [],
+  "7th": [],
+  "8th": [],
+  "90th": [],
   "acceptance": "aksept",
   "across": [],
   "admit": "innrømmelse",
@@ -15248,12 +16059,18 @@
    "sløyfe"
   ],
   "bowling": "bowling",
+  "boyfriend": [
+   "kjæreste"
+  ],
   "brave": "modige",
   "breakfast": [
    "frokost"
   ],
   "brew": "brygg",
   "bright": "lyse",
+  "brother": [
+   "bror"
+  ],
   "brown": "brunt",
   "bubbles": "bobler",
   "bubbly": "boblende",
@@ -15354,6 +16171,7 @@
    "en konfetti",
    "konfetti"
   ],
+  "contact sheet": [],
   "cookie": [
    "kjeks",
    "småkaker"
@@ -15403,6 +16221,9 @@
    "dans"
   ],
   "dartboard": "dartbord",
+  "daughter": [
+   "datter"
+  ],
   "day": "dag",
   "days": "dager",
   "dear": "kjære",
@@ -15542,6 +16363,9 @@
   "gingerbread": "julekake",
   "gingham": "gingham",
   "girl": "jente",
+  "girlfriend": [
+   "kjæreste"
+  ],
   "girls": [
    "jenter"
   ],
@@ -15605,11 +16429,18 @@
   "hotdog": "hotdog",
   "hour": "time",
   "hung": [],
+  "husband": [
+   "ektemann",
+   "mann"
+  ],
   "ice cream": "iskrem",
   "independence": "uavhengighet",
   "independence day badges": "uavhengighetsdagsmerker",
   "ins": [],
   "insect": "insekt",
+  "invitation": [
+   "invitasjon"
+  ],
   "iso": "iso",
   "issue": [],
   "ivy": "eikegren",
@@ -15754,6 +16585,7 @@
   "morning": "morgen",
   "morning brew": "morgenbrygg",
   "most": [],
+  "mother": "mamma",
   "motivation": [
    "motivasjon",
    "motivering"
@@ -15770,6 +16602,7 @@
    "natur"
   ],
   "naughty": [],
+  "neon": [],
   "new year": [
    "en nyttår",
    "nyttårsaften",
@@ -15839,6 +16672,7 @@
   "parker": "parker",
   "parkers": "parkeringsplasser",
   "party": "fest",
+  "party hat": [],
   "patch": "lapp",
   "patchwork": [
    "lappeteppe",
@@ -15917,6 +16751,9 @@
   "quilt": [
    "teppe"
   ],
+  "quote": [
+   "sitat"
+  ],
   "ransom": "løsepenger",
   "read": "lest",
   "recap": [
@@ -15994,6 +16831,7 @@
   "see": "se",
   "self": [],
   "self care": [],
+  "selfie": [],
   "sending": "en sending",
   "seven": "syv",
   "shellfish": "skjelldyr",
@@ -16008,6 +16846,9 @@
   "simple": [
    "enkelt",
    "dumrian"
+  ],
+  "sister": [
+   "søster"
   ],
   "six": "seks",
   "sky": "himmel",
@@ -16032,6 +16873,9 @@
   "soda": "brus",
   "sofa": "sofa",
   "somewhere": "sted",
+  "son": [
+   "sønn"
+  ],
   "song": [
    "sang"
   ],
@@ -16115,11 +16959,15 @@
   ],
   "textures": "en teksturer",
   "thank": "takk",
+  "thank you": [
+   "takk"
+  ],
   "that": "det",
   "the": "den",
   "theater": [
    "teater"
   ],
+  "then and now": [],
   "ticket": "billett",
   "tiger roar": "tigerbrøl",
   "time": [],
@@ -16190,6 +17038,9 @@
   "what": [],
   "where": "hvor",
   "white": "hvitt",
+  "wife": [
+   "kone"
+  ],
   "wight": "vekt",
   "wine": "vin",
   "winner": [
@@ -16214,11 +17065,29 @@
   "yourself": "deg selv"
  },
  "nl": {
+  "18": [],
+  "18th": [],
+  "1st": [],
   "2027": [],
+  "21st": [],
+  "2nd": [],
+  "30": [],
+  "30th": [],
+  "31": [],
+  "32nd": [],
+  "3rd": [],
   "4th": "4e",
   "4th july": "4 juli",
+  "50": [],
+  "50th": [],
+  "5th": [],
   "60s": [],
+  "7": [],
   "70s": [],
+  "75th": [],
+  "7th": [],
+  "8th": [],
+  "90th": [],
   "acceptance": "acceptatie",
   "across": [],
   "admit": "toegeven",
@@ -16308,12 +17177,18 @@
    "strik"
   ],
   "bowling": "bowling",
+  "boyfriend": [
+   "vriendje"
+  ],
   "brave": "dapperen",
   "breakfast": [
    "ontbijt"
   ],
   "brew": "bier",
   "bright": "fel",
+  "brother": [
+   "broer"
+  ],
   "brown": "bruin",
   "bubbles": "bellen",
   "bubbly": "bubbels",
@@ -16410,6 +17285,7 @@
   "confetti": [
    "confetti"
   ],
+  "contact sheet": [],
   "cookie": [
    "koekje",
    "cookie"
@@ -16459,6 +17335,9 @@
    "dans"
   ],
   "dartboard": "dartbord",
+  "daughter": [
+   "dochter"
+  ],
   "day": "dag",
   "days": "dagen",
   "dear": "lief",
@@ -16599,6 +17478,9 @@
   "gingerbread": "speculaas",
   "gingham": "gingham",
   "girl": "meisje",
+  "girlfriend": [
+   "vriendin"
+  ],
   "girls": [
    "meisjes"
   ],
@@ -16661,11 +17543,18 @@
   "hotdog": "hotdog",
   "hour": "uur",
   "hung": [],
+  "husband": [
+   "man",
+   "echtgenoot"
+  ],
   "ice cream": "ijs",
   "independence": "onafhankelijkheid",
   "independence day badges": "onafhankelijkheidsdagbadges",
   "ins": [],
   "insect": "insect",
+  "invitation": [
+   "uitnodiging"
+  ],
   "iso": "iso",
   "issue": [],
   "ivy": "klimop",
@@ -16807,6 +17696,7 @@
   "morning": "de ochtend",
   "morning brew": "ochtendkoffie",
   "most": [],
+  "mother": "mama",
   "motivation": [
    "motivatie"
   ],
@@ -16822,6 +17712,7 @@
    "natuur"
   ],
   "naughty": [],
+  "neon": [],
   "new year": [
    "nieuwjaar",
    "oudejaarsavond"
@@ -16889,6 +17780,7 @@
   "parker": "parker",
   "parkers": "parkeerders",
   "party": "feestje",
+  "party hat": [],
   "patch": "patch",
   "patchwork": [
    "patchwork",
@@ -16965,6 +17857,10 @@
   "quilt": [
    "de deken",
    "dekbed"
+  ],
+  "quote": [
+   "citaat",
+   "quote"
   ],
   "ransom": "losgeld",
   "read": "gelezen",
@@ -17043,6 +17939,7 @@
   "see": "zien",
   "self": [],
   "self care": [],
+  "selfie": [],
   "sending": "verzenden",
   "seven": "zeven",
   "shellfish": "schelpdieren",
@@ -17056,6 +17953,9 @@
   "simple": [
    "eenvoudige",
    "eenvoudig"
+  ],
+  "sister": [
+   "zus"
   ],
   "six": "zes",
   "sky": "de lucht",
@@ -17080,6 +17980,9 @@
   "soda": "frisdrank",
   "sofa": "bank",
   "somewhere": "ergens",
+  "son": [
+   "zoon"
+  ],
   "song": [
    "lied"
   ],
@@ -17163,11 +18066,16 @@
   ],
   "textures": "texturen",
   "thank": "dank",
+  "thank you": [
+   "bedankt",
+   "dankjewel"
+  ],
   "that": "dat",
   "the": "de",
   "theater": [
    "theater"
   ],
+  "then and now": [],
   "ticket": "kaartje",
   "tiger roar": "tijgergebrul",
   "time": [],
@@ -17236,6 +18144,10 @@
   "what": [],
   "where": "waar",
   "white": "wit",
+  "wife": [
+   "vrouw",
+   "echtgenote"
+  ],
   "wight": "gewicht",
   "wine": "wijn",
   "winner": [
@@ -17260,11 +18172,29 @@
   "yourself": "jezelf"
  },
  "pl": {
+  "18": [],
+  "18th": [],
+  "1st": [],
   "2027": [],
+  "21st": [],
+  "2nd": [],
+  "30": [],
+  "30th": [],
+  "31": [],
+  "32nd": [],
+  "3rd": [],
   "4th": "4",
   "4th july": "4 lipca",
+  "50": [],
+  "50th": [],
+  "5th": [],
   "60s": [],
+  "7": [],
   "70s": [],
+  "75th": [],
+  "7th": [],
+  "8th": [],
+  "90th": [],
   "acceptance": "akceptacją",
   "across": [],
   "admit": "przyznaniem",
@@ -17357,6 +18287,9 @@
    "kokarda"
   ],
   "bowling": "bowlingiem",
+  "boyfriend": [
+   "chłopak"
+  ],
   "brave": "odważnymi",
   "breakfast": [
    "śniadaniem",
@@ -17364,6 +18297,9 @@
   ],
   "brew": "piwem",
   "bright": "jasnymi",
+  "brother": [
+   "brat"
+  ],
   "brown": "brązowym",
   "bubbles": "piankami",
   "bubbly": "puszystymi",
@@ -17469,6 +18405,7 @@
    "konfettiem",
    "konfetti"
   ],
+  "contact sheet": [],
   "cookie": [
    "ciasteczko",
    "ciastko",
@@ -17521,6 +18458,9 @@
    "tańce"
   ],
   "dartboard": "tablica do gry w dyski",
+  "daughter": [
+   "córka"
+  ],
   "day": "dniem",
   "days": "dniami",
   "dear": "kochanym",
@@ -17669,6 +18609,9 @@
   "gingerbread": "ciasteczkami",
   "gingham": "ginghamiem",
   "girl": "dziewczyną",
+  "girlfriend": [
+   "dziewczyna"
+  ],
   "girls": [
    "dziewczynami",
    "dziewczyny"
@@ -17733,11 +18676,17 @@
   "hotdog": "hotdogiem",
   "hour": "godziną",
   "hung": [],
+  "husband": [
+   "mąż"
+  ],
   "ice cream": "lodem",
   "independence": "niepodległością",
   "independence day badges": "emblematami dnia niepodległości",
   "ins": [],
   "insect": "owadami",
+  "invitation": [
+   "zaproszenie"
+  ],
   "iso": "iso",
   "issue": [],
   "ivy": "różyczką",
@@ -17883,6 +18832,7 @@
   "morning": "porankiem",
   "morning brew": "porannym napojem",
   "most": [],
+  "mother": "mamą",
   "motivation": [
    "motywacją",
    "motywacja"
@@ -17902,6 +18852,7 @@
    "przyroda"
   ],
   "naughty": [],
+  "neon": [],
   "new year": [
    "nowym rokiem",
    "sylwester",
@@ -17973,6 +18924,7 @@
   "parker": "parkerem",
   "parkers": "parkerami",
   "party": "imprezą",
+  "party hat": [],
   "patch": "naklejką",
   "patchwork": [
    "patchworkiem",
@@ -18059,6 +19011,9 @@
    "kocem",
    "kołdra"
   ],
+  "quote": [
+   "cytat"
+  ],
   "ransom": "lęwem",
   "read": "przeczytane",
   "recap": [
@@ -18139,6 +19094,7 @@
   "see": "widokiem",
   "self": [],
   "self care": [],
+  "selfie": [],
   "sending": "wysyłką",
   "seven": "siedmioma",
   "shellfish": "małżami",
@@ -18153,6 +19109,9 @@
   "simple": [
    "prostymi",
    "prosty"
+  ],
+  "sister": [
+   "siostra"
   ],
   "six": "sześcioma",
   "sky": "niebem",
@@ -18179,6 +19138,9 @@
   "soda": "napojem gazowanym",
   "sofa": "kanapą",
   "somewhere": "gdzieś",
+  "son": [
+   "syn"
+  ],
   "song": [
    "piosenką",
    "piosenka"
@@ -18268,12 +19230,16 @@
   ],
   "textures": "teksturami",
   "thank": "podziękowaniami",
+  "thank you": [
+   "dziękuję"
+  ],
   "that": "tym",
   "the": "ten",
   "theater": [
    "teatrem",
    "teatr"
   ],
+  "then and now": [],
   "ticket": "biletem",
   "tiger roar": "rykiem tygrysa",
   "time": [],
@@ -18346,6 +19312,9 @@
   "what": [],
   "where": "gdzie",
   "white": "białym",
+  "wife": [
+   "żona"
+  ],
   "wight": "wagą",
   "wine": "winem",
   "winner": [
@@ -18371,11 +19340,29 @@
   "yourself": "ze sobą"
  },
  "pt": {
+  "18": [],
+  "18th": [],
+  "1st": [],
   "2027": [],
+  "21st": [],
+  "2nd": [],
+  "30": [],
+  "30th": [],
+  "31": [],
+  "32nd": [],
+  "3rd": [],
   "4th": "o 4º",
   "4th july": "4 de julho",
+  "50": [],
+  "50th": [],
+  "5th": [],
   "60s": [],
+  "7": [],
   "70s": [],
+  "75th": [],
+  "7th": [],
+  "8th": [],
+  "90th": [],
   "acceptance": "aceitação",
   "across": [],
   "admit": "admitir",
@@ -18467,12 +19454,18 @@
    "laço"
   ],
   "bowling": "boliche",
+  "boyfriend": [
+   "namorado"
+  ],
   "brave": "corajoso",
   "breakfast": [
    "café da manhã"
   ],
   "brew": "cerveja",
   "bright": "brilhantes",
+  "brother": [
+   "irmão"
+  ],
   "brown": "marrom",
   "bubbles": "bolhas",
   "bubbly": "bolhas",
@@ -18572,6 +19565,7 @@
    "confetes",
    "confete"
   ],
+  "contact sheet": [],
   "cookie": [
    "biscoito"
   ],
@@ -18620,6 +19614,9 @@
    "dança"
   ],
   "dartboard": "quadro de dardos",
+  "daughter": [
+   "filha"
+  ],
   "day": "o dia",
   "days": "dias",
   "dear": "querido",
@@ -18763,6 +19760,9 @@
   "gingerbread": "biscoito de gengibre",
   "gingham": "gingham",
   "girl": "uma garota",
+  "girlfriend": [
+   "namorada"
+  ],
   "girls": [
    "meninas"
   ],
@@ -18825,11 +19825,17 @@
   "hotdog": "cachorro quente",
   "hour": "hora",
   "hung": [],
+  "husband": [
+   "marido"
+  ],
   "ice cream": "sorvete",
   "independence": "independência",
   "independence day badges": "insígnias do dia da independência",
   "ins": [],
   "insect": "inseto",
+  "invitation": [
+   "convite"
+  ],
   "iso": "iso",
   "issue": [],
   "ivy": "videira",
@@ -18971,6 +19977,7 @@
   "morning": "a manhã",
   "morning brew": "café da manhã",
   "most": [],
+  "mother": "a mãe",
   "motivation": [
    "motivação"
   ],
@@ -18986,6 +19993,7 @@
    "natureza"
   ],
   "naughty": [],
+  "neon": [],
   "new year": [
    "o ano novo",
    "réveillon",
@@ -19054,6 +20062,7 @@
   "parker": "parker",
   "parkers": "estacionadores",
   "party": "festa",
+  "party hat": [],
   "patch": "patch",
   "patchwork": [
    "uma patchwork",
@@ -19135,6 +20144,10 @@
    "uma cobertor",
    "colcha"
   ],
+  "quote": [
+   "citação",
+   "frase"
+  ],
   "ransom": "resgate",
   "read": "lido",
   "recap": [
@@ -19214,6 +20227,7 @@
   "see": "ver",
   "self": [],
   "self care": [],
+  "selfie": [],
   "sending": "envio",
   "seven": "sete",
   "shellfish": "frutos do mar",
@@ -19227,6 +20241,9 @@
   "silver": "prata",
   "simple": [
    "simples"
+  ],
+  "sister": [
+   "irmã"
   ],
   "six": "seis",
   "sky": "céu",
@@ -19252,6 +20269,9 @@
   "soda": "refrigerante",
   "sofa": "sofá",
   "somewhere": "algum lugar",
+  "son": [
+   "filho"
+  ],
   "song": [
    "música",
    "música canção"
@@ -19336,11 +20356,16 @@
   ],
   "textures": "texturas",
   "thank": "obrigado",
+  "thank you": [
+   "obrigado",
+   "obrigada"
+  ],
   "that": "isso",
   "the": "o",
   "theater": [
    "teatro"
   ],
+  "then and now": [],
   "ticket": "bilhete",
   "tiger roar": "rugido de tigre",
   "time": [],
@@ -19413,6 +20438,9 @@
   "what": [],
   "where": "onde",
   "white": "branco",
+  "wife": [
+   "esposa"
+  ],
   "wight": "peso",
   "wine": "vinho",
   "winner": [
@@ -19438,11 +20466,29 @@
   "yourself": "você mesmo"
  },
  "ru": {
+  "18": [],
+  "18th": [],
+  "1st": [],
   "2027": [],
+  "21st": [],
+  "2nd": [],
+  "30": [],
+  "30th": [],
+  "31": [],
+  "32nd": [],
+  "3rd": [],
   "4th": "4 м",
   "4th july": "4 июля",
+  "50": [],
+  "50th": [],
+  "5th": [],
   "60s": [],
+  "7": [],
   "70s": [],
+  "75th": [],
+  "7th": [],
+  "8th": [],
+  "90th": [],
   "acceptance": "принятием",
   "across": [],
   "admit": "признанием",
@@ -19536,6 +20582,9 @@
    "бантик"
   ],
   "bowling": "боулингом",
+  "boyfriend": [
+   "парень"
+  ],
   "brave": "смелыми",
   "breakfast": [
    "завтраком",
@@ -19543,6 +20592,9 @@
   ],
   "brew": "пивом",
   "bright": "яркими",
+  "brother": [
+   "брат"
+  ],
   "brown": "коричневым",
   "bubbles": "пузырями",
   "bubbly": "пузырящимися",
@@ -19648,6 +20700,7 @@
    "феноконом",
    "конфетина"
   ],
+  "contact sheet": [],
   "cookie": [
    "печенье"
   ],
@@ -19697,6 +20750,10 @@
    "танцевать"
   ],
   "dartboard": "доской для дартов",
+  "daughter": [
+   "дочь",
+   "дочка"
+  ],
   "day": "днём",
   "days": "днями",
   "dear": "дорогой",
@@ -19846,6 +20903,9 @@
   "gingerbread": "печеньем",
   "gingham": "джинсовым узором",
   "girl": "девушкой",
+  "girlfriend": [
+   "девушка"
+  ],
   "girls": [
    "девочками",
    "девочки"
@@ -19909,11 +20969,17 @@
   "hotdog": "хотдогом",
   "hour": "часом",
   "hung": [],
+  "husband": [
+   "муж"
+  ],
   "ice cream": "мороженым",
   "independence": "независимостью",
   "independence day badges": "значками дня независимости",
   "ins": [],
   "insect": "насекомым",
+  "invitation": [
+   "приглашение"
+  ],
   "iso": "iso",
   "issue": [],
   "ivy": "евкалиптом",
@@ -20062,6 +21128,7 @@
   "morning": "утренним светом",
   "morning brew": "утренним чаем",
   "most": [],
+  "mother": "мамой",
   "motivation": [
    "мотивацией",
    "мотивация"
@@ -20081,6 +21148,7 @@
    "природа"
   ],
   "naughty": [],
+  "neon": [],
   "new year": [
    "новым годом",
    "новый год"
@@ -20151,6 +21219,7 @@
   "parker": "паркером",
   "parkers": "паркерами",
   "party": "вечеринкой",
+  "party hat": [],
   "patch": "штампом",
   "patchwork": [
    "из штампов",
@@ -20235,6 +21304,9 @@
    "одеялом",
    "коврик"
   ],
+  "quote": [
+   "цитата"
+  ],
   "ransom": "заложником",
   "read": "прочитанным",
   "recap": [
@@ -20318,6 +21390,7 @@
   "see": "видеть",
   "self": [],
   "self care": [],
+  "selfie": [],
   "sending": "отправкой",
   "seven": "семьёй",
   "shellfish": "моллюсками",
@@ -20332,6 +21405,9 @@
   "simple": [
    "простыми",
    "простой"
+  ],
+  "sister": [
+   "сестра"
   ],
   "six": "шестью",
   "sky": "небом",
@@ -20358,6 +21434,9 @@
   "soda": "газировкой",
   "sofa": "диваном",
   "somewhere": "где то",
+  "son": [
+   "сын"
+  ],
   "song": [
    "песней",
    "песня"
@@ -20445,12 +21524,16 @@
   ],
   "textures": "текстурами",
   "thank": "благодарностью",
+  "thank you": [
+   "спасибо"
+  ],
   "that": "этим",
   "the": "то",
   "theater": [
    "театром",
    "театр"
   ],
+  "then and now": [],
   "ticket": "билетом",
   "tiger roar": "рыком тигра",
   "time": [],
@@ -20524,6 +21607,9 @@
   "what": [],
   "where": "местом",
   "white": "белым",
+  "wife": [
+   "жена"
+  ],
   "wight": "весом",
   "wine": "вином",
   "winner": [
@@ -20548,11 +21634,29 @@
   "yourself": "собой"
  },
  "sv": {
+  "18": [],
+  "18th": [],
+  "1st": [],
   "2027": [],
+  "21st": [],
+  "2nd": [],
+  "30": [],
+  "30th": [],
+  "31": [],
+  "32nd": [],
+  "3rd": [],
   "4th": "4 e",
   "4th july": "4 juli",
+  "50": [],
+  "50th": [],
+  "5th": [],
   "60s": [],
+  "7": [],
   "70s": [],
+  "75th": [],
+  "7th": [],
+  "8th": [],
+  "90th": [],
   "acceptance": "acceptans",
   "across": [],
   "admit": "erkännande",
@@ -20643,12 +21747,18 @@
    "rosett"
   ],
   "bowling": "bowling",
+  "boyfriend": [
+   "pojkvän"
+  ],
   "brave": "modiga",
   "breakfast": [
    "frukost"
   ],
   "brew": "bryggning",
   "bright": "ljusa",
+  "brother": [
+   "bror"
+  ],
   "brown": "brunt",
   "bubbles": "bubblor",
   "bubbly": "bubbligt",
@@ -20745,6 +21855,7 @@
   "confetti": [
    "konfetti"
   ],
+  "contact sheet": [],
   "cookie": [
    "kaka",
    "kakor"
@@ -20796,6 +21907,9 @@
    "dansa"
   ],
   "dartboard": "dartbräda",
+  "daughter": [
+   "dotter"
+  ],
   "day": "dag",
   "days": "dagar",
   "dear": "kära",
@@ -20936,6 +22050,9 @@
   "gingerbread": "pepparkakor",
   "gingham": "gingham",
   "girl": "flicka",
+  "girlfriend": [
+   "flickvän"
+  ],
   "girls": [
    "tjejer",
    "flickor"
@@ -20998,11 +22115,17 @@
   "hotdog": "korv",
   "hour": "timme",
   "hung": [],
+  "husband": [
+   "make"
+  ],
   "ice cream": "glass",
   "independence": "självständighet",
   "independence day badges": "självständighetsdagsmärken",
   "ins": [],
   "insect": "insekter",
+  "invitation": [
+   "inbjudan"
+  ],
   "iso": "iso",
   "issue": [],
   "ivy": "slyg",
@@ -21144,6 +22267,7 @@
   "morning": "morgon",
   "morning brew": "morgonbryggning",
   "most": [],
+  "mother": "mamma",
   "motivation": [
    "motivation",
    "motivering"
@@ -21160,6 +22284,7 @@
    "natur"
   ],
   "naughty": [],
+  "neon": [],
   "new year": [
    "nyår",
    "nyårsafton"
@@ -21227,6 +22352,7 @@
   "parker": "parker",
   "parkers": "parkerare",
   "party": "fest",
+  "party hat": [],
   "patch": "lapp",
   "patchwork": [
    "lappar",
@@ -21307,6 +22433,9 @@
   "quilt": [
    "täcke"
   ],
+  "quote": [
+   "citat"
+  ],
   "ransom": "lösen",
   "read": "läst",
   "recap": [
@@ -21385,6 +22514,7 @@
   "see": "se",
   "self": [],
   "self care": [],
+  "selfie": [],
   "sending": "att skicka",
   "seven": "sju",
   "shellfish": "skaldjur",
@@ -21398,6 +22528,9 @@
   "silver": "silver",
   "simple": [
    "enkel"
+  ],
+  "sister": [
+   "syster"
   ],
   "six": "sex",
   "sky": "himmel",
@@ -21423,6 +22556,9 @@
   "soda": "läsk",
   "sofa": "soffa",
   "somewhere": "någonstans",
+  "son": [
+   "son"
+  ],
   "song": [
    "sång"
   ],
@@ -21506,11 +22642,15 @@
   ],
   "textures": "texturer",
   "thank": "tack",
+  "thank you": [
+   "tack"
+  ],
   "that": "det",
   "the": "den",
   "theater": [
    "teater"
   ],
+  "then and now": [],
   "ticket": "biljett",
   "tiger roar": "tigerbrumning",
   "time": [],
@@ -21581,6 +22721,9 @@
   "what": [],
   "where": "var",
   "white": "vitt",
+  "wife": [
+   "fru"
+  ],
   "wight": "vikt",
   "wine": "vin",
   "winner": [
@@ -21605,15 +22748,33 @@
   "yourself": "dig själv"
  },
  "th": {
+  "18": [],
+  "18th": [],
+  "1st": [],
   "2027": [],
+  "21st": [],
+  "2nd": [],
+  "30": [],
+  "30th": [],
+  "31": [],
+  "32nd": [],
+  "3rd": [],
   "4th": [
    "ที่ 4"
   ],
   "4th july": [
    "4 กรกฎาคม"
   ],
+  "50": [],
+  "50th": [],
+  "5th": [],
   "60s": [],
+  "7": [],
   "70s": [],
+  "75th": [],
+  "7th": [],
+  "8th": [],
+  "90th": [],
   "acceptance": [],
   "across": [],
   "admit": [],
@@ -21786,6 +22947,10 @@
   "bowling": [
    "โบว์ลิ่ง"
   ],
+  "boyfriend": [
+   "แฟน",
+   "แฟนหนุ่ม"
+  ],
   "brave": [
    "กล้าหาญ"
   ],
@@ -21797,6 +22962,10 @@
   ],
   "bright": [
    "สว่าง"
+  ],
+  "brother": [
+   "พี่ชาย",
+   "น้องชาย"
   ],
   "brown": [
    "สีน้ำตาล"
@@ -21911,7 +23080,9 @@
   "christmas greenery": [],
   "christmas patterns": [],
   "christmas props": [],
-  "christmas tree": [],
+  "christmas tree": [
+   "ต้นคริสต์มาส"
+  ],
   "christmas words": [],
   "cisted": [],
   "city": [
@@ -21963,6 +23134,7 @@
   "confetti": [
    "ลูกโป่งสีสันสดใส"
   ],
+  "contact sheet": [],
   "cookie": [
    "คุกกี้"
   ],
@@ -22051,6 +23223,9 @@
   ],
   "dartboard": [
    "กระดานปาเป้า"
+  ],
+  "daughter": [
+   "ลูกสาว"
   ],
   "day": [
    "วัน"
@@ -22335,6 +23510,10 @@
    "เด็กผู้หญิง",
    "ผู้หญิง"
   ],
+  "girlfriend": [
+   "แฟน",
+   "แฟนสาว"
+  ],
   "girls": [
    "เด็กผู้หญิง",
    "ผู้หญิง"
@@ -22480,6 +23659,9 @@
    "ชั่วโมง"
   ],
   "hung": [],
+  "husband": [
+   "สามี"
+  ],
   "ice cream": [
    "ไอศกรีม"
   ],
@@ -22491,6 +23673,10 @@
   "ins": [],
   "insect": [
    "แมลง"
+  ],
+  "invitation": [
+   "การ์ดเชิญ",
+   "คำเชิญ"
   ],
   "iso": [],
   "issue": [],
@@ -22767,6 +23953,10 @@
   ],
   "morning brew": [],
   "most": [],
+  "mother": [
+   "แม่",
+   "คุณแม่"
+  ],
   "motivation": [
    "แรงจูงใจ"
   ],
@@ -22788,6 +23978,7 @@
    "ธรรมชาติ"
   ],
   "naughty": [],
+  "neon": [],
   "new year": [
    "ปีใหม่",
    "สวัสดีปีใหม่"
@@ -22903,6 +24094,7 @@
    "งานเลี้ยง",
    "งานปาร์ตี้"
   ],
+  "party hat": [],
   "patch": [
    "แพทช์"
   ],
@@ -23044,6 +24236,9 @@
   "quilt": [
    "ผ้าห่ม"
   ],
+  "quote": [
+   "คำคม"
+  ],
   "ransom": [
    "ตัวอักษรตัดแปะ"
   ],
@@ -23177,6 +24372,7 @@
   "see": [],
   "self": [],
   "self care": [],
+  "selfie": [],
   "sending": [],
   "seven": [
    "เจ็ด"
@@ -23203,6 +24399,10 @@
   ],
   "simple": [
    "ง่าย"
+  ],
+  "sister": [
+   "พี่สาว",
+   "น้องสาว"
   ],
   "six": [
    "หก"
@@ -23249,6 +24449,9 @@
    "โซฟา"
   ],
   "somewhere": [],
+  "son": [
+   "ลูกชาย"
+  ],
   "song": [
    "เพลง"
   ],
@@ -23415,11 +24618,15 @@
   "thank": [
    "ขอบคุณ"
   ],
+  "thank you": [
+   "ขอบคุณ"
+  ],
   "that": [],
   "the": [],
   "theater": [
    "โรงละคร"
   ],
+  "then and now": [],
   "ticket": [
    "ตั๋ว"
   ],
@@ -23561,6 +24768,9 @@
    "สีขาว",
    "ขาว"
   ],
+  "wife": [
+   "ภรรยา"
+  ],
   "wight": [],
   "wine": [
    "ไวน์",
@@ -23609,11 +24819,29 @@
   "yourself": []
  },
  "tr": {
+  "18": [],
+  "18th": [],
+  "1st": [],
   "2027": [],
+  "21st": [],
+  "2nd": [],
+  "30": [],
+  "30th": [],
+  "31": [],
+  "32nd": [],
+  "3rd": [],
   "4th": "4 ile",
   "4th july": "4 temmuz'lu",
+  "50": [],
+  "50th": [],
+  "5th": [],
   "60s": [],
+  "7": [],
   "70s": [],
+  "75th": [],
+  "7th": [],
+  "8th": [],
+  "90th": [],
   "acceptance": "kabul ile",
   "across": [],
   "admit": "itiraf içeren",
@@ -23702,6 +24930,9 @@
    "fiyonk"
   ],
   "bowling": "bowling içeren",
+  "boyfriend": [
+   "erkek arkadaş"
+  ],
   "brave": "cesur",
   "breakfast": [
    "kahvaltı ile",
@@ -23709,6 +24940,10 @@
   ],
   "brew": "bira ile",
   "bright": "parlak",
+  "brother": [
+   "erkek kardeş",
+   "abi"
+  ],
   "brown": "kahverengi",
   "bubbles": "küfelerle",
   "bubbly": "köpüklü",
@@ -23809,6 +25044,7 @@
    "konfetti",
    "konfeti"
   ],
+  "contact sheet": [],
   "cookie": [
    "kurabiye"
   ],
@@ -23858,6 +25094,10 @@
    "dans"
   ],
   "dartboard": "dart tahtalı",
+  "daughter": [
+   "kızım",
+   "kız evlat"
+  ],
   "day": "günle",
   "days": "günlerle",
   "dear": "sevgiliyle",
@@ -24002,6 +25242,9 @@
   "gingerbread": "çikolatalı kekli",
   "gingham": "gingham desenli",
   "girl": "kız içeren",
+  "girlfriend": [
+   "kız arkadaş"
+  ],
   "girls": [
    "kızlarla",
    "kızlar"
@@ -24065,11 +25308,18 @@
   "hotdog": "hotdog içeren",
   "hour": "saat içeren",
   "hung": [],
+  "husband": [
+   "koca",
+   "eş"
+  ],
   "ice cream": "dondurma içeren",
   "independence": "bağımsızlık içeren",
   "independence day badges": "bağımsızlık günü rozetleriyle",
   "ins": [],
   "insect": "böcek içeren",
+  "invitation": [
+   "davetiye"
+  ],
   "iso": "iso ile",
   "issue": [],
   "ivy": "ayva ile",
@@ -24210,6 +25460,7 @@
   "morning": "sabahla",
   "morning brew": "sabah kahvesiyle",
   "most": [],
+  "mother": "anneyle",
   "motivation": [
    "motivasyon",
    "isteklendirilme"
@@ -24228,6 +25479,7 @@
    "tabiat"
   ],
   "naughty": [],
+  "neon": [],
   "new year": [
    "yılbaşıyla",
    "yılbaşı",
@@ -24294,6 +25546,7 @@
   "parker": "parker ile",
   "parkers": "parkörlerle",
   "party": "partili",
+  "party hat": [],
   "patch": "yarıklık içeren",
   "patchwork": [
    "döküm parçalı",
@@ -24377,6 +25630,10 @@
    "battaniye ile",
    "yorgan"
   ],
+  "quote": [
+   "alıntı",
+   "söz"
+  ],
   "ransom": "takasla",
   "read": "okunan",
   "recap": [
@@ -24455,6 +25712,7 @@
   "see": "görünüşü olan",
   "self": [],
   "self care": [],
+  "selfie": [],
   "sending": "gönderme içeren",
   "seven": "yedi kişilik",
   "shellfish": "su kabukluları",
@@ -24467,6 +25725,10 @@
   "silver": "gümüşlü",
   "simple": [
    "basit"
+  ],
+  "sister": [
+   "kız kardeş",
+   "abla"
   ],
   "six": "altılu",
   "sky": "gök içeren",
@@ -24493,6 +25755,10 @@
   "soda": "kola içeren",
   "sofa": "sofalı",
   "somewhere": "yerde",
+  "son": [
+   "oğlum",
+   "oğul"
+  ],
   "song": [
    "şarkıyla",
    "şarkı"
@@ -24578,11 +25844,15 @@
   ],
   "textures": "doku içeren",
   "thank": "teşekkür içeren",
+  "thank you": [
+   "teşekkürler"
+  ],
   "that": "bununla",
   "the": "yle",
   "theater": [
    "tiyatro"
   ],
+  "then and now": [],
   "ticket": "biletli",
   "tiger roar": "aslan hırlaması içeren",
   "time": [],
@@ -24652,6 +25922,10 @@
   "what": [],
   "where": "nerede olduğu",
   "white": "beyazlı",
+  "wife": [
+   "karı",
+   "eş"
+  ],
   "wight": "ağırlık içeren",
   "wine": "şarapla",
   "winner": [
@@ -24676,11 +25950,29 @@
   "yourself": "kendinle"
  },
  "uk": {
+  "18": [],
+  "18th": [],
+  "1st": [],
   "2027": [],
+  "21st": [],
+  "2nd": [],
+  "30": [],
+  "30th": [],
+  "31": [],
+  "32nd": [],
+  "3rd": [],
   "4th": "4 м",
   "4th july": "4 липня",
+  "50": [],
+  "50th": [],
+  "5th": [],
   "60s": [],
+  "7": [],
   "70s": [],
+  "75th": [],
+  "7th": [],
+  "8th": [],
+  "90th": [],
   "acceptance": "прийняттям",
   "across": [],
   "admit": "визнанням",
@@ -24774,6 +26066,9 @@
    "бант"
   ],
   "bowling": "боулінгу",
+  "boyfriend": [
+   "хлопець"
+  ],
   "brave": "сміливими",
   "breakfast": [
    "сніданком",
@@ -24781,6 +26076,9 @@
   ],
   "brew": "пивом",
   "bright": "яскравими",
+  "brother": [
+   "брат"
+  ],
   "brown": "коричневим",
   "bubbles": "бульбашками",
   "bubbly": "бульбашковими",
@@ -24886,6 +26184,7 @@
    "феєрверковими кульками",
    "конфети"
   ],
+  "contact sheet": [],
   "cookie": [
    "печивом",
    "кукі"
@@ -24936,6 +26235,10 @@
    "танцювати"
   ],
   "dartboard": "дарт бордом",
+  "daughter": [
+   "донька",
+   "дочка"
+  ],
   "day": "днем",
   "days": "днями",
   "dear": "дорогим",
@@ -25084,6 +26387,9 @@
   "gingerbread": "печивом",
   "gingham": "джинговим візерунком",
   "girl": "дівчиною",
+  "girlfriend": [
+   "дівчина"
+  ],
   "girls": [
    "дівчатами",
    "дівчата"
@@ -25147,11 +26453,17 @@
   "hotdog": "хот догом",
   "hour": "годинником",
   "hung": [],
+  "husband": [
+   "чоловік"
+  ],
   "ice cream": "морозивом",
   "independence": "незалежністю",
   "independence day badges": "значками дня незалежності",
   "ins": [],
   "insect": "комах",
+  "invitation": [
+   "запрошення"
+  ],
   "iso": "ісо",
   "issue": [],
   "ivy": "гірчицею",
@@ -25297,6 +26609,7 @@
   "morning": "ранку",
   "morning brew": "ранковою чаєм",
   "most": [],
+  "mother": "мамою",
   "motivation": [
    "мотивацією",
    "мотивація"
@@ -25316,6 +26629,7 @@
    "природа"
   ],
   "naughty": [],
+  "neon": [],
   "new year": [
    "новим роком",
    "новий рік"
@@ -25386,6 +26700,7 @@
   "parker": "паркером",
   "parkers": "паркерами",
   "party": "вечіркою",
+  "party hat": [],
   "patch": "штампом",
   "patchwork": [
    "шматочками тканини",
@@ -25471,6 +26786,9 @@
    "ковдрою",
    "душева ковдра"
   ],
+  "quote": [
+   "цитата"
+  ],
   "ransom": "викупним",
   "read": "прочитаним",
   "recap": [
@@ -25553,6 +26871,7 @@
   "see": "бачити",
   "self": [],
   "self care": [],
+  "selfie": [],
   "sending": "надсиланням",
   "seven": "сім'ю",
   "shellfish": "раковинними морепродуктами",
@@ -25567,6 +26886,9 @@
   "simple": [
    "простими",
    "простий"
+  ],
+  "sister": [
+   "сестра"
   ],
   "six": "шістьма",
   "sky": "небом",
@@ -25593,6 +26915,9 @@
   "soda": "газованою напоєм",
   "sofa": "диваном",
   "somewhere": "десь",
+  "son": [
+   "син"
+  ],
   "song": [
    "піснею",
    "пісня"
@@ -25681,12 +27006,16 @@
   ],
   "textures": "текстурами",
   "thank": "подякою",
+  "thank you": [
+   "дякую"
+  ],
   "that": "цим",
   "the": "те",
   "theater": [
    "театром",
    "театр"
   ],
+  "then and now": [],
   "ticket": "квитком",
   "tiger roar": "риком тигра",
   "time": [],
@@ -25759,6 +27088,9 @@
   "what": [],
   "where": "місцем",
   "white": "білим",
+  "wife": [
+   "дружина"
+  ],
   "wight": "вагою",
   "wine": "вином",
   "winner": [
@@ -25784,11 +27116,29 @@
   "yourself": "собою"
  },
  "vi": {
+  "18": [],
+  "18th": [],
+  "1st": [],
   "2027": [],
+  "21st": [],
+  "2nd": [],
+  "30": [],
+  "30th": [],
+  "31": [],
+  "32nd": [],
+  "3rd": [],
   "4th": "người thứ 4",
   "4th july": "ngày 4 tháng 7",
+  "50": [],
+  "50th": [],
+  "5th": [],
   "60s": [],
+  "7": [],
   "70s": [],
+  "75th": [],
+  "7th": [],
+  "8th": [],
+  "90th": [],
   "acceptance": "sự chấp nhận",
   "across": [],
   "admit": "việc thừa nhận",
@@ -25875,6 +27225,9 @@
    "nơ"
   ],
   "bowling": "môn bowling",
+  "boyfriend": [
+   "bạn trai"
+  ],
   "brave": "người dũng cảm",
   "breakfast": [
    "bữa sáng",
@@ -25882,6 +27235,10 @@
   ],
   "brew": "bia",
   "bright": "sáng",
+  "brother": [
+   "anh trai",
+   "em trai"
+  ],
   "brown": "màu nâu",
   "bubbles": "bong bóng",
   "bubbly": "những bong bóng",
@@ -25983,6 +27340,7 @@
    "giấy rơi",
    "hoa giấy"
   ],
+  "contact sheet": [],
   "cookie": [
    "bánh quy"
   ],
@@ -26031,6 +27389,9 @@
    "khiêu vũ"
   ],
   "dartboard": "ván ném tên",
+  "daughter": [
+   "con gái"
+  ],
   "day": "ngày",
   "days": "các ngày",
   "dear": "người thân yêu",
@@ -26173,6 +27534,9 @@
   "gingerbread": "bánh gừng",
   "gingham": "họa tiết gingham",
   "girl": "cô gái",
+  "girlfriend": [
+   "bạn gái"
+  ],
   "girls": [
    "những cô gái",
    "cô gái"
@@ -26234,11 +27598,18 @@
   "hotdog": "xúc xích hotdog",
   "hour": "giờ",
   "hung": [],
+  "husband": [
+   "chồng"
+  ],
   "ice cream": "kem",
   "independence": "sự độc lập",
   "independence day badges": "huy hiệu ngày độc lập",
   "ins": [],
   "insect": "tranh côn trùng",
+  "invitation": [
+   "thiệp mời",
+   "lời mời"
+  ],
   "iso": "iso",
   "issue": [],
   "ivy": "cây thường xuân",
@@ -26380,6 +27751,7 @@
   "morning": "buổi sáng",
   "morning brew": "cà phê buổi sáng",
   "most": [],
+  "mother": "mẹ",
   "motivation": [
    "động lực",
    "động cơ thúc đẩy"
@@ -26398,6 +27770,7 @@
    "thiên nhiên"
   ],
   "naughty": [],
+  "neon": [],
   "new year": [
    "năm mới",
    "giao thừa"
@@ -26464,6 +27837,7 @@
   "parker": "parker",
   "parkers": "những người đỗ xe",
   "party": "bữa tiệc",
+  "party hat": [],
   "patch": "miếng vá",
   "patchwork": [
    "bằng các mảnh",
@@ -26542,6 +27916,10 @@
   "quilt": [
    "chăn"
   ],
+  "quote": [
+   "trích dẫn",
+   "câu nói"
+  ],
   "ransom": "tiền chuộc",
   "read": "đọc",
   "recap": [
@@ -26618,6 +27996,7 @@
   "see": "nhìn thấy",
   "self": [],
   "self care": [],
+  "selfie": [],
   "sending": "việc gửi",
   "seven": "bảy",
   "shellfish": "hải sản",
@@ -26630,6 +28009,10 @@
   "silver": "màu bạc",
   "simple": [
    "đơn giản"
+  ],
+  "sister": [
+   "chị gái",
+   "em gái"
   ],
   "six": "sáu",
   "sky": "bầu trời",
@@ -26654,6 +28037,9 @@
   "soda": "soda",
   "sofa": "ghế sofa",
   "somewhere": "nơi nào đó",
+  "son": [
+   "con trai"
+  ],
   "song": [
    "bài hát"
   ],
@@ -26738,12 +28124,16 @@
   ],
   "textures": "có kết cấu",
   "thank": "lời cảm ơn",
+  "thank you": [
+   "cảm ơn"
+  ],
   "that": "cái đó",
   "the": "cái",
   "theater": [
    "sân khấu",
    "rạp chiếu phim"
   ],
+  "then and now": [],
   "ticket": "vé",
   "tiger roar": "tiếng gầm của hổ",
   "time": [],
@@ -26815,6 +28205,9 @@
   "what": [],
   "where": "nơi",
   "white": "màu trắng",
+  "wife": [
+   "vợ"
+  ],
   "wight": "trọng lượng",
   "wine": "rượu vang",
   "winner": [
@@ -26839,11 +28232,29 @@
   "yourself": "chính bạn"
  },
  "zh-Hans": {
+  "18": [],
+  "18th": [],
+  "1st": [],
   "2027": [],
+  "21st": [],
+  "2nd": [],
+  "30": [],
+  "30th": [],
+  "31": [],
+  "32nd": [],
+  "3rd": [],
   "4th": "第四",
   "4th july": "7月4日",
+  "50": [],
+  "50th": [],
+  "5th": [],
   "60s": [],
+  "7": [],
   "70s": [],
+  "75th": [],
+  "7th": [],
+  "8th": [],
+  "90th": [],
   "acceptance": "接受",
   "across": [],
   "admit": "承认",
@@ -26929,12 +28340,20 @@
    "蝴蝶结"
   ],
   "bowling": "保龄球",
+  "boyfriend": [
+   "男朋友"
+  ],
   "brave": "勇敢的",
   "breakfast": [
    "早餐"
   ],
   "brew": "酿造",
   "bright": "明亮",
+  "brother": [
+   "兄弟",
+   "哥哥",
+   "弟弟"
+  ],
   "brown": "棕色的",
   "bubbles": "气泡",
   "bubbly": "气泡的",
@@ -27031,6 +28450,7 @@
   "confetti": [
    "彩色纸屑"
   ],
+  "contact sheet": [],
   "cookie": [
    "饼干"
   ],
@@ -27079,6 +28499,9 @@
    "舞蹈"
   ],
   "dartboard": "飞镖靶",
+  "daughter": [
+   "女儿"
+  ],
   "day": "一天",
   "days": "天数",
   "dear": "亲爱的",
@@ -27218,6 +28641,9 @@
   "gingerbread": "姜饼",
   "gingham": "格纹",
   "girl": "女孩",
+  "girlfriend": [
+   "女朋友"
+  ],
   "girls": [
    "女孩们"
   ],
@@ -27280,11 +28706,19 @@
   "hotdog": "热狗",
   "hour": "小时",
   "hung": [],
+  "husband": [
+   "老公",
+   "丈夫"
+  ],
   "ice cream": "冰淇淋",
   "independence": "独立",
   "independence day badges": "独立日徽章",
   "ins": [],
   "insect": "昆虫",
+  "invitation": [
+   "邀请函",
+   "邀请"
+  ],
   "iso": "国际标准组织",
   "issue": [],
   "ivy": "常春藤",
@@ -27429,6 +28863,7 @@
   "morning": "早晨",
   "morning brew": "早晨的咖啡",
   "most": [],
+  "mother": "妈妈",
   "motivation": [
    "动力"
   ],
@@ -27444,6 +28879,7 @@
    "自然"
   ],
   "naughty": [],
+  "neon": [],
   "new year": [
    "新年",
    "跨年",
@@ -27509,6 +28945,7 @@
   "parker": "帕克",
   "parkers": "停车场",
   "party": "派对",
+  "party hat": [],
   "patch": "补丁",
   "patchwork": [
    "拼贴"
@@ -27584,6 +29021,10 @@
   "quilt": [
    "毯子"
   ],
+  "quote": [
+   "语录",
+   "名言"
+  ],
   "ransom": "赎金",
   "read": "阅读",
   "recap": [
@@ -27658,6 +29099,7 @@
   "see": "看到",
   "self": [],
   "self care": [],
+  "selfie": [],
   "sending": "发送",
   "seven": "七",
   "shellfish": "贝类",
@@ -27670,6 +29112,11 @@
   "silver": "银色",
   "simple": [
    "简单的"
+  ],
+  "sister": [
+   "姐妹",
+   "姐姐",
+   "妹妹"
   ],
   "six": "六",
   "sky": "天空",
@@ -27693,6 +29140,9 @@
   "soda": "苏打水",
   "sofa": "沙发",
   "somewhere": "某个地方",
+  "son": [
+   "儿子"
+  ],
   "song": [
    "歌曲"
   ],
@@ -27779,11 +29229,16 @@
   ],
   "textures": "纹理",
   "thank": "谢谢",
+  "thank you": [
+   "谢谢",
+   "感谢"
+  ],
   "that": "那个",
   "the": "那个",
   "theater": [
    "剧院"
   ],
+  "then and now": [],
   "ticket": "票",
   "tiger roar": "老虎咆哮声",
   "time": [],
@@ -27852,6 +29307,10 @@
   "what": [],
   "where": "哪里",
   "white": "白色的",
+  "wife": [
+   "老婆",
+   "妻子"
+  ],
   "wight": "重量",
   "wine": "葡萄酒",
   "winner": [
@@ -27877,11 +29336,29 @@
   "yourself": "你自己"
  },
  "zh-Hant": {
+  "18": [],
+  "18th": [],
+  "1st": [],
   "2027": [],
+  "21st": [],
+  "2nd": [],
+  "30": [],
+  "30th": [],
+  "31": [],
+  "32nd": [],
+  "3rd": [],
   "4th": "第四",
   "4th july": "7月4日",
+  "50": [],
+  "50th": [],
+  "5th": [],
   "60s": [],
+  "7": [],
   "70s": [],
+  "75th": [],
+  "7th": [],
+  "8th": [],
+  "90th": [],
   "acceptance": "接受",
   "across": [],
   "admit": "承認",
@@ -27967,12 +29444,20 @@
    "蝴蝶結"
   ],
   "bowling": "投球",
+  "boyfriend": [
+   "男朋友"
+  ],
   "brave": "勇敢的",
   "breakfast": [
    "早餐"
   ],
   "brew": "釀造",
   "bright": "明亮的",
+  "brother": [
+   "兄弟",
+   "哥哥",
+   "弟弟"
+  ],
   "brown": "棕色",
   "bubbles": "氣泡",
   "bubbly": "起泡的",
@@ -28068,6 +29553,7 @@
   "confetti": [
    "糖果"
   ],
+  "contact sheet": [],
   "cookie": [
    "餅乾"
   ],
@@ -28114,6 +29600,9 @@
    "跳舞"
   ],
   "dartboard": "靶",
+  "daughter": [
+   "女兒"
+  ],
   "day": "日",
   "days": "每天",
   "dear": "親愛的",
@@ -28253,6 +29742,9 @@
   "gingerbread": "薑餅",
   "gingham": "條紋棉布",
   "girl": "姑娘",
+  "girlfriend": [
+   "女朋友"
+  ],
   "girls": [
    "女孩們"
   ],
@@ -28315,11 +29807,19 @@
   "hotdog": "熱狗",
   "hour": "小時",
   "hung": [],
+  "husband": [
+   "老公",
+   "丈夫"
+  ],
   "ice cream": "冰淇淋",
   "independence": "獨立",
   "independence day badges": "獨立日徽章",
   "ins": [],
   "insect": "昆蟲",
+  "invitation": [
+   "邀請卡",
+   "邀請"
+  ],
   "iso": "國際標準化組織",
   "issue": [],
   "ivy": "常春藤",
@@ -28462,6 +29962,7 @@
   "morning": "早晨",
   "morning brew": "早晨的咖啡",
   "most": [],
+  "mother": "媽媽",
   "motivation": [
    "積極性"
   ],
@@ -28477,6 +29978,7 @@
    "自然"
   ],
   "naughty": [],
+  "neon": [],
   "new year": [
    "新年",
    "跨年",
@@ -28542,6 +30044,7 @@
   "parker": "帕克",
   "parkers": "停車場",
   "party": "派對",
+  "party hat": [],
   "patch": "貼片",
   "patchwork": [
    "拼湊成的東西"
@@ -28617,6 +30120,10 @@
   "quilt": [
    "被"
   ],
+  "quote": [
+   "語錄",
+   "名言"
+  ],
   "ransom": "贖",
   "read": "閱讀",
   "recap": [
@@ -28691,6 +30198,7 @@
   "see": "看到",
   "self": [],
   "self care": [],
+  "selfie": [],
   "sending": "發送",
   "seven": "七",
   "shellfish": "貝",
@@ -28703,6 +30211,11 @@
   "silver": "銀",
   "simple": [
    "簡單的"
+  ],
+  "sister": [
+   "姊妹",
+   "姐姐",
+   "妹妹"
   ],
   "six": "六",
   "sky": "天空",
@@ -28726,6 +30239,9 @@
   "soda": "蘇打",
   "sofa": "沙發",
   "somewhere": "某個地方",
+  "son": [
+   "兒子"
+  ],
   "song": [
    "歌曲"
   ],
@@ -28812,11 +30328,16 @@
   ],
   "textures": "紋理",
   "thank": "感謝",
+  "thank you": [
+   "謝謝",
+   "感謝"
+  ],
   "that": "那",
   "the": "這",
   "theater": [
    "戲劇"
   ],
+  "then and now": [],
   "ticket": "票",
   "tiger roar": "老虎咆哮",
   "time": [],
@@ -28885,6 +30406,10 @@
   "what": [],
   "where": "在哪裡",
   "white": "白色",
+  "wife": [
+   "老婆",
+   "妻子"
+  ],
   "wight": "重量",
   "wine": "葡萄酒",
   "winner": [

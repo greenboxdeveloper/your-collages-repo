@@ -1,0 +1,176 @@
+{
+  "chrome": {
+    "background_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "background_hazy_blur_radius": 48,
+    "background_image_name": "birthday_pages_pr__no_singing_please_jpg",
+    "border_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "border_corner_radius": 0,
+    "border_width": 0,
+    "canvas_aspect": 0.5625,
+    "canvas_ratio_preset": "9:16",
+    "editor_canvas_min_side": 400,
+    "has_background_image": true
+  },
+  "dependencies": [
+    {
+      "asset_ref": "No Singing Please_F.jpg",
+      "id": "birthday_pages_pr__no_singing_please_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Birthday%20Pages_PR/No%20Singing%20Please_F.jpg"
+    },
+    {
+      "id": "BricolageGrotesque-ExtraBold",
+      "type": "font"
+    }
+  ],
+  "editor": {
+    "divider_positions": {},
+    "shared_vertex_positions": {}
+  },
+  "layout": {
+    "category": "TemplateBuilder",
+    "dividers": [],
+    "id": "template-builder-4885271E",
+    "isPremium": false,
+    "name": "Template builder",
+    "shared_vertices": [],
+    "slots": [
+      {
+        "id": "s0-c50000-slot_0",
+        "n_rect": [
+          0.0,
+          0.0,
+          1.0,
+          0.5364583
+        ]
+      }
+    ],
+    "type": "grid"
+  },
+  "stickers": [],
+  "text_items": [
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "BricolageGrotesque-ExtraBold",
+      "fontSize": 85.496,
+      "id": "57D33AE0-8C4D-57DE-85DF-75E44703A05E",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -2.211111111111111,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.3773037037037037,
+        0.6090833333333333
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "Please",
+      "textCase": "none",
+      "textColorHex": "#F7EFDD",
+      "textOpacity": 1,
+      "zIndex": 110
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "BricolageGrotesque-ExtraBold",
+      "fontSize": 85.496,
+      "id": "93B9A1FD-BD65-5FAA-963B-50F99AF939A6",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -2.211111111111111,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.3017814814814815,
+        0.710125
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "don\u2019t",
+      "textCase": "none",
+      "textColorHex": "#F7EFDD",
+      "textOpacity": 1,
+      "zIndex": 120
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "BricolageGrotesque-ExtraBold",
+      "fontSize": 85.496,
+      "id": "7E4D86D5-DFBC-5318-9572-9EFB2B3201C9",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -2.211111111111111,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.2837907407407408,
+        0.8111666666666667
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "sing.",
+      "textCase": "none",
+      "textColorHex": "#F7EFDD",
+      "textOpacity": 1,
+      "zIndex": 130
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "BricolageGrotesque-ExtraBold",
+      "fontSize": 16.952,
+      "id": "B011DF1B-D313-5850-85F0-687809F2C3CC",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.8113310185185185,
+        0.8431354166666666
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "(Cake is fine.)",
+      "textCase": "none",
+      "textColorHex": "#F7EFDD",
+      "textOpacity": 1,
+      "zIndex": 140
+    }
+  ],
+  "version": "1"
+}

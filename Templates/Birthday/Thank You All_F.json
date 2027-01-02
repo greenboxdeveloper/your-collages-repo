@@ -1,0 +1,119 @@
+{
+  "chrome": {
+    "background_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "background_hazy_blur_radius": 48,
+    "background_image_name": "birthday_pages_pr__thank_you_all_jpg",
+    "border_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "border_corner_radius": 0,
+    "border_width": 0,
+    "canvas_aspect": 1.0,
+    "canvas_ratio_preset": "1:1",
+    "editor_canvas_min_side": 400,
+    "has_background_image": true
+  },
+  "dependencies": [
+    {
+      "asset_ref": "Thank You All_F.jpg",
+      "id": "birthday_pages_pr__thank_you_all_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Birthday%20Pages_PR/Thank%20You%20All_F.jpg"
+    },
+    {
+      "id": "PlayfairDisplayItalic-MediumItalic",
+      "type": "font"
+    }
+  ],
+  "editor": {
+    "divider_positions": {},
+    "shared_vertex_positions": {}
+  },
+  "layout": {
+    "category": "TemplateBuilder",
+    "dividers": [],
+    "id": "template-builder-475D9DF0",
+    "isPremium": false,
+    "name": "Template builder",
+    "shared_vertices": [],
+    "slots": [
+      {
+        "id": "s0-c50000-slot_0",
+        "n_rect": [
+          0.0,
+          0.0,
+          1.0,
+          0.5333333
+        ]
+      },
+      {
+        "id": "s0-c50001-slot_0",
+        "n_rect": [
+          0.0,
+          0.7074075,
+          0.3259259,
+          0.2925925
+        ]
+      },
+      {
+        "id": "s0-c50002-slot_0",
+        "n_rect": [
+          0.3370371,
+          0.7074075,
+          0.3259258,
+          0.2925925
+        ]
+      },
+      {
+        "id": "s0-c50003-slot_0",
+        "n_rect": [
+          0.6740741,
+          0.7074075,
+          0.3259259,
+          0.2925925
+        ]
+      }
+    ],
+    "type": "grid"
+  },
+  "stickers": [],
+  "text_items": [
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "PlayfairDisplayItalic-MediumItalic",
+      "fontSize": 33.904,
+      "id": "9E7E3742-C97B-5D86-AE64-95D875BA5A9C",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.36851851851851847,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.49953703703703706,
+        0.6035370370370371
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "Thank you for coming.",
+      "textCase": "none",
+      "textColorHex": "#24435F",
+      "textOpacity": 1,
+      "zIndex": 110
+    }
+  ],
+  "version": "1"
+}

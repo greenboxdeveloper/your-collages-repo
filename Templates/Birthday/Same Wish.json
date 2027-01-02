@@ -1,0 +1,241 @@
+{
+  "chrome": {
+    "background_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "background_hazy_blur_radius": 48,
+    "background_image_name": "birthday_pages_pr__same_wish_jpg",
+    "border_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "border_corner_radius": 0,
+    "border_width": 0,
+    "canvas_aspect": 0.8,
+    "canvas_ratio_preset": "4:5",
+    "editor_canvas_min_side": 400,
+    "has_background_image": true
+  },
+  "dependencies": [
+    {
+      "asset_ref": "Same Wish.jpg",
+      "id": "birthday_pages_pr__same_wish_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Birthday%20Pages_PR/Same%20Wish.jpg"
+    },
+    {
+      "id": "InstrumentSerif-Regular",
+      "type": "font"
+    }
+  ],
+  "editor": {
+    "divider_positions": {},
+    "shared_vertex_positions": {}
+  },
+  "layout": {
+    "category": "TemplateBuilder",
+    "dividers": [],
+    "id": "template-builder-ED2B5CAA",
+    "isPremium": false,
+    "name": "Template builder",
+    "shared_vertices": [],
+    "slots": [
+      {
+        "id": "s0-c50000-slot_0",
+        "n_rect": [
+          0.0,
+          0.0,
+          0.4935185,
+          0.7481481
+        ]
+      },
+      {
+        "id": "s0-c50001-slot_0",
+        "n_rect": [
+          0.5064815,
+          0.0,
+          0.4935185,
+          0.7481481
+        ]
+      }
+    ],
+    "type": "grid"
+  },
+  "stickers": [],
+  "text_items": [
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "InstrumentSerif-Regular",
+      "fontSize": 16.952,
+      "id": "095A4703-3BEB-55E7-BCEF-93B7F7170305",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.09646574074074074,
+        0.7973037037037036
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0At five\u00a0",
+      "textCase": "none",
+      "textColorHex": "#E8574E",
+      "textOpacity": 1,
+      "zIndex": 110
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "InstrumentSerif-Regular",
+      "fontSize": 38.326,
+      "id": "253874FF-CBAE-5969-BEA3-FBC762B17365",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.36851851851851847,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.15559814814814815,
+        0.855288888888889
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "I want",
+      "textCase": "none",
+      "textColorHex": "#F4F1EA",
+      "textOpacity": 1,
+      "zIndex": 120
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "InstrumentSerif-Regular",
+      "fontSize": 38.326,
+      "id": "26EF8067-FB3F-5ACD-A35D-26D27DD5ECBF",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.36851851851851847,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.15148148148148147,
+        0.9278814814814815
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "a dog.",
+      "textCase": "none",
+      "textColorHex": "#F4F1EA",
+      "textOpacity": 1,
+      "zIndex": 130
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "InstrumentSerif-Regular",
+      "fontSize": 16.952,
+      "id": "DF0C4C03-3991-50E3-94A6-73A3411AD6EF",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.656912037037037,
+        0.7973037037037036
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0At thirty-four\u00a0",
+      "textCase": "none",
+      "textColorHex": "#E8574E",
+      "textOpacity": 1,
+      "zIndex": 140
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "InstrumentSerif-Regular",
+      "fontSize": 38.326,
+      "id": "DE0C33E2-5546-5903-BBF7-C47F95B6EDAC",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.36851851851851847,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.6620796296296296,
+        0.855288888888889
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "I want",
+      "textCase": "none",
+      "textColorHex": "#F4F1EA",
+      "textOpacity": 1,
+      "zIndex": 150
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "InstrumentSerif-Regular",
+      "fontSize": 38.326,
+      "id": "593DA1B9-3739-57A4-91A1-8590AF042890",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.36851851851851847,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.657962962962963,
+        0.9278814814814815
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "a dog.",
+      "textCase": "none",
+      "textColorHex": "#F4F1EA",
+      "textOpacity": 1,
+      "zIndex": 160
+    }
+  ],
+  "version": "1"
+}

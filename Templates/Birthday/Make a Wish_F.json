@@ -1,0 +1,138 @@
+{
+  "chrome": {
+    "background_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "background_hazy_blur_radius": 48,
+    "background_image_name": "birthday_pages_pr__make_a_wish_jpg",
+    "border_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "border_corner_radius": 0.0,
+    "border_width": 29.63,
+    "canvas_aspect": 0.5625,
+    "canvas_ratio_preset": "9:16",
+    "editor_canvas_min_side": 400,
+    "has_background_image": true
+  },
+  "dependencies": [
+    {
+      "asset_ref": "Make a Wish_F.jpg",
+      "id": "birthday_pages_pr__make_a_wish_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Birthday%20Pages_PR/Make%20a%20Wish_F.jpg"
+    },
+    {
+      "id": "YoungSerif-Regular",
+      "type": "font"
+    }
+  ],
+  "editor": {
+    "divider_positions": {},
+    "shared_vertex_positions": {}
+  },
+  "layout": {
+    "category": "Classic",
+    "dividers": [],
+    "id": "classic_18",
+    "isPremium": false,
+    "name": "Collage 18",
+    "shared_vertices": [],
+    "slots": [
+      {
+        "id": "slot_0",
+        "n_rect": [
+          0,
+          0,
+          1,
+          0.5
+        ]
+      },
+      {
+        "id": "slot_1",
+        "n_rect": [
+          0,
+          0.5,
+          0.5,
+          0.5
+        ]
+      },
+      {
+        "id": "slot_2",
+        "n_rect": [
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ]
+      }
+    ],
+    "type": "grid"
+  },
+  "stickers": [],
+  "text_items": [
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "YoungSerif-Regular",
+      "fontSize": 37.589,
+      "id": "E25639B4-AED5-5282-BCEB-892899900BA5",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.7370370370370369,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.1814398148148148,
+        0.1538125
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "Make",
+      "textCase": "none",
+      "textColorHex": "#F4ECDA",
+      "textOpacity": 1,
+      "zIndex": 110
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "YoungSerif-Regular",
+      "fontSize": 37.589,
+      "id": "A7BE6517-FABF-5327-99A4-E48D2687B049",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.7370370370370369,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.2234287037037037,
+        0.20589583333333333
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "a wish.",
+      "textCase": "none",
+      "textColorHex": "#F4ECDA",
+      "textOpacity": 1,
+      "zIndex": 120
+    }
+  ],
+  "version": "1"
+}

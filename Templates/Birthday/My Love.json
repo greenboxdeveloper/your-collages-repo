@@ -1,0 +1,92 @@
+{
+  "chrome": {
+    "background_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "background_hazy_blur_radius": 48,
+    "background_image_name": "birthday_pages_pr__my_love_jpg",
+    "border_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "border_corner_radius": 0.0,
+    "border_width": 0.0,
+    "canvas_aspect": 0.5625,
+    "canvas_ratio_preset": "9:16",
+    "editor_canvas_min_side": 400,
+    "has_background_image": true
+  },
+  "dependencies": [
+    {
+      "asset_ref": "My Love.jpg",
+      "id": "birthday_pages_pr__my_love_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Birthday%20Pages_PR/My%20Love.jpg"
+    },
+    {
+      "id": "InstrumentSerif-Italic",
+      "type": "font"
+    }
+  ],
+  "editor": {
+    "divider_positions": {},
+    "shared_vertex_positions": {}
+  },
+  "layout": {
+    "category": "Classic",
+    "dividers": [],
+    "id": "classic_1",
+    "isPremium": false,
+    "name": "Collage 1",
+    "shared_vertices": [],
+    "slots": [
+      {
+        "id": "slot_0",
+        "n_rect": [
+          0,
+          0,
+          1,
+          1
+        ]
+      }
+    ],
+    "type": "grid"
+  },
+  "stickers": [],
+  "text_items": [
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "InstrumentSerif-Italic",
+      "fontSize": 38.326,
+      "id": "5E39E1BB-3E96-54E6-B2A7-C0D0C3AEDD3C",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.36851851851851847,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.49181481481481476,
+        0.1753333333333333
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0Happy birthday, my love\u00a0",
+      "textCase": "none",
+      "textColorHex": "#FFF1DA",
+      "textOpacity": 1,
+      "zIndex": 110
+    }
+  ],
+  "version": "1"
+}

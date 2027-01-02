@@ -1,0 +1,129 @@
+{
+  "chrome": {
+    "background_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "background_hazy_blur_radius": 48,
+    "background_image_name": "birthday_pages_pr__good_hands_jpg",
+    "border_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "border_corner_radius": 0.0,
+    "border_width": 100.0,
+    "canvas_aspect": 0.5625,
+    "canvas_ratio_preset": "9:16",
+    "editor_canvas_min_side": 400,
+    "has_background_image": true
+  },
+  "dependencies": [
+    {
+      "asset_ref": "Good Hands.jpg",
+      "id": "birthday_pages_pr__good_hands_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Birthday%20Pages_PR/Good%20Hands.jpg"
+    },
+    {
+      "id": "CormorantGaramond-SemiBold",
+      "type": "font"
+    }
+  ],
+  "editor": {
+    "divider_positions": {},
+    "shared_vertex_positions": {}
+  },
+  "layout": {
+    "category": "Classic",
+    "dividers": [],
+    "id": "classic_5",
+    "isPremium": false,
+    "name": "Collage 5",
+    "shared_vertices": [],
+    "slots": [
+      {
+        "id": "slot_0",
+        "n_rect": [
+          0,
+          0,
+          1,
+          0.5
+        ]
+      },
+      {
+        "id": "slot_1",
+        "n_rect": [
+          0,
+          0.5,
+          1,
+          0.5
+        ]
+      }
+    ],
+    "type": "grid"
+  },
+  "stickers": [],
+  "text_items": [
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "CormorantGaramond-SemiBold",
+      "fontSize": 15.478,
+      "id": "71090B6E-3A8D-5F01-BD19-B6CBF599D1D0",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.14536527777777777,
+        0.49875651041666663
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "Ninety years",
+      "textCase": "none",
+      "textColorHex": "#26241F",
+      "textOpacity": 1,
+      "zIndex": 110
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "CormorantGaramond-SemiBold",
+      "fontSize": 15.478,
+      "id": "3964FA54-2E7C-560E-A8EA-D7F7DB03D433",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.8396430555555555,
+        0.49875651041666663
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "of good hands.",
+      "textCase": "none",
+      "textColorHex": "#26241F",
+      "textOpacity": 1,
+      "zIndex": 120
+    }
+  ],
+  "version": "1"
+}

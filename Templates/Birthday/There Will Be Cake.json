@@ -1,0 +1,176 @@
+{
+  "chrome": {
+    "background_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "background_hazy_blur_radius": 48,
+    "background_image_name": "birthday_pages_pr__there_will_be_cake_jpg",
+    "border_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "border_corner_radius": 0,
+    "border_width": 0,
+    "canvas_aspect": 0.8,
+    "canvas_ratio_preset": "4:5",
+    "editor_canvas_min_side": 400,
+    "has_background_image": true
+  },
+  "dependencies": [
+    {
+      "asset_ref": "There Will Be Cake.jpg",
+      "id": "birthday_pages_pr__there_will_be_cake_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Birthday%20Pages_PR/There%20Will%20Be%20Cake.jpg"
+    },
+    {
+      "id": "Caprasimo-Regular",
+      "type": "font"
+    }
+  ],
+  "editor": {
+    "divider_positions": {},
+    "shared_vertex_positions": {}
+  },
+  "layout": {
+    "category": "TemplateBuilder",
+    "dividers": [],
+    "id": "template-builder-C897C7D4",
+    "isPremium": false,
+    "name": "Template builder",
+    "shared_vertices": [],
+    "slots": [
+      {
+        "id": "s0-c50000-slot_0",
+        "n_rect": [
+          0.0,
+          0.2385186,
+          1.0,
+          0.5274073
+        ]
+      }
+    ],
+    "type": "grid"
+  },
+  "stickers": [],
+  "text_items": [
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "Caprasimo-Regular",
+      "fontSize": 54.541,
+      "id": "B765903D-749C-5C07-BC83-EA3BE32C33B9",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.7370370370370369,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.4041806278935185,
+        0.07328888888888889
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "There will",
+      "textCase": "none",
+      "textColorHex": "#F4D34F",
+      "textOpacity": 1,
+      "zIndex": 110
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "Caprasimo-Regular",
+      "fontSize": 54.541,
+      "id": "AA574779-F38A-596D-B38C-668EDD6CA410",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.7370370370370369,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.30422612847222225,
+        0.17106666666666667
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0be cake.\u00a0",
+      "textCase": "none",
+      "textColorHex": "#F4D34F",
+      "textOpacity": 1,
+      "zIndex": 120
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "Caprasimo-Regular",
+      "fontSize": 38.326,
+      "id": "69855740-0F12-5E68-A759-D4B82782CA22",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.36851851851851847,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.24588888888888888,
+        0.8311999999999999
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "Ben is 2.",
+      "textCase": "none",
+      "textColorHex": "#A9CFDE",
+      "textOpacity": 1,
+      "zIndex": 130
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "Caprasimo-Regular",
+      "fontSize": 19.9,
+      "id": "D4BD435C-22DF-548F-9E9B-8A22505907EC",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.42997441044560186,
+        0.9136074074074073
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "Sunday at three. Our kitchen.",
+      "textCase": "none",
+      "textColorHex": "#A9CFDE",
+      "textOpacity": 1,
+      "zIndex": 140
+    }
+  ],
+  "version": "1"
+}

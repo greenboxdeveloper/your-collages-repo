@@ -1,0 +1,237 @@
+{
+  "chrome": {
+    "background_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "background_hazy_blur_radius": 48,
+    "background_image_name": "birthday_pages_pr__pick_one_jpg",
+    "border_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "border_corner_radius": 0.0,
+    "border_width": 25.926,
+    "canvas_aspect": 0.8,
+    "canvas_ratio_preset": "4:5",
+    "editor_canvas_min_side": 400,
+    "has_background_image": true
+  },
+  "dependencies": [
+    {
+      "asset_ref": "Pick One.jpg",
+      "id": "birthday_pages_pr__pick_one_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Birthday%20Pages_PR/Pick%20One.jpg"
+    },
+    {
+      "asset_ref": "Bday_Red_Ring.png",
+      "id": "birthday_pages_pr__bday_red_ring",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Stickers/Birthday%20Pages_PR/Bday_Red_Ring.png"
+    },
+    {
+      "id": "CoveredByYourGrace",
+      "type": "font"
+    }
+  ],
+  "editor": {
+    "divider_positions": {},
+    "shared_vertex_positions": {}
+  },
+  "layout": {
+    "category": "Classic",
+    "dividers": [
+      {
+        "affects": [
+          "0",
+          "1",
+          "3",
+          "4",
+          "6",
+          "7"
+        ],
+        "id": "v0",
+        "position": 0.333,
+        "type": "vertical"
+      },
+      {
+        "affects": [
+          "1",
+          "2",
+          "4",
+          "5",
+          "7",
+          "8"
+        ],
+        "id": "v1",
+        "position": 0.667,
+        "type": "vertical"
+      },
+      {
+        "affects": [
+          "0",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "id": "h2",
+        "position": 0.333,
+        "type": "horizontal"
+      },
+      {
+        "affects": [
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "id": "h3",
+        "position": 0.667,
+        "type": "horizontal"
+      }
+    ],
+    "id": "pg_9_grid_1",
+    "isPremium": false,
+    "name": "Grid",
+    "shared_vertices": [],
+    "slots": [
+      {
+        "id": "0",
+        "n_rect": [
+          0.0,
+          0.0,
+          0.333,
+          0.333
+        ]
+      },
+      {
+        "id": "1",
+        "n_rect": [
+          0.333,
+          0.0,
+          0.334,
+          0.333
+        ]
+      },
+      {
+        "id": "2",
+        "n_rect": [
+          0.667,
+          0.0,
+          0.333,
+          0.333
+        ]
+      },
+      {
+        "id": "3",
+        "n_rect": [
+          0.0,
+          0.333,
+          0.333,
+          0.334
+        ]
+      },
+      {
+        "id": "4",
+        "n_rect": [
+          0.333,
+          0.333,
+          0.334,
+          0.334
+        ]
+      },
+      {
+        "id": "5",
+        "n_rect": [
+          0.667,
+          0.333,
+          0.333,
+          0.334
+        ]
+      },
+      {
+        "id": "6",
+        "n_rect": [
+          0.0,
+          0.667,
+          0.333,
+          0.333
+        ]
+      },
+      {
+        "id": "7",
+        "n_rect": [
+          0.333,
+          0.667,
+          0.334,
+          0.333
+        ]
+      },
+      {
+        "id": "8",
+        "n_rect": [
+          0.667,
+          0.667,
+          0.333,
+          0.333
+        ]
+      }
+    ],
+    "type": "grid"
+  },
+  "stickers": [
+    {
+      "id": "1F38DEE2-3880-5517-9177-F863F6713706",
+      "image_name": "birthday_pages_pr__bday_red_ring",
+      "is_user_locked": true,
+      "n_position_x": 0.5,
+      "n_position_y": 0.5,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": 0.0,
+      "scale": 1.815436539657163,
+      "z_index": 110
+    }
+  ],
+  "text_items": [
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "CoveredByYourGrace",
+      "fontSize": 35.618,
+      "id": "04EC3510-037A-5649-8593-47F6A775765F",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.8250011285502867,
+        0.6267809429902453
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": -7,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "this one!",
+      "textCase": "none",
+      "textColorHex": "#FF3B30",
+      "textOpacity": 1,
+      "zIndex": 120
+    }
+  ],
+  "version": "1"
+}

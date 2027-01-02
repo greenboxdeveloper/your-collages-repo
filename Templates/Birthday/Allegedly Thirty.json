@@ -1,0 +1,172 @@
+{
+  "chrome": {
+    "background_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "background_hazy_blur_radius": 48,
+    "background_image_name": "birthday_pages_pr__allegedly_thirty_jpg",
+    "border_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "border_corner_radius": 0,
+    "border_width": 0,
+    "canvas_aspect": 0.8,
+    "canvas_ratio_preset": "4:5",
+    "editor_canvas_min_side": 400,
+    "has_background_image": true
+  },
+  "dependencies": [
+    {
+      "asset_ref": "Allegedly Thirty.jpg",
+      "id": "birthday_pages_pr__allegedly_thirty_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Birthday%20Pages_PR/Allegedly%20Thirty.jpg"
+    },
+    {
+      "id": "SixCaps",
+      "type": "font"
+    },
+    {
+      "asset_ref": "Bday_Scribble.png",
+      "id": "birthday_pages_pr__bday_scribble",
+      "type": "sticker",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Stickers/Birthday%20Pages_PR/Bday_Scribble.png"
+    },
+    {
+      "id": "NothingYouCouldDo",
+      "type": "font"
+    }
+  ],
+  "editor": {
+    "divider_positions": {},
+    "shared_vertex_positions": {}
+  },
+  "layout": {
+    "category": "TemplateBuilder",
+    "dividers": [],
+    "id": "template-builder-E0AE2BB4",
+    "isPremium": false,
+    "name": "Template builder",
+    "shared_vertices": [],
+    "slots": [
+      {
+        "id": "s0-c50000-slot_0",
+        "n_rect": [
+          0.0,
+          0.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    "type": "grid"
+  },
+  "stickers": [
+    {
+      "id": "1B4ED465-E2E7-5E53-B204-817AFEDA9EF3",
+      "image_name": "birthday_pages_pr__bday_scribble",
+      "is_user_locked": true,
+      "n_position_x": 0.17777777777777778,
+      "n_position_y": 0.1837037037037037,
+      "offset_height": 0,
+      "offset_width": 0,
+      "placement_kind": "sticker",
+      "rotation_radians": -0.24434609527920614,
+      "scale": 1.222222222222222,
+      "z_index": 120
+    }
+  ],
+  "text_items": [
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "SixCaps",
+      "fontSize": 120,
+      "id": "E51CCF91-CE86-525A-A01F-90A4229C6042",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.14074074074074075,
+        0.17794708994708994
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.2634920634920634,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "29",
+      "textCase": "none",
+      "textColorHex": "#1F1A17",
+      "textOpacity": 1,
+      "zIndex": 110
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "NothingYouCouldDo",
+      "fontSize": 98.673,
+      "id": "D389B780-AFA4-5EE0-9B08-E671B0F942E9",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.18917563279299024,
+        0.4194902098390239
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": -7,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "30",
+      "textCase": "none",
+      "textColorHex": "#E4501C",
+      "textOpacity": 1,
+      "zIndex": 130
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "SixCaps",
+      "fontSize": 36.852,
+      "id": "F5F52617-A46B-594D-8030-BE74E88699DD",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.36851851851851847,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.16863425925925926,
+        0.5417592592592593
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "Act normal.",
+      "textCase": "none",
+      "textColorHex": "#1F1A17",
+      "textOpacity": 1,
+      "zIndex": 140
+    }
+  ],
+  "version": "1"
+}
