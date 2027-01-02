@@ -1934,7 +1934,8 @@
         "cute",
         "birthday cake",
         "party",
-        "blue"
+        "blue",
+        "happy birthday"
       ],
       "auto": [],
       "remove": []
@@ -1951,7 +1952,8 @@
         "pink",
         "party",
         "colorful",
-        "surprise"
+        "surprise",
+        "happy birthday"
       ],
       "auto": [],
       "remove": []
@@ -1968,7 +1970,8 @@
         "red",
         "modern",
         "magazine",
-        "story"
+        "story",
+        "happy birthday"
       ],
       "auto": [],
       "remove": []
@@ -1983,7 +1986,8 @@
         "black and white",
         "minimalist",
         "family",
-        "kids"
+        "kids",
+        "happy birthday"
       ],
       "auto": [],
       "remove": []
@@ -1999,7 +2003,8 @@
         "story",
         "5th",
         "blue",
-        "simple"
+        "simple",
+        "happy birthday"
       ],
       "auto": [],
       "remove": []
@@ -2016,7 +2021,8 @@
         "yellow",
         "memories",
         "cozy",
-        "elegant"
+        "elegant",
+        "happy birthday"
       ],
       "auto": [],
       "remove": []
@@ -2033,7 +2039,8 @@
         "gold",
         "elegant",
         "story",
-        "couple"
+        "couple",
+        "happy birthday"
       ],
       "auto": [],
       "remove": []
@@ -2050,7 +2057,8 @@
         "elegant",
         "warm",
         "food",
-        "wine"
+        "wine",
+        "happy birthday"
       ],
       "auto": [],
       "remove": []
@@ -2067,7 +2075,8 @@
         "black",
         "orange",
         "photo dump",
-        "recap"
+        "recap",
+        "happy birthday"
       ],
       "auto": [],
       "remove": []
@@ -2084,7 +2093,8 @@
         "story",
         "32nd",
         "elegant",
-        "photo dump"
+        "photo dump",
+        "happy birthday"
       ],
       "auto": [],
       "remove": []
@@ -2100,7 +2110,8 @@
         "black",
         "red",
         "31",
-        "elegant"
+        "elegant",
+        "happy birthday"
       ],
       "auto": [],
       "remove": []
@@ -2117,7 +2128,8 @@
         "vintage",
         "blue",
         "gold",
-        "family"
+        "family",
+        "happy birthday"
       ],
       "auto": [],
       "remove": []
@@ -2135,7 +2147,8 @@
         "family",
         "simple",
         "story",
-        "text"
+        "text",
+        "happy birthday"
       ],
       "auto": [],
       "remove": []
@@ -2152,7 +2165,8 @@
         "yellow",
         "story",
         "cozy",
-        "food"
+        "food",
+        "happy birthday"
       ],
       "auto": [],
       "remove": []
@@ -2168,7 +2182,8 @@
         "red",
         "4th",
         "toddler",
-        "memories"
+        "memories",
+        "happy birthday"
       ],
       "auto": [],
       "remove": []
@@ -2600,6 +2615,209 @@
         "travel",
         "story",
         "blue"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_love__closer": {
+      "add": [
+        "coffee",
+        "cafe",
+        "date",
+        "couple",
+        "relationship",
+        "romantic",
+        "cozy",
+        "minimalist",
+        "morning",
+        "story",
+        "brown"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_love__dear_you": {
+      "add": [
+        "letter",
+        "mail",
+        "envelope",
+        "stamp",
+        "typewriter",
+        "couple",
+        "valentine",
+        "romantic",
+        "long distance",
+        "vintage",
+        "text",
+        "story"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_love__double_feature": {
+      "add": [
+        "movie",
+        "film",
+        "popcorn",
+        "ticket",
+        "theater",
+        "movie night",
+        "date night",
+        "couple",
+        "retro",
+        "story",
+        "red"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_love__friendship_bracelet": {
+      "add": [
+        "friends",
+        "bestie",
+        "best friends",
+        "girls",
+        "sister",
+        "beads",
+        "letter",
+        "cute",
+        "colorful",
+        "photo dump"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_love__i_was_never_here": {
+      "add": [
+        "pet",
+        "animal",
+        "paw",
+        "funny",
+        "cute",
+        "home",
+        "checkered",
+        "photo dump",
+        "story",
+        "green"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_love__left_at_my_place": {
+      "add": [
+        "home",
+        "moving",
+        "couple",
+        "relationship",
+        "boyfriend",
+        "girlfriend",
+        "funny",
+        "cute",
+        "cozy",
+        "story"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_love__loves_me": {
+      "add": [
+        "daisy",
+        "flowers",
+        "couple",
+        "valentine",
+        "romantic",
+        "spring",
+        "cute",
+        "drawing",
+        "story",
+        "blue",
+        "yellow"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_love__red_thread": {
+      "add": [
+        "couple",
+        "romantic",
+        "relationship",
+        "anniversary",
+        "minimalist",
+        "simple",
+        "elegant",
+        "calm",
+        "beach",
+        "story",
+        "white"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_love__spaghetti_for_two": {
+      "add": [
+        "food",
+        "pasta",
+        "dinner",
+        "cooking",
+        "kitchen",
+        "recipe",
+        "date night",
+        "couple",
+        "gingham",
+        "cozy",
+        "story",
+        "red"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_love__table_for_one": {
+      "add": [
+        "self love",
+        "self care",
+        "dinner",
+        "food",
+        "wine",
+        "restaurant",
+        "candle",
+        "single",
+        "elegant",
+        "story",
+        "green"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_love__two_lines": {
+      "add": [
+        "map",
+        "train",
+        "city",
+        "couple",
+        "relationship",
+        "love story",
+        "anniversary",
+        "story",
+        "numbers",
+        "modern",
+        "colorful"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_love__zero_miles": {
+      "add": [
+        "long distance",
+        "airport",
+        "airplane",
+        "travel",
+        "trip",
+        "couple",
+        "relationship",
+        "romantic",
+        "sunset",
+        "night",
+        "story"
       ],
       "auto": [],
       "remove": []
@@ -10063,18 +10281,45 @@
   "templates": {
     "4th_july__4th_1": {
       "_fp": "020acc82c9f0",
-      "add": [],
+      "add": [
+        "4th of july",
+        "independence day",
+        "usa",
+        "american flag",
+        "stars",
+        "polaroid",
+        "portrait",
+        "happy",
+        "red",
+        "white",
+        "blue"
+      ],
       "auto": [
         "july",
         "happy",
         "white",
         "blue"
       ],
-      "remove": []
+      "remove": [
+        "july"
+      ]
     },
     "4th_july__4th_10": {
       "_fp": "62c68f76d596",
-      "add": [],
+      "add": [
+        "4th of july",
+        "independence day",
+        "usa",
+        "american flag",
+        "stars",
+        "polaroid",
+        "scrapbook",
+        "torn paper",
+        "plaid",
+        "vintage",
+        "red",
+        "blue"
+      ],
       "auto": [
         "declaration",
         "macons",
@@ -10083,11 +10328,29 @@
         "red",
         "white"
       ],
-      "remove": []
+      "remove": [
+        "declaration",
+        "macons",
+        "state",
+        "white"
+      ]
     },
     "4th_july__4th_11": {
       "_fp": "d5455f6acde5",
-      "add": [],
+      "add": [
+        "4th of july",
+        "independence day",
+        "usa",
+        "american flag",
+        "fireworks",
+        "sparkler",
+        "stars",
+        "polaroid",
+        "party",
+        "friends",
+        "blue",
+        "red"
+      ],
       "auto": [
         "usa",
         "july",
@@ -10095,20 +10358,51 @@
         "fireworks",
         "blue"
       ],
-      "remove": []
+      "remove": [
+        "july",
+        "fire"
+      ]
     },
     "4th_july__4th_12": {
       "_fp": "ce55501fc342",
-      "add": [],
+      "add": [
+        "4th of july",
+        "independence day",
+        "usa",
+        "american flag",
+        "garland",
+        "polaroid",
+        "kids",
+        "family",
+        "summer",
+        "blue",
+        "red"
+      ],
       "auto": [
         "flag",
         "blue"
       ],
-      "remove": []
+      "remove": [
+        "flag"
+      ]
     },
     "4th_july__4th_13": {
       "_fp": "ec906da8418c",
-      "add": [],
+      "add": [
+        "4th of july",
+        "independence day",
+        "usa",
+        "american flag",
+        "freedom",
+        "pet",
+        "animal",
+        "stars",
+        "text",
+        "red",
+        "white",
+        "blue",
+        "happy"
+      ],
       "auto": [
         "dom",
         "freer",
@@ -10117,11 +10411,30 @@
         "independence",
         "day"
       ],
-      "remove": []
+      "remove": [
+        "dom",
+        "freer",
+        "free",
+        "independence",
+        "day"
+      ]
     },
     "4th_july__4th_14": {
       "_fp": "f10a2211c81d",
-      "add": [],
+      "add": [
+        "4th of july",
+        "independence day",
+        "usa",
+        "american flag",
+        "fireworks",
+        "sparkler",
+        "airplane",
+        "sky",
+        "photo strip",
+        "stars",
+        "red",
+        "blue"
+      ],
       "auto": [
         "independence",
         "day",
@@ -10129,11 +10442,28 @@
         "fireworks",
         "blue"
       ],
-      "remove": []
+      "remove": [
+        "independence",
+        "day",
+        "fire"
+      ]
     },
     "4th_july__4th_2": {
       "_fp": "a0709824705c",
-      "add": [],
+      "add": [
+        "4th of july",
+        "independence day",
+        "usa",
+        "american flag",
+        "fireworks",
+        "sparkler",
+        "horse",
+        "grid",
+        "night",
+        "party",
+        "blue",
+        "red"
+      ],
       "auto": [
         "usa",
         "fire",
@@ -10141,11 +10471,26 @@
         "flag",
         "blue"
       ],
-      "remove": []
+      "remove": [
+        "fire",
+        "flag"
+      ]
     },
     "4th_july__4th_3": {
       "_fp": "4dfab4c63a16",
-      "add": [],
+      "add": [
+        "4th of july",
+        "independence day",
+        "usa",
+        "american flag",
+        "rocket",
+        "fireworks",
+        "grid",
+        "sky",
+        "minimalist",
+        "simple",
+        "blue"
+      ],
       "auto": [
         "sky",
         "flag",
@@ -10153,51 +10498,129 @@
         "grass",
         "blue"
       ],
-      "remove": []
+      "remove": [
+        "flag",
+        "cloudy",
+        "grass"
+      ]
     },
     "4th_july__4th_4": {
       "_fp": "53b07cf59350",
-      "add": [],
+      "add": [
+        "4th of july",
+        "independence day",
+        "usa",
+        "american flag",
+        "eagle",
+        "grid",
+        "city",
+        "new york",
+        "stars",
+        "white",
+        "red",
+        "blue"
+      ],
       "auto": [
         "flag",
         "white"
       ],
-      "remove": []
+      "remove": [
+        "flag"
+      ]
     },
     "4th_july__4th_5": {
       "_fp": "5e10e144489f",
-      "add": [],
+      "add": [
+        "4th of july",
+        "independence day",
+        "usa",
+        "american flag",
+        "grid",
+        "city",
+        "new york",
+        "text",
+        "stars",
+        "simple",
+        "white",
+        "happy"
+      ],
       "auto": [
         "julys",
         "flag",
         "white"
       ],
-      "remove": []
+      "remove": [
+        "julys",
+        "flag"
+      ]
     },
     "4th_july__4th_6": {
       "_fp": "9522e7098cf4",
-      "add": [],
+      "add": [
+        "4th of july",
+        "independence day",
+        "usa",
+        "american flag",
+        "freedom",
+        "circle",
+        "stars",
+        "lake",
+        "simple",
+        "blue",
+        "white"
+      ],
       "auto": [
         "flag",
         "white",
         "blue"
       ],
-      "remove": []
+      "remove": [
+        "flag"
+      ]
     },
     "4th_july__4th_7": {
       "_fp": "fdb1325bd894",
-      "add": [],
+      "add": [
+        "4th of july",
+        "independence day",
+        "usa",
+        "american flag",
+        "heart",
+        "new york",
+        "statue of liberty",
+        "beach",
+        "sky",
+        "grid",
+        "red",
+        "blue"
+      ],
       "auto": [
         "flag",
         "sky",
         "blue",
         "red"
       ],
-      "remove": []
+      "remove": [
+        "flag"
+      ]
     },
     "4th_july__4th_july_8": {
       "_fp": "f903701a377c",
-      "add": [],
+      "add": [
+        "4th of july",
+        "independence day",
+        "usa",
+        "american flag",
+        "star",
+        "horse",
+        "animal",
+        "beach",
+        "text",
+        "red",
+        "white",
+        "blue",
+        "happy"
+      ],
       "auto": [
         "independence",
         "day",
@@ -10208,11 +10631,29 @@
         "blue",
         "red"
       ],
-      "remove": []
+      "remove": [
+        "independence",
+        "day",
+        "mammal",
+        "ungulates"
+      ]
     },
     "4th_july__4th_july_9": {
       "_fp": "eb2a02ec4a0f",
-      "add": [],
+      "add": [
+        "4th of july",
+        "independence day",
+        "usa",
+        "american flag",
+        "rocket",
+        "fireworks",
+        "garland",
+        "polaroid",
+        "couple",
+        "friends",
+        "text",
+        "blue"
+      ],
       "auto": [
         "long",
         "live",
@@ -10220,21 +10661,53 @@
         "flag",
         "blue"
       ],
-      "remove": []
+      "remove": [
+        "long",
+        "live",
+        "flag"
+      ]
     },
     "before_after__ba1": {
       "_fp": "8e99c74fb693",
-      "add": [],
+      "add": [
+        "before and after",
+        "comparison",
+        "transformation",
+        "makeover",
+        "selfie",
+        "portrait",
+        "hair",
+        "glow up",
+        "text",
+        "simple",
+        "brown"
+      ],
       "auto": [
         "before",
         "after",
         "brown"
       ],
-      "remove": []
+      "remove": [
+        "before",
+        "after"
+      ]
     },
     "before_after__ba10": {
       "_fp": "e916f5996265",
-      "add": [],
+      "add": [
+        "before and after",
+        "comparison",
+        "transformation",
+        "makeover",
+        "glow up",
+        "hair",
+        "portrait",
+        "text",
+        "minimalist",
+        "modern",
+        "pink",
+        "white"
+      ],
       "auto": [
         "best",
         "transformation",
@@ -10243,91 +10716,219 @@
         "follow",
         "white"
       ],
-      "remove": []
+      "remove": [
+        "best",
+        "before",
+        "after",
+        "follow"
+      ]
     },
     "before_after__ba2": {
       "_fp": "17a524048132",
-      "add": [],
+      "add": [
+        "before and after",
+        "comparison",
+        "transformation",
+        "mood",
+        "funny",
+        "portrait",
+        "text",
+        "bold",
+        "simple",
+        "black"
+      ],
       "auto": [
         "before",
         "after",
         "black"
       ],
-      "remove": []
+      "remove": [
+        "before",
+        "after"
+      ]
     },
     "before_after__ba3": {
       "_fp": "5431d2831ae1",
-      "add": [],
+      "add": [
+        "before and after",
+        "comparison",
+        "transformation",
+        "makeover",
+        "fitness",
+        "man",
+        "hair",
+        "portrait",
+        "diagonal",
+        "text",
+        "blue"
+      ],
       "auto": [
         "before",
         "after",
         "orange"
       ],
-      "remove": []
+      "remove": [
+        "before",
+        "after",
+        "orange"
+      ]
     },
     "before_after__ba4": {
       "_fp": "e0d44874345c",
-      "add": [],
+      "add": [
+        "before and after",
+        "comparison",
+        "transformation",
+        "hair",
+        "haircut",
+        "portrait",
+        "black and white",
+        "grid",
+        "minimalist",
+        "modern",
+        "elegant"
+      ],
       "auto": [
         "after",
         "before",
         "white",
         "black"
       ],
-      "remove": []
+      "remove": [
+        "after",
+        "before",
+        "white",
+        "black"
+      ]
     },
     "before_after__ba5": {
       "_fp": "ffcceaa1dd93",
-      "add": [],
+      "add": [
+        "before and after",
+        "comparison",
+        "transformation",
+        "makeup",
+        "skin care",
+        "hair",
+        "portrait",
+        "polaroid",
+        "arrow",
+        "handwriting",
+        "brown"
+      ],
       "auto": [
         "before",
         "after",
         "handwriting",
         "orange"
       ],
-      "remove": []
+      "remove": [
+        "before",
+        "after",
+        "orange"
+      ]
     },
     "before_after__ba6": {
       "_fp": "c50ffb0e72c4",
-      "add": [],
+      "add": [
+        "before and after",
+        "comparison",
+        "transformation",
+        "hair",
+        "glow up",
+        "portrait",
+        "arrow",
+        "handwriting",
+        "simple",
+        "minimalist",
+        "white"
+      ],
       "auto": [
         "before",
         "after",
         "white"
       ],
-      "remove": []
+      "remove": [
+        "before",
+        "after"
+      ]
     },
     "before_after__ba7": {
       "_fp": "1eb48a8515cc",
-      "add": [],
+      "add": [
+        "before and after",
+        "comparison",
+        "transformation",
+        "makeup",
+        "skin care",
+        "beauty",
+        "portrait",
+        "plant",
+        "boho",
+        "colorful",
+        "orange"
+      ],
       "auto": [
         "after",
         "before",
         "white",
         "orange"
       ],
-      "remove": []
+      "remove": [
+        "after",
+        "before",
+        "white"
+      ]
     },
     "before_after__ba8": {
       "_fp": "14c38b8f1cd8",
-      "add": [],
+      "add": [
+        "before and after",
+        "comparison",
+        "transformation",
+        "hair",
+        "fashion",
+        "portrait",
+        "plant",
+        "leaves",
+        "boho",
+        "green",
+        "white"
+      ],
       "auto": [
         "after",
         "green",
         "white"
       ],
-      "remove": []
+      "remove": [
+        "after"
+      ]
     },
     "before_after__ba9": {
       "_fp": "bd4b78758203",
-      "add": [],
+      "add": [
+        "before and after",
+        "comparison",
+        "transformation",
+        "makeup",
+        "beauty",
+        "portrait",
+        "arrow",
+        "modern",
+        "cute",
+        "purple",
+        "pink"
+      ],
       "auto": [
         "before",
         "after",
         "purple",
         "pink"
       ],
-      "remove": []
+      "remove": [
+        "before",
+        "after"
+      ]
     },
     "birthday__act_surprised": {
       "add": [
@@ -10338,7 +10939,8 @@
         "green",
         "elegant",
         "party",
-        "story"
+        "story",
+        "happy birthday"
       ],
       "auto": [],
       "remove": []
@@ -10353,14 +10955,17 @@
         "modern",
         "text",
         "simple",
-        "yellow"
+        "yellow",
+        "happy birthday"
       ],
       "auto": [],
       "remove": []
     },
     "birthday__birthday_01": {
       "_fp": "7445842b5940",
-      "add": [],
+      "add": [
+        "happy birthday"
+      ],
       "auto": [
         "girl",
         "white"
@@ -10377,7 +10982,8 @@
         "text",
         "card",
         "story",
-        "simple"
+        "simple",
+        "happy birthday"
       ],
       "auto": [],
       "remove": []
@@ -10391,7 +10997,8 @@
         "simple",
         "text",
         "cute",
-        "warm"
+        "warm",
+        "happy birthday"
       ],
       "auto": [],
       "remove": []
@@ -10405,7 +11012,8 @@
         "neon",
         "black",
         "text",
-        "elegant"
+        "elegant",
+        "happy birthday"
       ],
       "auto": [],
       "remove": []
@@ -10420,7 +11028,8 @@
         "vintage",
         "black and white",
         "text",
-        "retro"
+        "retro",
+        "happy birthday"
       ],
       "auto": [],
       "remove": []
@@ -10435,7 +11044,8 @@
         "minimalist",
         "quote",
         "baby",
-        "simple"
+        "simple",
+        "happy birthday"
       ],
       "auto": [],
       "remove": []
@@ -10449,7 +11059,8 @@
         "blue",
         "retro",
         "text",
-        "story"
+        "story",
+        "happy birthday"
       ],
       "auto": [],
       "remove": []
@@ -10465,7 +11076,8 @@
         "4th",
         "black",
         "green",
-        "grid"
+        "grid",
+        "happy birthday"
       ],
       "auto": [],
       "remove": []
@@ -10481,7 +11093,8 @@
         "minimalist",
         "white",
         "simple",
-        "calm"
+        "calm",
+        "happy birthday"
       ],
       "auto": [],
       "remove": []
@@ -10496,7 +11109,8 @@
         "kids",
         "cute",
         "grid",
-        "family"
+        "family",
+        "happy birthday"
       ],
       "auto": [],
       "remove": []
@@ -10512,7 +11126,8 @@
         "wife",
         "sunset",
         "elegant",
-        "simple"
+        "simple",
+        "happy birthday"
       ],
       "auto": [],
       "remove": []
@@ -10527,7 +11142,8 @@
         "bold",
         "story",
         "card",
-        "quote"
+        "quote",
+        "happy birthday"
       ],
       "auto": [],
       "remove": []
@@ -10542,7 +11158,8 @@
         "blue",
         "story",
         "celebrate",
-        "cozy"
+        "cozy",
+        "happy birthday"
       ],
       "auto": [],
       "remove": []
@@ -10556,7 +11173,8 @@
         "funny",
         "red",
         "selfie",
-        "film strip"
+        "film strip",
+        "happy birthday"
       ],
       "auto": [],
       "remove": []
@@ -10571,7 +11189,8 @@
         "birthday cake",
         "memories",
         "black",
-        "story"
+        "story",
+        "happy birthday"
       ],
       "auto": [],
       "remove": []
@@ -10586,7 +11205,8 @@
         "black and white",
         "numbers",
         "bold",
-        "cute"
+        "cute",
+        "happy birthday"
       ],
       "auto": [],
       "remove": []
@@ -10600,7 +11220,8 @@
         "green",
         "cute",
         "handwriting",
-        "party"
+        "party",
+        "happy birthday"
       ],
       "auto": [],
       "remove": []
@@ -10615,7 +11236,8 @@
         "blue",
         "friends",
         "grid",
-        "greetings"
+        "greetings",
+        "happy birthday"
       ],
       "auto": [],
       "remove": []
@@ -10630,14 +11252,29 @@
         "brown",
         "retro",
         "toddler",
-        "vintage"
+        "vintage",
+        "happy birthday"
       ],
       "auto": [],
       "remove": []
     },
     "christmas__candy_post": {
       "_fp": "8c8bccae3308",
-      "add": [],
+      "add": [
+        "merry christmas",
+        "stamp",
+        "mail",
+        "card",
+        "greetings",
+        "candy cane",
+        "striped",
+        "family",
+        "kids",
+        "friends",
+        "happy new year",
+        "red",
+        "white"
+      ],
       "auto": [
         "merry",
         "christmas",
@@ -10648,29 +11285,77 @@
         "moments",
         "red"
       ],
-      "remove": []
+      "remove": [
+        "merry",
+        "christmas",
+        "happy",
+        "new",
+        "year",
+        "precious",
+        "moments"
+      ]
     },
     "christmas__christmas_eve_strip": {
       "_fp": "ce58c895efa9",
-      "add": [],
+      "add": [
+        "photo strip",
+        "family",
+        "baby",
+        "kids",
+        "snow",
+        "snowflake",
+        "christmas tree",
+        "night",
+        "cozy",
+        "green",
+        "white"
+      ],
       "auto": [
         "party",
         "green"
       ],
-      "remove": []
+      "remove": [
+        "party"
+      ]
     },
     "christmas__christmas_wish_list": {
       "_fp": "90be7da16937",
-      "add": [],
+      "add": [
+        "polaroid",
+        "ornament",
+        "baubles",
+        "christmas tree",
+        "family",
+        "kids",
+        "gift",
+        "scrapbook",
+        "love",
+        "cozy",
+        "brown"
+      ],
       "auto": [
         "love",
         "parkers"
       ],
-      "remove": []
+      "remove": [
+        "parkers"
+      ]
     },
     "christmas__cozy_cocoa": {
       "_fp": "e30c19a86ed0",
-      "add": [],
+      "add": [
+        "cocoa",
+        "snowman",
+        "snowflake",
+        "winter",
+        "season",
+        "polaroid",
+        "christmas tree",
+        "family",
+        "cute",
+        "colorful",
+        "blue"
+      ],
       "auto": [
         "season",
         "frozen",
@@ -10682,32 +11367,81 @@
         "tree",
         "blue"
       ],
-      "remove": []
+      "remove": [
+        "frozen",
+        "water",
+        "party",
+        "plant",
+        "tree"
+      ]
     },
     "christmas__dear_santa": {
       "_fp": "e347fae36d9d",
-      "add": [],
+      "add": [
+        "letter",
+        "funny",
+        "gingerbread",
+        "cookie",
+        "candy cane",
+        "striped",
+        "polaroid",
+        "family",
+        "kids",
+        "cute",
+        "red",
+        "white"
+      ],
       "auto": [
         "explain",
         "red",
         "orange"
       ],
-      "remove": []
+      "remove": [
+        "explain",
+        "orange"
+      ]
     },
     "christmas__december_diary": {
       "_fp": "2b0eddf28e23",
-      "add": [],
+      "add": [
+        "film strip",
+        "calendar",
+        "month",
+        "memories",
+        "recap",
+        "story",
+        "family",
+        "love",
+        "label",
+        "red"
+      ],
       "auto": [
         "love",
         "christmas",
         "calendar",
         "red"
       ],
-      "remove": []
+      "remove": [
+        "christmas"
+      ]
     },
     "christmas__evergreen_wishes": {
       "_fp": "7f3e40614af5",
-      "add": [],
+      "add": [
+        "merry christmas",
+        "card",
+        "greetings",
+        "polaroid",
+        "candy cane",
+        "ornament",
+        "garland",
+        "christmas tree",
+        "couple",
+        "family",
+        "love",
+        "warm",
+        "green"
+      ],
       "auto": [
         "merry",
         "christmas",
@@ -10723,11 +11457,33 @@
         "tree",
         "green"
       ],
-      "remove": []
+      "remove": [
+        "merry",
+        "christmas",
+        "sending",
+        "lots",
+        "parker",
+        "party",
+        "plant",
+        "tree"
+      ]
     },
     "christmas__family_christmas_card": {
       "_fp": "7bd1b166f30c",
-      "add": [],
+      "add": [
+        "merry christmas",
+        "greetings",
+        "polaroid",
+        "snowflake",
+        "love",
+        "joy",
+        "peace",
+        "kids",
+        "pajamas",
+        "elegant",
+        "gold",
+        "red"
+      ],
       "auto": [
         "parker",
         "merry",
@@ -10736,11 +11492,27 @@
         "joy",
         "red"
       ],
-      "remove": []
+      "remove": [
+        "parker",
+        "merry"
+      ]
     },
     "christmas__gingham_garden": {
       "_fp": "ae4953b3f0cf",
-      "add": [],
+      "add": [
+        "family",
+        "kids",
+        "frame",
+        "garland",
+        "flowers",
+        "poinsettia",
+        "card",
+        "greetings",
+        "season",
+        "classic",
+        "cute",
+        "green"
+      ],
       "auto": [
         "season",
         "greetings",
@@ -10748,22 +11520,52 @@
         "family",
         "jeans"
       ],
-      "remove": []
+      "remove": [
+        "parker",
+        "jeans"
+      ]
     },
     "christmas__golden_baubles": {
       "_fp": "4023b90ca289",
-      "add": [],
+      "add": [
+        "ornament",
+        "family",
+        "frame",
+        "card",
+        "sparkle",
+        "glitter",
+        "night",
+        "elegant",
+        "gold",
+        "blue"
+      ],
       "auto": [
         "parker",
         "family",
         "frame",
         "blue"
       ],
-      "remove": []
+      "remove": [
+        "parker"
+      ]
     },
     "christmas__golden_gift": {
       "_fp": "1a659532bb8f",
-      "add": [],
+      "add": [
+        "present",
+        "bow",
+        "ribbon",
+        "card",
+        "greetings",
+        "season",
+        "family",
+        "kids",
+        "grid",
+        "elegant",
+        "minimalist",
+        "gold",
+        "white"
+      ],
       "auto": [
         "season",
         "greetings",
@@ -10771,11 +11573,26 @@
         "family",
         "orange"
       ],
-      "remove": []
+      "remove": [
+        "parker",
+        "orange"
+      ]
     },
     "christmas__hanging_memories": {
       "_fp": "b7adc8b64821",
-      "add": [],
+      "add": [
+        "merry christmas",
+        "polaroid",
+        "scrapbook",
+        "family",
+        "friends",
+        "kids",
+        "happy new year",
+        "vintage",
+        "handwriting",
+        "cozy",
+        "brown"
+      ],
       "auto": [
         "merry",
         "christmas",
@@ -10784,11 +11601,30 @@
         "year",
         "orange"
       ],
-      "remove": []
+      "remove": [
+        "merry",
+        "christmas",
+        "happy",
+        "new",
+        "year",
+        "orange"
+      ]
     },
     "christmas__hello_2027": {
       "_fp": "846c46d80053",
-      "add": [],
+      "add": [
+        "happy new year",
+        "new years eve",
+        "couple",
+        "card",
+        "frame",
+        "toast",
+        "party",
+        "elegant",
+        "glam",
+        "gold",
+        "blue"
+      ],
       "auto": [
         "happy",
         "new",
@@ -10797,11 +11633,29 @@
         "black",
         "blue"
       ],
-      "remove": []
+      "remove": [
+        "happy",
+        "new",
+        "year",
+        "parkers",
+        "black"
+      ]
     },
     "christmas__hello_2027_grid": {
       "_fp": "6a2053de8d3e",
-      "add": [],
+      "add": [
+        "merry christmas",
+        "happy new year",
+        "family",
+        "friends",
+        "card",
+        "greetings",
+        "photo dump",
+        "elegant",
+        "gold",
+        "red",
+        "white"
+      ],
       "auto": [
         "merry",
         "christmas",
@@ -10811,11 +11665,31 @@
         "white",
         "orange"
       ],
-      "remove": []
+      "remove": [
+        "merry",
+        "christmas",
+        "year",
+        "parker",
+        "orange"
+      ]
     },
     "christmas__home_for_the_holidays": {
       "_fp": "0236673f5f9d",
-      "add": [],
+      "add": [
+        "film strip",
+        "calendar",
+        "december",
+        "plaid",
+        "tartan",
+        "gift",
+        "family",
+        "kids",
+        "couple",
+        "cozy",
+        "red",
+        "green",
+        "happy holidays"
+      ],
       "auto": [
         "december",
         "parkers",
@@ -10823,21 +11697,52 @@
         "red",
         "orange"
       ],
-      "remove": []
+      "remove": [
+        "parkers",
+        "orange"
+      ]
     },
     "christmas__joy_panel": {
       "_fp": "26bbb2a7cf64",
-      "add": [],
+      "add": [
+        "family",
+        "kids",
+        "christmas tree",
+        "card",
+        "text",
+        "simple",
+        "minimalist",
+        "modern",
+        "white",
+        "red",
+        "green"
+      ],
       "auto": [
         "parkers",
         "grass",
         "orange"
       ],
-      "remove": []
+      "remove": [
+        "parkers",
+        "grass",
+        "orange"
+      ]
     },
     "christmas__kraft_scrapbook": {
       "_fp": "c1d10648c41a",
-      "add": [],
+      "add": [
+        "polaroid",
+        "stamp",
+        "torn paper",
+        "christmas tree",
+        "kids",
+        "family",
+        "memories",
+        "night",
+        "handwriting",
+        "vintage",
+        "brown"
+      ],
       "auto": [
         "best",
         "night",
@@ -10849,11 +11754,31 @@
         "tree",
         "orange"
       ],
-      "remove": []
+      "remove": [
+        "best",
+        "ever",
+        "christmas",
+        "party",
+        "plant",
+        "tree",
+        "orange"
+      ]
     },
     "christmas__merry_and_bright": {
       "_fp": "21e2be66a851",
-      "add": [],
+      "add": [
+        "family",
+        "christmas tree",
+        "gift",
+        "card",
+        "greetings",
+        "frame",
+        "sparkle",
+        "elegant",
+        "classic",
+        "gold",
+        "red"
+      ],
       "auto": [
         "party",
         "christmas tree",
@@ -10863,11 +11788,29 @@
         "gift",
         "red"
       ],
-      "remove": []
+      "remove": [
+        "party",
+        "plant",
+        "tree",
+        "christmas"
+      ]
     },
     "christmas__merry_little_scrapbook": {
       "_fp": "4a6694db6247",
-      "add": [],
+      "add": [
+        "merry christmas",
+        "polaroid",
+        "family",
+        "kids",
+        "gift",
+        "star",
+        "happy new year",
+        "memories",
+        "cozy",
+        "simple",
+        "green",
+        "white"
+      ],
       "auto": [
         "christmas",
         "happy",
@@ -10876,11 +11819,28 @@
         "teal",
         "white"
       ],
-      "remove": []
+      "remove": [
+        "christmas",
+        "happy",
+        "new",
+        "year",
+        "teal"
+      ]
     },
     "christmas__nice_list_strip": {
       "_fp": "00ae574ea436",
-      "add": [],
+      "add": [
+        "santa",
+        "film strip",
+        "family",
+        "kids",
+        "christmas tree",
+        "cocoa",
+        "star",
+        "funny",
+        "green",
+        "red"
+      ],
       "auto": [
         "santas",
         "unfavorites",
@@ -10891,11 +11851,32 @@
         "tree",
         "orange"
       ],
-      "remove": []
+      "remove": [
+        "santas",
+        "unfavorites",
+        "party",
+        "christmas",
+        "plant",
+        "tree",
+        "orange"
+      ]
     },
     "christmas__north_pole_post": {
       "_fp": "02b3fb666525",
-      "add": [],
+      "add": [
+        "santa",
+        "postcard",
+        "mail",
+        "letter",
+        "stamp",
+        "greetings",
+        "wish",
+        "grandma",
+        "grandpa",
+        "kids",
+        "vintage",
+        "white"
+      ],
       "auto": [
         "greetings",
         "noel",
@@ -10906,22 +11887,53 @@
         "parkers",
         "white"
       ],
-      "remove": []
+      "remove": [
+        "noel",
+        "love",
+        "parkers"
+      ]
     },
     "christmas__ornament_tree": {
       "_fp": "838b21056f09",
-      "add": [],
+      "add": [
+        "merry christmas",
+        "baubles",
+        "christmas tree",
+        "family",
+        "card",
+        "snow",
+        "cute",
+        "simple",
+        "minimalist",
+        "green",
+        "white"
+      ],
       "auto": [
         "christmas",
         "parker",
         "family",
         "white"
       ],
-      "remove": []
+      "remove": [
+        "christmas",
+        "parker"
+      ]
     },
     "christmas__ornament_wall": {
       "_fp": "014aeb401d7d",
-      "add": [],
+      "add": [
+        "merry christmas",
+        "baubles",
+        "polaroid",
+        "candy cane",
+        "family",
+        "friends",
+        "kids",
+        "card",
+        "grid",
+        "gold",
+        "red"
+      ],
       "auto": [
         "merry",
         "christmas",
@@ -10929,11 +11941,26 @@
         "family",
         "red"
       ],
-      "remove": []
+      "remove": [
+        "merry",
+        "christmas",
+        "parker"
+      ]
     },
     "christmas__our_christmas_in_6": {
       "_fp": "1235eb94f93f",
-      "add": [],
+      "add": [
+        "grid",
+        "christmas tree",
+        "family",
+        "gift",
+        "sparkler",
+        "cocoa",
+        "memories",
+        "recap",
+        "photo dump",
+        "red"
+      ],
       "auto": [
         "tree",
         "table",
@@ -10943,11 +11970,29 @@
         "orange",
         "red"
       ],
-      "remove": []
+      "remove": [
+        "tree",
+        "table",
+        "party",
+        "plant",
+        "orange"
+      ]
     },
     "christmas__peppermint_grid": {
       "_fp": "c244e5db5af7",
-      "add": [],
+      "add": [
+        "merry christmas",
+        "candy cane",
+        "striped",
+        "couple",
+        "family",
+        "kids",
+        "cocoa",
+        "card",
+        "cute",
+        "red",
+        "white"
+      ],
       "auto": [
         "christmas",
         "parker",
@@ -10955,11 +12000,28 @@
         "party",
         "orange"
       ],
-      "remove": []
+      "remove": [
+        "christmas",
+        "parker",
+        "party",
+        "orange"
+      ]
     },
     "christmas__photo_tree": {
       "_fp": "f0801a72cd23",
-      "add": [],
+      "add": [
+        "merry christmas",
+        "christmas tree",
+        "polaroid",
+        "family",
+        "star",
+        "joy",
+        "happy new year",
+        "card",
+        "memories",
+        "gold",
+        "red"
+      ],
       "auto": [
         "merry",
         "christmas",
@@ -10970,11 +12032,32 @@
         "family",
         "red"
       ],
-      "remove": []
+      "remove": [
+        "merry",
+        "christmas",
+        "joyful",
+        "new",
+        "year",
+        "parker"
+      ]
     },
     "christmas__playful_merry": {
       "_fp": "88c0403d54b4",
-      "add": [],
+      "add": [
+        "merry christmas",
+        "polaroid",
+        "cute",
+        "kids",
+        "family",
+        "friends",
+        "christmas tree",
+        "snowflake",
+        "happy new year",
+        "colorful",
+        "red",
+        "green",
+        "white"
+      ],
       "auto": [
         "christmas",
         "happy",
@@ -10986,11 +12069,33 @@
         "tree",
         "orange"
       ],
-      "remove": []
+      "remove": [
+        "christmas",
+        "happy",
+        "new",
+        "year",
+        "party",
+        "plant",
+        "tree",
+        "orange"
+      ]
     },
     "christmas__poinsettia_wishes": {
       "_fp": "b17a8d36ef8e",
-      "add": [],
+      "add": [
+        "merry christmas",
+        "flowers",
+        "polaroid",
+        "snowflake",
+        "family",
+        "card",
+        "greetings",
+        "wish",
+        "happy new year",
+        "elegant",
+        "gold",
+        "red"
+      ],
       "auto": [
         "wish",
         "merry",
@@ -11000,11 +12105,30 @@
         "parkers",
         "red"
       ],
-      "remove": []
+      "remove": [
+        "merry",
+        "christmas",
+        "jew",
+        "year",
+        "parkers"
+      ]
     },
     "christmas__retro_christmas_party": {
       "_fp": "ee2f8ab8da3b",
-      "add": [],
+      "add": [
+        "merry christmas",
+        "friends",
+        "family",
+        "kids",
+        "polaroid",
+        "cheers",
+        "joy",
+        "season",
+        "invitation",
+        "vintage",
+        "sparkle",
+        "red"
+      ],
       "auto": [
         "merry",
         "cheers",
@@ -11014,11 +12138,29 @@
         "jeans",
         "red"
       ],
-      "remove": []
+      "remove": [
+        "merry",
+        "filled",
+        "jeans"
+      ]
     },
     "christmas__ribbon_wrapped": {
       "_fp": "5916cc720508",
-      "add": [],
+      "add": [
+        "merry christmas",
+        "gift",
+        "present",
+        "bow",
+        "couple",
+        "family",
+        "kids",
+        "grid",
+        "card",
+        "wish",
+        "happy new year",
+        "red",
+        "white"
+      ],
       "auto": [
         "merry",
         "christmas",
@@ -11032,11 +12174,34 @@
         "family",
         "orange"
       ],
-      "remove": []
+      "remove": [
+        "merry",
+        "christmas",
+        "happy",
+        "new",
+        "year",
+        "wishing",
+        "full",
+        "love",
+        "parker",
+        "orange"
+      ]
     },
     "christmas__sage_trio": {
       "_fp": "7276c72f3f3b",
-      "add": [],
+      "add": [
+        "merry christmas",
+        "polaroid",
+        "couple",
+        "family",
+        "pajamas",
+        "garland",
+        "poinsettia",
+        "flowers",
+        "card",
+        "elegant",
+        "green"
+      ],
       "auto": [
         "merry",
         "christmas",
@@ -11045,21 +12210,52 @@
         "party",
         "green"
       ],
-      "remove": []
+      "remove": [
+        "merry",
+        "christmas",
+        "parker",
+        "party"
+      ]
     },
     "christmas__silent_night": {
       "_fp": "beb500255a74",
-      "add": [],
+      "add": [
+        "couple",
+        "family",
+        "love",
+        "frame",
+        "star",
+        "sparkle",
+        "glitter",
+        "card",
+        "elegant",
+        "gold",
+        "blue"
+      ],
       "auto": [
         "love",
         "parkers",
         "blue"
       ],
-      "remove": []
+      "remove": [
+        "parkers"
+      ]
     },
     "christmas__six_merry_moments": {
       "_fp": "872bb361508a",
-      "add": [],
+      "add": [
+        "merry christmas",
+        "grid",
+        "family",
+        "couple",
+        "friends",
+        "christmas tree",
+        "garland",
+        "snow",
+        "memories",
+        "card",
+        "white"
+      ],
       "auto": [
         "christmas",
         "parker",
@@ -11070,11 +12266,30 @@
         "tree",
         "white"
       ],
-      "remove": []
+      "remove": [
+        "christmas",
+        "parker",
+        "party",
+        "plant",
+        "tree"
+      ]
     },
     "christmas__tartan_classic": {
       "_fp": "6fa1a9464527",
-      "add": [],
+      "add": [
+        "merry christmas",
+        "plaid",
+        "family",
+        "kids",
+        "pajamas",
+        "matching",
+        "bow",
+        "frame",
+        "card",
+        "greetings",
+        "red",
+        "green"
+      ],
       "auto": [
         "pry",
         "merry",
@@ -11085,11 +12300,30 @@
         "cord",
         "red"
       ],
-      "remove": []
+      "remove": [
+        "pry",
+        "merry",
+        "christmas",
+        "parker",
+        "cord"
+      ]
     },
     "christmas__teal_greetings": {
       "_fp": "07dd9398b089",
-      "add": [],
+      "add": [
+        "merry christmas",
+        "card",
+        "letter",
+        "polaroid",
+        "family",
+        "wish",
+        "warm",
+        "cozy",
+        "text",
+        "sparkle",
+        "elegant",
+        "white"
+      ],
       "auto": [
         "wish",
         "merry",
@@ -11104,11 +12338,33 @@
         "handwriting",
         "white"
       ],
-      "remove": []
+      "remove": [
+        "merry",
+        "christmas",
+        "wishing",
+        "moments",
+        "days",
+        "together",
+        "parkers",
+        "handwriting"
+      ]
     },
     "christmas__tree_of_squares": {
       "_fp": "4ffc727233f0",
-      "add": [],
+      "add": [
+        "christmas tree",
+        "grid",
+        "family",
+        "couple",
+        "star",
+        "home",
+        "magic",
+        "season",
+        "card",
+        "gold",
+        "white",
+        "happy holidays"
+      ],
       "auto": [
         "happy",
         "holidays",
@@ -11120,32 +12376,79 @@
         "white",
         "orange"
       ],
-      "remove": []
+      "remove": [
+        "happy",
+        "holidays",
+        "light",
+        "corner",
+        "orange"
+      ]
     },
     "christmas__under_the_mistletoe": {
       "_fp": "ffc9ac977996",
-      "add": [],
+      "add": [
+        "couple",
+        "love",
+        "kiss",
+        "romantic",
+        "first",
+        "string lights",
+        "polaroid",
+        "boyfriend",
+        "girlfriend",
+        "cute",
+        "pink"
+      ],
       "auto": [
         "first",
         "christmas",
         "pink"
       ],
-      "remove": []
+      "remove": [
+        "christmas"
+      ]
     },
     "christmas__vintage_cameo": {
       "_fp": "53eab0ebfa83",
-      "add": [],
+      "add": [
+        "couple",
+        "love",
+        "bow",
+        "frame",
+        "flowers",
+        "poinsettia",
+        "card",
+        "joy",
+        "classic",
+        "elegant",
+        "pink"
+      ],
       "auto": [
         "joy",
         "world",
         "pink",
         "orange"
       ],
-      "remove": []
+      "remove": [
+        "world",
+        "orange"
+      ]
     },
     "christmas__visit_from_santa": {
       "_fp": "22c6e4b212a4",
-      "add": [],
+      "add": [
+        "merry christmas",
+        "reindeer",
+        "christmas tree",
+        "kids",
+        "baby",
+        "family",
+        "polaroid",
+        "garland",
+        "snow",
+        "cute",
+        "white"
+      ],
       "auto": [
         "merry",
         "parker",
@@ -11157,11 +12460,31 @@
         "tree",
         "white"
       ],
-      "remove": []
+      "remove": [
+        "merry",
+        "parker",
+        "christmas",
+        "party",
+        "plant",
+        "tree"
+      ]
     },
     "christmas__wrapped_with_love": {
       "_fp": "0b5c73fdc17b",
-      "add": [],
+      "add": [
+        "gift",
+        "present",
+        "bow",
+        "ribbon",
+        "gingham",
+        "family",
+        "kids",
+        "couple",
+        "cozy",
+        "grid",
+        "red",
+        "white"
+      ],
       "auto": [
         "party",
         "gift",
@@ -11171,7 +12494,13 @@
         "christmas",
         "red"
       ],
-      "remove": []
+      "remove": [
+        "party",
+        "plant",
+        "christmas tree",
+        "tree",
+        "christmas"
+      ]
     },
     "dreamy__hazy_test": {
       "_fp": "073e43712232",
@@ -11189,18 +12518,46 @@
     },
     "fathers_day__fathersday_1_1": {
       "_fp": "522efdcf947e",
-      "add": [],
+      "add": [
+        "dad",
+        "daughter",
+        "son",
+        "kids",
+        "baby",
+        "family",
+        "love",
+        "heart",
+        "polaroid",
+        "cute",
+        "white"
+      ],
       "auto": [
         "father",
         "day",
         "orange",
         "white"
       ],
-      "remove": []
+      "remove": [
+        "father",
+        "day",
+        "orange"
+      ]
     },
     "fathers_day__fathersday_1_2": {
       "_fp": "77389effc5f0",
-      "add": [],
+      "add": [
+        "dad",
+        "daughter",
+        "kids",
+        "family",
+        "love",
+        "heart",
+        "super",
+        "cool",
+        "funny",
+        "cute",
+        "pink"
+      ],
       "auto": [
         "super",
         "cool",
@@ -11208,11 +12565,25 @@
         "pink",
         "white"
       ],
-      "remove": []
+      "remove": [
+        "white"
+      ]
     },
     "fathers_day__fathersday_1_3": {
       "_fp": "076bd413d21e",
-      "add": [],
+      "add": [
+        "dad",
+        "son",
+        "family",
+        "love",
+        "heart",
+        "hands",
+        "watch",
+        "text",
+        "simple",
+        "minimalist",
+        "blue"
+      ],
       "auto": [
         "dad",
         "dial",
@@ -11220,11 +12591,26 @@
         "watch",
         "blue"
       ],
-      "remove": []
+      "remove": [
+        "dial",
+        "timepiece"
+      ]
     },
     "fathers_day__fathersday_1_4": {
       "_fp": "98646e80fc47",
-      "add": [],
+      "add": [
+        "dad",
+        "son",
+        "kids",
+        "family",
+        "love",
+        "sunset",
+        "nature",
+        "sky",
+        "photo strip",
+        "memories",
+        "blue"
+      ],
       "auto": [
         "father",
         "day",
@@ -11235,7 +12621,13 @@
         "sunset",
         "blue"
       ],
-      "remove": []
+      "remove": [
+        "father",
+        "day",
+        "nut",
+        "cloudy",
+        "grass"
+      ]
     },
     "football_fever__first_goal": {
       "add": [
@@ -11316,7 +12708,19 @@
     },
     "halloween__boo_crew": {
       "_fp": "8d34e6295c2e",
-      "add": [],
+      "add": [
+        "ghost",
+        "bat",
+        "costume",
+        "friends",
+        "family",
+        "kids",
+        "polaroid",
+        "spooky",
+        "cute",
+        "purple",
+        "black"
+      ],
       "auto": [
         "purple",
         "black"
@@ -11325,26 +12729,66 @@
     },
     "halloween__candy_haul": {
       "_fp": "b1ad7dee7afa",
-      "add": [],
+      "add": [
+        "trick or treat",
+        "ghost",
+        "pumpkin",
+        "skeleton",
+        "costume",
+        "kids",
+        "family",
+        "polaroid",
+        "spooky",
+        "black",
+        "orange"
+      ],
       "auto": [
         "black",
         "white"
       ],
-      "remove": []
+      "remove": [
+        "white"
+      ]
     },
     "halloween__costume_reveal": {
       "_fp": "b0bfd7245b29",
-      "add": [],
+      "add": [
+        "makeup",
+        "witch",
+        "bat",
+        "spider",
+        "spiderweb",
+        "skull",
+        "photo strip",
+        "party",
+        "spooky",
+        "scary",
+        "purple"
+      ],
       "auto": [
         "before",
         "after",
         "purple"
       ],
-      "remove": []
+      "remove": [
+        "before",
+        "after"
+      ]
     },
     "halloween__ghost_squad": {
       "_fp": "5322ff662cd0",
-      "add": [],
+      "add": [
+        "costume",
+        "kids",
+        "friends",
+        "pet",
+        "polaroid",
+        "plaid",
+        "checkered",
+        "spooky",
+        "cute",
+        "purple"
+      ],
       "auto": [
         "purple"
       ],
@@ -11352,7 +12796,19 @@
     },
     "halloween__happy_halloween": {
       "_fp": "9f16ea28c79f",
-      "add": [],
+      "add": [
+        "costume",
+        "baby",
+        "kids",
+        "family",
+        "bat",
+        "spider",
+        "spiderweb",
+        "film strip",
+        "spooky",
+        "orange",
+        "black"
+      ],
       "auto": [
         "black"
       ],
@@ -11360,58 +12816,145 @@
     },
     "halloween__haunted_night": {
       "_fp": "47e9048ed658",
-      "add": [],
+      "add": [
+        "happy halloween",
+        "moon",
+        "bat",
+        "spider",
+        "skeleton",
+        "costume",
+        "kids",
+        "spooky",
+        "scary",
+        "blue",
+        "dark"
+      ],
       "auto": [
         "happy",
         "halloween",
         "blue",
         "black"
       ],
-      "remove": []
+      "remove": [
+        "happy",
+        "halloween",
+        "black"
+      ]
     },
     "halloween__hocus_pocus": {
       "_fp": "518a6bcdc8f0",
-      "add": [],
+      "add": [
+        "witch",
+        "magic",
+        "potion",
+        "spiderweb",
+        "costume",
+        "kids",
+        "polaroid",
+        "pumpkin",
+        "spooky",
+        "cute",
+        "yellow"
+      ],
       "auto": [
         "grass",
         "white",
         "yellow"
       ],
-      "remove": []
+      "remove": [
+        "grass",
+        "white"
+      ]
     },
     "halloween__pet_costume": {
       "_fp": "b1b274961109",
-      "add": [],
+      "add": [
+        "animal",
+        "ghost",
+        "witch",
+        "pumpkin",
+        "polaroid",
+        "funny",
+        "cute",
+        "spooky",
+        "purple"
+      ],
       "auto": [
         "purr",
         "grass",
         "purple"
       ],
-      "remove": []
+      "remove": [
+        "purr",
+        "grass"
+      ]
     },
     "halloween__pumpkin_patch": {
       "_fp": "5b647801f652",
-      "add": [],
+      "add": [
+        "autumn",
+        "fall",
+        "leaves",
+        "garland",
+        "costume",
+        "kids",
+        "pet",
+        "polaroid",
+        "plaid",
+        "cute",
+        "orange",
+        "brown"
+      ],
       "auto": [
         "grass",
         "orange",
         "brown"
       ],
-      "remove": []
+      "remove": [
+        "grass"
+      ]
     },
     "halloween__spooky_glam": {
       "_fp": "9cba52c5094e",
-      "add": [],
+      "add": [
+        "makeup",
+        "skull",
+        "pumpkin",
+        "candle",
+        "moon",
+        "costume",
+        "polaroid",
+        "portrait",
+        "party",
+        "scary",
+        "orange",
+        "brown"
+      ],
       "auto": [
         "pumpkin",
         "vegetable",
         "brown"
       ],
-      "remove": []
+      "remove": [
+        "vegetable"
+      ]
     },
     "halloween__spooky_season": {
       "_fp": "3a08b70e7e05",
-      "add": [],
+      "add": [
+        "makeup",
+        "moon",
+        "spider",
+        "costume",
+        "photo strip",
+        "film strip",
+        "party",
+        "night",
+        "scary",
+        "purple",
+        "black",
+        "dark"
+      ],
       "auto": [
         "black",
         "purple"
@@ -11420,7 +12963,18 @@
     },
     "halloween__trick_or_treat": {
       "_fp": "12b9a6f9202b",
-      "add": [],
+      "add": [
+        "pumpkin",
+        "candy",
+        "skeleton",
+        "costume",
+        "kids",
+        "friends",
+        "polaroid",
+        "spooky",
+        "cute",
+        "orange"
+      ],
       "auto": [
         "orange"
       ],
@@ -11428,7 +12982,18 @@
     },
     "holiday__holiday": {
       "_fp": "ede91392707b",
-      "add": [],
+      "add": [
+        "season",
+        "party",
+        "cocktail",
+        "drinks",
+        "champagne",
+        "palm tree",
+        "vacation",
+        "friends",
+        "polaroid",
+        "white"
+      ],
       "auto": [
         "season"
       ],
@@ -11436,7 +13001,20 @@
     },
     "holiday__travel_2": {
       "_fp": "0491642a4eaa",
-      "add": [],
+      "add": [
+        "flight",
+        "airplane",
+        "sky",
+        "cloudy",
+        "vacation",
+        "trip",
+        "sunset",
+        "polaroid",
+        "handwriting",
+        "simple",
+        "pink",
+        "purple"
+      ],
       "auto": [
         "snapshots",
         "last",
@@ -11446,6 +13024,114 @@
         "pink",
         "blue"
       ],
+      "remove": [
+        "snapshots",
+        "last",
+        "blue"
+      ]
+    },
+    "love__besties_club": {
+      "add": [
+        "friends",
+        "bestie",
+        "best friends",
+        "girls",
+        "sister",
+        "card",
+        "funny",
+        "cute",
+        "retro",
+        "pink",
+        "blue"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "love__bouquet": {
+      "add": [
+        "flowers",
+        "tulip",
+        "gift",
+        "polaroid",
+        "couple",
+        "valentine",
+        "romantic",
+        "spring",
+        "mom",
+        "elegant",
+        "pink"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "love__box_of_chocolates": {
+      "add": [
+        "heart",
+        "chocolate",
+        "candy",
+        "gift",
+        "box",
+        "valentine",
+        "couple",
+        "romantic",
+        "cute",
+        "pink",
+        "red"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "love__bullseye": {
+      "add": [
+        "heart",
+        "arrow",
+        "cupid",
+        "valentine",
+        "couple",
+        "funny",
+        "retro",
+        "boyfriend",
+        "girlfriend",
+        "game",
+        "green",
+        "red"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "love__candy_hearts": {
+      "add": [
+        "heart",
+        "candy",
+        "valentine",
+        "couple",
+        "text",
+        "message",
+        "cute",
+        "funny",
+        "boyfriend",
+        "girlfriend",
+        "pink"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "love__foil_heart": {
+      "add": [
+        "heart",
+        "balloon",
+        "sky",
+        "couple",
+        "valentine",
+        "romantic",
+        "anniversary",
+        "boyfriend",
+        "girlfriend",
+        "simple",
+        "red",
+        "blue"
+      ],
+      "auto": [],
       "remove": []
     },
     "love__font_test_6": {
@@ -11457,18 +13143,112 @@
       ],
       "remove": []
     },
+    "love__love_stamps": {
+      "add": [
+        "letter",
+        "mail",
+        "stamp",
+        "envelope",
+        "postcard",
+        "couple",
+        "kiss",
+        "hug",
+        "valentine",
+        "romantic",
+        "long distance",
+        "vintage"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "love__our_song": {
+      "add": [
+        "music",
+        "vinyl record",
+        "playlist",
+        "retro",
+        "70s",
+        "vintage",
+        "dance",
+        "couple",
+        "romantic",
+        "anniversary",
+        "orange",
+        "yellow"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "love__perfect_match": {
+      "add": [
+        "fire",
+        "flame",
+        "couple",
+        "valentine",
+        "retro",
+        "funny",
+        "boyfriend",
+        "girlfriend",
+        "anniversary",
+        "pink",
+        "red"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "love__puppy_love": {
+      "add": [
+        "pet",
+        "animal",
+        "paw",
+        "family",
+        "cute",
+        "funny",
+        "simple",
+        "label",
+        "blue"
+      ],
+      "auto": [],
+      "remove": []
+    },
     "mood__mood_1_1": {
       "_fp": "05b033658292",
-      "add": [],
+      "add": [
+        "film strip",
+        "photo strip",
+        "portrait",
+        "fashion",
+        "makeup",
+        "glam",
+        "analog",
+        "aesthetic",
+        "elegant",
+        "night",
+        "black",
+        "dark"
+      ],
       "auto": [
         "iso",
         "black"
       ],
-      "remove": []
+      "remove": [
+        "iso"
+      ]
     },
     "new_year__admit_one": {
       "_fp": "ddc973fda2e4",
-      "add": [],
+      "add": [
+        "ticket",
+        "party",
+        "new years eve",
+        "invitation",
+        "polaroid",
+        "friends",
+        "toast",
+        "retro",
+        "night out",
+        "red"
+      ],
       "auto": [
         "new",
         "year",
@@ -11476,80 +13256,194 @@
         "party",
         "red"
       ],
-      "remove": []
+      "remove": [
+        "new",
+        "year",
+        "eve"
+      ]
     },
     "new_year__best_nine_2026": {
       "_fp": "a1ebea9566b3",
-      "add": [],
+      "add": [
+        "grid",
+        "recap",
+        "year in review",
+        "highlights",
+        "photo dump",
+        "memories",
+        "sparkler",
+        "friends",
+        "party",
+        "thank you",
+        "brown"
+      ],
       "auto": [
         "thank",
         "brown"
       ],
-      "remove": []
+      "remove": [
+        "thank"
+      ]
     },
     "new_year__bold_new_year": {
       "_fp": "8dbf3e79029e",
-      "add": [],
+      "add": [
+        "happy new year",
+        "party",
+        "party hat",
+        "friends",
+        "polaroid",
+        "celebrate",
+        "modern",
+        "text",
+        "simple",
+        "red"
+      ],
       "auto": [
         "happy",
         "red"
       ],
-      "remove": []
+      "remove": [
+        "happy"
+      ]
     },
     "new_year__celebrate_2027": {
       "_fp": "8a769ddd0a2f",
-      "add": [],
+      "add": [
+        "party",
+        "champagne",
+        "toast",
+        "confetti",
+        "polaroid",
+        "friends",
+        "girls",
+        "cute",
+        "colorful",
+        "purple"
+      ],
       "auto": [
         "white",
         "purple"
       ],
-      "remove": []
+      "remove": [
+        "white"
+      ]
     },
     "new_year__cheers_to_2027": {
       "_fp": "7608f8b0f704",
-      "add": [],
+      "add": [
+        "champagne",
+        "toast",
+        "party",
+        "friends",
+        "polaroid",
+        "night",
+        "sparkle",
+        "bold",
+        "simple",
+        "white"
+      ],
       "auto": [
         "new",
         "year",
         "white"
       ],
-      "remove": []
+      "remove": [
+        "new",
+        "year"
+      ]
     },
     "new_year__corkboard_2027": {
       "_fp": "be73ab19c763",
-      "add": [],
+      "add": [
+        "polaroid",
+        "memories",
+        "scrapbook",
+        "sticky note",
+        "friends",
+        "balloon",
+        "recap",
+        "photo dump",
+        "handwriting",
+        "brown"
+      ],
       "auto": [
         "new",
         "year",
         "orange"
       ],
-      "remove": []
+      "remove": [
+        "new",
+        "year",
+        "orange"
+      ]
     },
     "new_year__countdown": {
       "_fp": "b20c2bc106ae",
-      "add": [],
+      "add": [
+        "clock",
+        "midnight",
+        "new years eve",
+        "film strip",
+        "balloon",
+        "champagne",
+        "numbers",
+        "elegant",
+        "gold",
+        "red"
+      ],
       "auto": [
         "clock",
         "dial",
         "timepiece",
         "red"
       ],
-      "remove": []
+      "remove": [
+        "dial",
+        "timepiece"
+      ]
     },
     "new_year__cut_out_2027": {
       "_fp": "90e2799d8d6b",
-      "add": [],
+      "add": [
+        "magazine",
+        "torn paper",
+        "polaroid",
+        "balloon",
+        "friends",
+        "party",
+        "bold",
+        "colorful",
+        "retro",
+        "red"
+      ],
       "auto": [
         "new",
         "twenty",
         "seven",
         "red"
       ],
-      "remove": []
+      "remove": [
+        "new",
+        "twenty",
+        "seven"
+      ]
     },
     "new_year__dear_2027": {
       "_fp": "a296ad15e6fc",
-      "add": [],
+      "add": [
+        "letter",
+        "journal",
+        "handwriting",
+        "fireworks",
+        "resolutions",
+        "quote",
+        "doodle",
+        "heart",
+        "star",
+        "simple",
+        "white"
+      ],
       "auto": [
         "kind",
         "brave",
@@ -11557,19 +13451,47 @@
         "handwriting",
         "white"
       ],
-      "remove": []
+      "remove": [
+        "kind",
+        "brave",
+        "count"
+      ]
     },
     "new_year__disco_new_year": {
       "_fp": "409059489f29",
-      "add": [],
+      "add": [
+        "disco ball",
+        "happy new year",
+        "party",
+        "friends",
+        "sparkler",
+        "polaroid",
+        "glitter",
+        "glam",
+        "night out",
+        "silver"
+      ],
       "auto": [
         "happy"
       ],
-      "remove": []
+      "remove": [
+        "happy"
+      ]
     },
     "new_year__end_year_recap": {
       "_fp": "c4f90159b5a9",
-      "add": [],
+      "add": [
+        "year in review",
+        "best",
+        "journal",
+        "polaroid",
+        "handwriting",
+        "photo dump",
+        "memories",
+        "friends",
+        "trip",
+        "white"
+      ],
       "auto": [
         "best",
         "trip",
@@ -11577,20 +13499,47 @@
         "home",
         "white"
       ],
-      "remove": []
+      "remove": [
+        "new",
+        "home"
+      ]
     },
     "new_year__evergreen_new_year": {
       "_fp": "b572bd1b1ac8",
-      "add": [],
+      "add": [
+        "happy new year",
+        "party",
+        "friends",
+        "polaroid",
+        "frame",
+        "star",
+        "confetti",
+        "glam",
+        "elegant",
+        "gold",
+        "green"
+      ],
       "auto": [
         "happy",
         "green"
       ],
-      "remove": []
+      "remove": [
+        "happy"
+      ]
     },
     "new_year__fireworks_2027": {
       "_fp": "df8418eeab69",
-      "add": [],
+      "add": [
+        "happy new year",
+        "sparkler",
+        "polaroid",
+        "new years eve",
+        "night",
+        "star",
+        "party",
+        "gold",
+        "blue"
+      ],
       "auto": [
         "happy",
         "new",
@@ -11599,55 +13548,136 @@
         "blue",
         "black"
       ],
-      "remove": []
+      "remove": [
+        "happy",
+        "new",
+        "year",
+        "fire",
+        "black"
+      ]
     },
     "new_year__fresh_start": {
       "_fp": "a0fd3676c2f5",
-      "add": [],
+      "add": [
+        "happy new year",
+        "friends",
+        "bestie",
+        "party hat",
+        "party",
+        "photo strip",
+        "minimalist",
+        "simple",
+        "resolutions",
+        "gold",
+        "white"
+      ],
       "auto": [
         "happy",
         "new",
         "year",
         "white"
       ],
-      "remove": []
+      "remove": [
+        "happy",
+        "new",
+        "year"
+      ]
     },
     "new_year__gold_cheers": {
       "_fp": "2ad28d6c4d80",
-      "add": [],
+      "add": [
+        "champagne",
+        "toast",
+        "friends",
+        "party",
+        "polaroid",
+        "star",
+        "night",
+        "glam",
+        "elegant",
+        "sparkle",
+        "blue"
+      ],
       "auto": [
         "new",
         "year",
         "black",
         "blue"
       ],
-      "remove": []
+      "remove": [
+        "new",
+        "year",
+        "black"
+      ]
     },
     "new_year__golden_2027": {
       "_fp": "44a19386a9ce",
-      "add": [],
+      "add": [
+        "champagne",
+        "toast",
+        "cheers",
+        "fireworks",
+        "polaroid",
+        "friends",
+        "party",
+        "fresh start",
+        "night",
+        "gold",
+        "blue"
+      ],
       "auto": [
         "new",
         "chapter",
         "begins",
         "black"
       ],
-      "remove": []
+      "remove": [
+        "new",
+        "chapter",
+        "begins",
+        "black"
+      ]
     },
     "new_year__golden_hour_2027": {
       "_fp": "67afdce7cf1d",
-      "add": [],
+      "add": [
+        "happy new year",
+        "family",
+        "friends",
+        "party",
+        "frame",
+        "champagne",
+        "glam",
+        "elegant",
+        "gold",
+        "brown"
+      ],
       "auto": [
         "happy",
         "new",
         "year",
         "brown"
       ],
-      "remove": []
+      "remove": [
+        "happy",
+        "new",
+        "year"
+      ]
     },
     "new_year__hello_january": {
       "_fp": "f8e87a54df06",
-      "add": [],
+      "add": [
+        "calendar",
+        "month",
+        "scrapbook",
+        "torn paper",
+        "polaroid",
+        "memories",
+        "fresh start",
+        "journal",
+        "sparkler",
+        "brown"
+      ],
       "auto": [
         "new",
         "month",
@@ -11655,11 +13685,27 @@
         "orange",
         "white"
       ],
-      "remove": []
+      "remove": [
+        "new",
+        "orange",
+        "white"
+      ]
     },
     "new_year__let_s_party_2027": {
       "_fp": "c6e9976e8903",
-      "add": [],
+      "add": [
+        "balloon",
+        "confetti",
+        "party hat",
+        "friends",
+        "invitation",
+        "polaroid",
+        "new years eve",
+        "celebrate",
+        "cute",
+        "gold",
+        "pink"
+      ],
       "auto": [
         "new",
         "year",
@@ -11670,20 +13716,53 @@
         "pink",
         "white"
       ],
-      "remove": []
+      "remove": [
+        "new",
+        "year",
+        "eve",
+        "crew",
+        "suit",
+        "white"
+      ]
     },
     "new_year__midnight_kiss": {
       "_fp": "bf5a8384ff3a",
-      "add": [],
+      "add": [
+        "clock",
+        "couple",
+        "love",
+        "confetti",
+        "new years eve",
+        "romantic",
+        "frame",
+        "night",
+        "elegant",
+        "gold",
+        "blue"
+      ],
       "auto": [
         "black",
         "blue"
       ],
-      "remove": []
+      "remove": [
+        "black"
+      ]
     },
     "new_year__midnight_sparkle": {
       "_fp": "d74211cad387",
-      "add": [],
+      "add": [
+        "happy new year",
+        "sparkler",
+        "confetti",
+        "fireworks",
+        "polaroid",
+        "new years eve",
+        "night",
+        "star",
+        "gold",
+        "blue",
+        "dark"
+      ],
       "auto": [
         "happy",
         "fire",
@@ -11691,11 +13770,26 @@
         "black",
         "blue"
       ],
-      "remove": []
+      "remove": [
+        "happy",
+        "fire",
+        "black"
+      ]
     },
     "new_year__moments_of_2026": {
       "_fp": "6b41b00441b5",
-      "add": [],
+      "add": [
+        "memories",
+        "recap",
+        "year in review",
+        "scrapbook",
+        "torn paper",
+        "polaroid",
+        "friends",
+        "summer",
+        "snow",
+        "brown"
+      ],
       "auto": [
         "year",
         "first",
@@ -11704,29 +13798,72 @@
         "nights",
         "orange"
       ],
-      "remove": []
+      "remove": [
+        "year",
+        "first",
+        "nights",
+        "orange"
+      ]
     },
     "new_year__new_year_edit": {
       "_fp": "5ec78c1f648d",
-      "add": [],
+      "add": [
+        "bow",
+        "sparkler",
+        "photo dump",
+        "friends",
+        "party",
+        "minimalist",
+        "modern",
+        "aesthetic",
+        "simple",
+        "black",
+        "white"
+      ],
       "auto": [
         "list",
         "white"
       ],
-      "remove": []
+      "remove": [
+        "list"
+      ]
     },
     "new_year__new_year_ticket": {
       "_fp": "e0a2439b52b4",
-      "add": [],
+      "add": [
+        "party",
+        "invitation",
+        "friends",
+        "balloon",
+        "new years eve",
+        "polaroid",
+        "sparkle",
+        "night",
+        "gold",
+        "blue"
+      ],
       "auto": [
         "black",
         "blue"
       ],
-      "remove": []
+      "remove": [
+        "black"
+      ]
     },
     "new_year__now_playing_2027": {
       "_fp": "028d49a7a5a8",
-      "add": [],
+      "add": [
+        "music",
+        "playlist",
+        "phone",
+        "friends",
+        "bestie",
+        "girls",
+        "modern",
+        "star",
+        "purple",
+        "white"
+      ],
       "auto": [
         "auld",
         "syne",
@@ -11735,11 +13872,28 @@
         "sofa",
         "white"
       ],
-      "remove": []
+      "remove": [
+        "auld",
+        "syne",
+        "class",
+        "curtain",
+        "sofa"
+      ]
     },
     "new_year__nye_photo_dump": {
       "_fp": "ab3e04b81da1",
-      "add": [],
+      "add": [
+        "polaroid",
+        "friends",
+        "party",
+        "new years eve",
+        "memories",
+        "recap",
+        "night out",
+        "star",
+        "simple",
+        "white"
+      ],
       "auto": [
         "white"
       ],
@@ -11747,17 +13901,41 @@
     },
     "new_year__party_all_night": {
       "_fp": "9d5e42eadfae",
-      "add": [],
+      "add": [
+        "fireworks",
+        "friends",
+        "confetti",
+        "dance",
+        "night out",
+        "new years eve",
+        "polaroid",
+        "pink",
+        "blue"
+      ],
       "auto": [
         "wight",
         "blue",
         "black"
       ],
-      "remove": []
+      "remove": [
+        "wight",
+        "black"
+      ]
     },
     "new_year__party_hats_on": {
       "_fp": "cef6490306eb",
-      "add": [],
+      "add": [
+        "party hat",
+        "fireworks",
+        "sparkler",
+        "confetti",
+        "polaroid",
+        "new years eve",
+        "friends",
+        "celebrate",
+        "cute",
+        "pink"
+      ],
       "auto": [
         "nye",
         "fire",
@@ -11765,31 +13943,75 @@
         "pink",
         "white"
       ],
-      "remove": []
+      "remove": [
+        "nye",
+        "fire",
+        "white"
+      ]
     },
     "new_year__photo_booth_nye": {
       "_fp": "326ab00e8158",
-      "add": [],
+      "add": [
+        "photobooth",
+        "photo strip",
+        "film strip",
+        "fireworks",
+        "sparkler",
+        "friends",
+        "party",
+        "new years eve",
+        "night",
+        "blue"
+      ],
       "auto": [
         "new",
         "year",
         "black",
         "blue"
       ],
-      "remove": []
+      "remove": [
+        "new",
+        "year",
+        "black"
+      ]
     },
     "new_year__pop_the_bubbly": {
       "_fp": "1a4dd201c2b2",
-      "add": [],
+      "add": [
+        "champagne",
+        "toast",
+        "cheers",
+        "friends",
+        "bestie",
+        "party",
+        "party hat",
+        "polaroid",
+        "confetti",
+        "cute",
+        "pink"
+      ],
       "auto": [
         "pink",
         "white"
       ],
-      "remove": []
+      "remove": [
+        "white"
+      ]
     },
     "new_year__postcard_from_2026": {
       "_fp": "73ae1f11190a",
-      "add": [],
+      "add": [
+        "mail",
+        "stamp",
+        "greetings",
+        "polaroid",
+        "friends",
+        "memories",
+        "star",
+        "vintage",
+        "handwriting",
+        "white"
+      ],
       "auto": [
         "greetings",
         "happy",
@@ -11798,11 +14020,28 @@
         "see",
         "white"
       ],
-      "remove": []
+      "remove": [
+        "happy",
+        "new",
+        "year",
+        "see"
+      ]
     },
     "new_year__ransom_new_year": {
       "_fp": "55fe8e82327d",
-      "add": [],
+      "add": [
+        "happy new year",
+        "magazine",
+        "torn paper",
+        "scrapbook",
+        "polaroid",
+        "friends",
+        "cheers",
+        "fresh start",
+        "retro",
+        "colorful",
+        "brown"
+      ],
       "auto": [
         "happy",
         "cheers",
@@ -11811,11 +14050,29 @@
         "orange",
         "white"
       ],
-      "remove": []
+      "remove": [
+        "happy",
+        "fresh",
+        "start",
+        "orange",
+        "white"
+      ]
     },
     "new_year__resolutions": {
       "_fp": "4f15fd7dde42",
-      "add": [],
+      "add": [
+        "list",
+        "goals",
+        "planner",
+        "journal",
+        "polaroid",
+        "confetti",
+        "fresh start",
+        "text",
+        "simple",
+        "minimalist",
+        "white"
+      ],
       "auto": [
         "travel",
         "somewhere",
@@ -11830,32 +14087,88 @@
         "present",
         "white"
       ],
-      "remove": []
+      "remove": [
+        "travel",
+        "somewhere",
+        "new",
+        "read",
+        "books",
+        "sunsets",
+        "call",
+        "mom",
+        "weekly",
+        "say",
+        "present"
+      ]
     },
     "new_year__roll_2027": {
       "_fp": "4424c6008372",
-      "add": [],
+      "add": [
+        "film strip",
+        "camera",
+        "analog",
+        "recap",
+        "memories",
+        "friends",
+        "party",
+        "star",
+        "night",
+        "gold",
+        "brown",
+        "dark"
+      ],
       "auto": [
         "last",
         "frames",
         "brown"
       ],
-      "remove": []
+      "remove": [
+        "last",
+        "frames"
+      ]
     },
     "new_year__silver_2027": {
       "_fp": "e6e7e5138ff1",
-      "add": [],
+      "add": [
+        "new years eve",
+        "party",
+        "confetti",
+        "friends",
+        "polaroid",
+        "sparkle",
+        "glam",
+        "numbers",
+        "elegant",
+        "modern"
+      ],
       "auto": [
         "year",
         "shine",
         "new",
         "eve"
       ],
-      "remove": []
+      "remove": [
+        "year",
+        "shine",
+        "new",
+        "eve"
+      ]
     },
     "new_year__sparkler_night": {
       "_fp": "6a01157633ff",
-      "add": [],
+      "add": [
+        "happy new year",
+        "fireworks",
+        "friends",
+        "bestie",
+        "party hat",
+        "confetti",
+        "polaroid",
+        "party",
+        "star",
+        "gold",
+        "blue"
+      ],
       "auto": [
         "happy",
         "new",
@@ -11863,11 +14176,28 @@
         "blue",
         "black"
       ],
-      "remove": []
+      "remove": [
+        "happy",
+        "new",
+        "year",
+        "black"
+      ]
     },
     "new_year__the_recap": {
       "_fp": "a368b7875893",
-      "add": [],
+      "add": [
+        "year in review",
+        "month",
+        "calendar",
+        "grid",
+        "highlights",
+        "photo dump",
+        "memories",
+        "friends",
+        "sparkler",
+        "simple",
+        "white"
+      ],
       "auto": [
         "month",
         "jan",
@@ -11875,32 +14205,80 @@
         "jun",
         "white"
       ],
-      "remove": []
+      "remove": [
+        "jan",
+        "mar",
+        "jun"
+      ]
     },
     "new_year__toast_for_two": {
       "_fp": "2af360e6bbad",
-      "add": [],
+      "add": [
+        "champagne",
+        "cheers",
+        "couple",
+        "love",
+        "date night",
+        "romantic",
+        "party",
+        "polaroid",
+        "elegant",
+        "gold",
+        "red"
+      ],
       "auto": [
         "happy",
         "new",
         "year",
         "red"
       ],
-      "remove": []
+      "remove": [
+        "happy",
+        "new",
+        "year"
+      ]
     },
     "new_year__uncork_2027": {
       "_fp": "d8ee77d81675",
-      "add": [],
+      "add": [
+        "champagne",
+        "cheers",
+        "toast",
+        "friends",
+        "bestie",
+        "party",
+        "party hat",
+        "polaroid",
+        "elegant",
+        "gold",
+        "green"
+      ],
       "auto": [
         "new",
         "year",
         "green"
       ],
-      "remove": []
+      "remove": [
+        "new",
+        "year"
+      ]
     },
     "new_year__year_in_review": {
       "_fp": "09c6651c5142",
-      "add": [],
+      "add": [
+        "recap",
+        "winter",
+        "spring",
+        "summer",
+        "autumn",
+        "grid",
+        "balloon",
+        "friends",
+        "star",
+        "photo dump",
+        "memories",
+        "red"
+      ],
       "auto": [
         "winter",
         "spring",
@@ -11910,32 +14288,75 @@
         "autumn",
         "red"
       ],
-      "remove": []
+      "remove": [
+        "new",
+        "yea"
+      ]
     },
     "polaroids__pol1": {
       "_fp": "7fa14d9674c9",
-      "add": [],
+      "add": [
+        "friends",
+        "bestie",
+        "sunset",
+        "heart",
+        "memories",
+        "photo dump",
+        "travel",
+        "simple",
+        "black",
+        "white"
+      ],
       "auto": [
         "sky",
         "cloudy",
         "jeans",
         "black"
       ],
-      "remove": []
+      "remove": [
+        "sky",
+        "cloudy",
+        "jeans"
+      ]
     },
     "polaroids__pol10": {
       "_fp": "9d042269acef",
-      "add": [],
+      "add": [
+        "friends",
+        "family",
+        "love",
+        "quote",
+        "travel",
+        "trip",
+        "favorite",
+        "memories",
+        "torn paper",
+        "white"
+      ],
       "auto": [
         "favorite",
         "place",
         "jeans"
       ],
-      "remove": []
+      "remove": [
+        "place",
+        "jeans"
+      ]
     },
     "polaroids__pol2": {
       "_fp": "3fae958781db",
-      "add": [],
+      "add": [
+        "camera",
+        "photographer",
+        "portrait",
+        "photo strip",
+        "torn paper",
+        "black and white",
+        "vintage",
+        "minimalist",
+        "black",
+        "dark"
+      ],
       "auto": [
         "camera"
       ],
@@ -11943,7 +14364,18 @@
     },
     "polaroids__pol3": {
       "_fp": "c3279bd4b86a",
-      "add": [],
+      "add": [
+        "sunset",
+        "heart",
+        "love",
+        "hands",
+        "beach",
+        "sand",
+        "summer",
+        "romantic",
+        "torn paper",
+        "orange"
+      ],
       "auto": [
         "orange"
       ],
@@ -11951,7 +14383,19 @@
     },
     "polaroids__pol4": {
       "_fp": "0dd71b999261",
-      "add": [],
+      "add": [
+        "travel",
+        "trip",
+        "vacation",
+        "airplane",
+        "sky",
+        "bicycle",
+        "ocean",
+        "adventure",
+        "photo dump",
+        "torn paper",
+        "teal"
+      ],
       "auto": [
         "that",
         "dream",
@@ -11962,20 +14406,52 @@
         "water",
         "ocean"
       ],
-      "remove": []
+      "remove": [
+        "that",
+        "dream",
+        "cloudy",
+        "rocks",
+        "water"
+      ]
     },
     "polaroids__pol6": {
       "_fp": "212fe932a0df",
-      "add": [],
+      "add": [
+        "party",
+        "friends",
+        "night out",
+        "cocktail",
+        "drinks",
+        "cheers",
+        "dance",
+        "photo strip",
+        "night",
+        "black",
+        "dark"
+      ],
       "auto": [
         "jeans",
         "black"
       ],
-      "remove": []
+      "remove": [
+        "jeans"
+      ]
     },
     "polaroids__pol7": {
       "_fp": "84edfb952310",
-      "add": [],
+      "add": [
+        "travel",
+        "airplane",
+        "sunset",
+        "sky",
+        "adventure",
+        "quote",
+        "handwriting",
+        "torn paper",
+        "calm",
+        "black",
+        "cloudy"
+      ],
       "auto": [
         "lose",
         "yourself",
@@ -11990,11 +14466,31 @@
         "handwriting",
         "grass"
       ],
-      "remove": []
+      "remove": [
+        "lose",
+        "yourself",
+        "only",
+        "find",
+        "pieces",
+        "forgot",
+        "cisted",
+        "grass"
+      ]
     },
     "polaroids__pol8": {
       "_fp": "7e189064d0a9",
-      "add": [],
+      "add": [
+        "happy birthday",
+        "birthday cake",
+        "candle",
+        "balloon",
+        "gift",
+        "party",
+        "kids",
+        "wish",
+        "cute",
+        "black"
+      ],
       "auto": [
         "best",
         "happiest",
@@ -12005,11 +14501,29 @@
         "birthday cake",
         "black"
       ],
-      "remove": []
+      "remove": [
+        "best",
+        "happiest",
+        "moment",
+        "dessert",
+        "baked goods",
+        "cake"
+      ]
     },
     "polaroids__pol9": {
       "_fp": "b3f1dae03a7c",
-      "add": [],
+      "add": [
+        "friends",
+        "team",
+        "hands",
+        "family",
+        "quote",
+        "kind",
+        "handwriting",
+        "simple",
+        "minimalist",
+        "white"
+      ],
       "auto": [
         "acceptance",
         "fertile",
@@ -12019,11 +14533,30 @@
         "takes",
         "root"
       ],
-      "remove": []
+      "remove": [
+        "acceptance",
+        "fertile",
+        "ground",
+        "where",
+        "change",
+        "takes",
+        "root"
+      ]
     },
     "summer__summer_1_2_2": {
       "_fp": "886b493082e4",
-      "add": [],
+      "add": [
+        "beach",
+        "sun",
+        "sand",
+        "ocean",
+        "sunglasses",
+        "swimsuit",
+        "vacation",
+        "portrait",
+        "rocks",
+        "white"
+      ],
       "auto": [
         "follow",
         "likes",
@@ -12037,11 +14570,28 @@
         "white",
         "orange"
       ],
-      "remove": []
+      "remove": [
+        "follow",
+        "likes",
+        "water",
+        "orange"
+      ]
     },
     "summer__summer_1_3": {
       "_fp": "0215077dc79e",
-      "add": [],
+      "add": [
+        "beach",
+        "palm tree",
+        "ocean",
+        "water",
+        "pool",
+        "swimsuit",
+        "vacation",
+        "polaroid",
+        "best",
+        "black",
+        "blue"
+      ],
       "auto": [
         "best",
         "ever",
@@ -12055,33 +14605,78 @@
         "ocean",
         "beach"
       ],
-      "remove": []
+      "remove": [
+        "ever",
+        "plant",
+        "tree",
+        "sky",
+        "cloudy"
+      ]
     },
     "summer__summer_1_4": {
       "_fp": "e964acfbb488",
-      "add": [],
+      "add": [
+        "beach",
+        "ocean",
+        "water",
+        "friends",
+        "girls",
+        "swimsuit",
+        "vacation",
+        "hello",
+        "torn paper",
+        "blue"
+      ],
       "auto": [
         "water",
         "ocean",
         "orange",
         "blue"
       ],
-      "remove": []
+      "remove": [
+        "orange"
+      ]
     },
     "summer__summer_1_5": {
       "_fp": "56952151c579",
-      "add": [],
+      "add": [
+        "beach",
+        "ocean",
+        "sand",
+        "hat",
+        "flowers",
+        "sunflower",
+        "polaroid",
+        "vacation",
+        "cute",
+        "teal"
+      ],
       "auto": [
         "ocean",
         "hood",
         "white",
         "teal"
       ],
-      "remove": []
+      "remove": [
+        "hood",
+        "white"
+      ]
     },
     "summer__summer_1_6": {
       "_fp": "be4602b6d4e1",
-      "add": [],
+      "add": [
+        "beach",
+        "palm tree",
+        "ocean",
+        "shell",
+        "starfish",
+        "turtle",
+        "swimsuit",
+        "vacation",
+        "torn paper",
+        "hello",
+        "blue"
+      ],
       "auto": [
         "plant",
         "palm tree",
@@ -12091,11 +14686,28 @@
         "sunhat",
         "blue"
       ],
-      "remove": []
+      "remove": [
+        "plant",
+        "tree",
+        "sky",
+        "headgear",
+        "sunhat"
+      ]
     },
     "summer__summer_1_7": {
       "_fp": "b6be9359609a",
-      "add": [],
+      "add": [
+        "beach",
+        "flowers",
+        "hat",
+        "portrait",
+        "boho",
+        "retro",
+        "70s",
+        "hello",
+        "cute",
+        "orange"
+      ],
       "auto": [
         "orange"
       ],
@@ -12103,7 +14715,19 @@
     },
     "travel__travel_1_1": {
       "_fp": "d753681837e1",
-      "add": [],
+      "add": [
+        "road trip",
+        "trip",
+        "vacation",
+        "adventure",
+        "desert",
+        "couple",
+        "love",
+        "journal",
+        "sky",
+        "teal",
+        "orange"
+      ],
       "auto": [
         "diary",
         "hill",
@@ -12113,11 +14737,30 @@
         "teal",
         "orange"
       ],
-      "remove": []
+      "remove": [
+        "diary",
+        "hill",
+        "jeans",
+        "rocks"
+      ]
     },
     "travel__travel_1_2": {
       "_fp": "84592a127e46",
-      "add": [],
+      "add": [
+        "kayak",
+        "boat",
+        "lake",
+        "water",
+        "nature",
+        "mountain",
+        "adventure",
+        "trip",
+        "vacation",
+        "stamp",
+        "green",
+        "sky",
+        "cloudy"
+      ],
       "auto": [
         "around",
         "world",
@@ -12130,11 +14773,27 @@
         "cloudy",
         "teal"
       ],
-      "remove": []
+      "remove": [
+        "around",
+        "world",
+        "watercraft",
+        "teal"
+      ]
     },
     "travel__travel_1_3": {
       "_fp": "27b76f93a983",
-      "add": [],
+      "add": [
+        "snow",
+        "winter",
+        "cold",
+        "mountain",
+        "trip",
+        "vacation",
+        "portrait",
+        "photo strip",
+        "sky",
+        "blue"
+      ],
       "auto": [
         "like",
         "cold",
@@ -12147,29 +14806,67 @@
         "fence",
         "blue"
       ],
-      "remove": []
+      "remove": [
+        "like",
+        "water",
+        "frozen",
+        "hill",
+        "cloudy",
+        "fence"
+      ]
     },
     "travel__travel_1_4": {
       "_fp": "6625f2738e13",
-      "add": [],
+      "add": [
+        "hiking",
+        "mountain",
+        "nature",
+        "explore",
+        "adventure",
+        "trip",
+        "vacation",
+        "quote",
+        "pet",
+        "black",
+        "sky",
+        "cloudy"
+      ],
       "auto": [
         "explore",
         "sky",
         "cloudy",
         "hill"
       ],
-      "remove": []
+      "remove": [
+        "hill"
+      ]
     },
     "valentines_day__valentine1": {
       "_fp": "2943adfc208c",
-      "add": [],
+      "add": [
+        "love",
+        "heart",
+        "couple",
+        "romantic",
+        "boyfriend",
+        "girlfriend",
+        "kiss",
+        "card",
+        "retro",
+        "vintage",
+        "red",
+        "pink"
+      ],
       "auto": [
         "valentine",
         "day",
         "pink",
         "red"
       ],
-      "remove": []
+      "remove": [
+        "valentine",
+        "day"
+      ]
     },
     "wedding__any_minute": {
       "add": [
