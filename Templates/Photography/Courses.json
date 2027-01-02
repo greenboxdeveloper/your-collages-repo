@@ -1,0 +1,231 @@
+{
+  "chrome": {
+    "background_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "background_hazy_blur_radius": 48,
+    "background_image_name": "photography_pages_pr__courses_jpg",
+    "border_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "border_corner_radius": 0,
+    "border_width": 0,
+    "canvas_aspect": 0.5625,
+    "canvas_ratio_preset": "9:16",
+    "editor_canvas_min_side": 400,
+    "has_background_image": true
+  },
+  "dependencies": [
+    {
+      "asset_ref": "Courses.jpg",
+      "id": "photography_pages_pr__courses_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Photography%20Pages_PR/Courses.jpg"
+    },
+    {
+      "id": "LibreCaslonDisplay-Regular",
+      "type": "font"
+    }
+  ],
+  "editor": {
+    "divider_positions": {},
+    "shared_vertex_positions": {}
+  },
+  "layout": {
+    "category": "TemplateBuilder",
+    "dividers": [],
+    "id": "template-builder-8DE9621D",
+    "isPremium": false,
+    "name": "Template builder",
+    "shared_vertices": [],
+    "slots": [
+      {
+        "id": "s0-c50000-slot_0",
+        "n_rect": [
+          0.0,
+          0.0833334,
+          0.3703703,
+          0.2083332
+        ]
+      },
+      {
+        "id": "s0-c50001-slot_0",
+        "n_rect": [
+          0.0,
+          0.2916667,
+          0.3703703,
+          0.2083333
+        ]
+      },
+      {
+        "id": "s0-c50002-slot_0",
+        "n_rect": [
+          0.0,
+          0.5,
+          0.3703703,
+          0.2083333
+        ]
+      },
+      {
+        "id": "s0-c50003-slot_0",
+        "n_rect": [
+          0.0,
+          0.7083334,
+          0.3703703,
+          0.2083332
+        ]
+      }
+    ],
+    "type": "grid"
+  },
+  "stickers": [],
+  "text_items": [
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "LibreCaslonDisplay-Regular",
+      "fontSize": 38.326,
+      "id": "E1F4DA0A-5B5C-5B4E-A28D-66E2A1B59230",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.36851851851851847,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.5568407407407406,
+        0.185140625
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0To start\u00a0",
+      "textCase": "none",
+      "textColorHex": "#FBEBDD",
+      "textOpacity": 1,
+      "zIndex": 110
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "LibreCaslonDisplay-Regular",
+      "fontSize": 38.326,
+      "id": "7C1A962A-0758-5505-81B2-BD2345F3A6B8",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.36851851851851847,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.6007222222222222,
+        0.3934739583333334
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "The main",
+      "textCase": "none",
+      "textColorHex": "#FBEBDD",
+      "textOpacity": 1,
+      "zIndex": 120
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "LibreCaslonDisplay-Regular",
+      "fontSize": 38.326,
+      "id": "2481A2BE-98AB-5731-9AD2-EAE235E1FAE7",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.36851851851851847,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.6079925925925925,
+        0.5768072916666667
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0Something\u00a0",
+      "textCase": "none",
+      "textColorHex": "#FBEBDD",
+      "textOpacity": 1,
+      "zIndex": 130
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "LibreCaslonDisplay-Regular",
+      "fontSize": 38.326,
+      "id": "545873EA-0527-54FF-96D3-8BD290B80177",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.36851851851851847,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.5206981481481482,
+        0.628890625
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0sweet\u00a0",
+      "textCase": "none",
+      "textColorHex": "#FBEBDD",
+      "textOpacity": 1,
+      "zIndex": 140
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "LibreCaslonDisplay-Regular",
+      "fontSize": 38.326,
+      "id": "4FD25E59-18FB-53D3-9C3C-66CE76440517",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.36851851851851847,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.5395425925925926,
+        0.8101406250000001
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0A pear\u00a0",
+      "textCase": "none",
+      "textColorHex": "#FBEBDD",
+      "textOpacity": 1,
+      "zIndex": 150
+    }
+  ],
+  "version": "1"
+}

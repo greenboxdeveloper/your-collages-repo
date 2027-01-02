@@ -1,0 +1,176 @@
+{
+  "chrome": {
+    "background_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "background_hazy_blur_radius": 48,
+    "background_image_name": "photography_pages_pr__kind_words_jpg",
+    "border_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "border_corner_radius": 0,
+    "border_width": 0,
+    "canvas_aspect": 0.8,
+    "canvas_ratio_preset": "4:5",
+    "editor_canvas_min_side": 400,
+    "has_background_image": true
+  },
+  "dependencies": [
+    {
+      "asset_ref": "Kind Words.jpg",
+      "id": "photography_pages_pr__kind_words_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Photography%20Pages_PR/Kind%20Words.jpg"
+    },
+    {
+      "id": "EBGaramond-Regular",
+      "type": "font"
+    }
+  ],
+  "editor": {
+    "divider_positions": {},
+    "shared_vertex_positions": {}
+  },
+  "layout": {
+    "category": "TemplateBuilder",
+    "dividers": [],
+    "id": "template-builder-5DD48A30",
+    "isPremium": false,
+    "name": "Template builder",
+    "shared_vertices": [],
+    "slots": [
+      {
+        "id": "s0-c50000-slot_0",
+        "n_rect": [
+          0.5685186,
+          0.4888889,
+          0.3703702,
+          0.4444444
+        ]
+      }
+    ],
+    "type": "grid"
+  },
+  "stickers": [],
+  "text_items": [
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "EBGaramond-Regular",
+      "fontSize": 61.911,
+      "id": "3F173D47-959E-54FC-AC69-F850B6A44238",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -1.4740740740740739,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.3864629629629629,
+        0.11153333333333333
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0We look like\u00a0",
+      "textCase": "none",
+      "textColorHex": "#3A1C1E",
+      "textOpacity": 1,
+      "zIndex": 110
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "EBGaramond-Regular",
+      "fontSize": 61.911,
+      "id": "377B7094-5B7A-5816-863C-5FE390A7CC22",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -1.4740740740740739,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.3282314814814815,
+        0.22857037037037037
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "ourselves,",
+      "textCase": "none",
+      "textColorHex": "#3A1C1E",
+      "textOpacity": 1,
+      "zIndex": 120
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "EBGaramond-Regular",
+      "fontSize": 61.911,
+      "id": "904CDB28-2A17-503C-B459-CFAA4446EC2D",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -1.4740740740740739,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.4021111111111111,
+        0.3456074074074074
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "only calmer.",
+      "textCase": "none",
+      "textColorHex": "#3A1C1E",
+      "textOpacity": 1,
+      "zIndex": 130
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "EBGaramond-Regular",
+      "fontSize": 16.952,
+      "id": "88579C6B-BAE1-5F48-9A03-0AE42E8E4E17",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.16323379629629628,
+        0.9183166666666667
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0Ines and Lia\u00a0",
+      "textCase": "none",
+      "textColorHex": "#3A1C1E",
+      "textOpacity": 1,
+      "zIndex": 140
+    }
+  ],
+  "version": "1"
+}

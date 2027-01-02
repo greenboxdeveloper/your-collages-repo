@@ -1,6 +1,9 @@
 {
   "version": "2.1",
-  "no_row": ["Birthday", "Wedding"],
+  "no_row": [
+    "Birthday",
+    "Wedding"
+  ],
   "randomize": {
     "enabled": false,
     "title": "Discover More",
@@ -54,6 +57,15 @@
       "pack": "Wedding Carousels",
       "count": "all",
       "pin_top": true
+    },
+    {
+      "display_size": "small",
+      "store": "Templates",
+      "count": "all",
+      "pin_top": true,
+      "title": "Photography Templates",
+      "subtitle": "Portfolios, prints and price lists",
+      "pack": "Photography"
     },
     {
       "title": "First Birthday",

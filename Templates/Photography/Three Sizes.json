@@ -1,0 +1,260 @@
+{
+  "chrome": {
+    "background_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "background_hazy_blur_radius": 48,
+    "background_image_name": "photography_pages_pr__three_sizes_jpg",
+    "border_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "border_corner_radius": 0,
+    "border_width": 0,
+    "canvas_aspect": 0.8,
+    "canvas_ratio_preset": "4:5",
+    "editor_canvas_min_side": 400,
+    "has_background_image": true
+  },
+  "dependencies": [
+    {
+      "asset_ref": "Three Sizes.jpg",
+      "id": "photography_pages_pr__three_sizes_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Photography%20Pages_PR/Three%20Sizes.jpg"
+    },
+    {
+      "id": "HankenGrotesk-Regular",
+      "type": "font"
+    }
+  ],
+  "editor": {
+    "divider_positions": {},
+    "shared_vertex_positions": {}
+  },
+  "layout": {
+    "category": "TemplateBuilder",
+    "dividers": [],
+    "id": "template-builder-794B4A07",
+    "isPremium": false,
+    "name": "Template builder",
+    "shared_vertices": [],
+    "slots": [
+      {
+        "id": "s0-c50000-slot_0",
+        "n_rect": [
+          0.0833334,
+          0.1111112,
+          0.8333332,
+          0.4444443
+        ]
+      }
+    ],
+    "type": "grid"
+  },
+  "stickers": [],
+  "text_items": [
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "HankenGrotesk-Regular",
+      "fontSize": 14.741,
+      "id": "86E72929-228D-58A5-AAE2-E401891E9D16",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.30037037037037034,
+        0.6445185185185185
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "30 x 20",
+      "textCase": "none",
+      "textColorHex": "#26302B",
+      "textOpacity": 1,
+      "zIndex": 110
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "HankenGrotesk-Regular",
+      "fontSize": 33.904,
+      "id": "0CB8ADB2-C9E3-5FE2-A974-C2139B323728",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.7370370370370369,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.3134074074074074,
+        0.7170592592592593
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "60",
+      "textCase": "none",
+      "textColorHex": "#26302B",
+      "textOpacity": 1,
+      "zIndex": 120
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "HankenGrotesk-Regular",
+      "fontSize": 14.741,
+      "id": "8748F606-E733-5537-8C88-14BBB0F8C690",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.5781481481481481,
+        0.6445185185185185
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "60 x 40",
+      "textCase": "none",
+      "textColorHex": "#26302B",
+      "textOpacity": 1,
+      "zIndex": 130
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "HankenGrotesk-Regular",
+      "fontSize": 33.904,
+      "id": "DABE5A7B-148D-57E6-B851-C2F4CEF3199A",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.7370370370370369,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.5682592592592592,
+        0.7170592592592593
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "140",
+      "textCase": "none",
+      "textColorHex": "#26302B",
+      "textOpacity": 1,
+      "zIndex": 140
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "HankenGrotesk-Regular",
+      "fontSize": 14.741,
+      "id": "8A1B12FA-97F1-5D38-8A2D-DC72CEB4FC74",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.8559259259259259,
+        0.6445185185185185
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "90 x 60",
+      "textCase": "none",
+      "textColorHex": "#26302B",
+      "textOpacity": 1,
+      "zIndex": 150
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "HankenGrotesk-Regular",
+      "fontSize": 33.904,
+      "id": "77B41D69-5BAB-554A-92AB-C15082333C22",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.7370370370370369,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.846037037037037,
+        0.7170592592592593
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "260",
+      "textCase": "none",
+      "textColorHex": "#26302B",
+      "textOpacity": 1,
+      "zIndex": 160
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "HankenGrotesk-Regular",
+      "fontSize": 14.741,
+      "id": "EAC52242-52FC-5372-A03A-CD62F16A0EC0",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.3443981481481481,
+        0.9037777777777777
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "Prints in cm, signed on the back",
+      "textCase": "none",
+      "textColorHex": "#26302B",
+      "textOpacity": 1,
+      "zIndex": 170
+    }
+  ],
+  "version": "1"
+}
