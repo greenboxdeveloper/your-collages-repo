@@ -1,5 +1,5 @@
 {
-  "version": "28.5",
+  "version": "28.6",
   "sections": [
     {
       "id": "slideshow",
@@ -51,14 +51,32 @@
       "count": "all"
     },
     {
-      "id": "templates_tartan_classic_f_json_merry_christmas",
-      "title": "Merry Christmas 🎄",
-      "subtitle": "Holiday cards with your family photos",
+      "id": "templates_birthday_carousels_birthday_carousels",
+      "title": "Birthday Carousels",
+      "subtitle": "For kids, friends, parents and pets",
+      "display_size": "small",
+      "category": "templates",
+      "sub_category": "Birthday Carousels",
+      "count": "all"
+    },
+    {
+      "id": "templates_wedding_carousels_wedding_carousels",
+      "title": "Wedding Carousels",
+      "subtitle": "From the proposal to the honeymoon",
+      "display_size": "small",
+      "category": "templates",
+      "sub_category": "Wedding Carousels",
+      "count": "all"
+    },
+    {
+      "id": "templates_milk_first_f_json_first_birthday",
+      "title": "First Birthday",
+      "subtitle": "Free template for three photos",
       "display_size": "hero",
       "category": "templates",
-      "sub_category": "Christmas",
+      "sub_category": "Birthday",
       "count": 1,
-      "item": "Tartan Classic_F.json"
+      "item": "Milk First_F.json"
     },
     {
       "id": "templates_christmas_christmas_templates",
