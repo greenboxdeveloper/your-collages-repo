@@ -2979,6 +2979,326 @@
       ],
       "auto": [],
       "remove": []
+    },
+    "carousel_wedding__coral": {
+      "add": [
+        "nigerian wedding",
+        "traditional wedding",
+        "nigeria",
+        "marriage",
+        "bride",
+        "groom",
+        "coral beads",
+        "red",
+        "editorial",
+        "magazine"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_wedding__find_his_name": {
+      "add": [
+        "henna",
+        "mehndi",
+        "indian wedding",
+        "shaadi",
+        "bride",
+        "marriage",
+        "hands",
+        "orange",
+        "traditional",
+        "south asian"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_wedding__frame_24": {
+      "add": [
+        "film",
+        "contact sheet",
+        "photographer",
+        "black and white",
+        "photo dump",
+        "guests",
+        "bride",
+        "marriage",
+        "analog",
+        "recap"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_wedding__hats_off": {
+      "add": [
+        "mexican wedding",
+        "mexico",
+        "charro",
+        "bride",
+        "groom",
+        "marriage",
+        "papel picado",
+        "red",
+        "folk",
+        "couple"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_wedding__here_for_the_sunset": {
+      "add": [
+        "proposal",
+        "engagement",
+        "she said yes",
+        "ring",
+        "beach",
+        "couple",
+        "marry me",
+        "sunset",
+        "fiance",
+        "romantic"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_wedding__i_promise": {
+      "add": [
+        "vows",
+        "bride",
+        "groom",
+        "marriage",
+        "couple",
+        "love",
+        "elegant",
+        "simple",
+        "outdoor",
+        "quote"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_wedding__last_song": {
+      "add": [
+        "reception",
+        "dance",
+        "dancing",
+        "first dance",
+        "party",
+        "night",
+        "orange",
+        "marriage",
+        "simple",
+        "panorama",
+        "bride"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_wedding__minus_four": {
+      "add": [
+        "nikah",
+        "muslim wedding",
+        "bride",
+        "groom",
+        "marriage",
+        "winter",
+        "snow",
+        "black and white",
+        "minimal",
+        "hijab"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_wedding__mom_gets_married": {
+      "add": [
+        "family",
+        "daughter",
+        "kids",
+        "bride",
+        "mother",
+        "dress",
+        "black and white",
+        "red",
+        "marriage",
+        "second wedding"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_wedding__no_rush": {
+      "add": [
+        "bride",
+        "groom",
+        "marriage",
+        "older couple",
+        "second wedding",
+        "family",
+        "love story",
+        "simple",
+        "seniors",
+        "elegant"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_wedding__out_of_office": {
+      "add": [
+        "honeymoon",
+        "travel",
+        "road trip",
+        "just married",
+        "couple",
+        "vacation",
+        "summer",
+        "funny",
+        "car",
+        "marriage"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_wedding__still_dancing": {
+      "add": [
+        "golden wedding",
+        "anniversary",
+        "50 years",
+        "grandparents",
+        "then and now",
+        "dance",
+        "vintage",
+        "retro",
+        "marriage"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_wedding__table_seven": {
+      "add": [
+        "guest",
+        "reception",
+        "party",
+        "friends",
+        "photo dump",
+        "funny",
+        "flash",
+        "bride",
+        "handwriting",
+        "marriage"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_wedding__the_box": {
+      "add": [
+        "proposal",
+        "engagement",
+        "ring",
+        "she said yes",
+        "marry me",
+        "couple",
+        "fiance",
+        "red",
+        "lake",
+        "romantic"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_wedding__the_veil": {
+      "add": [
+        "bride",
+        "marriage",
+        "black and white",
+        "elegant",
+        "minimal",
+        "panorama",
+        "seamless",
+        "dress",
+        "editorial"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_wedding__town_hall_tuesday": {
+      "add": [
+        "civil wedding",
+        "courthouse",
+        "city hall",
+        "marriage",
+        "bride",
+        "groom",
+        "yellow",
+        "bold",
+        "couple",
+        "elopement"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_wedding__under_the_maples": {
+      "add": [
+        "japanese wedding",
+        "kimono",
+        "japan",
+        "autumn",
+        "fall",
+        "marriage",
+        "couple",
+        "minimal",
+        "leaves",
+        "elegant"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_wedding__year_one": {
+      "add": [
+        "anniversary",
+        "first anniversary",
+        "1 year",
+        "newlyweds",
+        "new home",
+        "moving",
+        "couple",
+        "marriage",
+        "home",
+        "bold"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_wedding__yellow_for_days": {
+      "add": [
+        "haldi",
+        "indian wedding",
+        "shaadi",
+        "turmeric",
+        "friends",
+        "party",
+        "yellow",
+        "marriage",
+        "bold",
+        "traditional"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "carousel_wedding__yes_at_three": {
+      "add": [
+        "bride",
+        "groom",
+        "marriage",
+        "wedding day",
+        "timeline",
+        "photo dump",
+        "friends",
+        "party",
+        "green",
+        "elegant",
+        "simple"
+      ],
+      "auto": [],
+      "remove": []
     }
   },
   "stickers": {
@@ -11849,6 +12169,324 @@
         "pink",
         "red"
       ],
+      "remove": []
+    },
+    "wedding__any_minute": {
+      "add": [
+        "indian wedding",
+        "shaadi",
+        "bride",
+        "marriage",
+        "red",
+        "portrait",
+        "story",
+        "wedding day",
+        "elegant",
+        "countdown"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "wedding__brick_by_brick": {
+      "add": [
+        "indonesian wedding",
+        "traditional wedding",
+        "couple",
+        "marriage",
+        "bride",
+        "groom",
+        "story",
+        "orange",
+        "bold",
+        "java"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "wedding__cut_here": {
+      "add": [
+        "cake",
+        "cake cutting",
+        "reception",
+        "marriage",
+        "black and white",
+        "minimal",
+        "couple",
+        "simple",
+        "funny"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "wedding__end_credits": {
+      "add": [
+        "movie",
+        "film",
+        "church",
+        "funny",
+        "marriage",
+        "black and white",
+        "story",
+        "family",
+        "groom"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "wedding__front_row": {
+      "add": [
+        "indian wedding",
+        "shaadi",
+        "friends",
+        "party",
+        "guests",
+        "marriage",
+        "grid",
+        "purple",
+        "colorful",
+        "haldi"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "wedding__handle_with_care": {
+      "add": [
+        "groom",
+        "groomsmen",
+        "friends",
+        "funny",
+        "bachelor party",
+        "marriage",
+        "box",
+        "label",
+        "brown",
+        "best man"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "wedding__henna_night": {
+      "add": [
+        "henna",
+        "mehndi",
+        "invitation",
+        "indian wedding",
+        "shaadi",
+        "sangeet",
+        "party",
+        "green",
+        "gold",
+        "marriage",
+        "card",
+        "story"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "wedding__more_confetti": {
+      "add": [
+        "congratulations",
+        "wish",
+        "kiss",
+        "couple",
+        "just married",
+        "black and white",
+        "marriage",
+        "blue",
+        "card",
+        "guests"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "wedding__not_crying": {
+      "add": [
+        "groom",
+        "vows",
+        "funny",
+        "movie",
+        "marriage",
+        "bride",
+        "black",
+        "subtitle",
+        "emotional"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "wedding__one_for_us": {
+      "add": [
+        "indian wedding",
+        "shaadi",
+        "couple",
+        "bride",
+        "groom",
+        "marriage",
+        "funny",
+        "grid",
+        "mother",
+        "night"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "wedding__one_yes": {
+      "add": [
+        "indian wedding",
+        "shaadi",
+        "bride",
+        "groom",
+        "marriage",
+        "black and white",
+        "elegant",
+        "story",
+        "couple",
+        "night"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "wedding__room_service": {
+      "add": [
+        "honeymoon",
+        "breakfast",
+        "couple",
+        "just married",
+        "newlyweds",
+        "grid",
+        "orange",
+        "travel",
+        "cozy"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "wedding__save_the_date": {
+      "add": [
+        "invitation",
+        "invite",
+        "date",
+        "bride",
+        "groom",
+        "marriage",
+        "engagement",
+        "elegant",
+        "story",
+        "simple",
+        "card"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "wedding__thank_you": {
+      "add": [
+        "thank you card",
+        "thanks",
+        "guests",
+        "dance",
+        "dancing",
+        "marriage",
+        "card",
+        "grid",
+        "green",
+        "party",
+        "reception"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "wedding__the_invitation": {
+      "add": [
+        "invitation",
+        "invite",
+        "card",
+        "marriage",
+        "elegant",
+        "classic",
+        "formal",
+        "minimal",
+        "bride",
+        "groom",
+        "engagement"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "wedding__they_know_everything": {
+      "add": [
+        "bridesmaids",
+        "friends",
+        "bride",
+        "first look",
+        "marriage",
+        "funny",
+        "story",
+        "pink",
+        "best friends"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "wedding__three_said_yes": {
+      "add": [
+        "family",
+        "baby",
+        "bride",
+        "groom",
+        "marriage",
+        "kids",
+        "daughter",
+        "purple",
+        "simple"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "wedding__totally_calm": {
+      "add": [
+        "groom",
+        "funny",
+        "getting ready",
+        "marriage",
+        "wedding day",
+        "story",
+        "quote",
+        "suit",
+        "simple"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "wedding__two_in_blue": {
+      "add": [
+        "nigerian wedding",
+        "traditional wedding",
+        "nigeria",
+        "couple",
+        "marriage",
+        "blue",
+        "grid",
+        "bride",
+        "groom"
+      ],
+      "auto": [],
+      "remove": []
+    },
+    "wedding__we_said_yes": {
+      "add": [
+        "engagement",
+        "proposal",
+        "ring",
+        "engaged",
+        "announcement",
+        "she said yes",
+        "couple",
+        "polaroid",
+        "blue",
+        "story",
+        "fiance"
+      ],
+      "auto": [],
       "remove": []
     }
   },

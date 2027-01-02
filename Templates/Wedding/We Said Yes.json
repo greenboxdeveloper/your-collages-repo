@@ -1,0 +1,124 @@
+{
+  "chrome": {
+    "background_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "background_hazy_blur_radius": 48,
+    "background_image_name": "wedding_pages_pr__we_said_yes_jpg",
+    "border_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "border_corner_radius": 0,
+    "border_width": 0,
+    "canvas_aspect": 0.5625,
+    "canvas_ratio_preset": "9:16",
+    "editor_canvas_min_side": 400,
+    "has_background_image": true
+  },
+  "dependencies": [
+    {
+      "asset_ref": "We Said Yes.jpg",
+      "id": "wedding_pages_pr__we_said_yes_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Wedding%20Pages_PR/We%20Said%20Yes.jpg"
+    },
+    {
+      "id": "NothingYouCouldDo",
+      "type": "font"
+    },
+    {
+      "id": "TenorSans",
+      "type": "font"
+    }
+  ],
+  "editor": {
+    "divider_positions": {},
+    "shared_vertex_positions": {}
+  },
+  "layout": {
+    "category": "TemplateBuilder",
+    "dividers": [],
+    "id": "template-builder-0A6CA2FA",
+    "isPremium": false,
+    "name": "Template builder",
+    "shared_vertices": [],
+    "slots": [
+      {
+        "id": "s0-c50000-slot_0",
+        "n_rect": [
+          0.1037038,
+          0.1729167,
+          0.7925924,
+          0.4458333
+        ]
+      }
+    ],
+    "type": "grid"
+  },
+  "stickers": [],
+  "text_items": [
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "NothingYouCouldDo",
+      "fontSize": 50.856,
+      "id": "D597D225-59E2-5DC1-98A6-775E8F049C6B",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.7370370370370369,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.49907407407407406,
+        0.69309375
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "We said yes.",
+      "textCase": "none",
+      "textColorHex": "#1F3354",
+      "textOpacity": 1,
+      "zIndex": 110
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "TenorSans",
+      "fontSize": 14.741,
+      "id": "24527303-9E34-5451-BA63-94C10F2D2577",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 2.3585185185185185,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.505925925925926,
+        0.8221875
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "NAOMI & BEN",
+      "textCase": "none",
+      "textColorHex": "#EFF3FA",
+      "textOpacity": 1,
+      "zIndex": 120
+    }
+  ],
+  "version": "1"
+}

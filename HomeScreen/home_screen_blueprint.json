@@ -1,6 +1,6 @@
 {
   "version": "2.1",
-  "no_row": ["Birthday"],
+  "no_row": ["Birthday", "Wedding"],
   "randomize": {
     "enabled": false,
     "title": "Discover More",

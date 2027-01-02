@@ -1,0 +1,120 @@
+{
+  "chrome": {
+    "background_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "background_hazy_blur_radius": 48,
+    "background_image_name": "wedding_pages_pr__they_know_everything_jpg",
+    "border_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "border_corner_radius": 0,
+    "border_width": 0,
+    "canvas_aspect": 0.5625,
+    "canvas_ratio_preset": "9:16",
+    "editor_canvas_min_side": 400,
+    "has_background_image": true
+  },
+  "dependencies": [
+    {
+      "asset_ref": "They Know Everything.jpg",
+      "id": "wedding_pages_pr__they_know_everything_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Wedding%20Pages_PR/They%20Know%20Everything.jpg"
+    },
+    {
+      "id": "YoungSerif-Regular",
+      "type": "font"
+    }
+  ],
+  "editor": {
+    "divider_positions": {},
+    "shared_vertex_positions": {}
+  },
+  "layout": {
+    "category": "TemplateBuilder",
+    "dividers": [],
+    "id": "template-builder-18B24DBB",
+    "isPremium": false,
+    "name": "Template builder",
+    "shared_vertices": [],
+    "slots": [
+      {
+        "id": "s0-c50000-slot_0",
+        "n_rect": [
+          0.0,
+          0.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    "type": "grid"
+  },
+  "stickers": [],
+  "text_items": [
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "YoungSerif-Regular",
+      "fontSize": 60.437,
+      "id": "B5502325-CDB2-5393-943A-6DF0A6CEA420",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -1.8425925925925926,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.4810185185185185,
+        0.17929166666666668
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0They know\u00a0",
+      "textCase": "none",
+      "textColorHex": "#FFF8EC",
+      "textOpacity": 1,
+      "zIndex": 110
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "YoungSerif-Regular",
+      "fontSize": 60.437,
+      "id": "DE51C0C3-446A-52C3-B69C-C6A7D7708294",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -1.8425925925925926,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.4976851851851852,
+        0.2647083333333333
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "everything.",
+      "textCase": "none",
+      "textColorHex": "#FFF8EC",
+      "textOpacity": 1,
+      "zIndex": 120
+    }
+  ],
+  "version": "1"
+}

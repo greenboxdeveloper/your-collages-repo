@@ -1,0 +1,138 @@
+{
+  "chrome": {
+    "background_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "background_hazy_blur_radius": 48,
+    "background_image_name": "wedding_pages_pr__room_service_jpg",
+    "border_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "border_corner_radius": 0.0,
+    "border_width": 25.926,
+    "canvas_aspect": 0.8,
+    "canvas_ratio_preset": "4:5",
+    "editor_canvas_min_side": 400,
+    "has_background_image": true
+  },
+  "dependencies": [
+    {
+      "asset_ref": "Room Service_F.jpg",
+      "id": "wedding_pages_pr__room_service_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Wedding%20Pages_PR/Room%20Service_F.jpg"
+    },
+    {
+      "id": "YoungSerif-Regular",
+      "type": "font"
+    }
+  ],
+  "editor": {
+    "divider_positions": {},
+    "shared_vertex_positions": {}
+  },
+  "layout": {
+    "category": "Classic",
+    "dividers": [],
+    "id": "classic_18",
+    "isPremium": false,
+    "name": "Collage 18",
+    "shared_vertices": [],
+    "slots": [
+      {
+        "id": "slot_0",
+        "n_rect": [
+          0,
+          0,
+          1,
+          0.5
+        ]
+      },
+      {
+        "id": "slot_1",
+        "n_rect": [
+          0,
+          0.5,
+          0.5,
+          0.5
+        ]
+      },
+      {
+        "id": "slot_2",
+        "n_rect": [
+          0.5,
+          0.5,
+          0.5,
+          0.5
+        ]
+      }
+    ],
+    "type": "grid"
+  },
+  "stickers": [],
+  "text_items": [
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "YoungSerif-Regular",
+      "fontSize": 33.904,
+      "id": "0664ED42-E7B0-5E41-95BF-96646757FFDF",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -1.1055555555555554,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.16564351851851852,
+        0.0672
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "Room",
+      "textCase": "none",
+      "textColorHex": "#FFF3DF",
+      "textOpacity": 1,
+      "zIndex": 110
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "YoungSerif-Regular",
+      "fontSize": 33.904,
+      "id": "629CA5BB-FF1B-5A85-89D3-C0D7EAAC2E1A",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -1.1055555555555554,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.18696851851851853,
+        0.1323851851851852
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "service",
+      "textCase": "none",
+      "textColorHex": "#FFF3DF",
+      "textOpacity": 1,
+      "zIndex": 120
+    }
+  ],
+  "version": "1"
+}

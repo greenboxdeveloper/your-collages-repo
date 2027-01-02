@@ -1,0 +1,129 @@
+{
+  "chrome": {
+    "background_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "background_hazy_blur_radius": 48,
+    "background_image_name": "wedding_pages_pr__two_in_blue_jpg",
+    "border_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "border_corner_radius": 0.0,
+    "border_width": 25.926,
+    "canvas_aspect": 0.8,
+    "canvas_ratio_preset": "4:5",
+    "editor_canvas_min_side": 400,
+    "has_background_image": true
+  },
+  "dependencies": [
+    {
+      "asset_ref": "Two in Blue.jpg",
+      "id": "wedding_pages_pr__two_in_blue_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Wedding%20Pages_PR/Two%20in%20Blue.jpg"
+    },
+    {
+      "id": "RozhaOne-Regular",
+      "type": "font"
+    }
+  ],
+  "editor": {
+    "divider_positions": {},
+    "shared_vertex_positions": {}
+  },
+  "layout": {
+    "category": "Classic",
+    "dividers": [],
+    "id": "classic_7",
+    "isPremium": false,
+    "name": "Collage 7",
+    "shared_vertices": [],
+    "slots": [
+      {
+        "id": "slot_0",
+        "n_rect": [
+          0,
+          0,
+          1,
+          0.36
+        ]
+      },
+      {
+        "id": "slot_1",
+        "n_rect": [
+          0,
+          0.36,
+          1,
+          0.64
+        ]
+      }
+    ],
+    "type": "grid"
+  },
+  "stickers": [],
+  "text_items": [
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "RozhaOne-Regular",
+      "fontSize": 33.904,
+      "id": "3FB62BCB-8626-5D40-B79B-0DEF63D53217",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -1.1055555555555554,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.12212037037037035,
+        0.0706925925925926
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "Two",
+      "textCase": "none",
+      "textColorHex": "#FFFFFF",
+      "textOpacity": 1,
+      "zIndex": 110
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "RozhaOne-Regular",
+      "fontSize": 33.904,
+      "id": "E6F41786-D378-53A5-8E7C-786D366D3B62",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -1.1055555555555554,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.17810648148148148,
+        0.13884074074074074
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "in blue.",
+      "textCase": "none",
+      "textColorHex": "#FFFFFF",
+      "textOpacity": 1,
+      "zIndex": 120
+    }
+  ],
+  "version": "1"
+}

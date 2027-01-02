@@ -1,0 +1,129 @@
+{
+  "chrome": {
+    "background_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "background_hazy_blur_radius": 48,
+    "background_image_name": "wedding_pages_pr__front_row_jpg",
+    "border_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "border_corner_radius": 0.0,
+    "border_width": 25.926,
+    "canvas_aspect": 0.8,
+    "canvas_ratio_preset": "4:5",
+    "editor_canvas_min_side": 400,
+    "has_background_image": true
+  },
+  "dependencies": [
+    {
+      "asset_ref": "Front Row.jpg",
+      "id": "wedding_pages_pr__front_row_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Wedding%20Pages_PR/Front%20Row.jpg"
+    },
+    {
+      "id": "BricolageGrotesque-ExtraBold",
+      "type": "font"
+    }
+  ],
+  "editor": {
+    "divider_positions": {},
+    "shared_vertex_positions": {}
+  },
+  "layout": {
+    "category": "Classic",
+    "dividers": [],
+    "id": "classic_5",
+    "isPremium": false,
+    "name": "Collage 5",
+    "shared_vertices": [],
+    "slots": [
+      {
+        "id": "slot_0",
+        "n_rect": [
+          0,
+          0,
+          1,
+          0.5
+        ]
+      },
+      {
+        "id": "slot_1",
+        "n_rect": [
+          0,
+          0.5,
+          1,
+          0.5
+        ]
+      }
+    ],
+    "type": "grid"
+  },
+  "stickers": [],
+  "text_items": [
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "BricolageGrotesque-ExtraBold",
+      "fontSize": 36.852,
+      "id": "697AA71C-629B-5EEC-B6E3-D91A6B87E3A0",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -1.4740740740740739,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.5738194444444444,
+        0.05851851851851852
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "Front",
+      "textCase": "none",
+      "textColorHex": "#FFF3C4",
+      "textOpacity": 1,
+      "zIndex": 110
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "BricolageGrotesque-ExtraBold",
+      "fontSize": 36.852,
+      "id": "8E6E138C-3557-5AB7-87E3-42E0C52AB8D5",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -1.4740740740740739,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.5523611111111111,
+        0.1237037037037037
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "row.",
+      "textCase": "none",
+      "textColorHex": "#FFF3C4",
+      "textOpacity": 1,
+      "zIndex": 120
+    }
+  ],
+  "version": "1"
+}

@@ -1,0 +1,208 @@
+{
+  "chrome": {
+    "background_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "background_hazy_blur_radius": 48,
+    "background_image_name": "wedding_pages_pr__save_the_date_jpg",
+    "border_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "border_corner_radius": 0,
+    "border_width": 0,
+    "canvas_aspect": 0.5625,
+    "canvas_ratio_preset": "9:16",
+    "editor_canvas_min_side": 400,
+    "has_background_image": true
+  },
+  "dependencies": [
+    {
+      "asset_ref": "Save the Date_F.jpg",
+      "id": "wedding_pages_pr__save_the_date_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Wedding%20Pages_PR/Save%20the%20Date_F.jpg"
+    },
+    {
+      "id": "TenorSans",
+      "type": "font"
+    },
+    {
+      "id": "Italiana-Regular",
+      "type": "font"
+    }
+  ],
+  "editor": {
+    "divider_positions": {},
+    "shared_vertex_positions": {}
+  },
+  "layout": {
+    "category": "TemplateBuilder",
+    "dividers": [],
+    "id": "template-builder-057CCF65",
+    "isPremium": false,
+    "name": "Template builder",
+    "shared_vertices": [],
+    "slots": [
+      {
+        "id": "s0-c50000-slot_0",
+        "n_rect": [
+          0.0,
+          0.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    "type": "grid"
+  },
+  "stickers": [],
+  "text_items": [
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "TenorSans",
+      "fontSize": 14.004,
+      "id": "0459C17D-0C02-5DCB-996E-38CEA9870697",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 2.2405925925925922,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.5056296296296295,
+        0.18711979166666665
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "SAVE THE DATE",
+      "textCase": "none",
+      "textColorHex": "#1F2530",
+      "textOpacity": 1,
+      "zIndex": 110
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "Italiana-Regular",
+      "fontSize": 70.019,
+      "id": "E41AB127-9F67-5C1A-A177-07DA05D555F3",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -1.1055555555555554,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.4986111111111111,
+        0.2559375
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "Alexandra",
+      "textCase": "none",
+      "textColorHex": "#1F2530",
+      "textOpacity": 1,
+      "zIndex": 120
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "Italiana-Regular",
+      "fontSize": 61.174,
+      "id": "080F417E-8389-5D4A-B969-371DC43D7257",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -1.1055555555555554,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.4986111111111111,
+        0.34560416666666666
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "& Christopher",
+      "textCase": "none",
+      "textColorHex": "#1F2530",
+      "textOpacity": 1,
+      "zIndex": 130
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "TenorSans",
+      "fontSize": 14.004,
+      "id": "38EEB604-4086-5907-A772-A190338F1D19",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 2.2405925925925922,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.5056296296296295,
+        0.42357812499999997
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "SATURDAY, JUNE 12",
+      "textCase": "none",
+      "textColorHex": "#1F2530",
+      "textOpacity": 1,
+      "zIndex": 140
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "TenorSans",
+      "fontSize": 14.004,
+      "id": "A81A728A-1444-5A43-8F65-7DECC9496CC0",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 2.2405925925925922,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.5056296296296295,
+        0.4569114583333333
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "THE HILL BEHIND THE FARM",
+      "textCase": "none",
+      "textColorHex": "#1F2530",
+      "textOpacity": 1,
+      "zIndex": 150
+    }
+  ],
+  "version": "1"
+}

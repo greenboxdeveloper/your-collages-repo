@@ -1,0 +1,148 @@
+{
+  "chrome": {
+    "background_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "background_hazy_blur_radius": 48,
+    "background_image_name": "wedding_pages_pr__any_minute_jpg",
+    "border_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "border_corner_radius": 0,
+    "border_width": 0,
+    "canvas_aspect": 0.5625,
+    "canvas_ratio_preset": "9:16",
+    "editor_canvas_min_side": 400,
+    "has_background_image": true
+  },
+  "dependencies": [
+    {
+      "asset_ref": "Any Minute.jpg",
+      "id": "wedding_pages_pr__any_minute_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Wedding%20Pages_PR/Any%20Minute.jpg"
+    },
+    {
+      "id": "CormorantGaramond-SemiBold",
+      "type": "font"
+    }
+  ],
+  "editor": {
+    "divider_positions": {},
+    "shared_vertex_positions": {}
+  },
+  "layout": {
+    "category": "TemplateBuilder",
+    "dividers": [],
+    "id": "template-builder-A6CFCB29",
+    "isPremium": false,
+    "name": "Template builder",
+    "shared_vertices": [],
+    "slots": [
+      {
+        "id": "s0-c50000-slot_0",
+        "n_rect": [
+          0.0,
+          0.0,
+          1.0,
+          1.0
+        ]
+      }
+    ],
+    "type": "grid"
+  },
+  "stickers": [],
+  "text_items": [
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "CormorantGaramond-SemiBold",
+      "fontSize": 72.23,
+      "id": "0F08EB0F-B1ED-522C-9524-A1F07A18684A",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -1.8425925925925926,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.1823101851851852,
+        0.6393359375000001
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0Any\u00a0",
+      "textCase": "none",
+      "textColorHex": "#FFEBDD",
+      "textOpacity": 1,
+      "zIndex": 110
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "CormorantGaramond-SemiBold",
+      "fontSize": 72.23,
+      "id": "638130E2-88E0-55CA-AB25-3D5252D51F23",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -1.8425925925925926,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.2797175925925926,
+        0.7247526041666668
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0minute\u00a0",
+      "textCase": "none",
+      "textColorHex": "#FFEBDD",
+      "textOpacity": 1,
+      "zIndex": 120
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "CormorantGaramond-SemiBold",
+      "fontSize": 72.23,
+      "id": "93AE0B46-BE5B-5C2B-82B7-1351C6013FDB",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -1.8425925925925926,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.19660092592592593,
+        0.8101692708333333
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0now.\u00a0",
+      "textCase": "none",
+      "textColorHex": "#FFEBDD",
+      "textOpacity": 1,
+      "zIndex": 130
+    }
+  ],
+  "version": "1"
+}

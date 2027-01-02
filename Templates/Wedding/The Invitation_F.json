@@ -1,0 +1,292 @@
+{
+  "chrome": {
+    "background_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "background_hazy_blur_radius": 48,
+    "background_image_name": "wedding_pages_pr__the_invitation_jpg",
+    "border_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "border_corner_radius": 0,
+    "border_width": 0,
+    "canvas_aspect": 0.8,
+    "canvas_ratio_preset": "4:5",
+    "editor_canvas_min_side": 400,
+    "has_background_image": true
+  },
+  "dependencies": [
+    {
+      "asset_ref": "The Invitation_F.jpg",
+      "id": "wedding_pages_pr__the_invitation_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Wedding%20Pages_PR/The%20Invitation_F.jpg"
+    },
+    {
+      "id": "TenorSans",
+      "type": "font"
+    },
+    {
+      "id": "GreatVibes-Regular",
+      "type": "font"
+    }
+  ],
+  "editor": {
+    "divider_positions": {},
+    "shared_vertex_positions": {}
+  },
+  "layout": {
+    "category": "TemplateBuilder",
+    "dividers": [],
+    "id": "template-builder-200DC05E",
+    "isPremium": false,
+    "name": "Template builder",
+    "shared_vertices": [],
+    "slots": [
+      {
+        "id": "s0-c50000-slot_0",
+        "n_rect": [
+          0.3518519,
+          0.082963,
+          0.2962962,
+          0.2962962
+        ]
+      }
+    ],
+    "type": "grid"
+  },
+  "stickers": [],
+  "text_items": [
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "TenorSans",
+      "fontSize": 9.95,
+      "id": "DA82E7CC-BBF2-5CA5-917D-8FF5B060356C",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 1.592,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.5039999999999999,
+        0.4347814814814815
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "TOGETHER WITH THEIR FAMILIES",
+      "textCase": "none",
+      "textColorHex": "#2C2A27",
+      "textOpacity": 1,
+      "zIndex": 110
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "GreatVibes-Regular",
+      "fontSize": 52.33,
+      "id": "AFC72F5D-A327-51C6-B437-B26BE0A85CAB",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.488824074074074,
+        0.5304074074074073
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0Clara Bennett\u00a0",
+      "textCase": "none",
+      "textColorHex": "#2C2A27",
+      "textOpacity": 1,
+      "zIndex": 120
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "GreatVibes-Regular",
+      "fontSize": 28.744,
+      "id": "BFB5E5BF-6077-5511-A5F9-2BA9ED80E6DA",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.49386111111111114,
+        0.6062592592592593
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0&\u00a0",
+      "textCase": "none",
+      "textColorHex": "#2C2A27",
+      "textOpacity": 1,
+      "zIndex": 130
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "GreatVibes-Regular",
+      "fontSize": 52.33,
+      "id": "F66ACBAE-9212-5DDD-B7C4-D9E9F4BC50E0",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.488824074074074,
+        0.6829999999999999
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0Theodore Hart\u00a0",
+      "textCase": "none",
+      "textColorHex": "#2C2A27",
+      "textOpacity": 1,
+      "zIndex": 140
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "TenorSans",
+      "fontSize": 9.95,
+      "id": "E5232BF8-99DA-59C3-863A-EF46C339F594",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 1.592,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.5039999999999999,
+        0.7740407407407407
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "REQUEST THE PLEASURE",
+      "textCase": "none",
+      "textColorHex": "#2C2A27",
+      "textOpacity": 1,
+      "zIndex": 150
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "TenorSans",
+      "fontSize": 9.95,
+      "id": "DB01911C-8C37-5E7C-84B4-B415FD689B37",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 1.592,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.5039999999999999,
+        0.8081148148148147
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "OF YOUR COMPANY",
+      "textCase": "none",
+      "textColorHex": "#2C2A27",
+      "textOpacity": 1,
+      "zIndex": 160
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "TenorSans",
+      "fontSize": 9.95,
+      "id": "E6247944-E413-5D34-AEAD-F2C8CE01CB3A",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 1.592,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.5039999999999999,
+        0.864411111111111
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "SATURDAY, JUNE 12, FOUR O\u2019CLOCK",
+      "textCase": "none",
+      "textColorHex": "#2C2A27",
+      "textOpacity": 1,
+      "zIndex": 170
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "TenorSans",
+      "fontSize": 9.95,
+      "id": "726EA78D-EF2D-5EC3-BDCC-4C04B7D49952",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 1.592,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.5039999999999999,
+        0.8984851851851852
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "THE OLD BARN, MILL ROAD",
+      "textCase": "none",
+      "textColorHex": "#2C2A27",
+      "textOpacity": 1,
+      "zIndex": 180
+    }
+  ],
+  "version": "1"
+}

@@ -1,0 +1,148 @@
+{
+  "chrome": {
+    "background_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "background_hazy_blur_radius": 48,
+    "background_image_name": "wedding_pages_pr__handle_with_care_jpg",
+    "border_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "border_corner_radius": 0,
+    "border_width": 0,
+    "canvas_aspect": 0.8,
+    "canvas_ratio_preset": "4:5",
+    "editor_canvas_min_side": 400,
+    "has_background_image": true
+  },
+  "dependencies": [
+    {
+      "asset_ref": "Handle With Care.jpg",
+      "id": "wedding_pages_pr__handle_with_care_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Wedding%20Pages_PR/Handle%20With%20Care.jpg"
+    },
+    {
+      "id": "Anton-Regular",
+      "type": "font"
+    }
+  ],
+  "editor": {
+    "divider_positions": {},
+    "shared_vertex_positions": {}
+  },
+  "layout": {
+    "category": "TemplateBuilder",
+    "dividers": [],
+    "id": "template-builder-0E352CCB",
+    "isPremium": false,
+    "name": "Template builder",
+    "shared_vertices": [],
+    "slots": [
+      {
+        "id": "s0-c50000-slot_0",
+        "n_rect": [
+          0.0574075,
+          0.045926,
+          0.885185,
+          0.5274073
+        ]
+      }
+    ],
+    "type": "grid"
+  },
+  "stickers": [],
+  "text_items": [
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "Anton-Regular",
+      "fontSize": 60.069,
+      "id": "9C143585-F616-57BE-8949-893852EDF0E0",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.36851851851851847,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.2573865740740741,
+        0.677725
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "HANDLE",
+      "textCase": "none",
+      "textColorHex": "#2A1E14",
+      "textOpacity": 1,
+      "zIndex": 110
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "Anton-Regular",
+      "fontSize": 60.069,
+      "id": "07D8896F-2A91-5175-9052-8B29F4DB2DBD",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.36851851851851847,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.18477083333333333,
+        0.7910583333333333
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "WITH",
+      "textCase": "none",
+      "textColorHex": "#2A1E14",
+      "textOpacity": 1,
+      "zIndex": 120
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "Anton-Regular",
+      "fontSize": 60.069,
+      "id": "CF3700E4-5317-5B54-BBDC-43FA6724DC54",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.36851851851851847,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.18590277777777778,
+        0.9043916666666667
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "CARE",
+      "textCase": "none",
+      "textColorHex": "#2A1E14",
+      "textOpacity": 1,
+      "zIndex": 130
+    }
+  ],
+  "version": "1"
+}
