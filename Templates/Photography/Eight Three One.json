@@ -1,0 +1,292 @@
+{
+  "chrome": {
+    "background_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "background_hazy_blur_radius": 48,
+    "border_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "border_corner_radius": 0,
+    "border_width": 0,
+    "canvas_aspect": 2.4,
+    "canvas_carousel_slides": 3,
+    "canvas_custom_height": 1350,
+    "canvas_custom_width": 3240,
+    "editor_canvas_min_side": 400,
+    "has_background_image": false,
+    "slide_backgrounds": [
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "photography_pages_pr__eight_three_one_1_jpg",
+        "slide": 0
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "photography_pages_pr__eight_three_one_2_jpg",
+        "slide": 1
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "photography_pages_pr__eight_three_one_3_jpg",
+        "slide": 2
+      }
+    ]
+  },
+  "dependencies": [
+    {
+      "asset_ref": "Eight Three One 1.jpg",
+      "id": "photography_pages_pr__eight_three_one_1_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Photography%20Pages_PR/Eight%20Three%20One%201.jpg"
+    },
+    {
+      "asset_ref": "Eight Three One 2.jpg",
+      "id": "photography_pages_pr__eight_three_one_2_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Photography%20Pages_PR/Eight%20Three%20One%202.jpg"
+    },
+    {
+      "asset_ref": "Eight Three One 3.jpg",
+      "id": "photography_pages_pr__eight_three_one_3_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Photography%20Pages_PR/Eight%20Three%20One%203.jpg"
+    },
+    {
+      "id": "LibreCaslonDisplay-Regular",
+      "type": "font"
+    }
+  ],
+  "editor": {
+    "divider_positions": {},
+    "shared_vertex_positions": {}
+  },
+  "layout": {
+    "category": "TemplateBuilder",
+    "dividers": [],
+    "id": "template-builder-708C6F8A",
+    "isPremium": false,
+    "name": "Template builder",
+    "shared_vertices": [],
+    "slots": [
+      {
+        "id": "s0-c50000-slot_0",
+        "n_rect": [
+          0.0611112,
+          0.0533334,
+          0.1333331,
+          0.2133331
+        ]
+      },
+      {
+        "id": "s0-c50001-slot_0",
+        "n_rect": [
+          0.2,
+          0.0533334,
+          0.1333332,
+          0.2133331
+        ]
+      },
+      {
+        "id": "s0-c50002-slot_0",
+        "n_rect": [
+          0.0611112,
+          0.28,
+          0.1333331,
+          0.2133332
+        ]
+      },
+      {
+        "id": "s0-c50003-slot_0",
+        "n_rect": [
+          0.2,
+          0.28,
+          0.1333332,
+          0.2133332
+        ]
+      },
+      {
+        "id": "s0-c50004-slot_0",
+        "n_rect": [
+          0.0611112,
+          0.5066667,
+          0.1333331,
+          0.2133332
+        ]
+      },
+      {
+        "id": "s0-c50005-slot_0",
+        "n_rect": [
+          0.2,
+          0.5066667,
+          0.1333332,
+          0.2133332
+        ]
+      },
+      {
+        "id": "s0-c50006-slot_0",
+        "n_rect": [
+          0.0611112,
+          0.7333334,
+          0.1333331,
+          0.2133332
+        ]
+      },
+      {
+        "id": "s0-c50007-slot_0",
+        "n_rect": [
+          0.2,
+          0.7333334,
+          0.1333332,
+          0.2133332
+        ]
+      },
+      {
+        "id": "s0-c50008-slot_0",
+        "n_rect": [
+          0.4861112,
+          0.0533334,
+          0.1805553,
+          0.2888887
+        ]
+      },
+      {
+        "id": "s0-c50009-slot_0",
+        "n_rect": [
+          0.4861112,
+          0.3555556,
+          0.1805553,
+          0.2888888
+        ]
+      },
+      {
+        "id": "s0-c50010-slot_0",
+        "n_rect": [
+          0.4861112,
+          0.6577778,
+          0.1805553,
+          0.2888888
+        ]
+      },
+      {
+        "id": "s0-c50011-slot_0",
+        "n_rect": [
+          0.7518519,
+          0.0533334,
+          0.2481481,
+          0.8933332
+        ]
+      }
+    ],
+    "type": "grid"
+  },
+  "stickers": [],
+  "text_items": [
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "LibreCaslonDisplay-Regular",
+      "fontSize": 58.963,
+      "id": "CC059ACF-C8DA-5C04-BD0F-FB6A01DACBF8",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.031635802469135804,
+        0.11092592592592593
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "8",
+      "textCase": "none",
+      "textColorHex": "#2E3526",
+      "textOpacity": 1,
+      "zIndex": 110
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "LibreCaslonDisplay-Regular",
+      "fontSize": 58.963,
+      "id": "6275F659-E8C4-594D-B135-8603914E8100",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.3646604938271605,
+        0.11092592592592593
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "3",
+      "textCase": "none",
+      "textColorHex": "#2E3526",
+      "textOpacity": 1,
+      "zIndex": 120
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "LibreCaslonDisplay-Regular",
+      "fontSize": 58.963,
+      "id": "2B1BFA98-A2A0-583D-A87B-C9F97E24825D",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.6927469135802469,
+        0.11092592592592593
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "1",
+      "textCase": "none",
+      "textColorHex": "#2E3526",
+      "textOpacity": 1,
+      "zIndex": 130
+    }
+  ],
+  "version": "1"
+}

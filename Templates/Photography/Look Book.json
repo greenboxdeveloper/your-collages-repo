@@ -1,0 +1,317 @@
+{
+  "chrome": {
+    "background_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "background_hazy_blur_radius": 48,
+    "border_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "border_corner_radius": 0,
+    "border_width": 0,
+    "canvas_aspect": 3.75,
+    "canvas_carousel_slides": 5,
+    "canvas_custom_height": 1440,
+    "canvas_custom_width": 5400,
+    "editor_canvas_min_side": 400,
+    "has_background_image": false,
+    "slide_backgrounds": [
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "photography_pages_pr__look_book_1_jpg",
+        "slide": 0
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "photography_pages_pr__look_book_2_jpg",
+        "slide": 1
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "photography_pages_pr__look_book_3_jpg",
+        "slide": 2
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "photography_pages_pr__look_book_4_jpg",
+        "slide": 3
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "photography_pages_pr__look_book_5_jpg",
+        "slide": 4
+      }
+    ]
+  },
+  "dependencies": [
+    {
+      "asset_ref": "Look Book 1.jpg",
+      "id": "photography_pages_pr__look_book_1_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Photography%20Pages_PR/Look%20Book%201.jpg"
+    },
+    {
+      "asset_ref": "Look Book 2.jpg",
+      "id": "photography_pages_pr__look_book_2_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Photography%20Pages_PR/Look%20Book%202.jpg"
+    },
+    {
+      "asset_ref": "Look Book 3.jpg",
+      "id": "photography_pages_pr__look_book_3_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Photography%20Pages_PR/Look%20Book%203.jpg"
+    },
+    {
+      "asset_ref": "Look Book 4.jpg",
+      "id": "photography_pages_pr__look_book_4_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Photography%20Pages_PR/Look%20Book%204.jpg"
+    },
+    {
+      "asset_ref": "Look Book 5.jpg",
+      "id": "photography_pages_pr__look_book_5_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Photography%20Pages_PR/Look%20Book%205.jpg"
+    },
+    {
+      "id": "LibreCaslonDisplay-Regular",
+      "type": "font"
+    }
+  ],
+  "editor": {
+    "divider_positions": {},
+    "shared_vertex_positions": {}
+  },
+  "layout": {
+    "category": "TemplateBuilder",
+    "dividers": [],
+    "id": "template-builder-19F4C30B",
+    "isPremium": false,
+    "name": "Template builder",
+    "shared_vertices": [],
+    "slots": [
+      {
+        "id": "s0-c50000-slot_0",
+        "n_rect": [
+          0.0518519,
+          0.1666667,
+          0.1481481,
+          0.8333333
+        ]
+      },
+      {
+        "id": "s0-c50001-slot_0",
+        "n_rect": [
+          0.2,
+          0.2291667,
+          0.1370369,
+          0.7708333
+        ]
+      },
+      {
+        "id": "s0-c50002-slot_0",
+        "n_rect": [
+          0.4518519,
+          0.1666667,
+          0.1481481,
+          0.8333333
+        ]
+      },
+      {
+        "id": "s0-c50003-slot_0",
+        "n_rect": [
+          0.6,
+          0.2291667,
+          0.137037,
+          0.7708333
+        ]
+      },
+      {
+        "id": "s0-c50004-slot_0",
+        "n_rect": [
+          0.825926,
+          0.1666667,
+          0.1481479,
+          0.8333333
+        ]
+      }
+    ],
+    "type": "grid"
+  },
+  "stickers": [],
+  "text_items": [
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "LibreCaslonDisplay-Regular",
+      "fontSize": 33.167,
+      "id": "78A27778-6AD7-526E-9C7D-DDA9826B8D4F",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.5527777777777778,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.0376925925925926,
+        0.07350694444444444
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "Look 1",
+      "textCase": "none",
+      "textColorHex": "#FBEFE6",
+      "textOpacity": 1,
+      "zIndex": 110
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "LibreCaslonDisplay-Regular",
+      "fontSize": 33.167,
+      "id": "0BEF396A-1C46-5093-899E-0B3F06A57EBA",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.5527777777777778,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.23952592592592595,
+        0.07350694444444444
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "Look 2",
+      "textCase": "none",
+      "textColorHex": "#FBEFE6",
+      "textOpacity": 1,
+      "zIndex": 120
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "LibreCaslonDisplay-Regular",
+      "fontSize": 33.167,
+      "id": "C3F1347F-7080-591F-AC0D-BFA6DFC3AB60",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.5527777777777778,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.43958148148148146,
+        0.07350694444444444
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "Look 3",
+      "textCase": "none",
+      "textColorHex": "#FBEFE6",
+      "textOpacity": 1,
+      "zIndex": 130
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "LibreCaslonDisplay-Regular",
+      "fontSize": 33.167,
+      "id": "1139161E-04DE-5306-8A98-C626B4CD112B",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.5527777777777778,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.6395259259259259,
+        0.07350694444444444
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "Look 4",
+      "textCase": "none",
+      "textColorHex": "#FBEFE6",
+      "textOpacity": 1,
+      "zIndex": 140
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "LibreCaslonDisplay-Regular",
+      "fontSize": 33.167,
+      "id": "E4AA7F93-7B21-531C-9886-5B9968B70434",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.5527777777777778,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.8394148148148148,
+        0.07350694444444444
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "Look 5",
+      "textCase": "none",
+      "textColorHex": "#FBEFE6",
+      "textOpacity": 1,
+      "zIndex": 150
+    }
+  ],
+  "version": "1"
+}

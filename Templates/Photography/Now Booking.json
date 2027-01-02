@@ -1,0 +1,467 @@
+{
+  "chrome": {
+    "background_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "background_hazy_blur_radius": 48,
+    "border_color_rgba": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "border_corner_radius": 0,
+    "border_width": 0,
+    "canvas_aspect": 4.0,
+    "canvas_carousel_slides": 5,
+    "canvas_custom_height": 1350,
+    "canvas_custom_width": 5400,
+    "editor_canvas_min_side": 400,
+    "has_background_image": false,
+    "slide_backgrounds": [
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "photography_pages_pr__now_booking_1_jpg",
+        "slide": 0
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "photography_pages_pr__now_booking_2_jpg",
+        "slide": 1
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "photography_pages_pr__now_booking_3_jpg",
+        "slide": 2
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "photography_pages_pr__now_booking_4_jpg",
+        "slide": 3
+      },
+      {
+        "color_rgba": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "image_name": "photography_pages_pr__now_booking_5_jpg",
+        "slide": 4
+      }
+    ]
+  },
+  "dependencies": [
+    {
+      "asset_ref": "Now Booking 1.jpg",
+      "id": "photography_pages_pr__now_booking_1_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Photography%20Pages_PR/Now%20Booking%201.jpg"
+    },
+    {
+      "asset_ref": "Now Booking 2.jpg",
+      "id": "photography_pages_pr__now_booking_2_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Photography%20Pages_PR/Now%20Booking%202.jpg"
+    },
+    {
+      "asset_ref": "Now Booking 3.jpg",
+      "id": "photography_pages_pr__now_booking_3_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Photography%20Pages_PR/Now%20Booking%203.jpg"
+    },
+    {
+      "asset_ref": "Now Booking 4.jpg",
+      "id": "photography_pages_pr__now_booking_4_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Photography%20Pages_PR/Now%20Booking%204.jpg"
+    },
+    {
+      "asset_ref": "Now Booking 5.jpg",
+      "id": "photography_pages_pr__now_booking_5_jpg",
+      "type": "background",
+      "url": "https://photocollagemaker.john4shine.workers.dev/Backgrounds/Photography%20Pages_PR/Now%20Booking%205.jpg"
+    },
+    {
+      "id": "LibreCaslonDisplay-Regular",
+      "type": "font"
+    }
+  ],
+  "editor": {
+    "divider_positions": {},
+    "shared_vertex_positions": {}
+  },
+  "layout": {
+    "category": "TemplateBuilder",
+    "dividers": [],
+    "id": "template-builder-8B2E811A",
+    "isPremium": false,
+    "name": "Template builder",
+    "shared_vertices": [],
+    "slots": [
+      {
+        "id": "s0-c50000-slot_0",
+        "n_rect": [
+          0.0511112,
+          0.2555556,
+          0.1488888,
+          0.7444444
+        ]
+      },
+      {
+        "id": "s0-c50001-slot_0",
+        "n_rect": [
+          0.4,
+          0.0,
+          0.1666666,
+          1.0
+        ]
+      },
+      {
+        "id": "s0-c50002-slot_0",
+        "n_rect": [
+          0.8140741,
+          0.0622223,
+          0.0962961,
+          0.4814814
+        ]
+      }
+    ],
+    "type": "grid"
+  },
+  "stickers": [],
+  "text_items": [
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "LibreCaslonDisplay-Regular",
+      "fontSize": 49.529,
+      "id": "0EDA05C7-BCE9-5AFB-B39D-6073607DCA38",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.8844444444444444,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.08268,
+        0.10147407407407408
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0Now booking\u00a0",
+      "textCase": "none",
+      "textColorHex": "#2A1C15",
+      "textOpacity": 1,
+      "zIndex": 110
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "LibreCaslonDisplay-Regular",
+      "fontSize": 15.92,
+      "id": "1DA75E16-771C-5EA7-926C-B1C33B900AB8",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.062291574074074076,
+        0.20076481481481484
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "Portraits, March and April",
+      "textCase": "none",
+      "textColorHex": "#2A1C15",
+      "textOpacity": 1,
+      "zIndex": 120
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "LibreCaslonDisplay-Regular",
+      "fontSize": 38.916,
+      "id": "F0C663EF-61C2-5627-87EE-4BE68F5EC757",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.5896296296296296,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.2548092592592593,
+        0.18787777777777778
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "One hour",
+      "textCase": "none",
+      "textColorHex": "#2A1C15",
+      "textOpacity": 1,
+      "zIndex": 130
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "LibreCaslonDisplay-Regular",
+      "fontSize": 38.916,
+      "id": "E9D47112-D6C5-54B9-9156-FA8FFEA76292",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.5896296296296296,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.2621981481481481,
+        0.3552851851851852
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "Two outfits",
+      "textCase": "none",
+      "textColorHex": "#2A1C15",
+      "textOpacity": 1,
+      "zIndex": 140
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "LibreCaslonDisplay-Regular",
+      "fontSize": 38.916,
+      "id": "E479C80A-9028-5303-8DC9-67F7773532E8",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.5896296296296296,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.28225962962962964,
+        0.5226925925925926
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "Twenty pictures",
+      "textCase": "none",
+      "textColorHex": "#2A1C15",
+      "textOpacity": 1,
+      "zIndex": 150
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "LibreCaslonDisplay-Regular",
+      "fontSize": 38.916,
+      "id": "B7A94676-E8A1-513D-8D97-9AD954EEA32C",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.5896296296296296,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.22611648148148147,
+        0.6901
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0Tea\u00a0",
+      "textCase": "none",
+      "textColorHex": "#2A1C15",
+      "textOpacity": 1,
+      "zIndex": 160
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "LibreCaslonDisplay-Regular",
+      "fontSize": 120,
+      "id": "E54306EB-1295-5C1E-9839-633711484D24",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -3.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.6905370370370371,
+        0.4172592592592592
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.3758024691358024,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "240",
+      "textCase": "none",
+      "textColorHex": "#2A1C15",
+      "textOpacity": 1,
+      "zIndex": 170
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "LibreCaslonDisplay-Regular",
+      "fontSize": 21.227,
+      "id": "3CFCEE16-149A-5427-8CEB-02F3E5D59A01",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.6378907407407408,
+        0.6479333333333334
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0for all of it\u00a0",
+      "textCase": "none",
+      "textColorHex": "#2A1C15",
+      "textOpacity": 1,
+      "zIndex": 180
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "LibreCaslonDisplay-Regular",
+      "fontSize": 27.123,
+      "id": "CDDFE828-599B-51D7-B36D-5E580CD02A07",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.2948148148148148,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.8497409259259259,
+        0.6797666666666666
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "\u00a0Write to me,\u00a0",
+      "textCase": "none",
+      "textColorHex": "#2A1C15",
+      "textOpacity": 1,
+      "zIndex": 190
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "LibreCaslonDisplay-Regular",
+      "fontSize": 27.123,
+      "id": "993B8EE5-09AD-5968-8470-B56423722482",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": -0.2948148148148148,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.8788022222222223,
+        0.7568037037037036
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "I answer on Mondays",
+      "textCase": "none",
+      "textColorHex": "#2A1C15",
+      "textOpacity": 1,
+      "zIndex": 200
+    },
+    {
+      "alignment": "center",
+      "backgroundColorHex": "#00000000",
+      "backgroundOpacity": 1,
+      "cornerRadius": 8,
+      "fontName": "LibreCaslonDisplay-Regular",
+      "fontSize": 15.92,
+      "id": "6059A904-EEA9-5367-9A4D-CE2C7B09B287",
+      "layoutCanvasMinSide": 398,
+      "letterSpacing": 0.0,
+      "lineSpacing": 0.0,
+      "nPosition": [
+        0.850791574074074,
+        0.8792833333333333
+      ],
+      "outlineColorHex": "#00000000",
+      "outlineOpacity": 1,
+      "outlineWidth": 0,
+      "rotation": 0.0,
+      "scale": 1.0,
+      "shadowColorHex": "#00000000",
+      "shadowRadius": 0,
+      "text": "hello@example.com",
+      "textCase": "none",
+      "textColorHex": "#2A1C15",
+      "textOpacity": 1,
+      "zIndex": 210
+    }
+  ],
+  "version": "1"
+}

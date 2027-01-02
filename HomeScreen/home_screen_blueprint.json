@@ -63,6 +63,15 @@
       "store": "Templates",
       "count": "all",
       "pin_top": true,
+      "title": "Photography Carousels",
+      "subtitle": "Show a whole shoot in one swipe",
+      "pack": "Photography Carousels"
+    },
+    {
+      "display_size": "small",
+      "store": "Templates",
+      "count": "all",
+      "pin_top": true,
       "title": "Photography Templates",
       "subtitle": "Portfolios, prints and price lists",
       "pack": "Photography"
