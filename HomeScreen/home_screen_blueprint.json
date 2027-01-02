@@ -38,11 +38,29 @@
       "pack": "Love Carousels"
     },
     {
-      "title": "Merry Christmas 🎄",
-      "subtitle": "Holiday cards with your family photos",
+      "title": "Birthday Carousels",
+      "subtitle": "For kids, friends, parents and pets",
+      "display_size": "small",
+      "store": "Templates",
+      "pack": "Birthday Carousels",
+      "count": "all",
+      "pin_top": true
+    },
+    {
+      "title": "Wedding Carousels",
+      "subtitle": "From the proposal to the honeymoon",
+      "display_size": "small",
+      "store": "Templates",
+      "pack": "Wedding Carousels",
+      "count": "all",
+      "pin_top": true
+    },
+    {
+      "title": "First Birthday",
+      "subtitle": "Free template for three photos",
       "display_size": "hero",
       "store": "Templates",
-      "file": "Tartan Classic_F.json",
+      "file": "Milk First_F.json",
       "pin_top": true
     },
     {
